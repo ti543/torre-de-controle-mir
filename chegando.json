@@ -1,50 +1,4 @@
 {
-  "TBO": {
-    "veiculos": [
-      {
-        "manif": "GRU075241-0",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "TBO",
-        "dest_city": "TIMBO/SC",
-        "placa": "RKX5I33",
-        "motorista": "REGINALDO ALAN ROHWEDER",
-        "peso_real_kg": 4610.55,
-        "frete_rs": 6560.07,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "ITJ024268-3",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "TBO",
-        "dest_city": "TIMBO/SC",
-        "placa": "RKX5I33",
-        "motorista": "REGINALDO ALAN ROHWEDER",
-        "peso_real_kg": 1875.21,
-        "frete_rs": 1454.01,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Guarulhos": {
-        "peso_kg": 4610.55,
-        "frete_rs": 6560.07,
-        "qtde": 1
-      },
-      "Itajaí": {
-        "peso_kg": 1875.21,
-        "frete_rs": 1454.01,
-        "qtde": 1
-      }
-    }
-  },
   "CMP": {
     "veiculos": [
       {
@@ -86,7 +40,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.02 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "30/11/2026 14:13:46",
+          "data_hora_posicao": "30/11/2026 14:29:46",
           "lat": -23.4704912,
           "lon": -46.4621312
         },
@@ -106,7 +60,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.02 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "30/11/2026 14:13:46",
+          "data_hora_posicao": "30/11/2026 14:29:46",
           "lat": -23.4704912,
           "lon": -46.4621312
         },
@@ -126,7 +80,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.04 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "30/11/2026 14:14:09",
+          "data_hora_posicao": "30/11/2026 14:28:09",
           "lat": -23.4704464,
           "lon": -46.4623648
         },
@@ -176,12 +130,12 @@
         "frete_rs": 4210.51,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "30/11/2026 14:13:06",
-          "lat": -29.146304,
-          "lon": -51.1648704
+          "referencia": "0.23 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "30/11/2026 14:29:06",
+          "lat": -29.1483552,
+          "lon": -51.1651392
         },
-        "distancia_km": 93.1,
+        "distancia_km": 92.9,
         "proximo": false
       }
     ],
@@ -193,5 +147,5 @@
       }
     }
   },
-  "_gerado_em": "2026-11-30T14:17:25"
+  "_gerado_em": "2026-11-30T14:32:28"
 }
