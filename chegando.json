@@ -61,37 +61,12 @@
         "posicao_raster": null,
         "distancia_km": null,
         "proximo": false
-      },
-      {
-        "manif": "RSL044680-7",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "CMP",
-        "dest_city": "CAMPINAS/SP",
-        "placa": "RKW3J80",
-        "motorista": "ENDYS DE JESUS SUAREZ FERNANDEZ",
-        "peso_real_kg": 12386.88,
-        "frete_rs": 15188.69,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "1.07 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
-          "data_hora_posicao": "30/11/2026 13:13:31",
-          "lat": -22.8469066666667,
-          "lon": -47.1247916666667
-        },
-        "distancia_km": null,
-        "proximo": false
       }
     ],
     "por_origem": {
       "Guarulhos": {
         "peso_kg": 991.2,
         "frete_rs": 1757.0,
-        "qtde": 1
-      },
-      "Rio do Sul": {
-        "peso_kg": 12386.88,
-        "frete_rs": 15188.69,
         "qtde": 1
       }
     }
@@ -110,10 +85,10 @@
         "frete_rs": 14482.75,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.04 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "30/11/2026 13:13:46",
-          "lat": -23.470496,
-          "lon": -46.4624064
+          "referencia": "0.02 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "30/11/2026 13:29:46",
+          "lat": -23.4704912,
+          "lon": -46.4621312
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -130,10 +105,10 @@
         "frete_rs": 3535.01,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.04 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "30/11/2026 13:13:46",
-          "lat": -23.470496,
-          "lon": -46.4624064
+          "referencia": "0.02 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "30/11/2026 13:29:46",
+          "lat": -23.4704912,
+          "lon": -46.4621312
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -151,7 +126,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.04 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "30/11/2026 13:14:09",
+          "data_hora_posicao": "30/11/2026 13:30:09",
           "lat": -23.4704464,
           "lon": -46.4623648
         },
@@ -172,36 +147,6 @@
         "posicao_raster": null,
         "distancia_km": null,
         "proximo": false
-      },
-      {
-        "manif": "TBO016567-1",
-        "origin_unit": "TBO",
-        "origin_city": "TIMBO/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "FTN2J59",
-        "motorista": "BRUNO KROENKE",
-        "peso_real_kg": 4396.0,
-        "frete_rs": 5945.76,
-        "grupo_origem": "Timbó",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "TBO016568-9",
-        "origin_unit": "TBO",
-        "origin_city": "TIMBO/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "FTN2J59",
-        "motorista": "BRUNO KROENKE",
-        "peso_real_kg": 10119.29,
-        "frete_rs": 18115.71,
-        "grupo_origem": "Timbó",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
       }
     ],
     "por_origem": {
@@ -213,11 +158,6 @@
       "Rio do Sul": {
         "peso_kg": 47752.05,
         "frete_rs": 30659.07,
-        "qtde": 2
-      },
-      "Timbó": {
-        "peso_kg": 14515.29,
-        "frete_rs": 24061.47,
         "qtde": 2
       }
     }
@@ -237,7 +177,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "30/11/2026 13:15:06",
+          "data_hora_posicao": "30/11/2026 13:29:06",
           "lat": -29.146304,
           "lon": -51.1648704
         },
@@ -253,5 +193,5 @@
       }
     }
   },
-  "_gerado_em": "2026-11-30T13:17:26"
+  "_gerado_em": "2026-11-30T13:32:27"
 }
