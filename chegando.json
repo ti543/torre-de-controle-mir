@@ -1,4 +1,100 @@
 {
+  "GRU": {
+    "veiculos": [
+      {
+        "manif": "CMP010487-6",
+        "origin_unit": "CMP",
+        "origin_city": "CAMPINAS/SP",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "RLB6A19",
+        "motorista": "MATEUS CARDOSO CHAVES",
+        "peso_real_kg": 2593.92,
+        "frete_rs": 4238.86,
+        "grupo_origem": "Campinas",
+        "posicao_raster": {
+          "referencia": "1.06 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
+          "data_hora_posicao": "30/11/2026 18:29:06",
+          "lat": -22.8469583333333,
+          "lon": -47.124755
+        },
+        "distancia_km": 96.9,
+        "proximo": false
+      },
+      {
+        "manif": "CMP010488-4",
+        "origin_unit": "CMP",
+        "origin_city": "CAMPINAS/SP",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "RLB6A19",
+        "motorista": "MATEUS CARDOSO CHAVES",
+        "peso_real_kg": 1200.0,
+        "frete_rs": 1865.34,
+        "grupo_origem": "Campinas",
+        "posicao_raster": {
+          "referencia": "1.06 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
+          "data_hora_posicao": "30/11/2026 18:29:06",
+          "lat": -22.8469583333333,
+          "lon": -47.124755
+        },
+        "distancia_km": 96.9,
+        "proximo": false
+      },
+      {
+        "manif": "RSL044672-6",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "TPV8F30",
+        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
+        "peso_real_kg": 32853.9,
+        "frete_rs": 17345.43,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.01 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "30/11/2026 18:30:09",
+          "lat": -23.4706032,
+          "lon": -46.4620672
+        },
+        "distancia_km": 0.0,
+        "proximo": true
+      },
+      {
+        "manif": "RSL044702-1",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "RXT2B48",
+        "motorista": "ANDRE FILIPI HOLLER",
+        "peso_real_kg": 31060.0,
+        "frete_rs": 16319.97,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "3.55 km de POSTO SCUSSEL - IBIRAMA/SC",
+          "data_hora_posicao": "30/11/2026 18:29:09",
+          "lat": -27.0919866666667,
+          "lon": -49.52094
+        },
+        "distancia_km": 506.6,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Campinas": {
+        "peso_kg": 3793.92,
+        "frete_rs": 6104.2,
+        "qtde": 2
+      },
+      "Rio do Sul": {
+        "peso_kg": 63913.9,
+        "frete_rs": 33665.4,
+        "qtde": 2
+      }
+    }
+  },
   "CMP": {
     "veiculos": [
       {
@@ -39,12 +135,27 @@
         "frete_rs": 12402.99,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.81 km de POSTO O FAZENDEIRO - MIRACATU/SP",
-          "data_hora_posicao": "30/11/2026 18:14:24",
-          "lat": -24.263832,
-          "lon": -47.3830304
+          "referencia": "0.28 km de DO VALE PNEUS E RECAPAGEM - MIRACATU/SP",
+          "data_hora_posicao": "30/11/2026 18:25:57",
+          "lat": -24.3138448,
+          "lon": -47.5198848
         },
-        "distancia_km": 398.2,
+        "distancia_km": 385.9,
+        "proximo": false
+      },
+      {
+        "manif": "TBO016579-4",
+        "origin_unit": "TBO",
+        "origin_city": "TIMBO/SC",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "MBR6B68",
+        "motorista": "VALDINEI PINHEIRO",
+        "peso_real_kg": 1854.9,
+        "frete_rs": 3043.66,
+        "grupo_origem": "Timbó",
+        "posicao_raster": null,
+        "distancia_km": null,
         "proximo": false
       }
     ],
@@ -53,57 +164,11 @@
         "peso_kg": 6216.93,
         "frete_rs": 12402.99,
         "qtde": 1
-      }
-    }
-  },
-  "GRU": {
-    "veiculos": [
-      {
-        "manif": "RSL044672-6",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "TPV8F30",
-        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
-        "peso_real_kg": 32853.9,
-        "frete_rs": 17345.43,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.01 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "30/11/2026 18:14:09",
-          "lat": -23.4706032,
-          "lon": -46.4620672
-        },
-        "distancia_km": 0.0,
-        "proximo": true
       },
-      {
-        "manif": "RSL044702-1",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "RXT2B48",
-        "motorista": "ANDRE FILIPI HOLLER",
-        "peso_real_kg": 31060.0,
-        "frete_rs": 16319.97,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.11 km de PRF - RIO DO SUL/SC",
-          "data_hora_posicao": "30/11/2026 18:15:10",
-          "lat": -27.1724,
-          "lon": -49.582205
-        },
-        "distancia_km": 517.4,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Rio do Sul": {
-        "peso_kg": 63913.9,
-        "frete_rs": 33665.4,
-        "qtde": 2
+      "Timbó": {
+        "peso_kg": 1854.9,
+        "frete_rs": 3043.66,
+        "qtde": 1
       }
     }
   },
@@ -122,7 +187,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "30/11/2026 18:15:06",
+          "data_hora_posicao": "30/11/2026 18:29:06",
           "lat": -29.983408,
           "lon": -51.1866688
         },
@@ -138,5 +203,5 @@
       }
     }
   },
-  "_gerado_em": "2026-11-30T18:17:17"
+  "_gerado_em": "2026-11-30T18:32:31"
 }
