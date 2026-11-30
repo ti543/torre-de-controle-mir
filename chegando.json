@@ -39,12 +39,12 @@
         "frete_rs": 12402.99,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.56 km de NOSSO POSTO SÃO LOURENÇO - SAO PAULO/SP",
-          "data_hora_posicao": "30/11/2026 17:13:46",
-          "lat": -23.8480592,
-          "lon": -46.938096
+          "referencia": "1.7 km de POSTO 71 - JUQUITIBA/SP",
+          "data_hora_posicao": "30/11/2026 17:29:46",
+          "lat": -23.9387968,
+          "lon": -47.0872192
         },
-        "distancia_km": 462.0,
+        "distancia_km": 445.0,
         "proximo": false
       }
     ],
@@ -71,7 +71,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.01 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "30/11/2026 17:14:09",
+          "data_hora_posicao": "30/11/2026 17:28:09",
           "lat": -23.4705968,
           "lon": -46.4620448
         },
@@ -79,25 +79,30 @@
         "proximo": true
       },
       {
-        "manif": "RSL044688-2",
+        "manif": "RSL044702-1",
         "origin_unit": "RSL",
         "origin_city": "RIO DO SUL/SC",
         "dest_unit": "GRU",
         "dest_city": "GUARULHOS/SP",
-        "placa": "TQB5B04",
-        "motorista": "FABIANO FISCHER",
-        "peso_real_kg": 14898.15,
-        "frete_rs": 13313.64,
+        "placa": "RXT2B48",
+        "motorista": "ANDRE FILIPI HOLLER",
+        "peso_real_kg": 31060.0,
+        "frete_rs": 16319.97,
         "grupo_origem": "Rio do Sul",
-        "posicao_raster": null,
-        "distancia_km": null,
+        "posicao_raster": {
+          "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
+          "data_hora_posicao": "30/11/2026 17:29:36",
+          "lat": -27.206,
+          "lon": -49.648945
+        },
+        "distancia_km": 524.4,
         "proximo": false
       }
     ],
     "por_origem": {
       "Rio do Sul": {
-        "peso_kg": 47752.05,
-        "frete_rs": 30659.07,
+        "peso_kg": 63913.9,
+        "frete_rs": 33665.4,
         "qtde": 2
       }
     }
@@ -116,12 +121,12 @@
         "frete_rs": 4210.51,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.37 km de ATACADÃO DISTRIBUIÇÃO COMÉRCIO E INDÚSTRIA LTDA - SAPUCAIA DO SUL/RS",
-          "data_hora_posicao": "30/11/2026 17:13:06",
-          "lat": -29.80872,
-          "lon": -51.167568
+          "referencia": "1.32 km de TRANSPORTES SILVEIRA GOMES LTDA - CANOAS/RS",
+          "data_hora_posicao": "30/11/2026 17:29:06",
+          "lat": -29.9472672,
+          "lon": -51.2041632
         },
-        "distancia_km": 19.5,
+        "distancia_km": 4.4,
         "proximo": true
       }
     ],
@@ -133,5 +138,5 @@
       }
     }
   },
-  "_gerado_em": "2026-11-30T17:17:16"
+  "_gerado_em": "2026-11-30T17:32:18"
 }
