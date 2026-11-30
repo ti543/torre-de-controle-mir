@@ -1,105 +1,4 @@
 {
-  "ITJ": {
-    "veiculos": [
-      {
-        "manif": "BRQ000774-9",
-        "origin_unit": "BRQ",
-        "origin_city": "BRUSQUE/SC",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "RDY9A53",
-        "motorista": "ONESIO MARTINS",
-        "peso_real_kg": 7502.69,
-        "frete_rs": 8345.25,
-        "grupo_origem": "Brusque",
-        "posicao_raster": {
-          "referencia": "0.09 km de CONCESSIONARIA IVECO - ITAJAI/SC",
-          "data_hora_posicao": "30/11/2026 20:00:06",
-          "lat": -26.9119216,
-          "lon": -48.7122145
-        },
-        "distancia_km": 2.9,
-        "proximo": true
-      },
-      {
-        "manif": "BRQ000775-7",
-        "origin_unit": "BRQ",
-        "origin_city": "BRUSQUE/SC",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "RDY9A53",
-        "motorista": "ONESIO MARTINS",
-        "peso_real_kg": 1733.33,
-        "frete_rs": 2433.68,
-        "grupo_origem": "Brusque",
-        "posicao_raster": {
-          "referencia": "0.09 km de CONCESSIONARIA IVECO - ITAJAI/SC",
-          "data_hora_posicao": "30/11/2026 20:00:06",
-          "lat": -26.9119216,
-          "lon": -48.7122145
-        },
-        "distancia_km": 2.9,
-        "proximo": true
-      },
-      {
-        "manif": "CTB013703-1",
-        "origin_unit": "CTB",
-        "origin_city": "CURITIBA/PR",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "UMG2C94",
-        "motorista": "FELIPE ALVES DOS SANTOS",
-        "peso_real_kg": 1054.44,
-        "frete_rs": 1271.17,
-        "grupo_origem": "Curitiba",
-        "posicao_raster": {
-          "referencia": "2.76 km de POSTO BOGO 02 - TIJUCAS DO SUL/PR",
-          "data_hora_posicao": "30/11/2026 19:59:05",
-          "lat": -25.8009008,
-          "lon": -49.1336544
-        },
-        "distancia_km": 127.6,
-        "proximo": false
-      },
-      {
-        "manif": "GRU075308-4",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "TPV8F30",
-        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
-        "peso_real_kg": 6294.56,
-        "frete_rs": 5312.44,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.51 km de UREPOL POLIMEROS LTDA - GUARULHOS/SP",
-          "data_hora_posicao": "30/11/2026 20:00:09",
-          "lat": -23.4454208,
-          "lon": -46.450256
-        },
-        "distancia_km": 445.7,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Brusque": {
-        "peso_kg": 9236.02,
-        "frete_rs": 10778.93,
-        "qtde": 2
-      },
-      "Curitiba": {
-        "peso_kg": 1054.44,
-        "frete_rs": 1271.17,
-        "qtde": 1
-      },
-      "Guarulhos": {
-        "peso_kg": 6294.56,
-        "frete_rs": 5312.44,
-        "qtde": 1
-      }
-    }
-  },
   "GRU": {
     "veiculos": [
       {
@@ -114,13 +13,13 @@
         "frete_rs": 4238.86,
         "grupo_origem": "Campinas",
         "posicao_raster": {
-          "referencia": "0.53 km de PRE - ATIBAIA/SP",
-          "data_hora_posicao": "30/11/2026 19:58:47",
-          "lat": -23.1013783333333,
-          "lon": -46.5703266666667
+          "referencia": "1.35 km de DELEGACIA DE POLICIA - MAIRIPORA/SP",
+          "data_hora_posicao": "30/11/2026 20:14:46",
+          "lat": -23.2527783333333,
+          "lon": -46.5949516666667
         },
-        "distancia_km": 42.5,
-        "proximo": false
+        "distancia_km": 27.7,
+        "proximo": true
       },
       {
         "manif": "CMP010488-4",
@@ -134,13 +33,13 @@
         "frete_rs": 1865.34,
         "grupo_origem": "Campinas",
         "posicao_raster": {
-          "referencia": "0.53 km de PRE - ATIBAIA/SP",
-          "data_hora_posicao": "30/11/2026 19:58:47",
-          "lat": -23.1013783333333,
-          "lon": -46.5703266666667
+          "referencia": "1.35 km de DELEGACIA DE POLICIA - MAIRIPORA/SP",
+          "data_hora_posicao": "30/11/2026 20:14:46",
+          "lat": -23.2527783333333,
+          "lon": -46.5949516666667
         },
-        "distancia_km": 42.5,
-        "proximo": false
+        "distancia_km": 27.7,
+        "proximo": true
       },
       {
         "manif": "CTB013702-2",
@@ -155,7 +54,7 @@
         "grupo_origem": "Curitiba",
         "posicao_raster": {
           "referencia": "0.02 km de POSTO MEGA POSTO CURITIBA - CAMPINA GRANDE DO SUL/PR",
-          "data_hora_posicao": "30/11/2026 19:59:42",
+          "data_hora_posicao": "30/11/2026 20:15:02",
           "lat": -25.3505536,
           "lon": -49.0603552
         },
@@ -174,12 +73,27 @@
         "frete_rs": 16319.97,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.77 km de RESTAURANTE & CAFÉ COLONIAL JUNCKES - GASPAR/SC",
-          "data_hora_posicao": "30/11/2026 19:59:25",
-          "lat": -26.9038816666667,
-          "lon": -48.98038
+          "referencia": "0.22 km de POSTO BOUTIQUE - ILHOTA/SC",
+          "data_hora_posicao": "30/11/2026 20:15:08",
+          "lat": -26.852545,
+          "lon": -48.8054433333333
         },
-        "distancia_km": 458.2,
+        "distancia_km": 443.9,
+        "proximo": false
+      },
+      {
+        "manif": "TBO016580-8",
+        "origin_unit": "TBO",
+        "origin_city": "TIMBO/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "RKX5I33",
+        "motorista": "REGINALDO ALAN ROHWEDER",
+        "peso_real_kg": 15028.43,
+        "frete_rs": 25453.88,
+        "grupo_origem": "Timbó",
+        "posicao_raster": null,
+        "distancia_km": null,
         "proximo": false
       }
     ],
@@ -198,6 +112,67 @@
         "peso_kg": 31060.0,
         "frete_rs": 16319.97,
         "qtde": 1
+      },
+      "Timbó": {
+        "peso_kg": 15028.43,
+        "frete_rs": 25453.88,
+        "qtde": 1
+      }
+    }
+  },
+  "ITJ": {
+    "veiculos": [
+      {
+        "manif": "CTB013703-1",
+        "origin_unit": "CTB",
+        "origin_city": "CURITIBA/PR",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "UMG2C94",
+        "motorista": "FELIPE ALVES DOS SANTOS",
+        "peso_real_kg": 1054.44,
+        "frete_rs": 1271.17,
+        "grupo_origem": "Curitiba",
+        "posicao_raster": {
+          "referencia": "0.94 km de MERCADO PARAISO DA SERRA - TIJUCAS DO SUL/PR",
+          "data_hora_posicao": "30/11/2026 20:15:05",
+          "lat": -25.8502864,
+          "lon": -49.0175008
+        },
+        "distancia_km": 119.1,
+        "proximo": false
+      },
+      {
+        "manif": "GRU075308-4",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "TPV8F30",
+        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
+        "peso_real_kg": 6294.56,
+        "frete_rs": 5312.44,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "0.35 km de BASE SAU 04 - SERVIÇO DE AJUDA AO USUÁRIO SPMAR - ITAQUAQUECETUBA/SP",
+          "data_hora_posicao": "30/11/2026 20:14:09",
+          "lat": -23.4776064,
+          "lon": -46.329968
+        },
+        "distancia_km": 449.0,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Curitiba": {
+        "peso_kg": 1054.44,
+        "frete_rs": 1271.17,
+        "qtde": 1
+      },
+      "Guarulhos": {
+        "peso_kg": 6294.56,
+        "frete_rs": 5312.44,
+        "qtde": 1
       }
     }
   },
@@ -215,12 +190,12 @@
         "frete_rs": 8402.1,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "2.76 km de POSTO BOGO 02 - TIJUCAS DO SUL/PR",
-          "data_hora_posicao": "30/11/2026 19:59:05",
-          "lat": -25.8009008,
-          "lon": -49.1336544
+          "referencia": "0.94 km de MERCADO PARAISO DA SERRA - TIJUCAS DO SUL/PR",
+          "data_hora_posicao": "30/11/2026 20:15:05",
+          "lat": -25.8502864,
+          "lon": -49.0175008
         },
-        "distancia_km": 164.5,
+        "distancia_km": 163.3,
         "proximo": false
       },
       {
@@ -235,12 +210,12 @@
         "frete_rs": 12402.99,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "1.36 km de BMW LANCHONETE - CAJATI/SP",
-          "data_hora_posicao": "30/11/2026 19:55:16",
-          "lat": -24.877312,
-          "lon": -48.22784
+          "referencia": "0.52 km de POSTO JUNINHO KM528 - BARRA DO TURVO/SP",
+          "data_hora_posicao": "30/11/2026 20:03:46",
+          "lat": -24.935232,
+          "lon": -48.2897824
         },
-        "distancia_km": 295.3,
+        "distancia_km": 286.7,
         "proximo": false
       }
     ],
@@ -286,6 +261,26 @@
   "POA": {
     "veiculos": [
       {
+        "manif": "ITJ024271-3",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "POA",
+        "dest_city": "PORTO ALEGRE/RS",
+        "placa": "UMG2D54",
+        "motorista": "DANIEL DE LIMA EUFRAZIO",
+        "peso_real_kg": 12025.1,
+        "frete_rs": 18672.51,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "30/11/2026 20:13:21",
+          "lat": -26.8875584,
+          "lon": -48.7207008
+        },
+        "distancia_km": 420.2,
+        "proximo": false
+      },
+      {
         "manif": "RSL044683-1",
         "origin_unit": "RSL",
         "origin_city": "RIO DO SUL/SC",
@@ -298,7 +293,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "30/11/2026 19:59:06",
+          "data_hora_posicao": "30/11/2026 20:15:06",
           "lat": -29.983408,
           "lon": -51.1866688
         },
@@ -307,6 +302,11 @@
       }
     ],
     "por_origem": {
+      "Itajaí": {
+        "peso_kg": 12025.1,
+        "frete_rs": 18672.51,
+        "qtde": 1
+      },
       "Rio do Sul": {
         "peso_kg": 2597.79,
         "frete_rs": 4210.51,
@@ -314,5 +314,5 @@
       }
     }
   },
-  "_gerado_em": "2026-11-30T20:02:18"
+  "_gerado_em": "2026-11-30T20:17:19"
 }
