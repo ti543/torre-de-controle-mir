@@ -25,48 +25,70 @@
       }
     }
   },
-  "GRU": {
+  "RSL": {
     "veiculos": [
       {
-        "manif": "ITJ024258-6",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
+        "manif": "GRU075307-6",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
         "placa": "TPJ0A49",
         "motorista": "EDMILSON MAGERANT DA SILVA",
-        "peso_real_kg": 8257.4,
-        "frete_rs": 14482.75,
-        "grupo_origem": "Itajaí",
+        "peso_real_kg": 6216.93,
+        "frete_rs": 12402.99,
+        "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.02 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "30/11/2026 14:59:46",
+          "data_hora_posicao": "30/11/2026 15:13:46",
           "lat": -23.4704912,
           "lon": -46.4621312
         },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
+        "distancia_km": 524.5,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Guarulhos": {
+        "peso_kg": 6216.93,
+        "frete_rs": 12402.99,
+        "qtde": 1
+      }
+    }
+  },
+  "BRQ": {
+    "veiculos": [
       {
-        "manif": "ITJ024259-4",
+        "manif": "ITJ024270-5",
         "origin_unit": "ITJ",
         "origin_city": "ITAJAI/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "TPJ0A49",
-        "motorista": "EDMILSON MAGERANT DA SILVA",
-        "peso_real_kg": 2239.08,
-        "frete_rs": 3535.01,
+        "dest_unit": "BRQ",
+        "dest_city": "BRUSQUE/SC",
+        "placa": "RDY9A53",
+        "motorista": "ONESIO MARTINS",
+        "peso_real_kg": 3869.76,
+        "frete_rs": 3809.14,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.02 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "30/11/2026 14:59:46",
-          "lat": -23.4704912,
-          "lon": -46.4621312
+          "referencia": "4.04 km de BOMI  ITAJAI SC - ITAJAI/SC",
+          "data_hora_posicao": "30/11/2026 15:14:29",
+          "lat": -26.9711386,
+          "lon": -48.7867755
         },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
+        "distancia_km": null,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Itajaí": {
+        "peso_kg": 3869.76,
+        "frete_rs": 3809.14,
+        "qtde": 1
+      }
+    }
+  },
+  "GRU": {
+    "veiculos": [
       {
         "manif": "RSL044672-6",
         "origin_unit": "RSL",
@@ -80,7 +102,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.04 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "30/11/2026 15:00:09",
+          "data_hora_posicao": "30/11/2026 15:14:09",
           "lat": -23.4704464,
           "lon": -46.4623648
         },
@@ -104,46 +126,10 @@
       }
     ],
     "por_origem": {
-      "Itajaí": {
-        "peso_kg": 10496.48,
-        "frete_rs": 18017.760000000002,
-        "qtde": 2
-      },
       "Rio do Sul": {
         "peso_kg": 47752.05,
         "frete_rs": 30659.07,
         "qtde": 2
-      }
-    }
-  },
-  "BRQ": {
-    "veiculos": [
-      {
-        "manif": "ITJ024270-5",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "BRQ",
-        "dest_city": "BRUSQUE/SC",
-        "placa": "RDY9A53",
-        "motorista": "ONESIO MARTINS",
-        "peso_real_kg": 3869.76,
-        "frete_rs": 3809.14,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.26 km de ALFA TRANSPORTES ITAJAÍ - ITAJAI/SC",
-          "data_hora_posicao": "30/11/2026 14:59:17",
-          "lat": -26.9011748,
-          "lon": -48.7171051
-        },
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Itajaí": {
-        "peso_kg": 3869.76,
-        "frete_rs": 3809.14,
-        "qtde": 1
       }
     }
   },
@@ -161,12 +147,12 @@
         "frete_rs": 4210.51,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.55 km de PCP SERVIÇOS DE CORTE AÇO LTDA - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "30/11/2026 14:59:38",
-          "lat": -29.1446432,
-          "lon": -51.1860608
+          "referencia": "0.62 km de PRADO DISTRIBUIDOR LOGÍSTICO LTDA - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "30/11/2026 15:15:06",
+          "lat": -29.139024,
+          "lon": -51.2133376
         },
-        "distancia_km": 93.3,
+        "distancia_km": 93.9,
         "proximo": false
       }
     ],
@@ -178,5 +164,5 @@
       }
     }
   },
-  "_gerado_em": "2026-11-30T15:02:28"
+  "_gerado_em": "2026-11-30T15:17:26"
 }
