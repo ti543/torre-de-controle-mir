@@ -14,7 +14,7 @@
         "grupo_origem": "ARR",
         "posicao_raster": {
           "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "30/11/2026 09:11:49",
+          "data_hora_posicao": "30/11/2026 09:27:46",
           "lat": -26.8876976,
           "lon": -48.7206423
         },
@@ -34,9 +34,9 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "30/11/2026 09:14:12",
-          "lat": -26.8874176,
-          "lon": -48.7212768
+          "data_hora_posicao": "30/11/2026 09:28:12",
+          "lat": -26.887424,
+          "lon": -48.7212576
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -68,12 +68,12 @@
         "frete_rs": 3339.93,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "1.01 km de G2 LOGÍSTICA E ARMAZÉNS GERAIS - JOINVILLE/SC",
-          "data_hora_posicao": "30/11/2026 09:11:27",
-          "lat": -26.2422595,
-          "lon": -48.8368488
+          "referencia": "0.94 km de PERFIPAR S/A MANUFATURADOS DE AÇO - JOINVILLE/SC",
+          "data_hora_posicao": "30/11/2026 09:29:48",
+          "lat": -26.2498611,
+          "lon": -48.8540571
         },
-        "distancia_km": 72.7,
+        "distancia_km": 72.1,
         "proximo": false
       },
       {
@@ -88,12 +88,12 @@
         "frete_rs": 3538.86,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.14 km de RESTAURANTE & CAFÉ COLONIAL JUNCKES - GASPAR/SC",
-          "data_hora_posicao": "30/11/2026 09:15:21",
-          "lat": -26.8996608,
-          "lon": -48.9845664
+          "referencia": "1.76 km de CAPIM BRANCO TRANSPORTE - ILHOTA/SC",
+          "data_hora_posicao": "30/11/2026 09:29:21",
+          "lat": -26.8736448,
+          "lon": -48.8242176
         },
-        "distancia_km": 26.2,
+        "distancia_km": 10.3,
         "proximo": true
       },
       {
@@ -108,12 +108,12 @@
         "frete_rs": 3125.88,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.14 km de RESTAURANTE & CAFÉ COLONIAL JUNCKES - GASPAR/SC",
-          "data_hora_posicao": "30/11/2026 09:15:21",
-          "lat": -26.8996608,
-          "lon": -48.9845664
+          "referencia": "1.76 km de CAPIM BRANCO TRANSPORTE - ILHOTA/SC",
+          "data_hora_posicao": "30/11/2026 09:29:21",
+          "lat": -26.8736448,
+          "lon": -48.8242176
         },
-        "distancia_km": 26.2,
+        "distancia_km": 10.3,
         "proximo": true
       },
       {
@@ -129,7 +129,7 @@
         "grupo_origem": "TUB",
         "posicao_raster": {
           "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "30/11/2026 09:11:49",
+          "data_hora_posicao": "30/11/2026 09:27:46",
           "lat": -26.8876976,
           "lon": -48.7206423
         },
@@ -181,12 +181,32 @@
         "posicao_raster": null,
         "distancia_km": null,
         "proximo": false
+      },
+      {
+        "manif": "ITJ024268-3",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "TBO",
+        "dest_city": "TIMBO/SC",
+        "placa": "RKX5I33",
+        "motorista": "REGINALDO ALAN ROHWEDER",
+        "peso_real_kg": 1875.21,
+        "frete_rs": 1454.01,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
       }
     ],
     "por_origem": {
       "Guarulhos": {
         "peso_kg": 4610.55,
         "frete_rs": 6560.07,
+        "qtde": 1
+      },
+      "Itajaí": {
+        "peso_kg": 1875.21,
+        "frete_rs": 1454.01,
         "qtde": 1
       }
     }
@@ -206,7 +226,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.02 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "30/11/2026 09:15:07",
+          "data_hora_posicao": "30/11/2026 09:29:45",
           "lat": -23.4707264,
           "lon": -46.4622368
         },
@@ -226,7 +246,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.02 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "30/11/2026 09:15:07",
+          "data_hora_posicao": "30/11/2026 09:29:45",
           "lat": -23.4707264,
           "lon": -46.4622368
         },
@@ -246,7 +266,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.02 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "30/11/2026 09:15:08",
+          "data_hora_posicao": "30/11/2026 09:29:08",
           "lat": -23.4705216666667,
           "lon": -46.4622333333333
         },
@@ -296,7 +316,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.03 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "30/11/2026 09:14:09",
+          "data_hora_posicao": "30/11/2026 09:28:09",
           "lat": -23.4704736,
           "lon": -46.462352
         },
@@ -407,10 +427,10 @@
         "frete_rs": 15188.69,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "2.31 km de KLEBER 50 - ESTACIONAMENTO - SAO LOURENCO DA SERRA/SP",
-          "data_hora_posicao": "30/11/2026 09:13:43",
-          "lat": -23.820365,
-          "lon": -46.924725
+          "referencia": "0.38 km de POSTO 41 - ITAPECERICA DA SERRA/SP",
+          "data_hora_posicao": "30/11/2026 09:21:42",
+          "lat": -23.7611133333333,
+          "lon": -46.904615
         },
         "distancia_km": null,
         "proximo": false
@@ -486,5 +506,5 @@
       }
     }
   },
-  "_gerado_em": "2026-11-30T09:17:30"
+  "_gerado_em": "2026-11-30T09:32:26"
 }
