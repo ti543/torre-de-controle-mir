@@ -13,12 +13,12 @@
         "frete_rs": 4238.86,
         "grupo_origem": "Campinas",
         "posicao_raster": {
-          "referencia": "1.02 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
-          "data_hora_posicao": "30/11/2026 18:45:06",
-          "lat": -22.84767,
-          "lon": -47.12459
+          "referencia": "0.38 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
+          "data_hora_posicao": "30/11/2026 18:59:15",
+          "lat": -22.8537233333333,
+          "lon": -47.1167066666667
         },
-        "distancia_km": 96.9,
+        "distancia_km": 95.8,
         "proximo": false
       },
       {
@@ -33,12 +33,32 @@
         "frete_rs": 1865.34,
         "grupo_origem": "Campinas",
         "posicao_raster": {
-          "referencia": "1.02 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
-          "data_hora_posicao": "30/11/2026 18:45:06",
-          "lat": -22.84767,
-          "lon": -47.12459
+          "referencia": "0.38 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
+          "data_hora_posicao": "30/11/2026 18:59:15",
+          "lat": -22.8537233333333,
+          "lon": -47.1167066666667
         },
-        "distancia_km": 96.9,
+        "distancia_km": 95.8,
+        "proximo": false
+      },
+      {
+        "manif": "CTB013702-2",
+        "origin_unit": "CTB",
+        "origin_city": "CURITIBA/PR",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "TQM0A99",
+        "motorista": "SAMUEL RAMOS DO NASCIMENTO",
+        "peso_real_kg": 4376.04,
+        "frete_rs": 5088.46,
+        "grupo_origem": "Curitiba",
+        "posicao_raster": {
+          "referencia": "0.03 km de FILIAL MIRIN - CURITIBA/PR",
+          "data_hora_posicao": "30/11/2026 18:59:42",
+          "lat": -25.5277296,
+          "lon": -49.2955168
+        },
+        "distancia_km": 366.7,
         "proximo": false
       },
       {
@@ -53,12 +73,12 @@
         "frete_rs": 16319.97,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "3.79 km de RESTAURANTE PARADA BEIJA FLOR - APIUNA/SC",
-          "data_hora_posicao": "30/11/2026 18:43:57",
-          "lat": -27.073045,
-          "lon": -49.422845
+          "referencia": "0.07 km de POSTO DELTA - APIUNA - APIUNA/SC",
+          "data_hora_posicao": "30/11/2026 18:59:43",
+          "lat": -27.03243,
+          "lon": -49.3853066666667
         },
-        "distancia_km": 499.0,
+        "distancia_km": 493.2,
         "proximo": false
       }
     ],
@@ -68,9 +88,121 @@
         "frete_rs": 6104.2,
         "qtde": 2
       },
+      "Curitiba": {
+        "peso_kg": 4376.04,
+        "frete_rs": 5088.46,
+        "qtde": 1
+      },
       "Rio do Sul": {
         "peso_kg": 31060.0,
         "frete_rs": 16319.97,
+        "qtde": 1
+      }
+    }
+  },
+  "ITJ": {
+    "veiculos": [
+      {
+        "manif": "CTB013703-1",
+        "origin_unit": "CTB",
+        "origin_city": "CURITIBA/PR",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "UMG2C94",
+        "motorista": "FELIPE ALVES DOS SANTOS",
+        "peso_real_kg": 1054.44,
+        "frete_rs": 1271.17,
+        "grupo_origem": "Curitiba",
+        "posicao_raster": {
+          "referencia": "0.03 km de FILIAL MIRIN - CURITIBA/PR",
+          "data_hora_posicao": "30/11/2026 18:59:05",
+          "lat": -25.5277664,
+          "lon": -49.2954688
+        },
+        "distancia_km": 161.7,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Curitiba": {
+        "peso_kg": 1054.44,
+        "frete_rs": 1271.17,
+        "qtde": 1
+      }
+    }
+  },
+  "RSL": {
+    "veiculos": [
+      {
+        "manif": "CTB013704-9",
+        "origin_unit": "CTB",
+        "origin_city": "CURITIBA/PR",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "UMG2C94",
+        "motorista": "FELIPE ALVES DOS SANTOS",
+        "peso_real_kg": 7612.72,
+        "frete_rs": 8402.1,
+        "grupo_origem": "Curitiba",
+        "posicao_raster": {
+          "referencia": "0.03 km de FILIAL MIRIN - CURITIBA/PR",
+          "data_hora_posicao": "30/11/2026 18:59:05",
+          "lat": -25.5277664,
+          "lon": -49.2954688
+        },
+        "distancia_km": 189.9,
+        "proximo": false
+      },
+      {
+        "manif": "GRU075307-6",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "TPJ0A49",
+        "motorista": "EDMILSON MAGERANT DA SILVA",
+        "peso_real_kg": 6216.93,
+        "frete_rs": 12402.99,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "0.24 km de HOTEL GRAN VALLE - REGISTRO/SP",
+          "data_hora_posicao": "30/11/2026 18:59:46",
+          "lat": -24.5157968,
+          "lon": -47.8518336
+        },
+        "distancia_km": 349.1,
+        "proximo": false
+      },
+      {
+        "manif": "TBO016579-4",
+        "origin_unit": "TBO",
+        "origin_city": "TIMBO/SC",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "MBR6B68",
+        "motorista": "VALDINEI PINHEIRO",
+        "peso_real_kg": 1854.9,
+        "frete_rs": 3043.66,
+        "grupo_origem": "Timbó",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Curitiba": {
+        "peso_kg": 7612.72,
+        "frete_rs": 8402.1,
+        "qtde": 1
+      },
+      "Guarulhos": {
+        "peso_kg": 6216.93,
+        "frete_rs": 12402.99,
+        "qtde": 1
+      },
+      "Timbó": {
+        "peso_kg": 1854.9,
+        "frete_rs": 3043.66,
         "qtde": 1
       }
     }
@@ -101,57 +233,6 @@
       }
     }
   },
-  "RSL": {
-    "veiculos": [
-      {
-        "manif": "GRU075307-6",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "TPJ0A49",
-        "motorista": "EDMILSON MAGERANT DA SILVA",
-        "peso_real_kg": 6216.93,
-        "frete_rs": 12402.99,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.28 km de BASE OPERACIONAL DA AUTOPISTA RÉGIS BITTENCOURT (BASE 05) - JUQUIA/SP",
-          "data_hora_posicao": "30/11/2026 18:43:46",
-          "lat": -24.3876032,
-          "lon": -47.7200064
-        },
-        "distancia_km": 368.1,
-        "proximo": false
-      },
-      {
-        "manif": "TBO016579-4",
-        "origin_unit": "TBO",
-        "origin_city": "TIMBO/SC",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "MBR6B68",
-        "motorista": "VALDINEI PINHEIRO",
-        "peso_real_kg": 1854.9,
-        "frete_rs": 3043.66,
-        "grupo_origem": "Timbó",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Guarulhos": {
-        "peso_kg": 6216.93,
-        "frete_rs": 12402.99,
-        "qtde": 1
-      },
-      "Timbó": {
-        "peso_kg": 1854.9,
-        "frete_rs": 3043.66,
-        "qtde": 1
-      }
-    }
-  },
   "POA": {
     "veiculos": [
       {
@@ -167,7 +248,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "30/11/2026 18:45:06",
+          "data_hora_posicao": "30/11/2026 18:59:06",
           "lat": -29.983408,
           "lon": -51.1866688
         },
@@ -183,5 +264,5 @@
       }
     }
   },
-  "_gerado_em": "2026-11-30T18:47:25"
+  "_gerado_em": "2026-11-30T19:02:20"
 }
