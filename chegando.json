@@ -14,7 +14,7 @@
         "grupo_origem": "ARR",
         "posicao_raster": {
           "referencia": "0.21 km de CHROMO IND. E COM. DE EMBALAGENS PLASTICAS LTDA - ICARA/SC",
-          "data_hora_posicao": "01/12/2026 12:45:39",
+          "data_hora_posicao": "01/12/2026 12:57:39",
           "lat": -28.6900036,
           "lon": -49.3156535
         },
@@ -126,7 +126,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "01/12/2026 12:45:06",
+          "data_hora_posicao": "01/12/2026 12:59:06",
           "lat": -29.146352,
           "lon": -51.1648448
         },
@@ -161,12 +161,12 @@
         "frete_rs": 15340.39,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.09 km de POSTO BATALHA - ITAPECERICA DA SERRA/SP",
-          "data_hora_posicao": "01/12/2026 12:44:12",
-          "lat": -23.7152176,
-          "lon": -46.8798208
+          "referencia": "0.14 km de ESTACIONAMENTO 35 - ITAPECERICA DA SERRA/SP",
+          "data_hora_posicao": "01/12/2026 12:58:12",
+          "lat": -23.7134336,
+          "lon": -46.8786304
         },
-        "distancia_km": 50.5,
+        "distancia_km": 50.3,
         "proximo": false
       },
       {
@@ -181,12 +181,12 @@
         "frete_rs": 27040.65,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.17 km de MAKRO ATACADISTA S/A (LAPA) - SAO PAULO/SP",
-          "data_hora_posicao": "01/12/2026 12:44:37",
-          "lat": -23.5089232,
-          "lon": -46.6931456
+          "referencia": "0.61 km de GVINAH INDÚSTRIA E COMERCIO DE ALIMENTOS E PANIFICAÇÃO LTDA (CD) - SAO PAULO/SP",
+          "data_hora_posicao": "01/12/2026 12:58:37",
+          "lat": -23.519072,
+          "lon": -46.6368192
         },
-        "distancia_km": 23.9,
+        "distancia_km": 18.6,
         "proximo": true
       },
       {
@@ -202,7 +202,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.03 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "01/12/2026 12:44:54",
+          "data_hora_posicao": "01/12/2026 12:58:53",
           "lat": -23.470455,
           "lon": -46.46234
         },
@@ -251,12 +251,12 @@
         "frete_rs": 17619.31,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.25 km de REFRIO ARMAZÉNS GERAIS LTDA - ITAPECERICA DA SERRA/SP",
-          "data_hora_posicao": "01/12/2026 12:44:32",
-          "lat": -23.7524368,
-          "lon": -46.9014464
+          "referencia": "0.19 km de POSTO 40 (SÃO LEOPOLDO) - ITAPECERICA DA SERRA/SP",
+          "data_hora_posicao": "01/12/2026 12:58:32",
+          "lat": -23.7505856,
+          "lon": -46.9010592
         },
-        "distancia_km": 54.6,
+        "distancia_km": 54.5,
         "proximo": false
       },
       {
@@ -271,12 +271,12 @@
         "frete_rs": 5617.13,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.25 km de REFRIO ARMAZÉNS GERAIS LTDA - ITAPECERICA DA SERRA/SP",
-          "data_hora_posicao": "01/12/2026 12:44:32",
-          "lat": -23.7524368,
-          "lon": -46.9014464
+          "referencia": "0.19 km de POSTO 40 (SÃO LEOPOLDO) - ITAPECERICA DA SERRA/SP",
+          "data_hora_posicao": "01/12/2026 12:58:32",
+          "lat": -23.7505856,
+          "lon": -46.9010592
         },
-        "distancia_km": 54.6,
+        "distancia_km": 54.5,
         "proximo": false
       },
       {
@@ -313,37 +313,6 @@
       }
     }
   },
-  "CRC": {
-    "veiculos": [
-      {
-        "manif": "ITJ024275-6",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "CRC",
-        "dest_city": "ICARA/SC",
-        "placa": "RDY9A53",
-        "motorista": "ONESIO MARTINS",
-        "peso_real_kg": 2753.75,
-        "frete_rs": 4279.64,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.21 km de CHROMO IND. E COM. DE EMBALAGENS PLASTICAS LTDA - ICARA/SC",
-          "data_hora_posicao": "01/12/2026 12:45:39",
-          "lat": -28.6900036,
-          "lon": -49.3156535
-        },
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Itajaí": {
-        "peso_kg": 2753.75,
-        "frete_rs": 4279.64,
-        "qtde": 1
-      }
-    }
-  },
   "LGS": {
     "veiculos": [
       {
@@ -359,7 +328,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "01/12/2026 12:45:06",
+          "data_hora_posicao": "01/12/2026 12:59:06",
           "lat": -29.146352,
           "lon": -51.1648448
         },
@@ -389,10 +358,10 @@
         "frete_rs": 4807.21,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.13 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "01/12/2026 12:44:04",
-          "lat": -29.146544,
-          "lon": -51.166224
+          "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "01/12/2026 12:58:04",
+          "lat": -29.1464032,
+          "lon": -51.16488
         },
         "distancia_km": null,
         "proximo": false
@@ -420,10 +389,10 @@
         "frete_rs": 5741.37,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.13 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "01/12/2026 12:44:04",
-          "lat": -29.146544,
-          "lon": -51.166224
+          "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "01/12/2026 12:58:04",
+          "lat": -29.1464032,
+          "lon": -51.16488
         },
         "distancia_km": 93.1,
         "proximo": false
@@ -451,10 +420,10 @@
         "frete_rs": 7092.28,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "2.09 km de BASE OPERACIONAL DA AUTOPISTA PLANALTO SUL (BASE 06) - SANTA CECILIA/SC",
-          "data_hora_posicao": "01/12/2026 12:42:28",
-          "lat": -27.0294784,
-          "lon": -50.4252672
+          "referencia": "2.29 km de POSTO SCARIOTTI - SANTA CECILIA/SC",
+          "data_hora_posicao": "01/12/2026 12:56:09",
+          "lat": -26.9776293,
+          "lon": -50.3965905
         },
         "distancia_km": null,
         "proximo": false
@@ -468,5 +437,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-01T12:47:52"
+  "_gerado_em": "2026-12-01T13:02:29"
 }
