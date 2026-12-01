@@ -13,13 +13,53 @@
         "frete_rs": 643.77,
         "grupo_origem": "ARR",
         "posicao_raster": {
-          "referencia": "0.09 km de POSTO TIGRAO MAIOCHI - BALNEARIO CAMBORIU/SC",
-          "data_hora_posicao": "01/12/2026 18:59:27",
-          "lat": -27.0243413,
-          "lon": -48.6072238
+          "referencia": "0.42 km de POSTO IRMÃO DA ESTRADA - IPIRANGA - CAMBORIU/SC",
+          "data_hora_posicao": "01/12/2026 19:14:30",
+          "lat": -26.9808851,
+          "lon": -48.6781631
         },
-        "distancia_km": 18.9,
+        "distancia_km": 11.2,
         "proximo": true
+      },
+      {
+        "manif": "BRQ000776-5",
+        "origin_unit": "BRQ",
+        "origin_city": "BRUSQUE/SC",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "RDW1H87",
+        "motorista": "RHUAN RODRIGO ROMAN",
+        "peso_real_kg": 5766.27,
+        "frete_rs": 6400.23,
+        "grupo_origem": "Brusque",
+        "posicao_raster": {
+          "referencia": "0.73 km de HIPERMERCADO KOCH - BRUSQUE/SC",
+          "data_hora_posicao": "01/12/2026 19:13:50",
+          "lat": -27.0963978,
+          "lon": -48.9307376
+        },
+        "distancia_km": 31.2,
+        "proximo": false
+      },
+      {
+        "manif": "BRQ000777-3",
+        "origin_unit": "BRQ",
+        "origin_city": "BRUSQUE/SC",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "RDW1H87",
+        "motorista": "RHUAN RODRIGO ROMAN",
+        "peso_real_kg": 625.12,
+        "frete_rs": 1220.86,
+        "grupo_origem": "Brusque",
+        "posicao_raster": {
+          "referencia": "0.73 km de HIPERMERCADO KOCH - BRUSQUE/SC",
+          "data_hora_posicao": "01/12/2026 19:13:50",
+          "lat": -27.0963978,
+          "lon": -48.9307376
+        },
+        "distancia_km": 31.2,
+        "proximo": false
       },
       {
         "manif": "CRC000402-2",
@@ -33,12 +73,12 @@
         "frete_rs": 2496.72,
         "grupo_origem": "CRC",
         "posicao_raster": {
-          "referencia": "0.09 km de POSTO TIGRAO MAIOCHI - BALNEARIO CAMBORIU/SC",
-          "data_hora_posicao": "01/12/2026 18:59:27",
-          "lat": -27.0243413,
-          "lon": -48.6072238
+          "referencia": "0.42 km de POSTO IRMÃO DA ESTRADA - IPIRANGA - CAMBORIU/SC",
+          "data_hora_posicao": "01/12/2026 19:14:30",
+          "lat": -26.9808851,
+          "lon": -48.6781631
         },
-        "distancia_km": 18.9,
+        "distancia_km": 11.2,
         "proximo": true
       },
       {
@@ -54,7 +94,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.03 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "01/12/2026 18:59:45",
+          "data_hora_posicao": "01/12/2026 19:13:55",
           "lat": -23.4706083333333,
           "lon": -46.46239
         },
@@ -74,7 +114,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.03 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "01/12/2026 18:59:21",
+          "data_hora_posicao": "01/12/2026 19:13:21",
           "lat": -29.9835456,
           "lon": -51.1869152
         },
@@ -93,12 +133,12 @@
         "frete_rs": 1701.74,
         "grupo_origem": "TUB",
         "posicao_raster": {
-          "referencia": "0.09 km de POSTO TIGRAO MAIOCHI - BALNEARIO CAMBORIU/SC",
-          "data_hora_posicao": "01/12/2026 18:59:27",
-          "lat": -27.0243413,
-          "lon": -48.6072238
+          "referencia": "0.42 km de POSTO IRMÃO DA ESTRADA - IPIRANGA - CAMBORIU/SC",
+          "data_hora_posicao": "01/12/2026 19:14:30",
+          "lat": -26.9808851,
+          "lon": -48.6781631
         },
-        "distancia_km": 18.9,
+        "distancia_km": 11.2,
         "proximo": true
       }
     ],
@@ -107,6 +147,11 @@
         "peso_kg": 153.88,
         "frete_rs": 643.77,
         "qtde": 1
+      },
+      "Brusque": {
+        "peso_kg": 6391.39,
+        "frete_rs": 7621.089999999999,
+        "qtde": 2
       },
       "CRC": {
         "peso_kg": 1276.78,
@@ -144,12 +189,12 @@
         "frete_rs": 11442.6,
         "grupo_origem": "Campinas",
         "posicao_raster": {
-          "referencia": "0.29 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
-          "data_hora_posicao": "01/12/2026 18:55:02",
-          "lat": -22.8522033333333,
-          "lon": -47.1174183333333
+          "referencia": "0.31 km de POSTO PETROBRAS - VALINHOS - VALINHOS/SP",
+          "data_hora_posicao": "01/12/2026 19:13:23",
+          "lat": -22.9134866666667,
+          "lon": -46.9631833333333
         },
-        "distancia_km": 96.0,
+        "distancia_km": 80.4,
         "proximo": false
       },
       {
@@ -165,7 +210,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.01 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "01/12/2026 19:00:12",
+          "data_hora_posicao": "01/12/2026 19:14:12",
           "lat": -23.47052,
           "lon": -46.4620672
         },
@@ -185,7 +230,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "01/12/2026 19:00:09",
+          "data_hora_posicao": "01/12/2026 19:14:09",
           "lat": -26.8874624,
           "lon": -48.7212416
         },
@@ -205,7 +250,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "01/12/2026 19:00:09",
+          "data_hora_posicao": "01/12/2026 19:14:09",
           "lat": -26.8874624,
           "lon": -48.7212416
         },
@@ -225,7 +270,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "01/12/2026 19:00:09",
+          "data_hora_posicao": "01/12/2026 19:14:09",
           "lat": -26.8874624,
           "lon": -48.7212416
         },
@@ -245,7 +290,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.01 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "01/12/2026 18:58:32",
+          "data_hora_posicao": "01/12/2026 19:14:32",
           "lat": -23.4707072,
           "lon": -46.4622112
         },
@@ -265,7 +310,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.01 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "01/12/2026 18:58:32",
+          "data_hora_posicao": "01/12/2026 19:14:32",
           "lat": -23.4707072,
           "lon": -46.4622112
         },
@@ -284,12 +329,12 @@
         "frete_rs": 8839.97,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.66 km de POSTO RUSSI INDAIAL - INDAIAL/SC",
-          "data_hora_posicao": "01/12/2026 18:59:46",
-          "lat": -26.87248,
-          "lon": -49.1921952
+          "referencia": "0.4 km de DICAVE BLUMENAU - BLUMENAU/SC",
+          "data_hora_posicao": "01/12/2026 19:14:42",
+          "lat": -26.8711136,
+          "lon": -49.109536
         },
-        "distancia_km": 467.5,
+        "distancia_km": 462.5,
         "proximo": false
       }
     ],
@@ -325,12 +370,12 @@
         "frete_rs": 2912.34,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "1.15 km de POLÍCIA MILITAR - CORREIA PINTO/SC",
-          "data_hora_posicao": "01/12/2026 18:59:06",
-          "lat": -27.6074272,
-          "lon": -50.3530656
+          "referencia": "1.49 km de POSTO 300 - PONTE ALTA/SC",
+          "data_hora_posicao": "01/12/2026 19:13:06",
+          "lat": -27.484112,
+          "lon": -50.3779552
         },
-        "distancia_km": 82.5,
+        "distancia_km": 78.3,
         "proximo": false
       },
       {
@@ -345,12 +390,12 @@
         "frete_rs": 7955.21,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "1.19 km de RESTAURANTE GRAAL JAPONÊS - MIRACATU/SP",
-          "data_hora_posicao": "01/12/2026 18:53:39",
-          "lat": -24.04665,
-          "lon": -47.197315
+          "referencia": "0.07 km de PEDAGIO - MIRACATU - MIRACATU/SP",
+          "data_hora_posicao": "01/12/2026 19:11:40",
+          "lat": -24.1582233333333,
+          "lon": -47.3268233333333
         },
-        "distancia_km": 428.8,
+        "distancia_km": 411.1,
         "proximo": false
       },
       {
@@ -365,12 +410,12 @@
         "frete_rs": 2330.97,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "1.15 km de POLÍCIA MILITAR - CORREIA PINTO/SC",
-          "data_hora_posicao": "01/12/2026 18:59:06",
-          "lat": -27.6074272,
-          "lon": -50.3530656
+          "referencia": "1.49 km de POSTO 300 - PONTE ALTA/SC",
+          "data_hora_posicao": "01/12/2026 19:13:06",
+          "lat": -27.484112,
+          "lon": -50.3779552
         },
-        "distancia_km": 82.5,
+        "distancia_km": 78.3,
         "proximo": false
       },
       {
@@ -385,12 +430,27 @@
         "frete_rs": 615.54,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "1.15 km de POLÍCIA MILITAR - CORREIA PINTO/SC",
-          "data_hora_posicao": "01/12/2026 18:59:06",
-          "lat": -27.6074272,
-          "lon": -50.3530656
+          "referencia": "1.49 km de POSTO 300 - PONTE ALTA/SC",
+          "data_hora_posicao": "01/12/2026 19:13:06",
+          "lat": -27.484112,
+          "lon": -50.3779552
         },
-        "distancia_km": 82.5,
+        "distancia_km": 78.3,
+        "proximo": false
+      },
+      {
+        "manif": "TBO016593-0",
+        "origin_unit": "TBO",
+        "origin_city": "TIMBO/SC",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "MBR6B68",
+        "motorista": "VALDINEI PINHEIRO",
+        "peso_real_kg": 3314.3,
+        "frete_rs": 4886.6,
+        "grupo_origem": "Timbó",
+        "posicao_raster": null,
+        "distancia_km": null,
         "proximo": false
       }
     ],
@@ -408,6 +468,11 @@
       "Porto Alegre": {
         "peso_kg": 111.55,
         "frete_rs": 615.54,
+        "qtde": 1
+      },
+      "Timbó": {
+        "peso_kg": 3314.3,
+        "frete_rs": 4886.6,
         "qtde": 1
       }
     }
@@ -427,7 +492,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "01/12/2026 19:00:04",
+          "data_hora_posicao": "01/12/2026 19:14:04",
           "lat": -29.9834176,
           "lon": -51.1866432
         },
@@ -458,7 +523,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.04 km de POSTO SERRANO X - CURITIBANOS/SC",
-          "data_hora_posicao": "01/12/2026 18:58:03",
+          "data_hora_posicao": "01/12/2026 19:14:03",
           "lat": -27.3125111,
           "lon": -50.5579693
         },
@@ -474,5 +539,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-01T19:02:29"
+  "_gerado_em": "2026-12-01T19:17:24"
 }
