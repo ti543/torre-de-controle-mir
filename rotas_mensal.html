@@ -166,10 +166,10 @@
       <h1>Rotas: análise mensal</h1>
     </div>
   </div>
-  <div class="atualizado-badge">Atualizado em 23/11/2026 14:58 · fecha o mês anterior sozinho, no começo de cada mês</div>
+  <div class="atualizado-badge">Atualizado em 01/12/2026 07:50 · fecha o mês anterior sozinho, no começo de cada mês</div>
 
   <div class="mes-seletor">
-<div class="mes-btn" data-mes-btn="2026-09">setembro/2026</div><div class="mes-btn active" data-mes-btn="2026-10">outubro/2026</div>
+<div class="mes-btn" data-mes-btn="2026-09">setembro/2026</div><div class="mes-btn" data-mes-btn="2026-10">outubro/2026</div><div class="mes-btn active" data-mes-btn="2026-11">novembro/2026</div>
   </div>
 
   <div class="sankey-metric-toggle">
@@ -599,7 +599,7 @@
     </div>
   </div>
 
-  <div class="mes-painel" data-mes="2026-10" style="display:block">
+  <div class="mes-painel" data-mes="2026-10" style="display:none">
     
     <div class="kpi-row" style="margin-bottom:16px;">
       <div class="kpi-card" style="border-color: var(--brand-blue, var(--panel-border));">
@@ -1012,8 +1012,426 @@
     </div>
   </div>
 
+  <div class="mes-painel" data-mes="2026-11" style="display:block">
+    
+    <div class="kpi-row" style="margin-bottom:16px;">
+      <div class="kpi-card" style="border-color: var(--brand-blue, var(--panel-border));">
+        <div class="kpi-label">Faturamento oficial emitido (SSW)</div>
+        <div class="kpi-value" style="font-size:22px;">R$ 4.986.692,62</div>
+        <div class="kpi-sub">Relatório 001 - Situação Geral · todos os clientes/contratos — é o número que bate com o DRE</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Soma dos manifestos de transferência</div>
+        <div class="kpi-value" style="font-size:22px;">R$ 6.024.499</div>
+        <div class="kpi-sub">Frete somado por trecho — ver nota abaixo sobre contagem repetida</div>
+      </div>
+    </div>
+    <details class="collapsible">
+      <summary>Por que dois números diferentes?</summary>
+      <div class="fonte-banner">
+        O <b>faturamento oficial</b> (R$ 4.986.692,62) é o total real de CTRCs emitidos pra todos os clientes, direto do relatório interno do SSW — é o número que bate com o DRE, e é o certo pra olhar o resultado do mês. Já a <b>soma dos manifestos de transferência</b> (R$ 6.024.499) é usada só pra quebrar o movimento rota por rota (Sankey, gráfico e tabela abaixo) — ela soma o valor de frete de cada manifesto, e uma mesma carga que passa por mais de uma unidade até chegar no destino final aparece em mais de um manifesto, cada um levando o mesmo valor de frete. Por isso essa soma fica <b>maior</b> que o faturamento oficial (não é um erro).
+      </div>
+    </details>
 
-  <footer>Fonte: SSW — relatório 001 Situação Geral (faturamento oficial) + manifestos de transferência entre unidades por mês de emissão (faturamento por rota) · gerado em 2026-11-23</footer>
+    <p class="section-lead">
+      Movimento <b>por rota</b> (soma dos manifestos de transferência entre unidades emitidos no mês — origem e destino diferentes, excluindo cancelados) em <b>novembro/2026</b>. 54 rotas distintas, 953 manifestos, 5.254,2 t, R$ 6.024.499 somados.
+    </p>
+    
+    <div class="chart-card">
+      <h2>Fluxo de frete entre unidades — novembro/2026</h2>
+      <div class="card-sub">De onde saiu pra onde chegou (manifestos de transferência). Passe o mouse em cima de uma faixa pra ver o detalhe.</div>
+      <div class="sankey-row">
+        <div class="sankey-side-label">SAÍDA</div>
+        <svg id="chart-sankey-2026-11" width="100%" viewBox="0 0 800 480" preserveAspectRatio="xMidYMid meet"></svg>
+        <div class="sankey-side-label">CHEGADA</div>
+      </div>
+    </div>
+
+    <div class="chart-card">
+      <h2>Top 18 rotas por faturamento — novembro/2026</h2>
+      <div class="card-sub">Ordenado por frete total do mês (frete de transferência entre unidades).</div>
+      <svg viewBox="0 0 760 542" width="100%" style="max-width:760px;display:block;">
+      <text x="82" y="25.0" text-anchor="end" class="bar-label" style="font-weight:700;font-size:11.5px;">RSL→GRU</text>
+      <rect x="90" y="10" width="560" height="22" fill="var(--surface-3)" rx="4"></rect>
+      <rect x="90" y="10" width="560.0" height="22" fill="var(--series-1)" rx="4"></rect>
+      <text x="658.0" y="25.0" class="bar-label" style="font-weight:700;">R$ 955.583</text>
+    
+      <text x="82" y="54.0" text-anchor="end" class="bar-label" style="font-weight:700;font-size:11.5px;">ITJ→GRU</text>
+      <rect x="90" y="39" width="560" height="22" fill="var(--surface-3)" rx="4"></rect>
+      <rect x="90" y="39" width="411.0" height="22" fill="var(--series-1)" rx="4"></rect>
+      <text x="508.99366216378667" y="54.0" class="bar-label" style="font-weight:700;">R$ 701.319</text>
+    
+      <text x="82" y="83.0" text-anchor="end" class="bar-label" style="font-weight:700;font-size:11.5px;">GRU→RSL</text>
+      <rect x="90" y="68" width="560" height="22" fill="var(--surface-3)" rx="4"></rect>
+      <rect x="90" y="68" width="404.2" height="22" fill="var(--series-1)" rx="4"></rect>
+      <text x="502.2059281429625" y="83.0" class="bar-label" style="font-weight:700;">R$ 689.736</text>
+    
+      <text x="82" y="112.0" text-anchor="end" class="bar-label" style="font-weight:700;font-size:11.5px;">GRU→ITJ</text>
+      <rect x="90" y="97" width="560" height="22" fill="var(--surface-3)" rx="4"></rect>
+      <rect x="90" y="97" width="242.3" height="22" fill="var(--series-1)" rx="4"></rect>
+      <text x="340.31183378971605" y="112.0" class="bar-label" style="font-weight:700;">R$ 413.481</text>
+    
+      <text x="82" y="141.0" text-anchor="end" class="bar-label" style="font-weight:700;font-size:11.5px;">TBO→GRU</text>
+      <rect x="90" y="126" width="560" height="22" fill="var(--surface-3)" rx="4"></rect>
+      <rect x="90" y="126" width="219.0" height="22" fill="var(--series-1)" rx="4"></rect>
+      <text x="316.96012720943213" y="141.0" class="bar-label" style="font-weight:700;">R$ 373.633</text>
+    
+      <text x="82" y="170.0" text-anchor="end" class="bar-label" style="font-weight:700;font-size:11.5px;">GRU→TBO</text>
+      <rect x="90" y="155" width="560" height="22" fill="var(--surface-3)" rx="4"></rect>
+      <rect x="90" y="155" width="129.3" height="22" fill="var(--series-1)" rx="4"></rect>
+      <text x="227.34338833049634" y="170.0" class="bar-label" style="font-weight:700;">R$ 220.711</text>
+    
+      <text x="82" y="199.0" text-anchor="end" class="bar-label" style="font-weight:700;font-size:11.5px;">CMP→GRU</text>
+      <rect x="90" y="184" width="560" height="22" fill="var(--surface-3)" rx="4"></rect>
+      <rect x="90" y="184" width="112.4" height="22" fill="var(--series-1)" rx="4"></rect>
+      <text x="210.40816605791625" y="199.0" class="bar-label" style="font-weight:700;">R$ 191.813</text>
+    
+      <text x="82" y="228.0" text-anchor="end" class="bar-label" style="font-weight:700;font-size:11.5px;">ITJ→POA</text>
+      <rect x="90" y="213" width="560" height="22" fill="var(--surface-3)" rx="4"></rect>
+      <rect x="90" y="213" width="101.2" height="22" fill="var(--series-1)" rx="4"></rect>
+      <text x="199.2470166518096" y="228.0" class="bar-label" style="font-weight:700;">R$ 172.768</text>
+    
+      <text x="82" y="257.0" text-anchor="end" class="bar-label" style="font-weight:700;font-size:11.5px;">GRU→CMP</text>
+      <rect x="90" y="242" width="560" height="22" fill="var(--surface-3)" rx="4"></rect>
+      <rect x="90" y="242" width="90.6" height="22" fill="var(--series-1)" rx="4"></rect>
+      <text x="188.61201628663997" y="257.0" class="bar-label" style="font-weight:700;">R$ 154.620</text>
+    
+      <text x="82" y="286.0" text-anchor="end" class="bar-label" style="font-weight:700;font-size:11.5px;">BRQ→ITJ</text>
+      <rect x="90" y="271" width="560" height="22" fill="var(--surface-3)" rx="4"></rect>
+      <rect x="90" y="271" width="87.2" height="22" fill="var(--series-1)" rx="4"></rect>
+      <text x="185.2222925050704" y="286.0" class="bar-label" style="font-weight:700;">R$ 148.836</text>
+    
+      <text x="82" y="315.0" text-anchor="end" class="bar-label" style="font-weight:700;font-size:11.5px;">RSL→CMP</text>
+      <rect x="90" y="300" width="560" height="22" fill="var(--surface-3)" rx="4"></rect>
+      <rect x="90" y="300" width="86.0" height="22" fill="var(--series-1)" rx="4"></rect>
+      <text x="184.03686023246766" y="315.0" class="bar-label" style="font-weight:700;">R$ 146.813</text>
+    
+      <text x="82" y="344.0" text-anchor="end" class="bar-label" style="font-weight:700;font-size:11.5px;">RSL→CTB</text>
+      <rect x="90" y="329" width="560" height="22" fill="var(--surface-3)" rx="4"></rect>
+      <rect x="90" y="329" width="79.7" height="22" fill="var(--series-1)" rx="4"></rect>
+      <text x="177.69901522863682" y="344.0" class="bar-label" style="font-weight:700;">R$ 135.998</text>
+    
+      <text x="82" y="373.0" text-anchor="end" class="bar-label" style="font-weight:700;font-size:11.5px;">GRU→CTB</text>
+      <rect x="90" y="358" width="560" height="22" fill="var(--surface-3)" rx="4"></rect>
+      <rect x="90" y="358" width="78.8" height="22" fill="var(--series-1)" rx="4"></rect>
+      <text x="176.76539398875803" y="373.0" class="bar-label" style="font-weight:700;">R$ 134.405</text>
+    
+      <text x="82" y="402.0" text-anchor="end" class="bar-label" style="font-weight:700;font-size:11.5px;">CTB→GRU</text>
+      <rect x="90" y="387" width="560" height="22" fill="var(--surface-3)" rx="4"></rect>
+      <rect x="90" y="387" width="77.4" height="22" fill="var(--series-1)" rx="4"></rect>
+      <text x="175.42613482239528" y="402.0" class="bar-label" style="font-weight:700;">R$ 132.120</text>
+    
+      <text x="82" y="431.0" text-anchor="end" class="bar-label" style="font-weight:700;font-size:11.5px;">POA→RSL</text>
+      <rect x="90" y="416" width="560" height="22" fill="var(--surface-3)" rx="4"></rect>
+      <rect x="90" y="416" width="56.3" height="22" fill="var(--series-1)" rx="4"></rect>
+      <text x="154.31251607460712" y="431.0" class="bar-label" style="font-weight:700;">R$ 96.092</text>
+    
+      <text x="82" y="460.0" text-anchor="end" class="bar-label" style="font-weight:700;font-size:11.5px;">TBO→RSL</text>
+      <rect x="90" y="445" width="560" height="22" fill="var(--surface-3)" rx="4"></rect>
+      <rect x="90" y="445" width="56.3" height="22" fill="var(--series-1)" rx="4"></rect>
+      <text x="154.26040046768088" y="460.0" class="bar-label" style="font-weight:700;">R$ 96.003</text>
+    
+      <text x="82" y="489.0" text-anchor="end" class="bar-label" style="font-weight:700;font-size:11.5px;">RSL→ITJ</text>
+      <rect x="90" y="474" width="560" height="22" fill="var(--surface-3)" rx="4"></rect>
+      <rect x="90" y="474" width="51.3" height="22" fill="var(--series-1)" rx="4"></rect>
+      <text x="149.3360938743138" y="489.0" class="bar-label" style="font-weight:700;">R$ 87.600</text>
+    
+      <text x="82" y="518.0" text-anchor="end" class="bar-label" style="font-weight:700;font-size:11.5px;">CTB→RSL</text>
+      <rect x="90" y="503" width="560" height="22" fill="var(--surface-3)" rx="4"></rect>
+      <rect x="90" y="503" width="49.5" height="22" fill="var(--series-1)" rx="4"></rect>
+      <text x="147.5339358351862" y="518.0" class="bar-label" style="font-weight:700;">R$ 84.525</text>
+    </svg>
+    </div>
+    <div class="table-card" style="margin-bottom:16px;">
+      <div class="table-head">
+        <h2>Faturamento total por rota — novembro/2026</h2>
+        <div class="row-count">54 rotas</div>
+      </div>
+      <div class="table-scroll">
+        <table>
+          <thead><tr>
+            <th>Rota</th><th class="num">Manifestos</th><th class="num">Peso</th><th class="num">Frete total</th>
+          </tr></thead>
+          <tbody>
+<tr>
+      <td><b>RSL→GRU</b> <span style="color:var(--text-muted);font-size:11px;">→ Guarulhos</span></td>
+      <td class="num">72x</td>
+      <td class="num">1.187,8 t</td>
+      <td class="num report-total-col">R$ 955.583</td>
+    </tr><tr>
+      <td><b>ITJ→GRU</b> <span style="color:var(--text-muted);font-size:11px;">→ Guarulhos</span></td>
+      <td class="num">67x</td>
+      <td class="num">553,3 t</td>
+      <td class="num report-total-col">R$ 701.319</td>
+    </tr><tr>
+      <td><b>GRU→RSL</b> <span style="color:var(--text-muted);font-size:11px;">→ Rio do Sul</span></td>
+      <td class="num">56x</td>
+      <td class="num">500,8 t</td>
+      <td class="num report-total-col">R$ 689.736</td>
+    </tr><tr>
+      <td><b>GRU→ITJ</b> <span style="color:var(--text-muted);font-size:11px;">→ Itajaí</span></td>
+      <td class="num">46x</td>
+      <td class="num">307,2 t</td>
+      <td class="num report-total-col">R$ 413.481</td>
+    </tr><tr>
+      <td><b>TBO→GRU</b> <span style="color:var(--text-muted);font-size:11px;">→ Guarulhos</span></td>
+      <td class="num">25x</td>
+      <td class="num">262,8 t</td>
+      <td class="num report-total-col">R$ 373.633</td>
+    </tr><tr>
+      <td><b>GRU→TBO</b> <span style="color:var(--text-muted);font-size:11px;">→ Timbó</span></td>
+      <td class="num">25x</td>
+      <td class="num">162,2 t</td>
+      <td class="num report-total-col">R$ 220.711</td>
+    </tr><tr>
+      <td><b>CMP→GRU</b> <span style="color:var(--text-muted);font-size:11px;">→ Guarulhos</span></td>
+      <td class="num">31x</td>
+      <td class="num">124,5 t</td>
+      <td class="num report-total-col">R$ 191.813</td>
+    </tr><tr>
+      <td><b>ITJ→POA</b> <span style="color:var(--text-muted);font-size:11px;">→ Porto Alegre</span></td>
+      <td class="num">20x</td>
+      <td class="num">112,4 t</td>
+      <td class="num report-total-col">R$ 172.768</td>
+    </tr><tr>
+      <td><b>GRU→CMP</b> <span style="color:var(--text-muted);font-size:11px;">→ Campinas</span></td>
+      <td class="num">46x</td>
+      <td class="num">114,2 t</td>
+      <td class="num report-total-col">R$ 154.620</td>
+    </tr><tr>
+      <td><b>BRQ→ITJ</b> <span style="color:var(--text-muted);font-size:11px;">→ Itajaí</span></td>
+      <td class="num">22x</td>
+      <td class="num">114,5 t</td>
+      <td class="num report-total-col">R$ 148.836</td>
+    </tr><tr>
+      <td><b>RSL→CMP</b> <span style="color:var(--text-muted);font-size:11px;">→ Campinas</span></td>
+      <td class="num">10x</td>
+      <td class="num">111,4 t</td>
+      <td class="num report-total-col">R$ 146.813</td>
+    </tr><tr>
+      <td><b>RSL→CTB</b> <span style="color:var(--text-muted);font-size:11px;">→ Curitiba</span></td>
+      <td class="num">25x</td>
+      <td class="num">223,3 t</td>
+      <td class="num report-total-col">R$ 135.998</td>
+    </tr><tr>
+      <td><b>GRU→CTB</b> <span style="color:var(--text-muted);font-size:11px;">→ Curitiba</span></td>
+      <td class="num">23x</td>
+      <td class="num">117,9 t</td>
+      <td class="num report-total-col">R$ 134.405</td>
+    </tr><tr>
+      <td><b>CTB→GRU</b> <span style="color:var(--text-muted);font-size:11px;">→ Guarulhos</span></td>
+      <td class="num">20x</td>
+      <td class="num">129,1 t</td>
+      <td class="num report-total-col">R$ 132.120</td>
+    </tr><tr>
+      <td><b>POA→RSL</b> <span style="color:var(--text-muted);font-size:11px;">→ Rio do Sul</span></td>
+      <td class="num">17x</td>
+      <td class="num">81,2 t</td>
+      <td class="num report-total-col">R$ 96.092</td>
+    </tr><tr>
+      <td><b>TBO→RSL</b> <span style="color:var(--text-muted);font-size:11px;">→ Rio do Sul</span></td>
+      <td class="num">20x</td>
+      <td class="num">72,2 t</td>
+      <td class="num report-total-col">R$ 96.003</td>
+    </tr><tr>
+      <td><b>RSL→ITJ</b> <span style="color:var(--text-muted);font-size:11px;">→ Itajaí</span></td>
+      <td class="num">30x</td>
+      <td class="num">106,5 t</td>
+      <td class="num report-total-col">R$ 87.600</td>
+    </tr><tr>
+      <td><b>CTB→RSL</b> <span style="color:var(--text-muted);font-size:11px;">→ Rio do Sul</span></td>
+      <td class="num">21x</td>
+      <td class="num">78,7 t</td>
+      <td class="num report-total-col">R$ 84.525</td>
+    </tr><tr>
+      <td><b>RSL→LGS</b> <span style="color:var(--text-muted);font-size:11px;">→ Lages</span></td>
+      <td class="num">30x</td>
+      <td class="num">61,0 t</td>
+      <td class="num report-total-col">R$ 79.398</td>
+    </tr><tr>
+      <td><b>ITJ→RSL</b> <span style="color:var(--text-muted);font-size:11px;">→ Rio do Sul</span></td>
+      <td class="num">23x</td>
+      <td class="num">68,8 t</td>
+      <td class="num report-total-col">R$ 78.888</td>
+    </tr><tr>
+      <td><b>RSL→CXS</b> <span style="color:var(--text-muted);font-size:11px;">→ Caxias do Sul</span></td>
+      <td class="num">23x</td>
+      <td class="num">92,6 t</td>
+      <td class="num report-total-col">R$ 78.609</td>
+    </tr><tr>
+      <td><b>CXS→RSL</b> <span style="color:var(--text-muted);font-size:11px;">→ Rio do Sul</span></td>
+      <td class="num">18x</td>
+      <td class="num">35,6 t</td>
+      <td class="num report-total-col">R$ 75.776</td>
+    </tr><tr>
+      <td><b>RSL→POA</b> <span style="color:var(--text-muted);font-size:11px;">→ Porto Alegre</span></td>
+      <td class="num">20x</td>
+      <td class="num">72,4 t</td>
+      <td class="num report-total-col">R$ 67.393</td>
+    </tr><tr>
+      <td><b>ITJ→TBO</b> <span style="color:var(--text-muted);font-size:11px;">→ Timbó</span></td>
+      <td class="num">20x</td>
+      <td class="num">54,5 t</td>
+      <td class="num report-total-col">R$ 66.304</td>
+    </tr><tr>
+      <td><b>CTB→ITJ</b> <span style="color:var(--text-muted);font-size:11px;">→ Itajaí</span></td>
+      <td class="num">20x</td>
+      <td class="num">54,2 t</td>
+      <td class="num report-total-col">R$ 61.475</td>
+    </tr><tr>
+      <td><b>GRU→POA</b> <span style="color:var(--text-muted);font-size:11px;">→ Porto Alegre</span></td>
+      <td class="num">6x</td>
+      <td class="num">28,4 t</td>
+      <td class="num report-total-col">R$ 59.232</td>
+    </tr><tr>
+      <td><b>ITJ→FLN</b> <span style="color:var(--text-muted);font-size:11px;">→ Florianópolis</span></td>
+      <td class="num">10x</td>
+      <td class="num">48,6 t</td>
+      <td class="num report-total-col">R$ 50.438</td>
+    </tr><tr>
+      <td><b>ITJ→CTB</b> <span style="color:var(--text-muted);font-size:11px;">→ Curitiba</span></td>
+      <td class="num">19x</td>
+      <td class="num">40,7 t</td>
+      <td class="num report-total-col">R$ 44.825</td>
+    </tr><tr>
+      <td><b>RSL→TBO</b> <span style="color:var(--text-muted);font-size:11px;">→ Timbó</span></td>
+      <td class="num">23x</td>
+      <td class="num">58,7 t</td>
+      <td class="num report-total-col">R$ 43.728</td>
+    </tr><tr>
+      <td><b>ITJ→CRC</b> <span style="color:var(--text-muted);font-size:11px;">→ Criciúma</span></td>
+      <td class="num">11x</td>
+      <td class="num">34,3 t</td>
+      <td class="num report-total-col">R$ 43.489</td>
+    </tr><tr>
+      <td><b>LGS→RSL</b> <span style="color:var(--text-muted);font-size:11px;">→ Rio do Sul</span></td>
+      <td class="num">13x</td>
+      <td class="num">33,7 t</td>
+      <td class="num report-total-col">R$ 39.135</td>
+    </tr><tr>
+      <td><b>ITJ→TUB</b> <span style="color:var(--text-muted);font-size:11px;">→ Tubarão</span></td>
+      <td class="num">12x</td>
+      <td class="num">24,2 t</td>
+      <td class="num report-total-col">R$ 38.451</td>
+    </tr><tr>
+      <td><b>ITJ→BRQ</b> <span style="color:var(--text-muted);font-size:11px;">→ Brusque</span></td>
+      <td class="num">14x</td>
+      <td class="num">31,9 t</td>
+      <td class="num report-total-col">R$ 36.408</td>
+    </tr><tr>
+      <td><b>TUB→ITJ</b> <span style="color:var(--text-muted);font-size:11px;">→ Itajaí</span></td>
+      <td class="num">13x</td>
+      <td class="num">17,5 t</td>
+      <td class="num report-total-col">R$ 36.212</td>
+    </tr><tr>
+      <td><b>RSL→JCB</b> <span style="color:var(--text-muted);font-size:11px;">→ Joaçaba</span></td>
+      <td class="num">8x</td>
+      <td class="num">24,7 t</td>
+      <td class="num report-total-col">R$ 30.605</td>
+    </tr><tr>
+      <td><b>POA→ITJ</b> <span style="color:var(--text-muted);font-size:11px;">→ Itajaí</span></td>
+      <td class="num">6x</td>
+      <td class="num">14,3 t</td>
+      <td class="num report-total-col">R$ 21.490</td>
+    </tr><tr>
+      <td><b>POA→CXS</b> <span style="color:var(--text-muted);font-size:11px;">→ Caxias do Sul</span></td>
+      <td class="num">11x</td>
+      <td class="num">15,9 t</td>
+      <td class="num report-total-col">R$ 19.921</td>
+    </tr><tr>
+      <td><b>CRC→ITJ</b> <span style="color:var(--text-muted);font-size:11px;">→ Itajaí</span></td>
+      <td class="num">8x</td>
+      <td class="num">13,6 t</td>
+      <td class="num report-total-col">R$ 17.757</td>
+    </tr><tr>
+      <td><b>ITJ→CMP</b> <span style="color:var(--text-muted);font-size:11px;">→ Campinas</span></td>
+      <td class="num">5x</td>
+      <td class="num">8,7 t</td>
+      <td class="num report-total-col">R$ 17.150</td>
+    </tr><tr>
+      <td><b>BRQ→GRU</b> <span style="color:var(--text-muted);font-size:11px;">→ Guarulhos</span></td>
+      <td class="num">2x</td>
+      <td class="num">13,5 t</td>
+      <td class="num report-total-col">R$ 16.705</td>
+    </tr><tr>
+      <td><b>ITJ→ARR</b> <span style="color:var(--text-muted);font-size:11px;">→ Araranguá</span></td>
+      <td class="num">11x</td>
+      <td class="num">9,0 t</td>
+      <td class="num report-total-col">R$ 15.786</td>
+    </tr><tr>
+      <td><b>POA→LGS</b> <span style="color:var(--text-muted);font-size:11px;">→ Lages</span></td>
+      <td class="num">7x</td>
+      <td class="num">14,3 t</td>
+      <td class="num report-total-col">R$ 11.112</td>
+    </tr><tr>
+      <td><b>CMP→RSL</b> <span style="color:var(--text-muted);font-size:11px;">→ Rio do Sul</span></td>
+      <td class="num">2x</td>
+      <td class="num">4,5 t</td>
+      <td class="num report-total-col">R$ 11.007</td>
+    </tr><tr>
+      <td><b>TBO→CMP</b> <span style="color:var(--text-muted);font-size:11px;">→ Campinas</span></td>
+      <td class="num">3x</td>
+      <td class="num">2,3 t</td>
+      <td class="num report-total-col">R$ 5.943</td>
+    </tr><tr>
+      <td><b>CXS→LGS</b> <span style="color:var(--text-muted);font-size:11px;">→ Lages</span></td>
+      <td class="num">8x</td>
+      <td class="num">5,6 t</td>
+      <td class="num report-total-col">R$ 5.204</td>
+    </tr><tr>
+      <td><b>TBO→ITJ</b> <span style="color:var(--text-muted);font-size:11px;">→ Itajaí</span></td>
+      <td class="num">8x</td>
+      <td class="num">3,4 t</td>
+      <td class="num report-total-col">R$ 4.414</td>
+    </tr><tr>
+      <td><b>FLN→ITJ</b> <span style="color:var(--text-muted);font-size:11px;">→ Itajaí</span></td>
+      <td class="num">9x</td>
+      <td class="num">2,3 t</td>
+      <td class="num report-total-col">R$ 3.975</td>
+    </tr><tr>
+      <td><b>ARR→ITJ</b> <span style="color:var(--text-muted);font-size:11px;">→ Itajaí</span></td>
+      <td class="num">5x</td>
+      <td class="num">0,9 t</td>
+      <td class="num report-total-col">R$ 2.277</td>
+    </tr><tr>
+      <td><b>JCB→RSL</b> <span style="color:var(--text-muted);font-size:11px;">→ Rio do Sul</span></td>
+      <td class="num">2x</td>
+      <td class="num">0,2 t</td>
+      <td class="num report-total-col">R$ 1.834</td>
+    </tr><tr>
+      <td><b>LGS→CXS</b> <span style="color:var(--text-muted);font-size:11px;">→ Caxias do Sul</span></td>
+      <td class="num">2x</td>
+      <td class="num">1,9 t</td>
+      <td class="num report-total-col">R$ 1.556</td>
+    </tr><tr>
+      <td><b>CXS→POA</b> <span style="color:var(--text-muted);font-size:11px;">→ Porto Alegre</span></td>
+      <td class="num">2x</td>
+      <td class="num">1,2 t</td>
+      <td class="num report-total-col">R$ 1.125</td>
+    </tr><tr>
+      <td><b>LGS→POA</b> <span style="color:var(--text-muted);font-size:11px;">→ Porto Alegre</span></td>
+      <td class="num">1x</td>
+      <td class="num">0,5 t</td>
+      <td class="num report-total-col">R$ 375</td>
+    </tr><tr>
+      <td><b>FLN→BRQ</b> <span style="color:var(--text-muted);font-size:11px;">→ Brusque</span></td>
+      <td class="num">1x</td>
+      <td class="num">0,0 t</td>
+      <td class="num report-total-col">R$ 254</td>
+    </tr><tr>
+      <td><b>TBO→CTB</b> <span style="color:var(--text-muted);font-size:11px;">→ Curitiba</span></td>
+      <td class="num">1x</td>
+      <td class="num">0,3 t</td>
+      <td class="num report-total-col">R$ 192</td>
+    </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+
+  <footer>Fonte: SSW — relatório 001 Situação Geral (faturamento oficial) + manifestos de transferência entre unidades por mês de emissão (faturamento por rota) · gerado em 2026-12-01</footer>
 
 </div></div>
 <div class="tooltip" id="tooltip"></div>
@@ -1029,7 +1447,7 @@ document.querySelectorAll('[data-mes-btn]').forEach(function(btn){
   });
 });
 
-var SANKEY_DADOS = {"2026-09": [{"source": "Araranguá", "target": "Itajaí", "n": 6, "peso_t": 4.959110000000001, "frete": 7335.88}, {"source": "Brusque", "target": "Itajaí", "n": 25, "peso_t": 92.79586999999998, "frete": 141171.54}, {"source": "Brusque", "target": "Guarulhos", "n": 1, "peso_t": 6.17152, "frete": 9125.37}, {"source": "Campinas", "target": "Guarulhos", "n": 30, "peso_t": 151.92685999999998, "frete": 192537.52}, {"source": "Campinas", "target": "Rio do Sul", "n": 5, "peso_t": 55.35539, "frete": 32429.07}, {"source": "Campinas", "target": "Timbó", "n": 1, "peso_t": 2.86995, "frete": 3886.84}, {"source": "Criciúma", "target": "Itajaí", "n": 9, "peso_t": 13.627369999999999, "frete": 21762.77}, {"source": "Curitiba", "target": "Guarulhos", "n": 25, "peso_t": 116.35876, "frete": 111933.27}, {"source": "Curitiba", "target": "Itajaí", "n": 23, "peso_t": 58.904240000000016, "frete": 54255.3}, {"source": "Curitiba", "target": "Rio do Sul", "n": 21, "peso_t": 77.1812, "frete": 74751.28000000001}, {"source": "Caxias do Sul", "target": "Lages", "n": 8, "peso_t": 1.01987, "frete": 1789.03}, {"source": "Caxias do Sul", "target": "Rio do Sul", "n": 22, "peso_t": 40.42561, "frete": 66197.4}, {"source": "Caxias do Sul", "target": "Porto Alegre", "n": 2, "peso_t": 1.3539, "frete": 1080.44}, {"source": "Florianópolis", "target": "Itajaí", "n": 7, "peso_t": 2.8595, "frete": 4674.209999999999}, {"source": "Guarulhos", "target": "Campinas", "n": 56, "peso_t": 152.95868999999996, "frete": 203546.01}, {"source": "Guarulhos", "target": "Rio do Sul", "n": 65, "peso_t": 496.5219500000001, "frete": 726459.1500000001}, {"source": "Guarulhos", "target": "Itajaí", "n": 51, "peso_t": 337.00308000000007, "frete": 491671.85000000003}, {"source": "Guarulhos", "target": "Curitiba", "n": 28, "peso_t": 144.35144, "frete": 170618.68}, {"source": "Guarulhos", "target": "Timbó", "n": 26, "peso_t": 167.76646, "frete": 249768.35999999993}, {"source": "Guarulhos", "target": "Porto Alegre", "n": 3, "peso_t": 15.441130000000001, "frete": 31004.18}, {"source": "Itajaí", "target": "Curitiba", "n": 20, "peso_t": 51.868379999999995, "frete": 67339.47}, {"source": "Itajaí", "target": "Guarulhos", "n": 50, "peso_t": 489.13190000000003, "frete": 609982.7000000001}, {"source": "Itajaí", "target": "Florianópolis", "n": 11, "peso_t": 36.27884999999999, "frete": 48918.52999999999}, {"source": "Itajaí", "target": "Timbó", "n": 20, "peso_t": 40.435399999999994, "frete": 42547.73}, {"source": "Itajaí", "target": "Brusque", "n": 20, "peso_t": 34.21492, "frete": 41613.94}, {"source": "Itajaí", "target": "Rio do Sul", "n": 21, "peso_t": 57.467650000000006, "frete": 65718.36}, {"source": "Itajaí", "target": "Araranguá", "n": 10, "peso_t": 5.7203800000000005, "frete": 13053.139999999998}, {"source": "Itajaí", "target": "Criciúma", "n": 10, "peso_t": 39.91128, "frete": 51023.14000000001}, {"source": "Itajaí", "target": "Tubarão", "n": 13, "peso_t": 20.34003, "frete": 32859.11}, {"source": "Itajaí", "target": "Porto Alegre", "n": 13, "peso_t": 85.26553999999999, "frete": 143306.28999999998}, {"source": "Itajaí", "target": "Campinas", "n": 5, "peso_t": 3.1221799999999997, "frete": 4744.4}, {"source": "Joaçaba", "target": "Rio do Sul", "n": 4, "peso_t": 3.31662, "frete": 3774.72}, {"source": "Lages", "target": "Rio do Sul", "n": 17, "peso_t": 37.830659999999995, "frete": 40986.840000000004}, {"source": "Lages", "target": "Porto Alegre", "n": 1, "peso_t": 0.26, "frete": 189.99}, {"source": "Porto Alegre", "target": "Itajaí", "n": 5, "peso_t": 12.94391, "frete": 22618.28}, {"source": "Porto Alegre", "target": "Lages", "n": 9, "peso_t": 14.3056, "frete": 12799.279999999999}, {"source": "Porto Alegre", "target": "Rio do Sul", "n": 21, "peso_t": 74.60855999999998, "frete": 92506.15}, {"source": "Porto Alegre", "target": "Caxias do Sul", "n": 8, "peso_t": 6.3601, "frete": 10002.78}, {"source": "Rio do Sul", "target": "Timbó", "n": 24, "peso_t": 47.7215, "frete": 39959.060000000005}, {"source": "Rio do Sul", "target": "Guarulhos", "n": 78, "peso_t": 1186.88692, "frete": 983739.1700000005}, {"source": "Rio do Sul", "target": "Curitiba", "n": 30, "peso_t": 344.8227, "frete": 200671.60000000003}, {"source": "Rio do Sul", "target": "Itajaí", "n": 31, "peso_t": 157.03101, "frete": 104086.23999999999}, {"source": "Rio do Sul", "target": "Joaçaba", "n": 9, "peso_t": 17.03564, "frete": 37346.520000000004}, {"source": "Rio do Sul", "target": "Caxias do Sul", "n": 22, "peso_t": 94.15012999999999, "frete": 73522.01999999999}, {"source": "Rio do Sul", "target": "Lages", "n": 31, "peso_t": 82.09113, "frete": 99042.67000000001}, {"source": "Rio do Sul", "target": "Porto Alegre", "n": 21, "peso_t": 97.25496999999999, "frete": 89703.36000000002}, {"source": "Rio do Sul", "target": "Campinas", "n": 15, "peso_t": 161.40101, "frete": 161723.59}, {"source": "Timbó", "target": "Guarulhos", "n": 29, "peso_t": 303.88316999999995, "frete": 536592.2}, {"source": "Timbó", "target": "Rio do Sul", "n": 24, "peso_t": 67.67671, "frete": 108394.26000000001}, {"source": "Timbó", "target": "Itajaí", "n": 2, "peso_t": 1.7614100000000001, "frete": 1823.6599999999999}, {"source": "Timbó", "target": "Campinas", "n": 6, "peso_t": 12.46415, "frete": 27228.1}, {"source": "Tubarão", "target": "Itajaí", "n": 10, "peso_t": 14.743369999999999, "frete": 30118.240000000005}, {"source": "Tubarão", "target": "FEC", "n": 1, "peso_t": 0.49, "frete": 364.7}], "2026-10": [{"source": "Rio do Sul", "target": "Guarulhos", "n": 78, "peso_t": 1307.0556, "frete": 1037622.1}, {"source": "Guarulhos", "target": "Rio do Sul", "n": 60, "peso_t": 476.49962000000005, "frete": 662437.8399999997}, {"source": "Itajaí", "target": "Guarulhos", "n": 68, "peso_t": 545.80696, "frete": 629698.8300000001}, {"source": "Guarulhos", "target": "Itajaí", "n": 49, "peso_t": 288.02713, "frete": 442796.48000000004}, {"source": "Timbó", "target": "Guarulhos", "n": 26, "peso_t": 231.45223, "frete": 362358.29000000004}, {"source": "Guarulhos", "target": "Timbó", "n": 25, "peso_t": 152.60773999999998, "frete": 235860.54}, {"source": "Guarulhos", "target": "Campinas", "n": 55, "peso_t": 155.86704999999995, "frete": 211880.27999999997}, {"source": "Rio do Sul", "target": "Curitiba", "n": 36, "peso_t": 363.68719000000004, "frete": 208180.24999999997}, {"source": "Guarulhos", "target": "Curitiba", "n": 27, "peso_t": 163.42984, "frete": 175499.97999999998}, {"source": "Rio do Sul", "target": "Campinas", "n": 12, "peso_t": 141.00087, "frete": 172422.00000000003}, {"source": "Campinas", "target": "Guarulhos", "n": 26, "peso_t": 111.19760000000002, "frete": 164902.68999999997}, {"source": "Itajaí", "target": "Porto Alegre", "n": 14, "peso_t": 103.22974999999998, "frete": 154358.34999999998}, {"source": "Brusque", "target": "Itajaí", "n": 23, "peso_t": 101.28174, "frete": 141387.76000000004}, {"source": "Curitiba", "target": "Guarulhos", "n": 27, "peso_t": 142.24812, "frete": 133019.33}, {"source": "Porto Alegre", "target": "Rio do Sul", "n": 25, "peso_t": 93.89115000000001, "frete": 107564.87000000001}, {"source": "Itajaí", "target": "Rio do Sul", "n": 30, "peso_t": 82.75597, "frete": 99730.13}, {"source": "Rio do Sul", "target": "Itajaí", "n": 36, "peso_t": 140.45017999999996, "frete": 98414.39000000001}, {"source": "Rio do Sul", "target": "Lages", "n": 23, "peso_t": 77.31946, "frete": 97475.57}, {"source": "Caxias do Sul", "target": "Rio do Sul", "n": 21, "peso_t": 56.82734, "frete": 88725.02999999998}, {"source": "Timbó", "target": "Rio do Sul", "n": 23, "peso_t": 59.217389999999995, "frete": 81213.47999999998}, {"source": "Curitiba", "target": "Rio do Sul", "n": 23, "peso_t": 68.70584000000001, "frete": 76208.24}, {"source": "Rio do Sul", "target": "Caxias do Sul", "n": 24, "peso_t": 93.67071, "frete": 75592.79000000001}, {"source": "Rio do Sul", "target": "Timbó", "n": 32, "peso_t": 94.98469999999998, "frete": 73547.01999999999}, {"source": "Rio do Sul", "target": "Porto Alegre", "n": 18, "peso_t": 70.4373, "frete": 66494.21}, {"source": "Curitiba", "target": "Itajaí", "n": 25, "peso_t": 65.02309000000001, "frete": 63443.75}, {"source": "Itajaí", "target": "Timbó", "n": 23, "peso_t": 48.11224000000001, "frete": 60564.85999999999}, {"source": "Lages", "target": "Rio do Sul", "n": 20, "peso_t": 47.70948, "frete": 58300.349999999984}, {"source": "Guarulhos", "target": "Porto Alegre", "n": 5, "peso_t": 29.54376, "frete": 54942.40999999999}, {"source": "Itajaí", "target": "Curitiba", "n": 19, "peso_t": 42.757529999999996, "frete": 50740.909999999996}, {"source": "Tubarão", "target": "Itajaí", "n": 14, "peso_t": 25.293840000000003, "frete": 46950.31}, {"source": "Itajaí", "target": "Tubarão", "n": 15, "peso_t": 26.680049999999998, "frete": 44729.68}, {"source": "Itajaí", "target": "Criciúma", "n": 14, "peso_t": 31.513779999999997, "frete": 42125.090000000004}, {"source": "Itajaí", "target": "Brusque", "n": 18, "peso_t": 41.24408, "frete": 40326.86}, {"source": "Itajaí", "target": "Florianópolis", "n": 10, "peso_t": 23.53764, "frete": 37729.0}, {"source": "Rio do Sul", "target": "Joaçaba", "n": 14, "peso_t": 23.374480000000002, "frete": 33579.34}, {"source": "Criciúma", "target": "Itajaí", "n": 13, "peso_t": 26.589989999999997, "frete": 33574.0}, {"source": "Porto Alegre", "target": "Itajaí", "n": 7, "peso_t": 19.47184, "frete": 31119.59}, {"source": "Campinas", "target": "Rio do Sul", "n": 4, "peso_t": 30.83662, "frete": 22984.96}, {"source": "Itajaí", "target": "Araranguá", "n": 13, "peso_t": 10.42516, "frete": 19670.340000000004}, {"source": "Itajaí", "target": "Campinas", "n": 4, "peso_t": 12.114269999999998, "frete": 16523.29}, {"source": "Timbó", "target": "Itajaí", "n": 11, "peso_t": 12.637339999999998, "frete": 13875.16}, {"source": "Porto Alegre", "target": "Lages", "n": 12, "peso_t": 15.60576, "frete": 13474.57}, {"source": "Porto Alegre", "target": "Caxias do Sul", "n": 11, "peso_t": 8.630169999999998, "frete": 13293.459999999997}, {"source": "Joaçaba", "target": "Rio do Sul", "n": 8, "peso_t": 8.21681, "frete": 9160.37}, {"source": "Brusque", "target": "Guarulhos", "n": 1, "peso_t": 8.4796, "frete": 8339.99}, {"source": "Florianópolis", "target": "Itajaí", "n": 6, "peso_t": 2.01337, "frete": 5250.530000000001}, {"source": "Caxias do Sul", "target": "Lages", "n": 10, "peso_t": 4.48957, "frete": 5121.54}, {"source": "Araranguá", "target": "Itajaí", "n": 6, "peso_t": 2.32643, "frete": 4967.04}, {"source": "Timbó", "target": "Campinas", "n": 3, "peso_t": 1.12656, "frete": 2926.75}, {"source": "Caxias do Sul", "target": "Porto Alegre", "n": 4, "peso_t": 1.71415, "frete": 1284.01}, {"source": "Lages", "target": "Porto Alegre", "n": 1, "peso_t": 0.8764500000000001, "frete": 655.46}, {"source": "Tubarão", "target": "Araranguá", "n": 1, "peso_t": 0.175, "frete": 163.19}, {"source": "Lages", "target": "Caxias do Sul", "n": 1, "peso_t": 0.024, "frete": 98.36}]};
+var SANKEY_DADOS = {"2026-09": [{"source": "Araranguá", "target": "Itajaí", "n": 6, "peso_t": 4.959110000000001, "frete": 7335.88}, {"source": "Brusque", "target": "Itajaí", "n": 25, "peso_t": 92.79586999999998, "frete": 141171.54}, {"source": "Brusque", "target": "Guarulhos", "n": 1, "peso_t": 6.17152, "frete": 9125.37}, {"source": "Campinas", "target": "Guarulhos", "n": 30, "peso_t": 151.92685999999998, "frete": 192537.52}, {"source": "Campinas", "target": "Rio do Sul", "n": 5, "peso_t": 55.35539, "frete": 32429.07}, {"source": "Campinas", "target": "Timbó", "n": 1, "peso_t": 2.86995, "frete": 3886.84}, {"source": "Criciúma", "target": "Itajaí", "n": 9, "peso_t": 13.627369999999999, "frete": 21762.77}, {"source": "Curitiba", "target": "Guarulhos", "n": 25, "peso_t": 116.35876, "frete": 111933.27}, {"source": "Curitiba", "target": "Itajaí", "n": 23, "peso_t": 58.904240000000016, "frete": 54255.3}, {"source": "Curitiba", "target": "Rio do Sul", "n": 21, "peso_t": 77.1812, "frete": 74751.28000000001}, {"source": "Caxias do Sul", "target": "Lages", "n": 8, "peso_t": 1.01987, "frete": 1789.03}, {"source": "Caxias do Sul", "target": "Rio do Sul", "n": 22, "peso_t": 40.42561, "frete": 66197.4}, {"source": "Caxias do Sul", "target": "Porto Alegre", "n": 2, "peso_t": 1.3539, "frete": 1080.44}, {"source": "Florianópolis", "target": "Itajaí", "n": 7, "peso_t": 2.8595, "frete": 4674.209999999999}, {"source": "Guarulhos", "target": "Campinas", "n": 56, "peso_t": 152.95868999999996, "frete": 203546.01}, {"source": "Guarulhos", "target": "Rio do Sul", "n": 65, "peso_t": 496.5219500000001, "frete": 726459.1500000001}, {"source": "Guarulhos", "target": "Itajaí", "n": 51, "peso_t": 337.00308000000007, "frete": 491671.85000000003}, {"source": "Guarulhos", "target": "Curitiba", "n": 28, "peso_t": 144.35144, "frete": 170618.68}, {"source": "Guarulhos", "target": "Timbó", "n": 26, "peso_t": 167.76646, "frete": 249768.35999999993}, {"source": "Guarulhos", "target": "Porto Alegre", "n": 3, "peso_t": 15.441130000000001, "frete": 31004.18}, {"source": "Itajaí", "target": "Curitiba", "n": 20, "peso_t": 51.868379999999995, "frete": 67339.47}, {"source": "Itajaí", "target": "Guarulhos", "n": 50, "peso_t": 489.13190000000003, "frete": 609982.7000000001}, {"source": "Itajaí", "target": "Florianópolis", "n": 11, "peso_t": 36.27884999999999, "frete": 48918.52999999999}, {"source": "Itajaí", "target": "Timbó", "n": 20, "peso_t": 40.435399999999994, "frete": 42547.73}, {"source": "Itajaí", "target": "Brusque", "n": 20, "peso_t": 34.21492, "frete": 41613.94}, {"source": "Itajaí", "target": "Rio do Sul", "n": 21, "peso_t": 57.467650000000006, "frete": 65718.36}, {"source": "Itajaí", "target": "Araranguá", "n": 10, "peso_t": 5.7203800000000005, "frete": 13053.139999999998}, {"source": "Itajaí", "target": "Criciúma", "n": 10, "peso_t": 39.91128, "frete": 51023.14000000001}, {"source": "Itajaí", "target": "Tubarão", "n": 13, "peso_t": 20.34003, "frete": 32859.11}, {"source": "Itajaí", "target": "Porto Alegre", "n": 13, "peso_t": 85.26553999999999, "frete": 143306.28999999998}, {"source": "Itajaí", "target": "Campinas", "n": 5, "peso_t": 3.1221799999999997, "frete": 4744.4}, {"source": "Joaçaba", "target": "Rio do Sul", "n": 4, "peso_t": 3.31662, "frete": 3774.72}, {"source": "Lages", "target": "Rio do Sul", "n": 17, "peso_t": 37.830659999999995, "frete": 40986.840000000004}, {"source": "Lages", "target": "Porto Alegre", "n": 1, "peso_t": 0.26, "frete": 189.99}, {"source": "Porto Alegre", "target": "Itajaí", "n": 5, "peso_t": 12.94391, "frete": 22618.28}, {"source": "Porto Alegre", "target": "Lages", "n": 9, "peso_t": 14.3056, "frete": 12799.279999999999}, {"source": "Porto Alegre", "target": "Rio do Sul", "n": 21, "peso_t": 74.60855999999998, "frete": 92506.15}, {"source": "Porto Alegre", "target": "Caxias do Sul", "n": 8, "peso_t": 6.3601, "frete": 10002.78}, {"source": "Rio do Sul", "target": "Timbó", "n": 24, "peso_t": 47.7215, "frete": 39959.060000000005}, {"source": "Rio do Sul", "target": "Guarulhos", "n": 78, "peso_t": 1186.88692, "frete": 983739.1700000005}, {"source": "Rio do Sul", "target": "Curitiba", "n": 30, "peso_t": 344.8227, "frete": 200671.60000000003}, {"source": "Rio do Sul", "target": "Itajaí", "n": 31, "peso_t": 157.03101, "frete": 104086.23999999999}, {"source": "Rio do Sul", "target": "Joaçaba", "n": 9, "peso_t": 17.03564, "frete": 37346.520000000004}, {"source": "Rio do Sul", "target": "Caxias do Sul", "n": 22, "peso_t": 94.15012999999999, "frete": 73522.01999999999}, {"source": "Rio do Sul", "target": "Lages", "n": 31, "peso_t": 82.09113, "frete": 99042.67000000001}, {"source": "Rio do Sul", "target": "Porto Alegre", "n": 21, "peso_t": 97.25496999999999, "frete": 89703.36000000002}, {"source": "Rio do Sul", "target": "Campinas", "n": 15, "peso_t": 161.40101, "frete": 161723.59}, {"source": "Timbó", "target": "Guarulhos", "n": 29, "peso_t": 303.88316999999995, "frete": 536592.2}, {"source": "Timbó", "target": "Rio do Sul", "n": 24, "peso_t": 67.67671, "frete": 108394.26000000001}, {"source": "Timbó", "target": "Itajaí", "n": 2, "peso_t": 1.7614100000000001, "frete": 1823.6599999999999}, {"source": "Timbó", "target": "Campinas", "n": 6, "peso_t": 12.46415, "frete": 27228.1}, {"source": "Tubarão", "target": "Itajaí", "n": 10, "peso_t": 14.743369999999999, "frete": 30118.240000000005}, {"source": "Tubarão", "target": "FEC", "n": 1, "peso_t": 0.49, "frete": 364.7}], "2026-10": [{"source": "Rio do Sul", "target": "Guarulhos", "n": 78, "peso_t": 1307.0556, "frete": 1037622.1}, {"source": "Guarulhos", "target": "Rio do Sul", "n": 60, "peso_t": 476.49962000000005, "frete": 662437.8399999997}, {"source": "Itajaí", "target": "Guarulhos", "n": 68, "peso_t": 545.80696, "frete": 629698.8300000001}, {"source": "Guarulhos", "target": "Itajaí", "n": 49, "peso_t": 288.02713, "frete": 442796.48000000004}, {"source": "Timbó", "target": "Guarulhos", "n": 26, "peso_t": 231.45223, "frete": 362358.29000000004}, {"source": "Guarulhos", "target": "Timbó", "n": 25, "peso_t": 152.60773999999998, "frete": 235860.54}, {"source": "Guarulhos", "target": "Campinas", "n": 55, "peso_t": 155.86704999999995, "frete": 211880.27999999997}, {"source": "Rio do Sul", "target": "Curitiba", "n": 36, "peso_t": 363.68719000000004, "frete": 208180.24999999997}, {"source": "Guarulhos", "target": "Curitiba", "n": 27, "peso_t": 163.42984, "frete": 175499.97999999998}, {"source": "Rio do Sul", "target": "Campinas", "n": 12, "peso_t": 141.00087, "frete": 172422.00000000003}, {"source": "Campinas", "target": "Guarulhos", "n": 26, "peso_t": 111.19760000000002, "frete": 164902.68999999997}, {"source": "Itajaí", "target": "Porto Alegre", "n": 14, "peso_t": 103.22974999999998, "frete": 154358.34999999998}, {"source": "Brusque", "target": "Itajaí", "n": 23, "peso_t": 101.28174, "frete": 141387.76000000004}, {"source": "Curitiba", "target": "Guarulhos", "n": 27, "peso_t": 142.24812, "frete": 133019.33}, {"source": "Porto Alegre", "target": "Rio do Sul", "n": 25, "peso_t": 93.89115000000001, "frete": 107564.87000000001}, {"source": "Itajaí", "target": "Rio do Sul", "n": 30, "peso_t": 82.75597, "frete": 99730.13}, {"source": "Rio do Sul", "target": "Itajaí", "n": 36, "peso_t": 140.45017999999996, "frete": 98414.39000000001}, {"source": "Rio do Sul", "target": "Lages", "n": 23, "peso_t": 77.31946, "frete": 97475.57}, {"source": "Caxias do Sul", "target": "Rio do Sul", "n": 21, "peso_t": 56.82734, "frete": 88725.02999999998}, {"source": "Timbó", "target": "Rio do Sul", "n": 23, "peso_t": 59.217389999999995, "frete": 81213.47999999998}, {"source": "Curitiba", "target": "Rio do Sul", "n": 23, "peso_t": 68.70584000000001, "frete": 76208.24}, {"source": "Rio do Sul", "target": "Caxias do Sul", "n": 24, "peso_t": 93.67071, "frete": 75592.79000000001}, {"source": "Rio do Sul", "target": "Timbó", "n": 32, "peso_t": 94.98469999999998, "frete": 73547.01999999999}, {"source": "Rio do Sul", "target": "Porto Alegre", "n": 18, "peso_t": 70.4373, "frete": 66494.21}, {"source": "Curitiba", "target": "Itajaí", "n": 25, "peso_t": 65.02309000000001, "frete": 63443.75}, {"source": "Itajaí", "target": "Timbó", "n": 23, "peso_t": 48.11224000000001, "frete": 60564.85999999999}, {"source": "Lages", "target": "Rio do Sul", "n": 20, "peso_t": 47.70948, "frete": 58300.349999999984}, {"source": "Guarulhos", "target": "Porto Alegre", "n": 5, "peso_t": 29.54376, "frete": 54942.40999999999}, {"source": "Itajaí", "target": "Curitiba", "n": 19, "peso_t": 42.757529999999996, "frete": 50740.909999999996}, {"source": "Tubarão", "target": "Itajaí", "n": 14, "peso_t": 25.293840000000003, "frete": 46950.31}, {"source": "Itajaí", "target": "Tubarão", "n": 15, "peso_t": 26.680049999999998, "frete": 44729.68}, {"source": "Itajaí", "target": "Criciúma", "n": 14, "peso_t": 31.513779999999997, "frete": 42125.090000000004}, {"source": "Itajaí", "target": "Brusque", "n": 18, "peso_t": 41.24408, "frete": 40326.86}, {"source": "Itajaí", "target": "Florianópolis", "n": 10, "peso_t": 23.53764, "frete": 37729.0}, {"source": "Rio do Sul", "target": "Joaçaba", "n": 14, "peso_t": 23.374480000000002, "frete": 33579.34}, {"source": "Criciúma", "target": "Itajaí", "n": 13, "peso_t": 26.589989999999997, "frete": 33574.0}, {"source": "Porto Alegre", "target": "Itajaí", "n": 7, "peso_t": 19.47184, "frete": 31119.59}, {"source": "Campinas", "target": "Rio do Sul", "n": 4, "peso_t": 30.83662, "frete": 22984.96}, {"source": "Itajaí", "target": "Araranguá", "n": 13, "peso_t": 10.42516, "frete": 19670.340000000004}, {"source": "Itajaí", "target": "Campinas", "n": 4, "peso_t": 12.114269999999998, "frete": 16523.29}, {"source": "Timbó", "target": "Itajaí", "n": 11, "peso_t": 12.637339999999998, "frete": 13875.16}, {"source": "Porto Alegre", "target": "Lages", "n": 12, "peso_t": 15.60576, "frete": 13474.57}, {"source": "Porto Alegre", "target": "Caxias do Sul", "n": 11, "peso_t": 8.630169999999998, "frete": 13293.459999999997}, {"source": "Joaçaba", "target": "Rio do Sul", "n": 8, "peso_t": 8.21681, "frete": 9160.37}, {"source": "Brusque", "target": "Guarulhos", "n": 1, "peso_t": 8.4796, "frete": 8339.99}, {"source": "Florianópolis", "target": "Itajaí", "n": 6, "peso_t": 2.01337, "frete": 5250.530000000001}, {"source": "Caxias do Sul", "target": "Lages", "n": 10, "peso_t": 4.48957, "frete": 5121.54}, {"source": "Araranguá", "target": "Itajaí", "n": 6, "peso_t": 2.32643, "frete": 4967.04}, {"source": "Timbó", "target": "Campinas", "n": 3, "peso_t": 1.12656, "frete": 2926.75}, {"source": "Caxias do Sul", "target": "Porto Alegre", "n": 4, "peso_t": 1.71415, "frete": 1284.01}, {"source": "Lages", "target": "Porto Alegre", "n": 1, "peso_t": 0.8764500000000001, "frete": 655.46}, {"source": "Tubarão", "target": "Araranguá", "n": 1, "peso_t": 0.175, "frete": 163.19}, {"source": "Lages", "target": "Caxias do Sul", "n": 1, "peso_t": 0.024, "frete": 98.36}], "2026-11": [{"source": "Rio do Sul", "target": "Guarulhos", "n": 72, "peso_t": 1187.8004500000002, "frete": 955583.2300000001}, {"source": "Itajaí", "target": "Guarulhos", "n": 67, "peso_t": 553.3218899999999, "frete": 701319.0200000001}, {"source": "Guarulhos", "target": "Rio do Sul", "n": 56, "peso_t": 500.7841400000001, "frete": 689736.4400000001}, {"source": "Guarulhos", "target": "Itajaí", "n": 46, "peso_t": 307.17454999999995, "frete": 413480.5800000001}, {"source": "Timbó", "target": "Guarulhos", "n": 25, "peso_t": 262.81077000000005, "frete": 373633.26000000007}, {"source": "Guarulhos", "target": "Timbó", "n": 25, "peso_t": 162.23513999999997, "frete": 220711.38000000003}, {"source": "Campinas", "target": "Guarulhos", "n": 31, "peso_t": 124.46752000000002, "frete": 191813.13999999996}, {"source": "Itajaí", "target": "Porto Alegre", "n": 20, "peso_t": 112.40378999999999, "frete": 172767.77000000002}, {"source": "Guarulhos", "target": "Campinas", "n": 46, "peso_t": 114.24576000000003, "frete": 154620.22000000003}, {"source": "Brusque", "target": "Itajaí", "n": 22, "peso_t": 114.47787000000002, "frete": 148835.99999999997}, {"source": "Rio do Sul", "target": "Campinas", "n": 10, "peso_t": 111.44679000000001, "frete": 146813.18000000002}, {"source": "Rio do Sul", "target": "Curitiba", "n": 25, "peso_t": 223.32703999999998, "frete": 135998.28999999998}, {"source": "Guarulhos", "target": "Curitiba", "n": 23, "peso_t": 117.93772999999995, "frete": 134405.16}, {"source": "Curitiba", "target": "Guarulhos", "n": 20, "peso_t": 129.08342000000002, "frete": 132119.84999999998}, {"source": "Porto Alegre", "target": "Rio do Sul", "n": 17, "peso_t": 81.15413, "frete": 96091.59999999999}, {"source": "Timbó", "target": "Rio do Sul", "n": 20, "peso_t": 72.17449, "frete": 96002.67000000004}, {"source": "Rio do Sul", "target": "Itajaí", "n": 30, "peso_t": 106.45571000000002, "frete": 87599.84000000003}, {"source": "Curitiba", "target": "Rio do Sul", "n": 21, "peso_t": 78.67220999999999, "frete": 84524.64}, {"source": "Rio do Sul", "target": "Lages", "n": 30, "peso_t": 61.04579, "frete": 79398.24}, {"source": "Itajaí", "target": "Rio do Sul", "n": 23, "peso_t": 68.78206, "frete": 78888.34999999999}, {"source": "Rio do Sul", "target": "Caxias do Sul", "n": 23, "peso_t": 92.56191000000001, "frete": 78609.16000000002}, {"source": "Caxias do Sul", "target": "Rio do Sul", "n": 18, "peso_t": 35.64845, "frete": 75775.73000000001}, {"source": "Rio do Sul", "target": "Porto Alegre", "n": 20, "peso_t": 72.39674999999998, "frete": 67392.97}, {"source": "Itajaí", "target": "Timbó", "n": 20, "peso_t": 54.51920000000001, "frete": 66303.91}, {"source": "Curitiba", "target": "Itajaí", "n": 20, "peso_t": 54.151390000000006, "frete": 61474.799999999996}, {"source": "Guarulhos", "target": "Porto Alegre", "n": 6, "peso_t": 28.37659, "frete": 59231.869999999995}, {"source": "Itajaí", "target": "Florianópolis", "n": 10, "peso_t": 48.58082, "frete": 50438.380000000005}, {"source": "Itajaí", "target": "Curitiba", "n": 19, "peso_t": 40.740289999999995, "frete": 44824.69}, {"source": "Rio do Sul", "target": "Timbó", "n": 23, "peso_t": 58.66874, "frete": 43728.18000000001}, {"source": "Itajaí", "target": "Criciúma", "n": 11, "peso_t": 34.25077, "frete": 43489.09}, {"source": "Lages", "target": "Rio do Sul", "n": 13, "peso_t": 33.68797, "frete": 39135.29}, {"source": "Itajaí", "target": "Tubarão", "n": 12, "peso_t": 24.23488, "frete": 38450.86}, {"source": "Itajaí", "target": "Brusque", "n": 14, "peso_t": 31.87402, "frete": 36407.51}, {"source": "Tubarão", "target": "Itajaí", "n": 13, "peso_t": 17.49764, "frete": 36212.119999999995}, {"source": "Rio do Sul", "target": "Joaçaba", "n": 8, "peso_t": 24.670230000000004, "frete": 30605.43}, {"source": "Porto Alegre", "target": "Itajaí", "n": 6, "peso_t": 14.33586, "frete": 21490.449999999997}, {"source": "Porto Alegre", "target": "Caxias do Sul", "n": 11, "peso_t": 15.895140000000001, "frete": 19920.969999999998}, {"source": "Criciúma", "target": "Itajaí", "n": 8, "peso_t": 13.58233, "frete": 17756.989999999998}, {"source": "Itajaí", "target": "Campinas", "n": 5, "peso_t": 8.70783, "frete": 17149.670000000002}, {"source": "Brusque", "target": "Guarulhos", "n": 2, "peso_t": 13.548039999999999, "frete": 16704.82}, {"source": "Itajaí", "target": "Araranguá", "n": 11, "peso_t": 8.96716, "frete": 15785.520000000002}, {"source": "Porto Alegre", "target": "Lages", "n": 7, "peso_t": 14.321439999999999, "frete": 11111.880000000001}, {"source": "Campinas", "target": "Rio do Sul", "n": 2, "peso_t": 4.529730000000001, "frete": 11006.91}, {"source": "Timbó", "target": "Campinas", "n": 3, "peso_t": 2.30226, "frete": 5942.860000000001}, {"source": "Caxias do Sul", "target": "Lages", "n": 8, "peso_t": 5.5911800000000005, "frete": 5204.16}, {"source": "Timbó", "target": "Itajaí", "n": 8, "peso_t": 3.44357, "frete": 4413.99}, {"source": "Florianópolis", "target": "Itajaí", "n": 9, "peso_t": 2.2672999999999996, "frete": 3975.13}, {"source": "Araranguá", "target": "Itajaí", "n": 5, "peso_t": 0.86627, "frete": 2276.65}, {"source": "Joaçaba", "target": "Rio do Sul", "n": 2, "peso_t": 0.24183, "frete": 1833.86}, {"source": "Lages", "target": "Caxias do Sul", "n": 2, "peso_t": 1.855, "frete": 1556.41}, {"source": "Caxias do Sul", "target": "Porto Alegre", "n": 2, "peso_t": 1.2150699999999999, "frete": 1125.47}, {"source": "Lages", "target": "Porto Alegre", "n": 1, "peso_t": 0.545, "frete": 374.98}, {"source": "Florianópolis", "target": "Brusque", "n": 1, "peso_t": 0.015, "frete": 253.68}, {"source": "Timbó", "target": "Curitiba", "n": 1, "peso_t": 0.306, "frete": 191.64}]};
 var GROUP_COLORS = {"Guarulhos": "#293082", "Rio do Sul": "#dd1e26", "Itajaí": "#1baf7a", "Timbó": "#eda100", "Curitiba": "#4a3aa7", "Campinas": "#eb6834", "Porto Alegre": "#008300", "Brusque": "#8f8c86", "Caxias do Sul": "#00a3c4", "Lages": "#c0399f", "Tubarão": "#8b5a2b", "Criciúma": "#6b8e23", "Florianópolis": "#293082", "Joaçaba": "#dd1e26", "Araranguá": "#1baf7a", "FEC": "#eda100"};
 var sankeyMetric = 'frete';
 
