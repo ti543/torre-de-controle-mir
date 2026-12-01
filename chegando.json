@@ -13,12 +13,12 @@
         "frete_rs": 643.77,
         "grupo_origem": "ARR",
         "posicao_raster": {
-          "referencia": "2.88 km de POSTO RECANTO - IMBITUBA/SC",
-          "data_hora_posicao": "01/12/2026 15:29:32",
-          "lat": -28.2902386,
-          "lon": -48.7082128
+          "referencia": "1.93 km de KOCH HIPERMERCADO S/A - IMBITUBA/SC",
+          "data_hora_posicao": "01/12/2026 15:45:03",
+          "lat": -28.1228416,
+          "lon": -48.6964703
         },
-        "distancia_km": 156.0,
+        "distancia_km": 137.4,
         "proximo": false
       },
       {
@@ -33,12 +33,12 @@
         "frete_rs": 2496.72,
         "grupo_origem": "CRC",
         "posicao_raster": {
-          "referencia": "2.88 km de POSTO RECANTO - IMBITUBA/SC",
-          "data_hora_posicao": "01/12/2026 15:29:32",
-          "lat": -28.2902386,
-          "lon": -48.7082128
+          "referencia": "1.93 km de KOCH HIPERMERCADO S/A - IMBITUBA/SC",
+          "data_hora_posicao": "01/12/2026 15:45:03",
+          "lat": -28.1228416,
+          "lon": -48.6964703
         },
-        "distancia_km": 156.0,
+        "distancia_km": 137.4,
         "proximo": false
       },
       {
@@ -53,12 +53,12 @@
         "frete_rs": 1701.74,
         "grupo_origem": "TUB",
         "posicao_raster": {
-          "referencia": "2.88 km de POSTO RECANTO - IMBITUBA/SC",
-          "data_hora_posicao": "01/12/2026 15:29:32",
-          "lat": -28.2902386,
-          "lon": -48.7082128
+          "referencia": "1.93 km de KOCH HIPERMERCADO S/A - IMBITUBA/SC",
+          "data_hora_posicao": "01/12/2026 15:45:03",
+          "lat": -28.1228416,
+          "lon": -48.6964703
         },
-        "distancia_km": 156.0,
+        "distancia_km": 137.4,
         "proximo": false
       }
     ],
@@ -94,12 +94,12 @@
         "frete_rs": 2912.34,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "1.11 km de POSTO ANDREZZA - IPE/RS",
-          "data_hora_posicao": "01/12/2026 15:25:53",
-          "lat": -28.8155872,
-          "lon": -51.2666656
+          "referencia": "1.34 km de POSTO A B L - IPE/RS",
+          "data_hora_posicao": "01/12/2026 15:41:14",
+          "lat": -28.6906336,
+          "lon": -51.204512
         },
-        "distancia_km": 239.2,
+        "distancia_km": 224.9,
         "proximo": false
       },
       {
@@ -114,12 +114,12 @@
         "frete_rs": 7955.21,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.02 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "01/12/2026 15:29:00",
-          "lat": -23.470485,
-          "lon": -46.46208
+          "referencia": "0.36 km de FILIAL EXCELLENCE - GUARULHOS/SP",
+          "data_hora_posicao": "01/12/2026 15:44:42",
+          "lat": -23.47854,
+          "lon": -46.4609683333333
         },
-        "distancia_km": 524.5,
+        "distancia_km": 523.8,
         "proximo": false
       },
       {
@@ -134,12 +134,12 @@
         "frete_rs": 615.54,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "1.11 km de POSTO ANDREZZA - IPE/RS",
-          "data_hora_posicao": "01/12/2026 15:25:53",
-          "lat": -28.8155872,
-          "lon": -51.2666656
+          "referencia": "1.34 km de POSTO A B L - IPE/RS",
+          "data_hora_posicao": "01/12/2026 15:41:14",
+          "lat": -28.6906336,
+          "lon": -51.204512
         },
-        "distancia_km": 239.2,
+        "distancia_km": 224.9,
         "proximo": false
       }
     ],
@@ -177,12 +177,32 @@
         "posicao_raster": null,
         "distancia_km": null,
         "proximo": false
+      },
+      {
+        "manif": "ITJ024284-5",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "TBO",
+        "dest_city": "TIMBO/SC",
+        "placa": "FTN2J59",
+        "motorista": "BRUNO KROENKE",
+        "peso_real_kg": 4015.6,
+        "frete_rs": 3434.61,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
       }
     ],
     "por_origem": {
       "Guarulhos": {
         "peso_kg": 5090.24,
         "frete_rs": 7471.48,
+        "qtde": 1
+      },
+      "Itajaí": {
+        "peso_kg": 4015.6,
+        "frete_rs": 3434.61,
         "qtde": 1
       }
     }
@@ -201,12 +221,12 @@
         "frete_rs": 15340.39,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.06 km de PACAEMBU AUTOPEÇAS LTDA - GUARULHOS/SP",
-          "data_hora_posicao": "01/12/2026 15:28:12",
-          "lat": -23.4607456,
-          "lon": -46.4707328
+          "referencia": "0.27 km de CVS COM. DE ALIMENTOS E SERVS. DE CARTOES LTDA - GUARULHOS/SP",
+          "data_hora_posicao": "01/12/2026 15:34:12",
+          "lat": -23.4717024,
+          "lon": -46.4646848
         },
-        "distancia_km": 1.4,
+        "distancia_km": 0.3,
         "proximo": true
       },
       {
@@ -221,12 +241,12 @@
         "frete_rs": 17619.31,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.54 km de POLI FILTRO IND E COM DE PECAS PARA AUTOS LTDA - SAO PAULO/SP",
-          "data_hora_posicao": "01/12/2026 15:28:32",
-          "lat": -23.518968,
-          "lon": -46.6400352
+          "referencia": "0.08 km de ASSAI ATACADISTA LTDA (TATUAPE) - SAO PAULO/SP",
+          "data_hora_posicao": "01/12/2026 15:44:32",
+          "lat": -23.526992,
+          "lon": -46.5778592
         },
-        "distancia_km": 18.9,
+        "distancia_km": 13.4,
         "proximo": true
       },
       {
@@ -241,12 +261,12 @@
         "frete_rs": 5617.13,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.54 km de POLI FILTRO IND E COM DE PECAS PARA AUTOS LTDA - SAO PAULO/SP",
-          "data_hora_posicao": "01/12/2026 15:28:32",
-          "lat": -23.518968,
-          "lon": -46.6400352
+          "referencia": "0.08 km de ASSAI ATACADISTA LTDA (TATUAPE) - SAO PAULO/SP",
+          "data_hora_posicao": "01/12/2026 15:44:32",
+          "lat": -23.526992,
+          "lon": -46.5778592
         },
-        "distancia_km": 18.9,
+        "distancia_km": 13.4,
         "proximo": true
       }
     ],
@@ -277,10 +297,10 @@
         "frete_rs": 976.4,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "1.11 km de POSTO ANDREZZA - IPE/RS",
-          "data_hora_posicao": "01/12/2026 15:25:53",
-          "lat": -28.8155872,
-          "lon": -51.2666656
+          "referencia": "1.34 km de POSTO A B L - IPE/RS",
+          "data_hora_posicao": "01/12/2026 15:41:14",
+          "lat": -28.6906336,
+          "lon": -51.204512
         },
         "distancia_km": null,
         "proximo": false
@@ -308,12 +328,12 @@
         "frete_rs": 5741.37,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "01/12/2026 15:28:04",
-          "lat": -29.1463552,
-          "lon": -51.1648544
+          "referencia": "0.1 km de POSTO SIM FÁTIMA - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "01/12/2026 15:44:55",
+          "lat": -29.13664,
+          "lon": -51.1835552
         },
-        "distancia_km": 93.1,
+        "distancia_km": 94.2,
         "proximo": false
       }
     ],
@@ -339,10 +359,10 @@
         "frete_rs": 7092.28,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.6 km de 2ªRPM/GECT/2ºPEL/2ºGR - 2º GRUPO - SANTA CECILIA/SC",
-          "data_hora_posicao": "01/12/2026 15:29:28",
-          "lat": -26.967573,
-          "lon": -50.4248811
+          "referencia": "2.02 km de POSTO SCARIOTTI - SANTA CECILIA/SC",
+          "data_hora_posicao": "01/12/2026 15:35:13",
+          "lat": -26.9818528,
+          "lon": -50.3939631
         },
         "distancia_km": null,
         "proximo": false
@@ -356,5 +376,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-01T15:32:25"
+  "_gerado_em": "2026-12-01T15:47:23"
 }
