@@ -13,12 +13,12 @@
         "frete_rs": 5088.46,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.09 km de PRF - UOP BARRA DO TURVO - BARRA DO TURVO/SP",
-          "data_hora_posicao": "30/11/2026 21:59:42",
-          "lat": -24.92892,
-          "lon": -48.2721952
+          "referencia": "1.69 km de LANCHONETE KM 513 - CAJATI/SP",
+          "data_hora_posicao": "30/11/2026 22:12:05",
+          "lat": -24.8407552,
+          "lon": -48.213376
         },
-        "distancia_km": 244.9,
+        "distancia_km": 234.0,
         "proximo": false
       },
       {
@@ -34,7 +34,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "30/11/2026 21:58:12",
+          "data_hora_posicao": "30/11/2026 22:14:12",
           "lat": -26.8874624,
           "lon": -48.7212416
         },
@@ -53,12 +53,12 @@
         "frete_rs": 16319.97,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.09 km de RESTAURANTE DO GAÚCHO - GUARATUBA/PR",
-          "data_hora_posicao": "30/11/2026 21:59:06",
-          "lat": -25.9296416666667,
-          "lon": -48.91173
+          "referencia": "0.56 km de AREA DE ESCAPE BR 376 - GUARATUBA/PR",
+          "data_hora_posicao": "30/11/2026 22:15:06",
+          "lat": -25.8640866666667,
+          "lon": -48.9424483333333
         },
-        "distancia_km": 368.8,
+        "distancia_km": 365.6,
         "proximo": false
       },
       {
@@ -114,12 +114,12 @@
         "frete_rs": 1271.17,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "1.27 km de AUTO POSTO AVIZ - BARRA VELHA/SC",
-          "data_hora_posicao": "30/11/2026 21:59:05",
-          "lat": -26.6598624,
-          "lon": -48.6883744
+          "referencia": "0.35 km de POSTO ZANDONÁ 14 - PENHA/SC",
+          "data_hora_posicao": "30/11/2026 22:15:05",
+          "lat": -26.8348096,
+          "lon": -48.701696
         },
-        "distancia_km": 25.5,
+        "distancia_km": 6.2,
         "proximo": true
       },
       {
@@ -134,12 +134,32 @@
         "frete_rs": 5312.44,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.27 km de POSTO 70 - JUQUITIBA/SP",
-          "data_hora_posicao": "30/11/2026 21:58:09",
-          "lat": -23.937168,
-          "lon": -47.036992
+          "referencia": "0.36 km de AUTO POSTO RUFF - MIRACATU/SP",
+          "data_hora_posicao": "30/11/2026 22:14:49",
+          "lat": -24.0390096,
+          "lon": -47.1928928
         },
-        "distancia_km": 369.1,
+        "distancia_km": 351.9,
+        "proximo": false
+      },
+      {
+        "manif": "RSL044706-4",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "RYD5B26",
+        "motorista": "CELIO PEREIRA",
+        "peso_real_kg": 6068.31,
+        "frete_rs": 7804.45,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
+          "data_hora_posicao": "30/11/2026 22:14:25",
+          "lat": -27.2060832,
+          "lon": -49.6493344
+        },
+        "distancia_km": 98.5,
         "proximo": false
       }
     ],
@@ -152,6 +172,11 @@
       "Guarulhos": {
         "peso_kg": 6294.56,
         "frete_rs": 5312.44,
+        "qtde": 1
+      },
+      "Rio do Sul": {
+        "peso_kg": 6068.31,
+        "frete_rs": 7804.45,
         "qtde": 1
       }
     }
@@ -170,12 +195,12 @@
         "frete_rs": 8402.1,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "1.27 km de AUTO POSTO AVIZ - BARRA VELHA/SC",
-          "data_hora_posicao": "30/11/2026 21:59:05",
-          "lat": -26.6598624,
-          "lon": -48.6883744
+          "referencia": "0.35 km de POSTO ZANDONÁ 14 - PENHA/SC",
+          "data_hora_posicao": "30/11/2026 22:15:05",
+          "lat": -26.8348096,
+          "lon": -48.701696
         },
-        "distancia_km": 113.0,
+        "distancia_km": 102.6,
         "proximo": false
       },
       {
@@ -190,12 +215,12 @@
         "frete_rs": 12402.99,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.89 km de SVC CAMPINA GRANDE DO SUL - CAMPINA GRANDE DO SUL/PR",
-          "data_hora_posicao": "30/11/2026 21:59:46",
-          "lat": -25.1916864,
-          "lon": -48.8857184
+          "referencia": "1.35 km de SUPERMERCADO DO CAMINHONEIRO - QUATRO BARRAS/PR",
+          "data_hora_posicao": "30/11/2026 22:13:46",
+          "lat": -25.3058016,
+          "lon": -48.9737728
         },
-        "distancia_km": 236.6,
+        "distancia_km": 221.8,
         "proximo": false
       },
       {
@@ -210,12 +235,12 @@
         "frete_rs": 9460.56,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.51 km de POSTO PORTAL DE POÁ - POA/SP",
-          "data_hora_posicao": "30/11/2026 21:58:32",
-          "lat": -23.515496,
-          "lon": -46.3285472
+          "referencia": "2.03 km de ASSAI ATACADISTA LTDA - RIBEIRAO PIRES/SP",
+          "data_hora_posicao": "30/11/2026 22:14:58",
+          "lat": -23.6862064,
+          "lon": -46.4044832
         },
-        "distancia_km": 528.9,
+        "distancia_km": 509.2,
         "proximo": false
       }
     ],
@@ -262,9 +287,9 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.02 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "30/11/2026 21:59:24",
-          "lat": -23.4708066666667,
-          "lon": -46.4622716666667
+          "data_hora_posicao": "30/11/2026 22:13:44",
+          "lat": -23.470815,
+          "lon": -46.4621733333333
         },
         "distancia_km": null,
         "proximo": false
@@ -282,9 +307,9 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.02 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "30/11/2026 21:59:24",
-          "lat": -23.4708066666667,
-          "lon": -46.4622716666667
+          "data_hora_posicao": "30/11/2026 22:13:44",
+          "lat": -23.470815,
+          "lon": -46.4621733333333
         },
         "distancia_km": null,
         "proximo": false
@@ -312,12 +337,32 @@
         "frete_rs": 8839.94,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.08 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "30/11/2026 21:59:53",
-          "lat": -23.4709248,
-          "lon": -46.4613568
+          "referencia": "0.45 km de ZARAPLAST SA - SAO PAULO/SP",
+          "data_hora_posicao": "30/11/2026 22:13:48",
+          "lat": -23.4413584,
+          "lon": -46.4408928
         },
-        "distancia_km": 366.8,
+        "distancia_km": 370.5,
+        "proximo": false
+      },
+      {
+        "manif": "RSL044705-6",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "CTB",
+        "dest_city": "CURITIBA/PR",
+        "placa": "RYD5B26",
+        "motorista": "CELIO PEREIRA",
+        "peso_real_kg": 8351.9,
+        "frete_rs": 4999.04,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
+          "data_hora_posicao": "30/11/2026 22:14:25",
+          "lat": -27.2060832,
+          "lon": -49.6493344
+        },
+        "distancia_km": 189.9,
         "proximo": false
       }
     ],
@@ -325,6 +370,11 @@
       "Guarulhos": {
         "peso_kg": 7885.51,
         "frete_rs": 8839.94,
+        "qtde": 1
+      },
+      "Rio do Sul": {
+        "peso_kg": 8351.9,
+        "frete_rs": 4999.04,
         "qtde": 1
       }
     }
@@ -343,12 +393,12 @@
         "frete_rs": 18672.51,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.22 km de FORT ATACADISTA - FILIAL 06 - SAO JOSE/SC",
-          "data_hora_posicao": "30/11/2026 21:59:21",
-          "lat": -27.58024,
-          "lon": -48.6143648
+          "referencia": "0.05 km de POSTO CAMBIRELA - PALHOCA/SC",
+          "data_hora_posicao": "30/11/2026 22:15:21",
+          "lat": -27.7216672,
+          "lon": -48.6449728
         },
-        "distancia_km": 366.4,
+        "distancia_km": 352.8,
         "proximo": false
       },
       {
@@ -364,7 +414,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "30/11/2026 21:59:06",
+          "data_hora_posicao": "30/11/2026 22:15:06",
           "lat": -29.983408,
           "lon": -51.1866688
         },
@@ -385,5 +435,5 @@
       }
     }
   },
-  "_gerado_em": "2026-11-30T22:02:23"
+  "_gerado_em": "2026-11-30T22:17:28"
 }
