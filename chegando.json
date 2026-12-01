@@ -14,7 +14,7 @@
         "grupo_origem": "Curitiba",
         "posicao_raster": {
           "referencia": "0.04 km de POSTO 500 REAL DE CAJATI - CAJATI/SP",
-          "data_hora_posicao": "30/11/2026 22:29:42",
+          "data_hora_posicao": "30/11/2026 22:43:42",
           "lat": -24.7862624,
           "lon": -48.1748224
         },
@@ -34,7 +34,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "30/11/2026 22:28:12",
+          "data_hora_posicao": "30/11/2026 22:44:12",
           "lat": -26.8874624,
           "lon": -48.7212416
         },
@@ -53,12 +53,12 @@
         "frete_rs": 16319.97,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.49 km de RESTAURANTE RECANTO DOS FARIAS - TIJUCAS DO SUL/PR",
-          "data_hora_posicao": "30/11/2026 22:28:40",
-          "lat": -25.842,
-          "lon": -49.031435
+          "referencia": "0.16 km de POSTO PEDRO PELANDA TIJUCAS DO SUL - TIJUCAS DO SUL/PR",
+          "data_hora_posicao": "30/11/2026 22:44:40",
+          "lat": -25.779355,
+          "lon": -49.120285
         },
-        "distancia_km": 370.0,
+        "distancia_km": 371.6,
         "proximo": false
       },
       {
@@ -100,87 +100,6 @@
       }
     }
   },
-  "ITJ": {
-    "veiculos": [
-      {
-        "manif": "CTB013703-1",
-        "origin_unit": "CTB",
-        "origin_city": "CURITIBA/PR",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "UMG2C94",
-        "motorista": "FELIPE ALVES DOS SANTOS",
-        "peso_real_kg": 1054.44,
-        "frete_rs": 1271.17,
-        "grupo_origem": "Curitiba",
-        "posicao_raster": {
-          "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "30/11/2026 22:29:05",
-          "lat": -26.8874336,
-          "lon": -48.7211808
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "GRU075308-4",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "TPV8F30",
-        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
-        "peso_real_kg": 6294.56,
-        "frete_rs": 5312.44,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "2.14 km de POSTO DOM PEDRO MIRACATU NORTE REDE PELANDA - MIRACATU/SP",
-          "data_hora_posicao": "30/11/2026 22:30:09",
-          "lat": -24.1466976,
-          "lon": -47.295952
-        },
-        "distancia_km": 336.6,
-        "proximo": false
-      },
-      {
-        "manif": "RSL044706-4",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "RYD5B26",
-        "motorista": "CELIO PEREIRA",
-        "peso_real_kg": 6068.31,
-        "frete_rs": 7804.45,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.05 km de PRF - RIO DO SUL/SC",
-          "data_hora_posicao": "30/11/2026 22:28:25",
-          "lat": -27.172224,
-          "lon": -49.5816576
-        },
-        "distancia_km": 90.9,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Curitiba": {
-        "peso_kg": 1054.44,
-        "frete_rs": 1271.17,
-        "qtde": 1
-      },
-      "Guarulhos": {
-        "peso_kg": 6294.56,
-        "frete_rs": 5312.44,
-        "qtde": 1
-      },
-      "Rio do Sul": {
-        "peso_kg": 6068.31,
-        "frete_rs": 7804.45,
-        "qtde": 1
-      }
-    }
-  },
   "RSL": {
     "veiculos": [
       {
@@ -196,11 +115,11 @@
         "grupo_origem": "Curitiba",
         "posicao_raster": {
           "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "30/11/2026 22:29:05",
-          "lat": -26.8874336,
-          "lon": -48.7211808
+          "data_hora_posicao": "30/11/2026 22:43:33",
+          "lat": -26.8872512,
+          "lon": -48.7211712
         },
-        "distancia_km": 98.5,
+        "distancia_km": 98.6,
         "proximo": false
       },
       {
@@ -215,12 +134,12 @@
         "frete_rs": 12402.99,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "2.35 km de CONNECT VENDAS ATACADO - PIRAQUARA/PR",
-          "data_hora_posicao": "30/11/2026 22:29:46",
-          "lat": -25.4393328,
-          "lon": -49.0920896
+          "referencia": "0.42 km de PST TRANSPORTES - SAO JOSE DOS PINHAIS/PR",
+          "data_hora_posicao": "30/11/2026 22:44:39",
+          "lat": -25.5686496,
+          "lon": -49.1820224
         },
-        "distancia_km": 204.2,
+        "distancia_km": 187.9,
         "proximo": false
       },
       {
@@ -235,12 +154,12 @@
         "frete_rs": 9460.56,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "1.16 km de PEDAGIO - P5 (SENTIDO ANCHIETA SP) - SAO BERNARDO DO CAMPO/SP",
-          "data_hora_posicao": "30/11/2026 22:28:32",
-          "lat": -23.7632432,
-          "lon": -46.5333664
+          "referencia": "2.79 km de POLICIA MILITAR - SAO PAULO/SP",
+          "data_hora_posicao": "30/11/2026 22:44:32",
+          "lat": -23.8043712,
+          "lon": -46.7190816
         },
-        "distancia_km": 494.3,
+        "distancia_km": 479.1,
         "proximo": false
       },
       {
@@ -302,9 +221,9 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.02 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "30/11/2026 22:29:44",
-          "lat": -23.470815,
-          "lon": -46.4621733333333
+          "data_hora_posicao": "30/11/2026 22:44:21",
+          "lat": -23.470735,
+          "lon": -46.4622716666667
         },
         "distancia_km": null,
         "proximo": false
@@ -322,9 +241,9 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.02 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "30/11/2026 22:29:44",
-          "lat": -23.470815,
-          "lon": -46.4621733333333
+          "data_hora_posicao": "30/11/2026 22:44:21",
+          "lat": -23.470735,
+          "lon": -46.4622716666667
         },
         "distancia_km": null,
         "proximo": false
@@ -335,6 +254,77 @@
         "peso_kg": 3223.2,
         "frete_rs": 5441.07,
         "qtde": 3
+      }
+    }
+  },
+  "ITJ": {
+    "veiculos": [
+      {
+        "manif": "GRU075308-4",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "TPV8F30",
+        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
+        "peso_real_kg": 6294.56,
+        "frete_rs": 5312.44,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "0.48 km de POSTO O FAZENDEIRO - MIRACATU/SP",
+          "data_hora_posicao": "30/11/2026 22:44:09",
+          "lat": -24.2625008,
+          "lon": -47.3792608
+        },
+        "distancia_km": 321.4,
+        "proximo": false
+      },
+      {
+        "manif": "GRU075317-3",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "FTN2J59",
+        "motorista": "BRUNO KROENKE",
+        "peso_real_kg": 3496.97,
+        "frete_rs": 7870.49,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
+      },
+      {
+        "manif": "RSL044706-4",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "RYD5B26",
+        "motorista": "CELIO PEREIRA",
+        "peso_real_kg": 6068.31,
+        "frete_rs": 7804.45,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "2.38 km de POSTO MARCHETTI - IBIRAMA/SC",
+          "data_hora_posicao": "30/11/2026 22:44:25",
+          "lat": -27.0802976,
+          "lon": -49.5140352
+        },
+        "distancia_km": 81.4,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Guarulhos": {
+        "peso_kg": 9791.53,
+        "frete_rs": 13182.93,
+        "qtde": 2
+      },
+      "Rio do Sul": {
+        "peso_kg": 6068.31,
+        "frete_rs": 7804.45,
+        "qtde": 1
       }
     }
   },
@@ -352,12 +342,12 @@
         "frete_rs": 8839.94,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.83 km de POSTO PORTAL DE POÁ - POA/SP",
-          "data_hora_posicao": "30/11/2026 22:29:48",
-          "lat": -23.5118176,
-          "lon": -46.3288704
+          "referencia": "2.72 km de ASSAI ATACADISTA LTDA - RIBEIRAO PIRES/SP",
+          "data_hora_posicao": "30/11/2026 22:44:22",
+          "lat": -23.6791552,
+          "lon": -46.400944
         },
-        "distancia_km": 374.6,
+        "distancia_km": 357.6,
         "proximo": false
       },
       {
@@ -372,12 +362,12 @@
         "frete_rs": 4999.04,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.05 km de PRF - RIO DO SUL/SC",
-          "data_hora_posicao": "30/11/2026 22:28:25",
-          "lat": -27.172224,
-          "lon": -49.5816576
+          "referencia": "2.38 km de POSTO MARCHETTI - IBIRAMA/SC",
+          "data_hora_posicao": "30/11/2026 22:44:25",
+          "lat": -27.0802976,
+          "lon": -49.5140352
         },
-        "distancia_km": 185.1,
+        "distancia_km": 174.0,
         "proximo": false
       }
     ],
@@ -390,6 +380,32 @@
       "Rio do Sul": {
         "peso_kg": 8351.9,
         "frete_rs": 4999.04,
+        "qtde": 1
+      }
+    }
+  },
+  "TBO": {
+    "veiculos": [
+      {
+        "manif": "GRU075315-7",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "TBO",
+        "dest_city": "TIMBO/SC",
+        "placa": "FTN2J59",
+        "motorista": "BRUNO KROENKE",
+        "peso_real_kg": 5090.24,
+        "frete_rs": 7471.48,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Guarulhos": {
+        "peso_kg": 5090.24,
+        "frete_rs": 7471.48,
         "qtde": 1
       }
     }
@@ -408,12 +424,12 @@
         "frete_rs": 18672.51,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.23 km de POSTO MACIAMBU LTDA - PALHOCA/SC",
-          "data_hora_posicao": "30/11/2026 22:29:21",
-          "lat": -27.84616,
-          "lon": -48.6365408
+          "referencia": "1 km de POSTO BELA VISTA - PAULO LOPES/SC",
+          "data_hora_posicao": "30/11/2026 22:43:21",
+          "lat": -27.9887552,
+          "lon": -48.6802976
         },
-        "distancia_km": 343.6,
+        "distancia_km": 329.6,
         "proximo": false
       },
       {
@@ -429,7 +445,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "30/11/2026 22:29:06",
+          "data_hora_posicao": "30/11/2026 22:43:06",
           "lat": -29.983408,
           "lon": -51.1866688
         },
@@ -450,5 +466,5 @@
       }
     }
   },
-  "_gerado_em": "2026-11-30T22:32:19"
+  "_gerado_em": "2026-11-30T22:47:18"
 }
