@@ -13,12 +13,12 @@
         "frete_rs": 643.77,
         "grupo_origem": "ARR",
         "posicao_raster": {
-          "referencia": "0.8 km de TERRACOTAGRES - SANGAO/SC",
-          "data_hora_posicao": "01/12/2026 13:44:49",
-          "lat": -28.674879,
-          "lon": -49.124898
+          "referencia": "0.53 km de PEDÁGIO CCR VIA COSTEIRA - TUBARÃO - TUBARAO/SC",
+          "data_hora_posicao": "01/12/2026 13:58:30",
+          "lat": -28.5496938,
+          "lon": -49.053416
         },
-        "distancia_km": 202.7,
+        "distancia_km": 187.7,
         "proximo": false
       },
       {
@@ -33,12 +33,12 @@
         "frete_rs": 2496.72,
         "grupo_origem": "CRC",
         "posicao_raster": {
-          "referencia": "0.8 km de TERRACOTAGRES - SANGAO/SC",
-          "data_hora_posicao": "01/12/2026 13:44:49",
-          "lat": -28.674879,
-          "lon": -49.124898
+          "referencia": "0.53 km de PEDÁGIO CCR VIA COSTEIRA - TUBARÃO - TUBARAO/SC",
+          "data_hora_posicao": "01/12/2026 13:58:30",
+          "lat": -28.5496938,
+          "lon": -49.053416
         },
-        "distancia_km": 202.7,
+        "distancia_km": 187.7,
         "proximo": false
       }
     ],
@@ -51,6 +51,82 @@
       "CRC": {
         "peso_kg": 1276.78,
         "frete_rs": 2496.72,
+        "qtde": 1
+      }
+    }
+  },
+  "RSL": {
+    "veiculos": [
+      {
+        "manif": "CXS002261-6",
+        "origin_unit": "CXS",
+        "origin_city": "CAXIAS DO SUL/RS",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "SXM8A25",
+        "motorista": "CLAUDIOMIRO CORREA",
+        "peso_real_kg": 1697.57,
+        "frete_rs": 2912.34,
+        "grupo_origem": "Caxias do Sul / Lages",
+        "posicao_raster": {
+          "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "01/12/2026 13:59:06",
+          "lat": -29.146352,
+          "lon": -51.1648448
+        },
+        "distancia_km": 261.9,
+        "proximo": false
+      },
+      {
+        "manif": "GRU075316-5",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "FWF0J53",
+        "motorista": "MARINO JOSE ODORIZZI",
+        "peso_real_kg": 9305.1,
+        "frete_rs": 13332.69,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
+      },
+      {
+        "manif": "POA016325-2",
+        "origin_unit": "POA",
+        "origin_city": "PORTO ALEGRE/RS",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "SXM8A25",
+        "motorista": "CLAUDIOMIRO CORREA",
+        "peso_real_kg": 111.55,
+        "frete_rs": 615.54,
+        "grupo_origem": "Porto Alegre",
+        "posicao_raster": {
+          "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "01/12/2026 13:59:06",
+          "lat": -29.146352,
+          "lon": -51.1648448
+        },
+        "distancia_km": 261.9,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Caxias do Sul / Lages": {
+        "peso_kg": 1697.57,
+        "frete_rs": 2912.34,
+        "qtde": 1
+      },
+      "Guarulhos": {
+        "peso_kg": 9305.1,
+        "frete_rs": 13332.69,
+        "qtde": 1
+      },
+      "Porto Alegre": {
+        "peso_kg": 111.55,
+        "frete_rs": 615.54,
         "qtde": 1
       }
     }
@@ -81,57 +157,6 @@
       }
     }
   },
-  "RSL": {
-    "veiculos": [
-      {
-        "manif": "GRU075316-5",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "FWF0J53",
-        "motorista": "MARINO JOSE ODORIZZI",
-        "peso_real_kg": 9305.1,
-        "frete_rs": 13332.69,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "POA016325-2",
-        "origin_unit": "POA",
-        "origin_city": "PORTO ALEGRE/RS",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "SXM8A25",
-        "motorista": "CLAUDIOMIRO CORREA",
-        "peso_real_kg": 111.55,
-        "frete_rs": 615.54,
-        "grupo_origem": "Porto Alegre",
-        "posicao_raster": {
-          "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "01/12/2026 13:45:06",
-          "lat": -29.146352,
-          "lon": -51.1648448
-        },
-        "distancia_km": 261.9,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Guarulhos": {
-        "peso_kg": 9305.1,
-        "frete_rs": 13332.69,
-        "qtde": 1
-      },
-      "Porto Alegre": {
-        "peso_kg": 111.55,
-        "frete_rs": 615.54,
-        "qtde": 1
-      }
-    }
-  },
   "GRU": {
     "veiculos": [
       {
@@ -146,12 +171,12 @@
         "frete_rs": 15340.39,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.38 km de QUALITY LOGISTICA (FILIAL IND ANHEMBI) - EMBU DAS ARTES/SP",
-          "data_hora_posicao": "01/12/2026 13:45:27",
-          "lat": -23.6314512,
-          "lon": -46.8306496
+          "referencia": "0.74 km de POSTO IPIRANGA - BARUERI/SP - BARUERI/SP",
+          "data_hora_posicao": "01/12/2026 13:58:12",
+          "lat": -23.5120304,
+          "lon": -46.8091328
         },
-        "distancia_km": 41.6,
+        "distancia_km": 35.7,
         "proximo": false
       },
       {
@@ -196,12 +221,12 @@
         "frete_rs": 17619.31,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.95 km de POSTO BATALHA - ITAPECERICA DA SERRA/SP",
-          "data_hora_posicao": "01/12/2026 13:44:32",
-          "lat": -23.7281152,
-          "lon": -46.8937408
+          "referencia": "0.33 km de BASE OPERACIONAL DA AUTOPISTA RÉGIS BITTENCOURT (BASE 01) - ITAPECERICA DA SERRA/SP",
+          "data_hora_posicao": "01/12/2026 13:58:32",
+          "lat": -23.7023232,
+          "lon": -46.8711776
         },
-        "distancia_km": 52.5,
+        "distancia_km": 49.0,
         "proximo": false
       },
       {
@@ -216,12 +241,12 @@
         "frete_rs": 5617.13,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.95 km de POSTO BATALHA - ITAPECERICA DA SERRA/SP",
-          "data_hora_posicao": "01/12/2026 13:44:32",
-          "lat": -23.7281152,
-          "lon": -46.8937408
+          "referencia": "0.33 km de BASE OPERACIONAL DA AUTOPISTA RÉGIS BITTENCOURT (BASE 01) - ITAPECERICA DA SERRA/SP",
+          "data_hora_posicao": "01/12/2026 13:58:32",
+          "lat": -23.7023232,
+          "lon": -46.8711776
         },
-        "distancia_km": 52.5,
+        "distancia_km": 49.0,
         "proximo": false
       }
     ],
@@ -253,7 +278,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "01/12/2026 13:45:06",
+          "data_hora_posicao": "01/12/2026 13:59:06",
           "lat": -29.146352,
           "lon": -51.1648448
         },
@@ -284,7 +309,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "01/12/2026 13:44:04",
+          "data_hora_posicao": "01/12/2026 13:58:04",
           "lat": -29.146336,
           "lon": -51.164944
         },
@@ -314,10 +339,10 @@
         "frete_rs": 7092.28,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "5.78 km de POLÍCIA MILITAR DE SANTA CECÍLIA - SANTA CECILIA/SC",
-          "data_hora_posicao": "01/12/2026 13:44:31",
-          "lat": -27.001472,
-          "lon": -50.4649728
+          "referencia": "8.81 km de BASE OPERACIONAL DA AUTOPISTA PLANALTO SUL (BASE 06) - SANTA CECILIA/SC",
+          "data_hora_posicao": "01/12/2026 13:54:11",
+          "lat": -27.0125056,
+          "lon": -50.5060608
         },
         "distancia_km": null,
         "proximo": false
@@ -331,5 +356,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-01T13:47:28"
+  "_gerado_em": "2026-12-01T14:02:25"
 }
