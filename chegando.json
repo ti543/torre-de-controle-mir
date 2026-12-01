@@ -1,130 +1,4 @@
 {
-  "ITJ": {
-    "veiculos": [
-      {
-        "manif": "BRQ000776-5",
-        "origin_unit": "BRQ",
-        "origin_city": "BRUSQUE/SC",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "RDW1H87",
-        "motorista": "RHUAN RODRIGO ROMAN",
-        "peso_real_kg": 5766.27,
-        "frete_rs": 6400.23,
-        "grupo_origem": "Brusque",
-        "posicao_raster": {
-          "referencia": "0.2 km de ALFA TRANSPORTES ITAJAÍ - ITAJAI/SC",
-          "data_hora_posicao": "01/12/2026 20:15:04",
-          "lat": -26.901267,
-          "lon": -48.7164383
-        },
-        "distancia_km": 1.6,
-        "proximo": true
-      },
-      {
-        "manif": "BRQ000777-3",
-        "origin_unit": "BRQ",
-        "origin_city": "BRUSQUE/SC",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "RDW1H87",
-        "motorista": "RHUAN RODRIGO ROMAN",
-        "peso_real_kg": 625.12,
-        "frete_rs": 1220.86,
-        "grupo_origem": "Brusque",
-        "posicao_raster": {
-          "referencia": "0.2 km de ALFA TRANSPORTES ITAJAÍ - ITAJAI/SC",
-          "data_hora_posicao": "01/12/2026 20:15:04",
-          "lat": -26.901267,
-          "lon": -48.7164383
-        },
-        "distancia_km": 1.6,
-        "proximo": true
-      },
-      {
-        "manif": "CTB013711-1",
-        "origin_unit": "CTB",
-        "origin_city": "CURITIBA/PR",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "RYD5B26",
-        "motorista": "CELIO PEREIRA",
-        "peso_real_kg": 4373.96,
-        "frete_rs": 4115.28,
-        "grupo_origem": "Curitiba",
-        "posicao_raster": {
-          "referencia": "0.09 km de POSTO IPIRANGA SAO JOSE DOS PINHAIS - SAO JOSE DOS PINHAIS/PR",
-          "data_hora_posicao": "01/12/2026 20:14:25",
-          "lat": -25.6977328,
-          "lon": -49.1444864
-        },
-        "distancia_km": 138.9,
-        "proximo": false
-      },
-      {
-        "manif": "GRU075380-7",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "RXT2B48",
-        "motorista": "ANDRE FILIPI HOLLER",
-        "peso_real_kg": 7268.48,
-        "frete_rs": 7254.29,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.24 km de CARREFOUR HIPERMERCADO PÊSSEGO - SAO PAULO/SP",
-          "data_hora_posicao": "01/12/2026 20:13:29",
-          "lat": -23.5708883333333,
-          "lon": -46.446955
-        },
-        "distancia_km": 433.9,
-        "proximo": false
-      },
-      {
-        "manif": "POA016329-5",
-        "origin_unit": "POA",
-        "origin_city": "PORTO ALEGRE/RS",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "UMG2D54",
-        "motorista": "DANIEL DE LIMA EUFRAZIO",
-        "peso_real_kg": 4941.24,
-        "frete_rs": 6826.52,
-        "grupo_origem": "Porto Alegre",
-        "posicao_raster": {
-          "referencia": "0.03 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "01/12/2026 20:13:21",
-          "lat": -29.9835456,
-          "lon": -51.1869152
-        },
-        "distancia_km": 420.3,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Brusque": {
-        "peso_kg": 6391.39,
-        "frete_rs": 7621.089999999999,
-        "qtde": 2
-      },
-      "Curitiba": {
-        "peso_kg": 4373.96,
-        "frete_rs": 4115.28,
-        "qtde": 1
-      },
-      "Guarulhos": {
-        "peso_kg": 7268.48,
-        "frete_rs": 7254.29,
-        "qtde": 1
-      },
-      "Porto Alegre": {
-        "peso_kg": 4941.24,
-        "frete_rs": 6826.52,
-        "qtde": 1
-      }
-    }
-  },
   "GRU": {
     "veiculos": [
       {
@@ -139,12 +13,12 @@
         "frete_rs": 11442.6,
         "grupo_origem": "Campinas",
         "posicao_raster": {
-          "referencia": "0.5 km de DELEGACIA DE POLICIA - MAIRIPORA/SP",
-          "data_hora_posicao": "01/12/2026 20:13:26",
-          "lat": -23.265335,
-          "lon": -46.5841616666667
+          "referencia": "1.11 km de TOLIMAN ARMAZEM DE COLETA GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "01/12/2026 20:29:58",
+          "lat": -23.3493866666667,
+          "lon": -46.5561983333333
         },
-        "distancia_km": 26.0,
+        "distancia_km": 16.5,
         "proximo": true
       },
       {
@@ -159,12 +33,12 @@
         "frete_rs": 3566.01,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.38 km de POSTO TULIO JARDIM PAULISTA - CAMPINA GRANDE DO SUL/PR",
-          "data_hora_posicao": "01/12/2026 20:13:48",
-          "lat": -25.3672096,
-          "lon": -49.1011648
+          "referencia": "0.02 km de POSTO MEGA POSTO CURITIBA - CAMPINA GRANDE DO SUL/PR",
+          "data_hora_posicao": "01/12/2026 20:29:48",
+          "lat": -25.3505728,
+          "lon": -49.0602144
         },
-        "distancia_km": 340.4,
+        "distancia_km": 336.0,
         "proximo": false
       },
       {
@@ -180,7 +54,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "01/12/2026 20:12:09",
+          "data_hora_posicao": "01/12/2026 20:30:09",
           "lat": -26.8875232,
           "lon": -48.721168
         },
@@ -200,7 +74,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "01/12/2026 20:12:09",
+          "data_hora_posicao": "01/12/2026 20:30:09",
           "lat": -26.8875232,
           "lon": -48.721168
         },
@@ -220,7 +94,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "01/12/2026 20:12:09",
+          "data_hora_posicao": "01/12/2026 20:30:09",
           "lat": -26.8875232,
           "lon": -48.721168
         },
@@ -239,10 +113,10 @@
         "frete_rs": 8839.97,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "01/12/2026 20:14:55",
-          "lat": -26.8874752,
-          "lon": -48.7206656
+          "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "01/12/2026 20:29:46",
+          "lat": -26.8877184,
+          "lon": -48.720704
         },
         "distancia_km": 442.7,
         "proximo": false
@@ -271,6 +145,112 @@
       }
     }
   },
+  "ITJ": {
+    "veiculos": [
+      {
+        "manif": "CTB013711-1",
+        "origin_unit": "CTB",
+        "origin_city": "CURITIBA/PR",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "RYD5B26",
+        "motorista": "CELIO PEREIRA",
+        "peso_real_kg": 4373.96,
+        "frete_rs": 4115.28,
+        "grupo_origem": "Curitiba",
+        "posicao_raster": {
+          "referencia": "0.51 km de POSTO MONTE CARLO 02 - TIJUCAS DO SUL/PR",
+          "data_hora_posicao": "01/12/2026 20:28:25",
+          "lat": -25.8326336,
+          "lon": -49.1115424
+        },
+        "distancia_km": 123.6,
+        "proximo": false
+      },
+      {
+        "manif": "GRU075380-7",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "RXT2B48",
+        "motorista": "ANDRE FILIPI HOLLER",
+        "peso_real_kg": 7268.48,
+        "frete_rs": 7254.29,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "0.38 km de ESTACIONAMENTO WEST PARK - MAUA/SP",
+          "data_hora_posicao": "01/12/2026 20:29:38",
+          "lat": -23.6796766666667,
+          "lon": -46.46989
+        },
+        "distancia_km": 422.4,
+        "proximo": false
+      },
+      {
+        "manif": "POA016329-5",
+        "origin_unit": "POA",
+        "origin_city": "PORTO ALEGRE/RS",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "UMG2D54",
+        "motorista": "DANIEL DE LIMA EUFRAZIO",
+        "peso_real_kg": 4941.24,
+        "frete_rs": 6826.52,
+        "grupo_origem": "Porto Alegre",
+        "posicao_raster": {
+          "referencia": "0.03 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
+          "data_hora_posicao": "01/12/2026 20:29:21",
+          "lat": -29.9835456,
+          "lon": -51.1869152
+        },
+        "distancia_km": 420.3,
+        "proximo": false
+      },
+      {
+        "manif": "RSL044731-5",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "RXT0B60",
+        "motorista": "DENIS VICENTIN",
+        "peso_real_kg": 265.8,
+        "frete_rs": 85.01,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.05 km de MATRIZ  MIRIN - RIO DO SUL/SC",
+          "data_hora_posicao": "01/12/2026 20:29:07",
+          "lat": -27.206102,
+          "lon": -49.6496638
+        },
+        "distancia_km": 98.6,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Curitiba": {
+        "peso_kg": 4373.96,
+        "frete_rs": 4115.28,
+        "qtde": 1
+      },
+      "Guarulhos": {
+        "peso_kg": 7268.48,
+        "frete_rs": 7254.29,
+        "qtde": 1
+      },
+      "Porto Alegre": {
+        "peso_kg": 4941.24,
+        "frete_rs": 6826.52,
+        "qtde": 1
+      },
+      "Rio do Sul": {
+        "peso_kg": 265.8,
+        "frete_rs": 85.01,
+        "qtde": 1
+      }
+    }
+  },
   "RSL": {
     "veiculos": [
       {
@@ -285,12 +265,12 @@
         "frete_rs": 6273.88,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.09 km de POSTO IPIRANGA SAO JOSE DOS PINHAIS - SAO JOSE DOS PINHAIS/PR",
-          "data_hora_posicao": "01/12/2026 20:14:25",
-          "lat": -25.6977328,
-          "lon": -49.1444864
+          "referencia": "0.51 km de POSTO MONTE CARLO 02 - TIJUCAS DO SUL/PR",
+          "data_hora_posicao": "01/12/2026 20:28:25",
+          "lat": -25.8326336,
+          "lon": -49.1115424
         },
-        "distancia_km": 175.1,
+        "distancia_km": 161.8,
         "proximo": false
       },
       {
@@ -326,9 +306,9 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.09 km de POSTO ESTRELA AZUL - JUQUIA/SP",
-          "data_hora_posicao": "01/12/2026 20:09:18",
-          "lat": -24.3626133333333,
-          "lon": -47.6910933333333
+          "data_hora_posicao": "01/12/2026 20:27:23",
+          "lat": -24.36256,
+          "lon": -47.69104
         },
         "distancia_km": 372.0,
         "proximo": false
@@ -432,7 +412,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "01/12/2026 20:14:04",
+          "data_hora_posicao": "01/12/2026 20:30:04",
           "lat": -29.9834176,
           "lon": -51.1866432
         },
@@ -463,7 +443,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.04 km de POSTO SERRANO X - CURITIBANOS/SC",
-          "data_hora_posicao": "01/12/2026 20:14:03",
+          "data_hora_posicao": "01/12/2026 20:30:03",
           "lat": -27.3125111,
           "lon": -50.5579693
         },
@@ -479,5 +459,56 @@
       }
     }
   },
-  "_gerado_em": "2026-12-01T20:17:28"
+  "CTB": {
+    "veiculos": [
+      {
+        "manif": "RSL044730-7",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "CTB",
+        "dest_city": "CURITIBA/PR",
+        "placa": "RXT0B60",
+        "motorista": "DENIS VICENTIN",
+        "peso_real_kg": 6691.02,
+        "frete_rs": 3996.34,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.05 km de MATRIZ  MIRIN - RIO DO SUL/SC",
+          "data_hora_posicao": "01/12/2026 20:29:07",
+          "lat": -27.206102,
+          "lon": -49.6496638
+        },
+        "distancia_km": 189.9,
+        "proximo": false
+      },
+      {
+        "manif": "RSL044732-3",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "CTB",
+        "dest_city": "CURITIBA/PR",
+        "placa": "RXT0B60",
+        "motorista": "DENIS VICENTIN",
+        "peso_real_kg": 4.0,
+        "frete_rs": 180.91,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.05 km de MATRIZ  MIRIN - RIO DO SUL/SC",
+          "data_hora_posicao": "01/12/2026 20:29:07",
+          "lat": -27.206102,
+          "lon": -49.6496638
+        },
+        "distancia_km": 189.9,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Rio do Sul": {
+        "peso_kg": 6695.02,
+        "frete_rs": 4177.25,
+        "qtde": 2
+      }
+    }
+  },
+  "_gerado_em": "2026-12-01T20:32:30"
 }
