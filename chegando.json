@@ -2,46 +2,6 @@
   "GRU": {
     "veiculos": [
       {
-        "manif": "CMP010487-6",
-        "origin_unit": "CMP",
-        "origin_city": "CAMPINAS/SP",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "RLB6A19",
-        "motorista": "MATEUS CARDOSO CHAVES",
-        "peso_real_kg": 2593.92,
-        "frete_rs": 4238.86,
-        "grupo_origem": "Campinas",
-        "posicao_raster": {
-          "referencia": "0.01 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "30/11/2026 21:14:33",
-          "lat": -23.470755,
-          "lon": -46.462135
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "CMP010488-4",
-        "origin_unit": "CMP",
-        "origin_city": "CAMPINAS/SP",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "RLB6A19",
-        "motorista": "MATEUS CARDOSO CHAVES",
-        "peso_real_kg": 1200.0,
-        "frete_rs": 1865.34,
-        "grupo_origem": "Campinas",
-        "posicao_raster": {
-          "referencia": "0.01 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "30/11/2026 21:14:33",
-          "lat": -23.470755,
-          "lon": -46.462135
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
         "manif": "CTB013702-2",
         "origin_unit": "CTB",
         "origin_city": "CURITIBA/PR",
@@ -53,12 +13,12 @@
         "frete_rs": 5088.46,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.28 km de POSTO PETROBRAS - ANTONINA - ANTONINA/PR",
-          "data_hora_posicao": "30/11/2026 21:13:42",
-          "lat": -25.110552,
-          "lon": -48.748864
+          "referencia": "0.35 km de B&B AUTO SOCORRO E MECANICA - CAMPINA GRANDE DO SUL/PR",
+          "data_hora_posicao": "30/11/2026 21:29:42",
+          "lat": -25.0624144,
+          "lon": -48.5639712
         },
-        "distancia_km": 294.9,
+        "distancia_km": 277.0,
         "proximo": false
       },
       {
@@ -74,7 +34,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "30/11/2026 21:14:12",
+          "data_hora_posicao": "30/11/2026 21:30:12",
           "lat": -26.8874624,
           "lon": -48.7212416
         },
@@ -93,12 +53,12 @@
         "frete_rs": 16319.97,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.78 km de JV MECATRÔNICA - JOINVILLE/SC",
-          "data_hora_posicao": "30/11/2026 21:13:07",
-          "lat": -26.385015,
-          "lon": -48.8489733333333
+          "referencia": "0.12 km de POSTO BAVÁRIA - JOINVILLE/SC",
+          "data_hora_posicao": "30/11/2026 21:29:07",
+          "lat": -26.2201883333333,
+          "lon": -48.9161
         },
-        "distancia_km": 403.6,
+        "distancia_km": 393.4,
         "proximo": false
       },
       {
@@ -118,11 +78,6 @@
       }
     ],
     "por_origem": {
-      "Campinas": {
-        "peso_kg": 3793.92,
-        "frete_rs": 6104.2,
-        "qtde": 2
-      },
       "Curitiba": {
         "peso_kg": 4376.04,
         "frete_rs": 5088.46,
@@ -159,12 +114,12 @@
         "frete_rs": 1271.17,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.3 km de FILIAL MIRIN - JOINVILLE/SC",
-          "data_hora_posicao": "30/11/2026 21:13:05",
-          "lat": -26.2350624,
-          "lon": -48.9158368
+          "referencia": "0.53 km de ESTACIONAMENTO BR-101 - JOINVILLE/SC",
+          "data_hora_posicao": "30/11/2026 21:29:05",
+          "lat": -26.3937952,
+          "lon": -48.8392384
         },
-        "distancia_km": 75.1,
+        "distancia_km": 56.1,
         "proximo": false
       },
       {
@@ -179,12 +134,12 @@
         "frete_rs": 5312.44,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.92 km de BASE SAU 01 - SERVIÇO DE AJUDA AO USUÁRIO SPMAR - ITAPECERICA DA SERRA/SP",
-          "data_hora_posicao": "30/11/2026 21:14:09",
-          "lat": -23.7322224,
-          "lon": -46.8102304
+          "referencia": "0.23 km de PRF - 4ª DELEGACIA PRF/SP - ITAPECERICA DA SERRA/SP",
+          "data_hora_posicao": "30/11/2026 21:30:09",
+          "lat": -23.6917536,
+          "lon": -46.8632768
         },
-        "distancia_km": 400.0,
+        "distancia_km": 401.4,
         "proximo": false
       }
     ],
@@ -215,12 +170,12 @@
         "frete_rs": 8402.1,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.3 km de FILIAL MIRIN - JOINVILLE/SC",
-          "data_hora_posicao": "30/11/2026 21:13:05",
-          "lat": -26.2350624,
-          "lon": -48.9158368
+          "referencia": "0.53 km de ESTACIONAMENTO BR-101 - JOINVILLE/SC",
+          "data_hora_posicao": "30/11/2026 21:29:05",
+          "lat": -26.3937952,
+          "lon": -48.8392384
         },
-        "distancia_km": 130.3,
+        "distancia_km": 120.9,
         "proximo": false
       },
       {
@@ -236,7 +191,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.05 km de POSTO JUNINHO BR 116 SUL - CAMPINA GRANDE DO SUL/PR",
-          "data_hora_posicao": "30/11/2026 21:13:46",
+          "data_hora_posicao": "30/11/2026 21:29:46",
           "lat": -25.1205808,
           "lon": -48.8555712
         },
@@ -255,10 +210,10 @@
         "frete_rs": 9460.56,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.03 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "30/11/2026 21:14:32",
-          "lat": -23.4709168,
-          "lon": -46.4621344
+          "referencia": "0.08 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "30/11/2026 21:30:21",
+          "lat": -23.4707216,
+          "lon": -46.46136
         },
         "distancia_km": 524.5,
         "proximo": false
@@ -317,12 +272,12 @@
         "frete_rs": 18672.51,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.19 km de POSTO VITÓRIA - ITAPEMA/SC",
-          "data_hora_posicao": "30/11/2026 21:13:32",
-          "lat": -27.111984,
-          "lon": -48.6109856
+          "referencia": "1.14 km de CHURRASCARIA DO TCHE - POSTO IPIRANGA - TIJUCAS/SC",
+          "data_hora_posicao": "30/11/2026 21:29:21",
+          "lat": -27.2722464,
+          "lon": -48.6316832
         },
-        "distancia_km": 406.5,
+        "distancia_km": 391.2,
         "proximo": false
       },
       {
@@ -338,7 +293,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "30/11/2026 21:13:06",
+          "data_hora_posicao": "30/11/2026 21:29:06",
           "lat": -29.983408,
           "lon": -51.1866688
         },
@@ -359,5 +314,5 @@
       }
     }
   },
-  "_gerado_em": "2026-11-30T21:17:24"
+  "_gerado_em": "2026-11-30T21:32:21"
 }
