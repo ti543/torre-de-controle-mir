@@ -13,12 +13,12 @@
         "frete_rs": 5312.44,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.2 km de BENDINI - OPERADOR LOGÍSTICO - PENHA/SC",
-          "data_hora_posicao": "01/12/2026 09:44:09",
-          "lat": -26.8171536,
-          "lon": -48.6833792
+          "referencia": "0.34 km de RODAN TRANSPORTES - ITAJAI/SC",
+          "data_hora_posicao": "01/12/2026 09:58:09",
+          "lat": -26.8459424,
+          "lon": -48.7213312
         },
-        "distancia_km": 8.7,
+        "distancia_km": 4.6,
         "proximo": true
       },
       {
@@ -59,13 +59,13 @@
         "frete_rs": 9460.56,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.9 km de DYSTAR INDÚSTRA E COMÉRCIO DE PRODUTOS QUÍMICOS LTDA - APIUNA/SC",
-          "data_hora_posicao": "01/12/2026 09:44:32",
-          "lat": -27.0202016,
-          "lon": -49.3712032
+          "referencia": "3.87 km de RESTAURANTE PARADA BEIJA FLOR - APIUNA/SC",
+          "data_hora_posicao": "01/12/2026 09:59:11",
+          "lat": -27.0734496,
+          "lon": -49.4234688
         },
-        "distancia_km": 34.5,
-        "proximo": false
+        "distancia_km": 26.8,
+        "proximo": true
       },
       {
         "manif": "GRU075316-5",
@@ -94,12 +94,12 @@
         "frete_rs": 615.54,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "1.54 km de PÁTIO TRANSPORTES JR QUADROS - ESTEIO/RS",
-          "data_hora_posicao": "01/12/2026 09:43:06",
-          "lat": -29.8464704,
-          "lon": -51.2063296
+          "referencia": "0.9 km de E&F DIESEL - SAO LEOPOLDO/RS",
+          "data_hora_posicao": "01/12/2026 09:59:06",
+          "lat": -29.7463136,
+          "lon": -51.150928
         },
-        "distancia_km": 330.6,
+        "distancia_km": 318.3,
         "proximo": false
       }
     ],
@@ -132,12 +132,32 @@
         "posicao_raster": null,
         "distancia_km": null,
         "proximo": false
+      },
+      {
+        "manif": "RSL044718-8",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "TBO",
+        "dest_city": "TIMBO/SC",
+        "placa": "MBR6B68",
+        "motorista": "VALDINEI PINHEIRO",
+        "peso_real_kg": 5652.58,
+        "frete_rs": 3718.2,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
       }
     ],
     "por_origem": {
       "Guarulhos": {
         "peso_kg": 5090.24,
         "frete_rs": 7471.48,
+        "qtde": 1
+      },
+      "Rio do Sul": {
+        "peso_kg": 5652.58,
+        "frete_rs": 3718.2,
         "qtde": 1
       }
     }
@@ -156,12 +176,12 @@
         "frete_rs": 15340.39,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.29 km de BASE OPERACIONAL DA AUTOPISTA RÉGIS BITTENCOURT (BASE 04) - MIRACATU/SP",
-          "data_hora_posicao": "01/12/2026 09:44:47",
-          "lat": -24.1609056,
-          "lon": -47.3276544
+          "referencia": "3.81 km de POSTO DOM PEDRO MIRACATU NORTE REDE PELANDA - MIRACATU/SP",
+          "data_hora_posicao": "01/12/2026 09:50:12",
+          "lat": -24.144752,
+          "lon": -47.2795712
         },
-        "distancia_km": 116.8,
+        "distancia_km": 112.0,
         "proximo": false
       },
       {
@@ -176,12 +196,12 @@
         "frete_rs": 27040.65,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "1.23 km de TSG- TRANSPORTES SILVEIRA GOMES LTDA - ITAPECERICA DA SERRA/SP",
-          "data_hora_posicao": "01/12/2026 09:44:37",
-          "lat": -23.735264,
-          "lon": -46.8957408
+          "referencia": "1.77 km de TSG- TRANSPORTES SILVEIRA GOMES LTDA - ITAPECERICA DA SERRA/SP",
+          "data_hora_posicao": "01/12/2026 09:59:08",
+          "lat": -23.7305776,
+          "lon": -46.8943712
         },
-        "distancia_km": 53.1,
+        "distancia_km": 52.7,
         "proximo": false
       },
       {
@@ -197,9 +217,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.03 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "01/12/2026 09:44:56",
-          "lat": -23.4704316666667,
-          "lon": -46.4620366666667
+          "data_hora_posicao": "01/12/2026 09:59:14",
+          "lat": -23.4703766666667,
+          "lon": -46.462115
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -246,12 +266,12 @@
         "frete_rs": 17619.31,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.38 km de PEDAGIO - JUQUIA - JUQUIA/SP",
-          "data_hora_posicao": "01/12/2026 09:44:32",
-          "lat": -24.3986448,
-          "lon": -47.7314688
+          "referencia": "0.47 km de FRESCHI PALMITO PUPUNHA - JUQUIA/SP",
+          "data_hora_posicao": "01/12/2026 09:58:32",
+          "lat": -24.3327936,
+          "lon": -47.5877088
         },
-        "distancia_km": 165.2,
+        "distancia_km": 149.3,
         "proximo": false
       },
       {
@@ -266,12 +286,12 @@
         "frete_rs": 5617.13,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.38 km de PEDAGIO - JUQUIA - JUQUIA/SP",
-          "data_hora_posicao": "01/12/2026 09:44:32",
-          "lat": -24.3986448,
-          "lon": -47.7314688
+          "referencia": "0.47 km de FRESCHI PALMITO PUPUNHA - JUQUIA/SP",
+          "data_hora_posicao": "01/12/2026 09:58:32",
+          "lat": -24.3327936,
+          "lon": -47.5877088
         },
-        "distancia_km": 165.2,
+        "distancia_km": 149.3,
         "proximo": false
       },
       {
@@ -322,10 +342,10 @@
         "frete_rs": 1133.2,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "1.24 km de PEDÁGIO CCR VIA COSTEIRA - TUBARÃO - TUBARAO/SC",
-          "data_hora_posicao": "01/12/2026 09:43:36",
-          "lat": -28.5655068,
-          "lon": -49.0541223
+          "referencia": "2.99 km de POSTO RONSANI - ICARA/SC",
+          "data_hora_posicao": "01/12/2026 09:58:02",
+          "lat": -28.6892446,
+          "lon": -49.1608115
         },
         "distancia_km": null,
         "proximo": false
@@ -353,10 +373,10 @@
         "frete_rs": 4279.64,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "1.24 km de PEDÁGIO CCR VIA COSTEIRA - TUBARÃO - TUBARAO/SC",
-          "data_hora_posicao": "01/12/2026 09:43:36",
-          "lat": -28.5655068,
-          "lon": -49.0541223
+          "referencia": "2.99 km de POSTO RONSANI - ICARA/SC",
+          "data_hora_posicao": "01/12/2026 09:58:02",
+          "lat": -28.6892446,
+          "lon": -49.1608115
         },
         "distancia_km": null,
         "proximo": false
@@ -384,10 +404,10 @@
         "frete_rs": 976.4,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "1.54 km de PÁTIO TRANSPORTES JR QUADROS - ESTEIO/RS",
-          "data_hora_posicao": "01/12/2026 09:43:06",
-          "lat": -29.8464704,
-          "lon": -51.2063296
+          "referencia": "0.9 km de E&F DIESEL - SAO LEOPOLDO/RS",
+          "data_hora_posicao": "01/12/2026 09:59:06",
+          "lat": -29.7463136,
+          "lon": -51.150928
         },
         "distancia_km": null,
         "proximo": false
@@ -415,10 +435,10 @@
         "frete_rs": 4807.21,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.03 km de POSTO FISCAL - PASSO DO SOCORRO - VACARIA/RS",
-          "data_hora_posicao": "01/12/2026 09:44:24",
-          "lat": -28.265904,
-          "lon": -50.7881632
+          "referencia": "10.92 km de POSTO BERNARDI - VACARIA/RS",
+          "data_hora_posicao": "01/12/2026 09:58:04",
+          "lat": -28.3727616,
+          "lon": -50.8369184
         },
         "distancia_km": null,
         "proximo": false
@@ -446,12 +466,12 @@
         "frete_rs": 5741.37,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.03 km de POSTO FISCAL - PASSO DO SOCORRO - VACARIA/RS",
-          "data_hora_posicao": "01/12/2026 09:44:24",
-          "lat": -28.265904,
-          "lon": -50.7881632
+          "referencia": "10.92 km de POSTO BERNARDI - VACARIA/RS",
+          "data_hora_posicao": "01/12/2026 09:58:04",
+          "lat": -28.3727616,
+          "lon": -50.8369184
         },
-        "distancia_km": 194.9,
+        "distancia_km": 182.3,
         "proximo": false
       }
     ],
@@ -463,5 +483,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-01T09:47:25"
+  "_gerado_em": "2026-12-01T10:02:27"
 }
