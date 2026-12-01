@@ -13,12 +13,12 @@
         "frete_rs": 643.77,
         "grupo_origem": "ARR",
         "posicao_raster": {
-          "referencia": "0.65 km de POSTO MIME (FILIAL 32) - ITAJAI/SC",
-          "data_hora_posicao": "01/12/2026 19:30:01",
-          "lat": -26.9360566,
-          "lon": -48.6992116
+          "referencia": "0.26 km de PATIO PASETTO - ITAJAI - ITAJAI/SC",
+          "data_hora_posicao": "01/12/2026 19:43:46",
+          "lat": -26.9047721,
+          "lon": -48.715154
         },
-        "distancia_km": 5.8,
+        "distancia_km": 2.0,
         "proximo": true
       },
       {
@@ -33,12 +33,12 @@
         "frete_rs": 6400.23,
         "grupo_origem": "Brusque",
         "posicao_raster": {
-          "referencia": "0.12 km de ESTAPAR ESTACIONAMENTO - BRUSQUE/SC",
-          "data_hora_posicao": "01/12/2026 19:30:06",
-          "lat": -27.0692755,
-          "lon": -48.8834678
+          "referencia": "4.95 km de VALLE DORO - ILHOTA/SC",
+          "data_hora_posicao": "01/12/2026 19:44:35",
+          "lat": -26.9916688,
+          "lon": -48.8137651
         },
-        "distancia_km": 25.8,
+        "distancia_km": 14.8,
         "proximo": true
       },
       {
@@ -53,12 +53,12 @@
         "frete_rs": 1220.86,
         "grupo_origem": "Brusque",
         "posicao_raster": {
-          "referencia": "0.12 km de ESTAPAR ESTACIONAMENTO - BRUSQUE/SC",
-          "data_hora_posicao": "01/12/2026 19:30:06",
-          "lat": -27.0692755,
-          "lon": -48.8834678
+          "referencia": "4.95 km de VALLE DORO - ILHOTA/SC",
+          "data_hora_posicao": "01/12/2026 19:44:35",
+          "lat": -26.9916688,
+          "lon": -48.8137651
         },
-        "distancia_km": 25.8,
+        "distancia_km": 14.8,
         "proximo": true
       },
       {
@@ -73,13 +73,33 @@
         "frete_rs": 2496.72,
         "grupo_origem": "CRC",
         "posicao_raster": {
-          "referencia": "0.65 km de POSTO MIME (FILIAL 32) - ITAJAI/SC",
-          "data_hora_posicao": "01/12/2026 19:30:01",
-          "lat": -26.9360566,
-          "lon": -48.6992116
+          "referencia": "0.26 km de PATIO PASETTO - ITAJAI - ITAJAI/SC",
+          "data_hora_posicao": "01/12/2026 19:43:46",
+          "lat": -26.9047721,
+          "lon": -48.715154
         },
-        "distancia_km": 5.8,
+        "distancia_km": 2.0,
         "proximo": true
+      },
+      {
+        "manif": "CTB013711-1",
+        "origin_unit": "CTB",
+        "origin_city": "CURITIBA/PR",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "RYD5B26",
+        "motorista": "CELIO PEREIRA",
+        "peso_real_kg": 4373.96,
+        "frete_rs": 4115.28,
+        "grupo_origem": "Curitiba",
+        "posicao_raster": {
+          "referencia": "0.33 km de FILIAL MIRIN - CURITIBA/PR",
+          "data_hora_posicao": "01/12/2026 19:44:51",
+          "lat": -25.5277296,
+          "lon": -49.2922016
+        },
+        "distancia_km": 161.6,
+        "proximo": false
       },
       {
         "manif": "GRU075380-7",
@@ -93,12 +113,12 @@
         "frete_rs": 7254.29,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.03 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "01/12/2026 19:29:49",
-          "lat": -23.4706466666667,
-          "lon": -46.4623866666667
+          "referencia": "0.1 km de TRANS LEME TRANSPORTES - SAO PAULO/SP",
+          "data_hora_posicao": "01/12/2026 19:45:11",
+          "lat": -23.48469,
+          "lon": -46.4683733333333
         },
-        "distancia_km": 442.7,
+        "distancia_km": 441.0,
         "proximo": false
       },
       {
@@ -114,7 +134,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.03 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "01/12/2026 19:29:21",
+          "data_hora_posicao": "01/12/2026 19:45:21",
           "lat": -29.9835456,
           "lon": -51.1869152
         },
@@ -133,12 +153,12 @@
         "frete_rs": 1701.74,
         "grupo_origem": "TUB",
         "posicao_raster": {
-          "referencia": "0.65 km de POSTO MIME (FILIAL 32) - ITAJAI/SC",
-          "data_hora_posicao": "01/12/2026 19:30:01",
-          "lat": -26.9360566,
-          "lon": -48.6992116
+          "referencia": "0.26 km de PATIO PASETTO - ITAJAI - ITAJAI/SC",
+          "data_hora_posicao": "01/12/2026 19:43:46",
+          "lat": -26.9047721,
+          "lon": -48.715154
         },
-        "distancia_km": 5.8,
+        "distancia_km": 2.0,
         "proximo": true
       }
     ],
@@ -156,6 +176,11 @@
       "CRC": {
         "peso_kg": 1276.78,
         "frete_rs": 2496.72,
+        "qtde": 1
+      },
+      "Curitiba": {
+        "peso_kg": 4373.96,
+        "frete_rs": 4115.28,
         "qtde": 1
       },
       "Guarulhos": {
@@ -189,12 +214,12 @@
         "frete_rs": 11442.6,
         "grupo_origem": "Campinas",
         "posicao_raster": {
-          "referencia": "0.09 km de POSTO PETROBRAS - ITATIBA/SP",
-          "data_hora_posicao": "01/12/2026 19:28:15",
-          "lat": -22.9805016666667,
-          "lon": -46.825225
+          "referencia": "0.15 km de MCASSAB (CENTRO DE DISTRIBUIÇÃO) - JARINU/SP",
+          "data_hora_posicao": "01/12/2026 19:40:25",
+          "lat": -23.0375216666667,
+          "lon": -46.694125
         },
-        "distancia_km": 65.9,
+        "distancia_km": 53.7,
         "proximo": false
       },
       {
@@ -209,12 +234,12 @@
         "frete_rs": 3566.01,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.02 km de FILIAL MIRIN - CURITIBA/PR",
-          "data_hora_posicao": "01/12/2026 19:29:48",
-          "lat": -25.527784,
-          "lon": -49.2955104
+          "referencia": "0.47 km de POSTO TRÊS FAZENDAS - CURITIBA/PR",
+          "data_hora_posicao": "01/12/2026 19:43:48",
+          "lat": -25.497864,
+          "lon": -49.2767744
         },
-        "distancia_km": 366.7,
+        "distancia_km": 363.2,
         "proximo": false
       },
       {
@@ -230,7 +255,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "01/12/2026 19:30:09",
+          "data_hora_posicao": "01/12/2026 19:44:09",
           "lat": -26.8875232,
           "lon": -48.721168
         },
@@ -250,7 +275,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "01/12/2026 19:30:09",
+          "data_hora_posicao": "01/12/2026 19:44:09",
           "lat": -26.8875232,
           "lon": -48.721168
         },
@@ -270,7 +295,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "01/12/2026 19:30:09",
+          "data_hora_posicao": "01/12/2026 19:44:09",
           "lat": -26.8875232,
           "lon": -48.721168
         },
@@ -289,12 +314,12 @@
         "frete_rs": 8839.97,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.32 km de RESTAURANTE & CAFÉ COLONIAL JUNCKES - GASPAR/SC",
-          "data_hora_posicao": "01/12/2026 19:29:46",
-          "lat": -26.900928,
-          "lon": -48.983344
+          "referencia": "1.04 km de 7ªRPM/18ºBPM/3ªCIA/3ºPEL/1ºGP - 1º GRUPO - ILHOTA/SC",
+          "data_hora_posicao": "01/12/2026 19:45:09",
+          "lat": -26.8967232,
+          "lon": -48.822896
         },
-        "distancia_km": 458.1,
+        "distancia_km": 448.9,
         "proximo": false
       }
     ],
@@ -324,6 +349,26 @@
   "RSL": {
     "veiculos": [
       {
+        "manif": "CTB013712-0",
+        "origin_unit": "CTB",
+        "origin_city": "CURITIBA/PR",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "RYD5B26",
+        "motorista": "CELIO PEREIRA",
+        "peso_real_kg": 5846.66,
+        "frete_rs": 6273.88,
+        "grupo_origem": "Curitiba",
+        "posicao_raster": {
+          "referencia": "0.33 km de FILIAL MIRIN - CURITIBA/PR",
+          "data_hora_posicao": "01/12/2026 19:44:51",
+          "lat": -25.5277296,
+          "lon": -49.2922016
+        },
+        "distancia_km": 190.0,
+        "proximo": false
+      },
+      {
         "manif": "CXS002261-6",
         "origin_unit": "CXS",
         "origin_city": "CAXIAS DO SUL/RS",
@@ -335,12 +380,12 @@
         "frete_rs": 2912.34,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "1.49 km de POSTO 300 - PONTE ALTA/SC",
-          "data_hora_posicao": "01/12/2026 19:13:06",
-          "lat": -27.484112,
-          "lon": -50.3779552
+          "referencia": "1.3 km de ESTACIONAMENTO DO POSTO SERRANO (R70) - SAO CRISTOVAO DO SUL/SC",
+          "data_hora_posicao": "01/12/2026 19:37:06",
+          "lat": -27.3031968,
+          "lon": -50.4088608
         },
-        "distancia_km": 78.3,
+        "distancia_km": 75.8,
         "proximo": false
       },
       {
@@ -355,12 +400,12 @@
         "frete_rs": 7955.21,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.21 km de DELEGACIA SECCIONAL DE POLÍCIA - MIRACATU/SP",
-          "data_hora_posicao": "01/12/2026 19:29:17",
-          "lat": -24.2877433333333,
-          "lon": -47.4582183333333
+          "referencia": "1.6 km de POLÍCIA MILITAR - JUQUIA/SP",
+          "data_hora_posicao": "01/12/2026 19:45:01",
+          "lat": -24.3369033333333,
+          "lon": -47.643125
         },
-        "distancia_km": 391.7,
+        "distancia_km": 377.0,
         "proximo": false
       },
       {
@@ -375,12 +420,12 @@
         "frete_rs": 2330.97,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "1.49 km de POSTO 300 - PONTE ALTA/SC",
-          "data_hora_posicao": "01/12/2026 19:13:06",
-          "lat": -27.484112,
-          "lon": -50.3779552
+          "referencia": "1.3 km de ESTACIONAMENTO DO POSTO SERRANO (R70) - SAO CRISTOVAO DO SUL/SC",
+          "data_hora_posicao": "01/12/2026 19:37:06",
+          "lat": -27.3031968,
+          "lon": -50.4088608
         },
-        "distancia_km": 78.3,
+        "distancia_km": 75.8,
         "proximo": false
       },
       {
@@ -395,12 +440,12 @@
         "frete_rs": 615.54,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "1.49 km de POSTO 300 - PONTE ALTA/SC",
-          "data_hora_posicao": "01/12/2026 19:13:06",
-          "lat": -27.484112,
-          "lon": -50.3779552
+          "referencia": "1.3 km de ESTACIONAMENTO DO POSTO SERRANO (R70) - SAO CRISTOVAO DO SUL/SC",
+          "data_hora_posicao": "01/12/2026 19:37:06",
+          "lat": -27.3031968,
+          "lon": -50.4088608
         },
-        "distancia_km": 78.3,
+        "distancia_km": 75.8,
         "proximo": false
       },
       {
@@ -420,6 +465,11 @@
       }
     ],
     "por_origem": {
+      "Curitiba": {
+        "peso_kg": 5846.66,
+        "frete_rs": 6273.88,
+        "qtde": 1
+      },
       "Caxias do Sul / Lages": {
         "peso_kg": 2939.5699999999997,
         "frete_rs": 5243.3099999999995,
@@ -457,7 +507,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "01/12/2026 19:30:04",
+          "data_hora_posicao": "01/12/2026 19:44:04",
           "lat": -29.9834176,
           "lon": -51.1866432
         },
@@ -488,7 +538,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.04 km de POSTO SERRANO X - CURITIBANOS/SC",
-          "data_hora_posicao": "01/12/2026 19:30:03",
+          "data_hora_posicao": "01/12/2026 19:42:03",
           "lat": -27.3125111,
           "lon": -50.5579693
         },
@@ -504,5 +554,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-01T19:32:35"
+  "_gerado_em": "2026-12-01T19:47:27"
 }
