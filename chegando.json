@@ -1,50 +1,4 @@
 {
-  "ITJ": {
-    "veiculos": [
-      {
-        "manif": "GRU075308-4",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "TPV8F30",
-        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
-        "peso_real_kg": 6294.56,
-        "frete_rs": 5312.44,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "01/12/2026 10:30:09",
-          "lat": -26.887648,
-          "lon": -48.7207072
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "GRU075317-3",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "FTN2J59",
-        "motorista": "BRUNO KROENKE",
-        "peso_real_kg": 3496.97,
-        "frete_rs": 7870.49,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Guarulhos": {
-        "peso_kg": 9791.53,
-        "frete_rs": 13182.93,
-        "qtde": 2
-      }
-    }
-  },
   "RSL": {
     "veiculos": [
       {
@@ -59,12 +13,12 @@
         "frete_rs": 9460.56,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.03 km de POSTO RUSSI - LONTRAS/SC",
-          "data_hora_posicao": "01/12/2026 10:30:16",
-          "lat": -27.135648,
-          "lon": -49.5436448
+          "referencia": "0.99 km de POSTO RUSSI - LONTRAS/SC",
+          "data_hora_posicao": "01/12/2026 10:45:20",
+          "lat": -27.1431552,
+          "lon": -49.5489152
         },
-        "distancia_km": 13.1,
+        "distancia_km": 12.2,
         "proximo": true
       },
       {
@@ -94,12 +48,12 @@
         "frete_rs": 615.54,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "3.61 km de POSTO SIM RETRO - SAO SEBASTIAO DO CAI/RS",
-          "data_hora_posicao": "01/12/2026 10:30:39",
-          "lat": -29.5240128,
-          "lon": -51.3564064
+          "referencia": "0.55 km de POSTO CHARRUA - SAO VENDELINO/RS",
+          "data_hora_posicao": "01/12/2026 10:45:20",
+          "lat": -29.3645472,
+          "lon": -51.3724704
         },
-        "distancia_km": 307.1,
+        "distancia_km": 293.4,
         "proximo": false
       }
     ],
@@ -162,6 +116,32 @@
       }
     }
   },
+  "ITJ": {
+    "veiculos": [
+      {
+        "manif": "GRU075317-3",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "FTN2J59",
+        "motorista": "BRUNO KROENKE",
+        "peso_real_kg": 3496.97,
+        "frete_rs": 7870.49,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Guarulhos": {
+        "peso_kg": 3496.97,
+        "frete_rs": 7870.49,
+        "qtde": 1
+      }
+    }
+  },
   "GRU": {
     "veiculos": [
       {
@@ -176,12 +156,12 @@
         "frete_rs": 15340.39,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.17 km de PETROLEO E DERIVADOS TUPINAMBA LTDA - JUQUITIBA/SP",
-          "data_hora_posicao": "01/12/2026 10:30:12",
-          "lat": -23.935104,
-          "lon": -47.0272224
+          "referencia": "0.76 km de 25º  BATALHAO DA POLICIA MILITAR - SAO LOURENCO DA SERRA/SP",
+          "data_hora_posicao": "01/12/2026 10:44:12",
+          "lat": -23.8630384,
+          "lon": -46.9477664
         },
-        "distancia_km": 77.3,
+        "distancia_km": 66.0,
         "proximo": false
       },
       {
@@ -196,12 +176,12 @@
         "frete_rs": 27040.65,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.13 km de 25º BATALHAO DA POLICIA MILITAR - ITAPECERICA DA SERRA/SP",
-          "data_hora_posicao": "01/12/2026 10:30:37",
-          "lat": -23.6977696,
-          "lon": -46.8659392
+          "referencia": "0.05 km de POSTO MISSÕES - ITAPECERICA DA SERRA/SP",
+          "data_hora_posicao": "01/12/2026 10:44:37",
+          "lat": -23.689144,
+          "lon": -46.8620032
         },
-        "distancia_km": 48.3,
+        "distancia_km": 47.4,
         "proximo": false
       },
       {
@@ -217,7 +197,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.03 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "01/12/2026 10:28:56",
+          "data_hora_posicao": "01/12/2026 10:44:56",
           "lat": -23.4703766666667,
           "lon": -46.462115
         },
@@ -266,12 +246,12 @@
         "frete_rs": 17619.31,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.77 km de MECÂNICA DO LUCIANO - MIRACATU/SP",
-          "data_hora_posicao": "01/12/2026 10:18:32",
-          "lat": -24.2489664,
-          "lon": -47.3710368
+          "referencia": "3.57 km de POSTO DOM PEDRO MIRACATU NORTE REDE PELANDA - MIRACATU/SP",
+          "data_hora_posicao": "01/12/2026 10:36:32",
+          "lat": -24.1439216,
+          "lon": -47.2821504
         },
-        "distancia_km": 126.6,
+        "distancia_km": 112.1,
         "proximo": false
       },
       {
@@ -286,12 +266,12 @@
         "frete_rs": 5617.13,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.77 km de MECÂNICA DO LUCIANO - MIRACATU/SP",
-          "data_hora_posicao": "01/12/2026 10:18:32",
-          "lat": -24.2489664,
-          "lon": -47.3710368
+          "referencia": "3.57 km de POSTO DOM PEDRO MIRACATU NORTE REDE PELANDA - MIRACATU/SP",
+          "data_hora_posicao": "01/12/2026 10:36:32",
+          "lat": -24.1439216,
+          "lon": -47.2821504
         },
-        "distancia_km": 126.6,
+        "distancia_km": 112.1,
         "proximo": false
       },
       {
@@ -342,10 +322,10 @@
         "frete_rs": 1133.2,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "1.71 km de BPM - ARARANGUÁ / SC - ARARANGUA/SC",
-          "data_hora_posicao": "01/12/2026 10:30:38",
-          "lat": -28.9223468,
-          "lon": -49.495327
+          "referencia": "0.33 km de POSTO IRMÃO DA ESTRADA (SIMON) - ARARANGUA/SC",
+          "data_hora_posicao": "01/12/2026 10:44:01",
+          "lat": -28.9753903,
+          "lon": -49.5333416
         },
         "distancia_km": null,
         "proximo": false
@@ -373,10 +353,10 @@
         "frete_rs": 4279.64,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "1.71 km de BPM - ARARANGUÁ / SC - ARARANGUA/SC",
-          "data_hora_posicao": "01/12/2026 10:30:38",
-          "lat": -28.9223468,
-          "lon": -49.495327
+          "referencia": "0.33 km de POSTO IRMÃO DA ESTRADA (SIMON) - ARARANGUA/SC",
+          "data_hora_posicao": "01/12/2026 10:44:01",
+          "lat": -28.9753903,
+          "lon": -49.5333416
         },
         "distancia_km": null,
         "proximo": false
@@ -404,10 +384,10 @@
         "frete_rs": 976.4,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "3.61 km de POSTO SIM RETRO - SAO SEBASTIAO DO CAI/RS",
-          "data_hora_posicao": "01/12/2026 10:30:39",
-          "lat": -29.5240128,
-          "lon": -51.3564064
+          "referencia": "0.55 km de POSTO CHARRUA - SAO VENDELINO/RS",
+          "data_hora_posicao": "01/12/2026 10:45:20",
+          "lat": -29.3645472,
+          "lon": -51.3724704
         },
         "distancia_km": null,
         "proximo": false
@@ -435,10 +415,10 @@
         "frete_rs": 4807.21,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "4.87 km de RESTAURANTE QUIOSQUE DO GUARANÁ - VACARIA/RS",
-          "data_hora_posicao": "01/12/2026 10:30:04",
-          "lat": -28.595904,
-          "lon": -51.0324672
+          "referencia": "1.96 km de CAFETERIA TENDA DO BELEZA - CAMPESTRE DA SERRA/RS",
+          "data_hora_posicao": "01/12/2026 10:42:57",
+          "lat": -28.6661152,
+          "lon": -51.1152256
         },
         "distancia_km": null,
         "proximo": false
@@ -466,12 +446,12 @@
         "frete_rs": 5741.37,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "4.87 km de RESTAURANTE QUIOSQUE DO GUARANÁ - VACARIA/RS",
-          "data_hora_posicao": "01/12/2026 10:30:04",
-          "lat": -28.595904,
-          "lon": -51.0324672
+          "referencia": "1.96 km de CAFETERIA TENDA DO BELEZA - CAMPESTRE DA SERRA/RS",
+          "data_hora_posicao": "01/12/2026 10:42:57",
+          "lat": -28.6661152,
+          "lon": -51.1152256
         },
-        "distancia_km": 155.0,
+        "distancia_km": 146.6,
         "proximo": false
       }
     ],
@@ -497,10 +477,10 @@
         "frete_rs": 7092.28,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.1 km de CONCESSIONARIA MERCEDES BENZ - RIO DO SUL/SC",
-          "data_hora_posicao": "01/12/2026 10:30:35",
-          "lat": -27.2071796,
-          "lon": -49.6488783
+          "referencia": "0.96 km de RESTAURANTE IRELE - AGRONOMICA/SC",
+          "data_hora_posicao": "01/12/2026 10:42:03",
+          "lat": -27.2766191,
+          "lon": -49.7405311
         },
         "distancia_km": null,
         "proximo": false
@@ -514,5 +494,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-01T10:32:43"
+  "_gerado_em": "2026-12-01T10:47:27"
 }
