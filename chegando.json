@@ -1,100 +1,4 @@
 {
-  "RSL": {
-    "veiculos": [
-      {
-        "manif": "CTB013704-9",
-        "origin_unit": "CTB",
-        "origin_city": "CURITIBA/PR",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "UMG2C94",
-        "motorista": "FELIPE ALVES DOS SANTOS",
-        "peso_real_kg": 7612.72,
-        "frete_rs": 8402.1,
-        "grupo_origem": "Curitiba",
-        "posicao_raster": {
-          "referencia": "0.02 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "01/12/2026 07:59:05",
-          "lat": -27.2059968,
-          "lon": -49.649312
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "GRU075309-2",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "SXQ8C23",
-        "motorista": "CLAUDIOMIRO TAVARES DA SILVA",
-        "peso_real_kg": 9350.61,
-        "frete_rs": 9460.56,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.03 km de POSTO ZANDONA 4 - MASSARANDUBA/SC",
-          "data_hora_posicao": "01/12/2026 07:53:26",
-          "lat": -26.5849856,
-          "lon": -48.985856
-        },
-        "distancia_km": 95.4,
-        "proximo": false
-      },
-      {
-        "manif": "GRU075316-5",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "FWF0J53",
-        "motorista": "MARINO JOSE ODORIZZI",
-        "peso_real_kg": 9305.1,
-        "frete_rs": 13332.69,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "ITJ024277-2",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "UMG2C94",
-        "motorista": "FELIPE ALVES DOS SANTOS",
-        "peso_real_kg": 2248.93,
-        "frete_rs": 3917.04,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.02 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "01/12/2026 07:59:05",
-          "lat": -27.2059968,
-          "lon": -49.649312
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      }
-    ],
-    "por_origem": {
-      "Curitiba": {
-        "peso_kg": 7612.72,
-        "frete_rs": 8402.1,
-        "qtde": 1
-      },
-      "Guarulhos": {
-        "peso_kg": 18655.71,
-        "frete_rs": 22793.25,
-        "qtde": 2
-      },
-      "Itajaí": {
-        "peso_kg": 2248.93,
-        "frete_rs": 3917.04,
-        "qtde": 1
-      }
-    }
-  },
   "ITJ": {
     "veiculos": [
       {
@@ -110,7 +14,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.16 km de POSTO RUSSI ARAQUARI - ARAQUARI/SC",
-          "data_hora_posicao": "01/12/2026 07:58:09",
+          "data_hora_posicao": "01/12/2026 08:14:09",
           "lat": -26.55508,
           "lon": -48.7206208
         },
@@ -137,6 +41,52 @@
       "Guarulhos": {
         "peso_kg": 9791.53,
         "frete_rs": 13182.93,
+        "qtde": 2
+      }
+    }
+  },
+  "RSL": {
+    "veiculos": [
+      {
+        "manif": "GRU075309-2",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "SXQ8C23",
+        "motorista": "CLAUDIOMIRO TAVARES DA SILVA",
+        "peso_real_kg": 9350.61,
+        "frete_rs": 9460.56,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "2.39 km de 2ªCIA/1ºPEL/1ºGP - 1º GRUPO - MASSARANDUBA/SC",
+          "data_hora_posicao": "01/12/2026 08:08:32",
+          "lat": -26.6312752,
+          "lon": -49.012928
+        },
+        "distancia_km": 89.8,
+        "proximo": false
+      },
+      {
+        "manif": "GRU075316-5",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "FWF0J53",
+        "motorista": "MARINO JOSE ODORIZZI",
+        "peso_real_kg": 9305.1,
+        "frete_rs": 13332.69,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Guarulhos": {
+        "peso_kg": 18655.71,
+        "frete_rs": 22793.25,
         "qtde": 2
       }
     }
@@ -182,7 +132,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.06 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "01/12/2026 07:59:21",
+          "data_hora_posicao": "01/12/2026 08:15:11",
           "lat": -29.983872,
           "lon": -51.1873888
         },
@@ -202,7 +152,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "01/12/2026 07:58:04",
+          "data_hora_posicao": "01/12/2026 08:14:04",
           "lat": -27.8237952,
           "lon": -50.3627968
         },
@@ -237,12 +187,12 @@
         "frete_rs": 15340.39,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.07 km de POSTO 500 REAL DE CAJATI - CAJATI/SP",
-          "data_hora_posicao": "01/12/2026 07:57:08",
-          "lat": -24.7855872,
-          "lon": -48.174976
+          "referencia": "0.63 km de BORRACHARIA ITORORÓ - JACUPIRANGA/SP",
+          "data_hora_posicao": "01/12/2026 08:14:12",
+          "lat": -24.7156224,
+          "lon": -48.032704
         },
-        "distancia_km": 227.1,
+        "distancia_km": 211.1,
         "proximo": false
       },
       {
@@ -257,12 +207,12 @@
         "frete_rs": 27040.65,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.22 km de POSTO BREDA - MIRACATU/SP",
-          "data_hora_posicao": "01/12/2026 07:58:37",
-          "lat": -24.2873136,
-          "lon": -47.4531616
+          "referencia": "1.15 km de BORRACHARIA DO PASSARINHO - MIRACATU/SP",
+          "data_hora_posicao": "01/12/2026 08:14:54",
+          "lat": -24.1748928,
+          "lon": -47.3445696
         },
-        "distancia_km": 135.6,
+        "distancia_km": 119.1,
         "proximo": false
       },
       {
@@ -277,12 +227,12 @@
         "frete_rs": 16319.97,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.26 km de TREND PARK ESTACIONAMENTO CAMINHÕES - GUARULHOS/SP",
-          "data_hora_posicao": "01/12/2026 07:58:58",
-          "lat": -23.479125,
-          "lon": -46.47046
+          "referencia": "0.04 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "01/12/2026 08:13:26",
+          "lat": -23.470505,
+          "lon": -46.462465
         },
-        "distancia_km": 1.3,
+        "distancia_km": 0.0,
         "proximo": true
       },
       {
@@ -327,12 +277,12 @@
         "frete_rs": 17619.31,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.76 km de PRF - UOP BARRA DO TURVO - BARRA DO TURVO/SP",
-          "data_hora_posicao": "01/12/2026 07:57:20",
-          "lat": -24.9201328,
-          "lon": -48.2587712
+          "referencia": "1.58 km de LAVADOR 500 - CAJATI/SP",
+          "data_hora_posicao": "01/12/2026 08:14:36",
+          "lat": -24.780168,
+          "lon": -48.2034304
         },
-        "distancia_km": 243.3,
+        "distancia_km": 229.0,
         "proximo": false
       },
       {
@@ -347,12 +297,12 @@
         "frete_rs": 5617.13,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.76 km de PRF - UOP BARRA DO TURVO - BARRA DO TURVO/SP",
-          "data_hora_posicao": "01/12/2026 07:57:20",
-          "lat": -24.9201328,
-          "lon": -48.2587712
+          "referencia": "1.58 km de LAVADOR 500 - CAJATI/SP",
+          "data_hora_posicao": "01/12/2026 08:14:36",
+          "lat": -24.780168,
+          "lon": -48.2034304
         },
-        "distancia_km": 243.3,
+        "distancia_km": 229.0,
         "proximo": false
       },
       {
@@ -403,10 +353,10 @@
         "frete_rs": 1133.2,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "1.78 km de CALDO DE CANA KIDO - PAULO LOPES/SC",
-          "data_hora_posicao": "01/12/2026 07:59:16",
-          "lat": -28.0190728,
-          "lon": -48.6963165
+          "referencia": "0.35 km de FILIAL TRANSPORTES PAIS E FILHOS LTDA (DIOGO BRAMBILA) - IMBITUBA/SC",
+          "data_hora_posicao": "01/12/2026 08:14:44",
+          "lat": -28.1892486,
+          "lon": -48.696773
         },
         "distancia_km": null,
         "proximo": false
@@ -434,10 +384,10 @@
         "frete_rs": 4279.64,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "1.78 km de CALDO DE CANA KIDO - PAULO LOPES/SC",
-          "data_hora_posicao": "01/12/2026 07:59:16",
-          "lat": -28.0190728,
-          "lon": -48.6963165
+          "referencia": "0.35 km de FILIAL TRANSPORTES PAIS E FILHOS LTDA (DIOGO BRAMBILA) - IMBITUBA/SC",
+          "data_hora_posicao": "01/12/2026 08:14:44",
+          "lat": -28.1892486,
+          "lon": -48.696773
         },
         "distancia_km": null,
         "proximo": false
@@ -465,10 +415,10 @@
         "frete_rs": 4316.55,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "1.78 km de CALDO DE CANA KIDO - PAULO LOPES/SC",
-          "data_hora_posicao": "01/12/2026 07:59:16",
-          "lat": -28.0190728,
-          "lon": -48.6963165
+          "referencia": "0.35 km de FILIAL TRANSPORTES PAIS E FILHOS LTDA (DIOGO BRAMBILA) - IMBITUBA/SC",
+          "data_hora_posicao": "01/12/2026 08:14:44",
+          "lat": -28.1892486,
+          "lon": -48.696773
         },
         "distancia_km": null,
         "proximo": false
@@ -497,7 +447,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "01/12/2026 07:58:04",
+          "data_hora_posicao": "01/12/2026 08:14:04",
           "lat": -27.8237952,
           "lon": -50.3627968
         },
@@ -528,7 +478,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "01/12/2026 07:58:04",
+          "data_hora_posicao": "01/12/2026 08:14:04",
           "lat": -27.8237952,
           "lon": -50.3627968
         },
@@ -544,5 +494,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-01T08:02:31"
+  "_gerado_em": "2026-12-01T08:17:34"
 }
