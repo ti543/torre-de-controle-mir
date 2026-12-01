@@ -13,10 +13,30 @@
         "frete_rs": 643.77,
         "grupo_origem": "ARR",
         "posicao_raster": {
-          "referencia": "0.21 km de CHROMO IND. E COM. DE EMBALAGENS PLASTICAS LTDA - ICARA/SC",
-          "data_hora_posicao": "01/12/2026 12:57:39",
-          "lat": -28.6900036,
-          "lon": -49.3156535
+          "referencia": "0.31 km de CHROMO IND. E COM. DE EMBALAGENS PLASTICAS LTDA - ICARA/SC",
+          "data_hora_posicao": "01/12/2026 13:14:50",
+          "lat": -28.6896415,
+          "lon": -49.3167521
+        },
+        "distancia_km": 208.8,
+        "proximo": false
+      },
+      {
+        "manif": "CRC000402-2",
+        "origin_unit": "CRC",
+        "origin_city": "ICARA/SC",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "RDY9A53",
+        "motorista": "ONESIO MARTINS",
+        "peso_real_kg": 1276.78,
+        "frete_rs": 2496.72,
+        "grupo_origem": "CRC",
+        "posicao_raster": {
+          "referencia": "0.31 km de CHROMO IND. E COM. DE EMBALAGENS PLASTICAS LTDA - ICARA/SC",
+          "data_hora_posicao": "01/12/2026 13:14:50",
+          "lat": -28.6896415,
+          "lon": -49.3167521
         },
         "distancia_km": 208.8,
         "proximo": false
@@ -41,6 +61,11 @@
       "ARR": {
         "peso_kg": 153.88,
         "frete_rs": 643.77,
+        "qtde": 1
+      },
+      "CRC": {
+        "peso_kg": 1276.78,
+        "frete_rs": 2496.72,
         "qtde": 1
       },
       "Guarulhos": {
@@ -126,7 +151,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "01/12/2026 12:59:06",
+          "data_hora_posicao": "01/12/2026 13:13:06",
           "lat": -29.146352,
           "lon": -51.1648448
         },
@@ -161,12 +186,12 @@
         "frete_rs": 15340.39,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.14 km de ESTACIONAMENTO 35 - ITAPECERICA DA SERRA/SP",
-          "data_hora_posicao": "01/12/2026 12:58:12",
-          "lat": -23.7134336,
-          "lon": -46.8786304
+          "referencia": "0.24 km de FILIAL TOMASI LOGÍSTICA LTDA - ITAPECERICA DA SERRA/SP",
+          "data_hora_posicao": "01/12/2026 13:14:12",
+          "lat": -23.7100848,
+          "lon": -46.8764672
         },
-        "distancia_km": 50.3,
+        "distancia_km": 49.9,
         "proximo": false
       },
       {
@@ -181,32 +206,12 @@
         "frete_rs": 27040.65,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.61 km de GVINAH INDÚSTRIA E COMERCIO DE ALIMENTOS E PANIFICAÇÃO LTDA (CD) - SAO PAULO/SP",
-          "data_hora_posicao": "01/12/2026 12:58:37",
-          "lat": -23.519072,
-          "lon": -46.6368192
+          "referencia": "0.63 km de LIFE EXPRESS - SAO PAULO/SP",
+          "data_hora_posicao": "01/12/2026 13:14:37",
+          "lat": -23.4984096,
+          "lon": -46.536176
         },
-        "distancia_km": 18.6,
-        "proximo": true
-      },
-      {
-        "manif": "RSL044702-1",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "RXT2B48",
-        "motorista": "ANDRE FILIPI HOLLER",
-        "peso_real_kg": 31060.0,
-        "frete_rs": 16319.97,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.03 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "01/12/2026 12:58:53",
-          "lat": -23.470455,
-          "lon": -46.46234
-        },
-        "distancia_km": 0.0,
+        "distancia_km": 8.2,
         "proximo": true
       },
       {
@@ -251,12 +256,12 @@
         "frete_rs": 17619.31,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.19 km de POSTO 40 (SÃO LEOPOLDO) - ITAPECERICA DA SERRA/SP",
-          "data_hora_posicao": "01/12/2026 12:58:32",
-          "lat": -23.7505856,
-          "lon": -46.9010592
+          "referencia": "0.2 km de POSTO 40 (SÃO LEOPOLDO) - ITAPECERICA DA SERRA/SP",
+          "data_hora_posicao": "01/12/2026 13:14:32",
+          "lat": -23.7479472,
+          "lon": -46.9005088
         },
-        "distancia_km": 54.5,
+        "distancia_km": 54.3,
         "proximo": false
       },
       {
@@ -271,27 +276,12 @@
         "frete_rs": 5617.13,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.19 km de POSTO 40 (SÃO LEOPOLDO) - ITAPECERICA DA SERRA/SP",
-          "data_hora_posicao": "01/12/2026 12:58:32",
-          "lat": -23.7505856,
-          "lon": -46.9010592
+          "referencia": "0.2 km de POSTO 40 (SÃO LEOPOLDO) - ITAPECERICA DA SERRA/SP",
+          "data_hora_posicao": "01/12/2026 13:14:32",
+          "lat": -23.7479472,
+          "lon": -46.9005088
         },
-        "distancia_km": 54.5,
-        "proximo": false
-      },
-      {
-        "manif": "TBO016580-8",
-        "origin_unit": "TBO",
-        "origin_city": "TIMBO/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "RKX5I33",
-        "motorista": "REGINALDO ALAN ROHWEDER",
-        "peso_real_kg": 15028.43,
-        "frete_rs": 25453.88,
-        "grupo_origem": "Timbó",
-        "posicao_raster": null,
-        "distancia_km": null,
+        "distancia_km": 54.3,
         "proximo": false
       }
     ],
@@ -302,14 +292,9 @@
         "qtde": 2
       },
       "Rio do Sul": {
-        "peso_kg": 83586.48000000001,
-        "frete_rs": 71057.98000000001,
-        "qtde": 5
-      },
-      "Timbó": {
-        "peso_kg": 15028.43,
-        "frete_rs": 25453.88,
-        "qtde": 1
+        "peso_kg": 52526.48,
+        "frete_rs": 54738.01,
+        "qtde": 4
       }
     }
   },
@@ -328,7 +313,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "01/12/2026 12:59:06",
+          "data_hora_posicao": "01/12/2026 13:13:06",
           "lat": -29.146352,
           "lon": -51.1648448
         },
@@ -359,7 +344,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "01/12/2026 12:58:04",
+          "data_hora_posicao": "01/12/2026 13:14:04",
           "lat": -29.1464032,
           "lon": -51.16488
         },
@@ -390,7 +375,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "01/12/2026 12:58:04",
+          "data_hora_posicao": "01/12/2026 13:14:04",
           "lat": -29.1464032,
           "lon": -51.16488
         },
@@ -420,10 +405,10 @@
         "frete_rs": 7092.28,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "2.29 km de POSTO SCARIOTTI - SANTA CECILIA/SC",
-          "data_hora_posicao": "01/12/2026 12:56:09",
-          "lat": -26.9776293,
-          "lon": -50.3965905
+          "referencia": "2.42 km de POSTO SCARIOTTI - SANTA CECILIA/SC",
+          "data_hora_posicao": "01/12/2026 13:03:11",
+          "lat": -26.9767053,
+          "lon": -50.3956355
         },
         "distancia_km": null,
         "proximo": false
@@ -437,5 +422,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-01T13:02:29"
+  "_gerado_em": "2026-12-01T13:17:23"
 }
