@@ -14,7 +14,7 @@
         "grupo_origem": "Curitiba",
         "posicao_raster": {
           "referencia": "0.02 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "01/12/2026 06:29:05",
+          "data_hora_posicao": "01/12/2026 06:45:05",
           "lat": -27.2059968,
           "lon": -49.649312
         },
@@ -34,7 +34,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "01/12/2026 06:29:46",
+          "data_hora_posicao": "01/12/2026 06:43:46",
           "lat": -27.2060896,
           "lon": -49.649408
         },
@@ -53,12 +53,12 @@
         "frete_rs": 9460.56,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.4 km de APOIO LOGISTICA E SERVICOS LTDA. - JOINVILLE/SC",
-          "data_hora_posicao": "01/12/2026 06:29:20",
-          "lat": -26.2600416,
-          "lon": -48.9037088
+          "referencia": "2.25 km de RB TRANSPORTES E ARMAZENS - ARAQUARI/SC",
+          "data_hora_posicao": "01/12/2026 06:44:32",
+          "lat": -26.419704,
+          "lon": -48.8315456
         },
-        "distancia_km": 128.7,
+        "distancia_km": 119.3,
         "proximo": false
       },
       {
@@ -89,7 +89,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.02 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "01/12/2026 06:29:05",
+          "data_hora_posicao": "01/12/2026 06:45:05",
           "lat": -27.2059968,
           "lon": -49.649312
         },
@@ -115,72 +115,6 @@
       }
     }
   },
-  "CMP": {
-    "veiculos": [
-      {
-        "manif": "GRU075304-1",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "CMP",
-        "dest_city": "CAMPINAS/SP",
-        "placa": "KND6049",
-        "motorista": "JAIME ROBERTO DE MOURA",
-        "peso_real_kg": 991.2,
-        "frete_rs": 1757.0,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "GRU075311-4",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "CMP",
-        "dest_city": "CAMPINAS/SP",
-        "placa": "RKW3J80",
-        "motorista": "MATEUS CARDOSO CHAVES",
-        "peso_real_kg": 2050.0,
-        "frete_rs": 3479.67,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "1.08 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
-          "data_hora_posicao": "01/12/2026 06:24:07",
-          "lat": -22.84672,
-          "lon": -47.1248
-        },
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "GRU075312-2",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "CMP",
-        "dest_city": "CAMPINAS/SP",
-        "placa": "RKW3J80",
-        "motorista": "MATEUS CARDOSO CHAVES",
-        "peso_real_kg": 182.0,
-        "frete_rs": 204.4,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "1.08 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
-          "data_hora_posicao": "01/12/2026 06:24:07",
-          "lat": -22.84672,
-          "lon": -47.1248
-        },
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Guarulhos": {
-        "peso_kg": 3223.2,
-        "frete_rs": 5441.07,
-        "qtde": 3
-      }
-    }
-  },
   "ITJ": {
     "veiculos": [
       {
@@ -196,7 +130,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.16 km de POSTO RUSSI ARAQUARI - ARAQUARI/SC",
-          "data_hora_posicao": "01/12/2026 06:28:09",
+          "data_hora_posicao": "01/12/2026 06:44:09",
           "lat": -26.55508,
           "lon": -48.7206208
         },
@@ -224,87 +158,6 @@
         "peso_kg": 9791.53,
         "frete_rs": 13182.93,
         "qtde": 2
-      }
-    }
-  },
-  "CTB": {
-    "veiculos": [
-      {
-        "manif": "GRU075310-6",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "CTB",
-        "dest_city": "CURITIBA/PR",
-        "placa": "TQM0A22",
-        "motorista": "DANIEL QUINA",
-        "peso_real_kg": 7885.51,
-        "frete_rs": 8839.94,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.03 km de FILIAL MIRIN - CURITIBA/PR",
-          "data_hora_posicao": "01/12/2026 06:29:48",
-          "lat": -25.5277456,
-          "lon": -49.2954944
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "ITJ024278-1",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "CTB",
-        "dest_city": "CURITIBA/PR",
-        "placa": "RYD5B26",
-        "motorista": "CELIO PEREIRA",
-        "peso_real_kg": 3334.62,
-        "frete_rs": 4731.97,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.03 km de FILIAL MIRIN - CURITIBA/PR",
-          "data_hora_posicao": "01/12/2026 06:28:25",
-          "lat": -25.5277008,
-          "lon": -49.2955296
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "RSL044705-6",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "CTB",
-        "dest_city": "CURITIBA/PR",
-        "placa": "RYD5B26",
-        "motorista": "CELIO PEREIRA",
-        "peso_real_kg": 8351.9,
-        "frete_rs": 4999.04,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.03 km de FILIAL MIRIN - CURITIBA/PR",
-          "data_hora_posicao": "01/12/2026 06:28:25",
-          "lat": -25.5277008,
-          "lon": -49.2955296
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      }
-    ],
-    "por_origem": {
-      "Guarulhos": {
-        "peso_kg": 7885.51,
-        "frete_rs": 8839.94,
-        "qtde": 1
-      },
-      "Itajaí": {
-        "peso_kg": 3334.62,
-        "frete_rs": 4731.97,
-        "qtde": 1
-      },
-      "Rio do Sul": {
-        "peso_kg": 8351.9,
-        "frete_rs": 4999.04,
-        "qtde": 1
       }
     }
   },
@@ -348,12 +201,12 @@
         "frete_rs": 18672.51,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "9.23 km de DACOLÔNIA ALIMENTOS NATURAIS - FÁBRICA - SANTO ANTONIO DA PATRULHA/RS",
-          "data_hora_posicao": "01/12/2026 06:29:21",
-          "lat": -29.8897696,
-          "lon": -50.6948512
+          "referencia": "1.78 km de PEDÁGIO DE GRAVATAÍ - GRAVATAI/RS",
+          "data_hora_posicao": "01/12/2026 06:43:21",
+          "lat": -29.931456,
+          "lon": -50.8762144
         },
-        "distancia_km": 48.5,
+        "distancia_km": 30.5,
         "proximo": false
       },
       {
@@ -369,7 +222,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "01/12/2026 06:29:06",
+          "data_hora_posicao": "01/12/2026 06:43:06",
           "lat": -29.983344,
           "lon": -51.1867072
         },
@@ -388,12 +241,12 @@
         "frete_rs": 5741.37,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "5.67 km de SABOR DA SERRA - SAO CRISTOVAO DO SUL/SC",
-          "data_hora_posicao": "01/12/2026 06:22:18",
-          "lat": -27.29344,
-          "lon": -50.1784576
+          "referencia": "2.32 km de ESTACIONAMENTO DO POSTO SERRANO (R70) - SAO CRISTOVAO DO SUL/SC",
+          "data_hora_posicao": "01/12/2026 06:44:19",
+          "lat": -27.3048416,
+          "lon": -50.3986464
         },
-        "distancia_km": 314.9,
+        "distancia_km": 307.6,
         "proximo": false
       }
     ],
@@ -424,12 +277,12 @@
         "frete_rs": 15340.39,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "2.04 km de POSTO JUNINHO - CAMPINA GRANDE DO SUL - CAMPINA GRANDE DO SUL/PR",
-          "data_hora_posicao": "01/12/2026 06:28:12",
-          "lat": -25.0723776,
-          "lon": -48.5858016
+          "referencia": "1.32 km de POSTO GIOVANELA - BARRA DO TURVO/SP",
+          "data_hora_posicao": "01/12/2026 06:42:36",
+          "lat": -24.9741312,
+          "lon": -48.4932864
         },
-        "distancia_km": 279.4,
+        "distancia_km": 265.3,
         "proximo": false
       },
       {
@@ -444,12 +297,12 @@
         "frete_rs": 27040.65,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.07 km de POSTO 500 REAL DE CAJATI - CAJATI/SP",
-          "data_hora_posicao": "01/12/2026 06:28:37",
-          "lat": -24.7856272,
-          "lon": -48.1750496
+          "referencia": "1.05 km de LANCHONETE E HOTEL CORTESIA - CAJATI/SP",
+          "data_hora_posicao": "01/12/2026 06:44:37",
+          "lat": -24.7481712,
+          "lon": -48.1496608
         },
-        "distancia_km": 227.1,
+        "distancia_km": 222.5,
         "proximo": false
       },
       {
@@ -464,12 +317,12 @@
         "frete_rs": 16319.97,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.7 km de PEDAGIO - P1 PARELHEIROS (SENTIDO EMBU) - SAO PAULO/SP",
-          "data_hora_posicao": "01/12/2026 06:28:59",
-          "lat": -23.79429,
-          "lon": -46.75443
+          "referencia": "0.75 km de PEDAGIO - P2 (SENTIDO IMIGRANTES LITORAL) - SAO BERNARDO DO CAMPO/SP",
+          "data_hora_posicao": "01/12/2026 06:43:24",
+          "lat": -23.7683833333333,
+          "lon": -46.6004983333333
         },
-        "distancia_km": 46.7,
+        "distancia_km": 36.0,
         "proximo": false
       },
       {
@@ -514,12 +367,12 @@
         "frete_rs": 17619.31,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.91 km de POSTO E CHURRASCARIA O CUPIM 1 - QUATRO BARRAS/PR",
-          "data_hora_posicao": "01/12/2026 06:27:04",
-          "lat": -25.310448,
-          "lon": -49.0116736
+          "referencia": "1.73 km de SVC CAMPINA GRANDE DO SUL - CAMPINA GRANDE DO SUL/PR",
+          "data_hora_posicao": "01/12/2026 06:44:32",
+          "lat": -25.1968176,
+          "lon": -48.8922592
         },
-        "distancia_km": 329.4,
+        "distancia_km": 312.2,
         "proximo": false
       },
       {
@@ -534,12 +387,12 @@
         "frete_rs": 5617.13,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.91 km de POSTO E CHURRASCARIA O CUPIM 1 - QUATRO BARRAS/PR",
-          "data_hora_posicao": "01/12/2026 06:27:04",
-          "lat": -25.310448,
-          "lon": -49.0116736
+          "referencia": "1.73 km de SVC CAMPINA GRANDE DO SUL - CAMPINA GRANDE DO SUL/PR",
+          "data_hora_posicao": "01/12/2026 06:44:32",
+          "lat": -25.1968176,
+          "lon": -48.8922592
         },
-        "distancia_km": 329.4,
+        "distancia_km": 312.2,
         "proximo": false
       },
       {
@@ -590,10 +443,10 @@
         "frete_rs": 1133.2,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.86 km de COLETA ITAPEMA - ITAPEMA/SC",
-          "data_hora_posicao": "01/12/2026 06:28:00",
-          "lat": -27.1186298,
-          "lon": -48.6093155
+          "referencia": "0.69 km de CHURRASCARIA ROSINI - TIJUCAS/SC",
+          "data_hora_posicao": "01/12/2026 06:44:03",
+          "lat": -27.2940226,
+          "lon": -48.6311128
         },
         "distancia_km": null,
         "proximo": false
@@ -621,10 +474,10 @@
         "frete_rs": 4279.64,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.86 km de COLETA ITAPEMA - ITAPEMA/SC",
-          "data_hora_posicao": "01/12/2026 06:28:00",
-          "lat": -27.1186298,
-          "lon": -48.6093155
+          "referencia": "0.69 km de CHURRASCARIA ROSINI - TIJUCAS/SC",
+          "data_hora_posicao": "01/12/2026 06:44:03",
+          "lat": -27.2940226,
+          "lon": -48.6311128
         },
         "distancia_km": null,
         "proximo": false
@@ -652,10 +505,10 @@
         "frete_rs": 4316.55,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.86 km de COLETA ITAPEMA - ITAPEMA/SC",
-          "data_hora_posicao": "01/12/2026 06:28:00",
-          "lat": -27.1186298,
-          "lon": -48.6093155
+          "referencia": "0.69 km de CHURRASCARIA ROSINI - TIJUCAS/SC",
+          "data_hora_posicao": "01/12/2026 06:44:03",
+          "lat": -27.2940226,
+          "lon": -48.6311128
         },
         "distancia_km": null,
         "proximo": false
@@ -683,10 +536,10 @@
         "frete_rs": 4807.21,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "5.67 km de SABOR DA SERRA - SAO CRISTOVAO DO SUL/SC",
-          "data_hora_posicao": "01/12/2026 06:22:18",
-          "lat": -27.29344,
-          "lon": -50.1784576
+          "referencia": "2.32 km de ESTACIONAMENTO DO POSTO SERRANO (R70) - SAO CRISTOVAO DO SUL/SC",
+          "data_hora_posicao": "01/12/2026 06:44:19",
+          "lat": -27.3048416,
+          "lon": -50.3986464
         },
         "distancia_km": null,
         "proximo": false
@@ -714,10 +567,10 @@
         "frete_rs": 1407.97,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "5.67 km de SABOR DA SERRA - SAO CRISTOVAO DO SUL/SC",
-          "data_hora_posicao": "01/12/2026 06:22:18",
-          "lat": -27.29344,
-          "lon": -50.1784576
+          "referencia": "2.32 km de ESTACIONAMENTO DO POSTO SERRANO (R70) - SAO CRISTOVAO DO SUL/SC",
+          "data_hora_posicao": "01/12/2026 06:44:19",
+          "lat": -27.3048416,
+          "lon": -50.3986464
         },
         "distancia_km": null,
         "proximo": false
@@ -731,5 +584,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-01T06:32:25"
+  "_gerado_em": "2026-12-01T06:47:28"
 }
