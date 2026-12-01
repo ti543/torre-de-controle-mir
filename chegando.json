@@ -1,195 +1,4 @@
 {
-  "GRU": {
-    "veiculos": [
-      {
-        "manif": "CTB013702-2",
-        "origin_unit": "CTB",
-        "origin_city": "CURITIBA/PR",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "TQM0A99",
-        "motorista": "SAMUEL RAMOS DO NASCIMENTO",
-        "peso_real_kg": 4376.04,
-        "frete_rs": 5088.46,
-        "grupo_origem": "Curitiba",
-        "posicao_raster": {
-          "referencia": "0.1 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "01/12/2026 02:29:42",
-          "lat": -23.4713504,
-          "lon": -46.4614624
-        },
-        "distancia_km": 0.1,
-        "proximo": true
-      },
-      {
-        "manif": "ITJ024272-1",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "SXQ3J83",
-        "motorista": "VOLMIR ANTONIO SANDER",
-        "peso_real_kg": 12573.46,
-        "frete_rs": 15340.39,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.2 km de COMAVIX ARMAZÉNS GERAIS - ITAJAI/SC",
-          "data_hora_posicao": "01/12/2026 02:28:47",
-          "lat": -26.8658208,
-          "lon": -48.7298112
-        },
-        "distancia_km": 441.1,
-        "proximo": false
-      },
-      {
-        "manif": "ITJ024273-0",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "TQB5A94",
-        "motorista": "NILTON ABEL DA SILVA",
-        "peso_real_kg": 23706.23,
-        "frete_rs": 27040.65,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "1.98 km de POSTO PETROBRAS - CONTENDA - CONTENDA/PR",
-          "data_hora_posicao": "01/12/2026 02:28:37",
-          "lat": -25.7267984,
-          "lon": -49.1345856
-        },
-        "distancia_km": 368.7,
-        "proximo": false
-      },
-      {
-        "manif": "RSL044702-1",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "RXT2B48",
-        "motorista": "ANDRE FILIPI HOLLER",
-        "peso_real_kg": 31060.0,
-        "frete_rs": 16319.97,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.06 km de POSTO 500 REAL DE CAJATI - CAJATI/SP",
-          "data_hora_posicao": "01/12/2026 02:28:49",
-          "lat": -24.785725,
-          "lon": -48.1749883333333
-        },
-        "distancia_km": 227.1,
-        "proximo": false
-      },
-      {
-        "manif": "RSL044707-2",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "DCU9H14",
-        "motorista": "ADALBERTO KICH",
-        "peso_real_kg": 8611.55,
-        "frete_rs": 19265.5,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "RSL044708-1",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "DCU9H14",
-        "motorista": "ADALBERTO KICH",
-        "peso_real_kg": 19588.9,
-        "frete_rs": 12236.07,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "RSL044709-9",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "SXS3A23",
-        "motorista": "NILSON PORTO",
-        "peso_real_kg": 17578.09,
-        "frete_rs": 17619.31,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "1.75 km de RB TRANSPORTES E ARMAZENS - ARAQUARI/SC",
-          "data_hora_posicao": "01/12/2026 02:28:56",
-          "lat": -26.4240416,
-          "lon": -48.82896
-        },
-        "distancia_km": 405.9,
-        "proximo": false
-      },
-      {
-        "manif": "RSL044710-2",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "SXS3A23",
-        "motorista": "NILSON PORTO",
-        "peso_real_kg": 6747.94,
-        "frete_rs": 5617.13,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "1.75 km de RB TRANSPORTES E ARMAZENS - ARAQUARI/SC",
-          "data_hora_posicao": "01/12/2026 02:28:56",
-          "lat": -26.4240416,
-          "lon": -48.82896
-        },
-        "distancia_km": 405.9,
-        "proximo": false
-      },
-      {
-        "manif": "TBO016580-8",
-        "origin_unit": "TBO",
-        "origin_city": "TIMBO/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "RKX5I33",
-        "motorista": "REGINALDO ALAN ROHWEDER",
-        "peso_real_kg": 15028.43,
-        "frete_rs": 25453.88,
-        "grupo_origem": "Timbó",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Curitiba": {
-        "peso_kg": 4376.04,
-        "frete_rs": 5088.46,
-        "qtde": 1
-      },
-      "Itajaí": {
-        "peso_kg": 36279.69,
-        "frete_rs": 42381.04,
-        "qtde": 2
-      },
-      "Rio do Sul": {
-        "peso_kg": 83586.48000000001,
-        "frete_rs": 71057.98000000001,
-        "qtde": 5
-      },
-      "Timbó": {
-        "peso_kg": 15028.43,
-        "frete_rs": 25453.88,
-        "qtde": 1
-      }
-    }
-  },
   "RSL": {
     "veiculos": [
       {
@@ -204,12 +13,12 @@
         "frete_rs": 8402.1,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.61 km de POSTO ZANDONA 9 - ASCURRA/SC",
-          "data_hora_posicao": "01/12/2026 02:29:47",
-          "lat": -26.9606976,
-          "lon": -49.374592
+          "referencia": "0.03 km de RESTAURANTE E LANCHONETE CENTRAL - APIUNA/SC",
+          "data_hora_posicao": "01/12/2026 02:43:05",
+          "lat": -27.0340864,
+          "lon": -49.3878944
         },
-        "distancia_km": 38.6,
+        "distancia_km": 32.2,
         "proximo": false
       },
       {
@@ -224,13 +33,13 @@
         "frete_rs": 12402.99,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.09 km de TRANSPORTES APIUNA LTDA - APIUNA/SC",
-          "data_hora_posicao": "01/12/2026 02:29:46",
-          "lat": -27.0411104,
-          "lon": -49.3963168
+          "referencia": "1.73 km de POSTO PILÃO - IBIRAMA - IBIRAMA/SC",
+          "data_hora_posicao": "01/12/2026 02:44:59",
+          "lat": -27.081792,
+          "lon": -49.50096
         },
-        "distancia_km": 31.1,
-        "proximo": false
+        "distancia_km": 20.2,
+        "proximo": true
       },
       {
         "manif": "GRU075309-2",
@@ -244,12 +53,12 @@
         "frete_rs": 9460.56,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.09 km de POSTO E RESTAURANTE ONGARATO 500 - CAJATI/SP",
-          "data_hora_posicao": "01/12/2026 02:28:41",
-          "lat": -24.7803312,
-          "lon": -48.1861728
+          "referencia": "0.91 km de LANCHONETE KM 513 - CAJATI/SP",
+          "data_hora_posicao": "01/12/2026 02:43:08",
+          "lat": -24.8635904,
+          "lon": -48.2184704
         },
-        "distancia_km": 306.8,
+        "distancia_km": 297.1,
         "proximo": false
       },
       {
@@ -279,12 +88,12 @@
         "frete_rs": 3917.04,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.61 km de POSTO ZANDONA 9 - ASCURRA/SC",
-          "data_hora_posicao": "01/12/2026 02:29:47",
-          "lat": -26.9606976,
-          "lon": -49.374592
+          "referencia": "0.03 km de RESTAURANTE E LANCHONETE CENTRAL - APIUNA/SC",
+          "data_hora_posicao": "01/12/2026 02:43:05",
+          "lat": -27.0340864,
+          "lon": -49.3878944
         },
-        "distancia_km": 38.6,
+        "distancia_km": 32.2,
         "proximo": false
       }
     ],
@@ -336,7 +145,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "1.08 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
-          "data_hora_posicao": "01/12/2026 02:24:02",
+          "data_hora_posicao": "01/12/2026 02:43:59",
           "lat": -22.84672,
           "lon": -47.1248
         },
@@ -356,7 +165,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "1.08 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
-          "data_hora_posicao": "01/12/2026 02:24:02",
+          "data_hora_posicao": "01/12/2026 02:43:59",
           "lat": -22.84672,
           "lon": -47.1248
         },
@@ -386,12 +195,12 @@
         "frete_rs": 5312.44,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.1 km de POSTO PELANDA RIO BONITO - CAMPINA GRANDE DO SUL/PR",
-          "data_hora_posicao": "01/12/2026 02:28:09",
-          "lat": -25.250656,
-          "lon": -48.9098496
+          "referencia": "0.64 km de ENAEX BRASIL - QUATRO BARRAS/PR",
+          "data_hora_posicao": "01/12/2026 02:44:09",
+          "lat": -25.3551952,
+          "lon": -49.0411552
         },
-        "distancia_km": 183.0,
+        "distancia_km": 173.4,
         "proximo": false
       },
       {
@@ -432,12 +241,12 @@
         "frete_rs": 8839.94,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.4 km de BARRACA DO NALDINHO - CAJATI/SP",
-          "data_hora_posicao": "01/12/2026 02:25:48",
-          "lat": -24.7972208,
-          "lon": -48.2144256
+          "referencia": "1.26 km de PRF - UOP BARRA DO TURVO - BARRA DO TURVO/SP",
+          "data_hora_posicao": "01/12/2026 02:43:48",
+          "lat": -24.9235728,
+          "lon": -48.2622592
         },
-        "distancia_km": 135.8,
+        "distancia_km": 123.7,
         "proximo": false
       },
       {
@@ -452,12 +261,12 @@
         "frete_rs": 4731.97,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.23 km de MEVEPI - CONCESSIONARIA SCANIA - BALNEARIO PICARRAS/SC",
-          "data_hora_posicao": "01/12/2026 02:28:25",
-          "lat": -26.7602384,
-          "lon": -48.687024
+          "referencia": "0.68 km de PEDAGIO - ARAQUARI - ARAQUARI/SC",
+          "data_hora_posicao": "01/12/2026 02:44:25",
+          "lat": -26.5975712,
+          "lon": -48.7234336
         },
-        "distancia_km": 149.9,
+        "distancia_km": 132.0,
         "proximo": false
       },
       {
@@ -472,12 +281,12 @@
         "frete_rs": 4999.04,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.23 km de MEVEPI - CONCESSIONARIA SCANIA - BALNEARIO PICARRAS/SC",
-          "data_hora_posicao": "01/12/2026 02:28:25",
-          "lat": -26.7602384,
-          "lon": -48.687024
+          "referencia": "0.68 km de PEDAGIO - ARAQUARI - ARAQUARI/SC",
+          "data_hora_posicao": "01/12/2026 02:44:25",
+          "lat": -26.5975712,
+          "lon": -48.7234336
         },
-        "distancia_km": 149.9,
+        "distancia_km": 132.0,
         "proximo": false
       }
     ],
@@ -540,7 +349,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.06 km de POSTO VALE MATRIZ - PASSO DE TORRES/SC",
-          "data_hora_posicao": "01/12/2026 02:29:21",
+          "data_hora_posicao": "01/12/2026 02:43:21",
           "lat": -29.2523552,
           "lon": -49.7545536
         },
@@ -560,7 +369,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "01/12/2026 02:29:06",
+          "data_hora_posicao": "01/12/2026 02:43:06",
           "lat": -29.9833632,
           "lon": -51.186704
         },
@@ -581,5 +390,171 @@
       }
     }
   },
-  "_gerado_em": "2026-12-01T02:32:21"
+  "GRU": {
+    "veiculos": [
+      {
+        "manif": "ITJ024272-1",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "SXQ3J83",
+        "motorista": "VOLMIR ANTONIO SANDER",
+        "peso_real_kg": 12573.46,
+        "frete_rs": 15340.39,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "0.95 km de MEVEPI - CONCESSIONARIA SCANIA - BALNEARIO PICARRAS/SC",
+          "data_hora_posicao": "01/12/2026 02:44:12",
+          "lat": -26.7542736,
+          "lon": -48.6900352
+        },
+        "distancia_km": 428.5,
+        "proximo": false
+      },
+      {
+        "manif": "ITJ024273-0",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "TQB5A94",
+        "motorista": "NILTON ABEL DA SILVA",
+        "peso_real_kg": 23706.23,
+        "frete_rs": 27040.65,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "0.55 km de RODOGREEN IMPLEMENTOS RODOVIARIOS LTDA - SAO JOSE DOS PINHAIS/PR",
+          "data_hora_posicao": "01/12/2026 02:44:52",
+          "lat": -25.5900448,
+          "lon": -49.1713568
+        },
+        "distancia_km": 361.4,
+        "proximo": false
+      },
+      {
+        "manif": "RSL044702-1",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "RXT2B48",
+        "motorista": "ANDRE FILIPI HOLLER",
+        "peso_real_kg": 31060.0,
+        "frete_rs": 16319.97,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "1.5 km de PEDAGIO - CAJATI - CAJATI/SP",
+          "data_hora_posicao": "01/12/2026 02:44:17",
+          "lat": -24.7220833333333,
+          "lon": -48.0677633333333
+        },
+        "distancia_km": 214.3,
+        "proximo": false
+      },
+      {
+        "manif": "RSL044707-2",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "DCU9H14",
+        "motorista": "ADALBERTO KICH",
+        "peso_real_kg": 8611.55,
+        "frete_rs": 19265.5,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
+      },
+      {
+        "manif": "RSL044708-1",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "DCU9H14",
+        "motorista": "ADALBERTO KICH",
+        "peso_real_kg": 19588.9,
+        "frete_rs": 12236.07,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
+      },
+      {
+        "manif": "RSL044709-9",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "SXS3A23",
+        "motorista": "NILSON PORTO",
+        "peso_real_kg": 17578.09,
+        "frete_rs": 17619.31,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.19 km de CONCESSIONARIA SCANIA - JOINVILLE/SC",
+          "data_hora_posicao": "01/12/2026 02:44:31",
+          "lat": -26.2842544,
+          "lon": -48.8883552
+        },
+        "distancia_km": 397.2,
+        "proximo": false
+      },
+      {
+        "manif": "RSL044710-2",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "SXS3A23",
+        "motorista": "NILSON PORTO",
+        "peso_real_kg": 6747.94,
+        "frete_rs": 5617.13,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.19 km de CONCESSIONARIA SCANIA - JOINVILLE/SC",
+          "data_hora_posicao": "01/12/2026 02:44:31",
+          "lat": -26.2842544,
+          "lon": -48.8883552
+        },
+        "distancia_km": 397.2,
+        "proximo": false
+      },
+      {
+        "manif": "TBO016580-8",
+        "origin_unit": "TBO",
+        "origin_city": "TIMBO/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "RKX5I33",
+        "motorista": "REGINALDO ALAN ROHWEDER",
+        "peso_real_kg": 15028.43,
+        "frete_rs": 25453.88,
+        "grupo_origem": "Timbó",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Itajaí": {
+        "peso_kg": 36279.69,
+        "frete_rs": 42381.04,
+        "qtde": 2
+      },
+      "Rio do Sul": {
+        "peso_kg": 83586.48000000001,
+        "frete_rs": 71057.98000000001,
+        "qtde": 5
+      },
+      "Timbó": {
+        "peso_kg": 15028.43,
+        "frete_rs": 25453.88,
+        "qtde": 1
+      }
+    }
+  },
+  "_gerado_em": "2026-12-01T02:47:23"
 }
