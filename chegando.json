@@ -13,12 +13,12 @@
         "frete_rs": 643.77,
         "grupo_origem": "ARR",
         "posicao_raster": {
-          "referencia": "0.32 km de POSTO SHELL - ICARA - ICARA/SC",
-          "data_hora_posicao": "01/12/2026 13:29:33",
-          "lat": -28.7539565,
-          "lon": -49.2754036
+          "referencia": "0.8 km de TERRACOTAGRES - SANGAO/SC",
+          "data_hora_posicao": "01/12/2026 13:44:49",
+          "lat": -28.674879,
+          "lon": -49.124898
         },
-        "distancia_km": 214.6,
+        "distancia_km": 202.7,
         "proximo": false
       },
       {
@@ -33,27 +33,12 @@
         "frete_rs": 2496.72,
         "grupo_origem": "CRC",
         "posicao_raster": {
-          "referencia": "0.32 km de POSTO SHELL - ICARA - ICARA/SC",
-          "data_hora_posicao": "01/12/2026 13:29:33",
-          "lat": -28.7539565,
-          "lon": -49.2754036
+          "referencia": "0.8 km de TERRACOTAGRES - SANGAO/SC",
+          "data_hora_posicao": "01/12/2026 13:44:49",
+          "lat": -28.674879,
+          "lon": -49.124898
         },
-        "distancia_km": 214.6,
-        "proximo": false
-      },
-      {
-        "manif": "GRU075317-3",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "FTN2J59",
-        "motorista": "BRUNO KROENKE",
-        "peso_real_kg": 3496.97,
-        "frete_rs": 7870.49,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": null,
-        "distancia_km": null,
+        "distancia_km": 202.7,
         "proximo": false
       }
     ],
@@ -66,11 +51,6 @@
       "CRC": {
         "peso_kg": 1276.78,
         "frete_rs": 2496.72,
-        "qtde": 1
-      },
-      "Guarulhos": {
-        "peso_kg": 3496.97,
-        "frete_rs": 7870.49,
         "qtde": 1
       }
     }
@@ -91,32 +71,12 @@
         "posicao_raster": null,
         "distancia_km": null,
         "proximo": false
-      },
-      {
-        "manif": "RSL044718-8",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "TBO",
-        "dest_city": "TIMBO/SC",
-        "placa": "MBR6B68",
-        "motorista": "VALDINEI PINHEIRO",
-        "peso_real_kg": 5652.58,
-        "frete_rs": 3718.2,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
       }
     ],
     "por_origem": {
       "Guarulhos": {
         "peso_kg": 5090.24,
         "frete_rs": 7471.48,
-        "qtde": 1
-      },
-      "Rio do Sul": {
-        "peso_kg": 5652.58,
-        "frete_rs": 3718.2,
         "qtde": 1
       }
     }
@@ -151,7 +111,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "01/12/2026 13:29:06",
+          "data_hora_posicao": "01/12/2026 13:45:06",
           "lat": -29.146352,
           "lon": -51.1648448
         },
@@ -186,33 +146,13 @@
         "frete_rs": 15340.39,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.36 km de ESTACIONAMENTO 35 UNIDADE 02 - ITAPECERICA DA SERRA/SP",
-          "data_hora_posicao": "01/12/2026 13:28:12",
-          "lat": -23.6818736,
-          "lon": -46.858768
+          "referencia": "0.38 km de QUALITY LOGISTICA (FILIAL IND ANHEMBI) - EMBU DAS ARTES/SP",
+          "data_hora_posicao": "01/12/2026 13:45:27",
+          "lat": -23.6314512,
+          "lon": -46.8306496
         },
-        "distancia_km": 46.7,
+        "distancia_km": 41.6,
         "proximo": false
-      },
-      {
-        "manif": "ITJ024273-0",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "TQB5A94",
-        "motorista": "NILTON ABEL DA SILVA",
-        "peso_real_kg": 23706.23,
-        "frete_rs": 27040.65,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.21 km de 2 COMPANHIA 44° BPM - GUARULHOS/SP",
-          "data_hora_posicao": "01/12/2026 13:29:11",
-          "lat": -23.4713056,
-          "lon": -46.4652096
-        },
-        "distancia_km": 0.3,
-        "proximo": true
       },
       {
         "manif": "RSL044707-2",
@@ -256,12 +196,12 @@
         "frete_rs": 17619.31,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.07 km de TSG- TRANSPORTES SILVEIRA GOMES LTDA - ITAPECERICA DA SERRA/SP",
-          "data_hora_posicao": "01/12/2026 13:28:32",
-          "lat": -23.745384,
-          "lon": -46.8999968
+          "referencia": "1.95 km de POSTO BATALHA - ITAPECERICA DA SERRA/SP",
+          "data_hora_posicao": "01/12/2026 13:44:32",
+          "lat": -23.7281152,
+          "lon": -46.8937408
         },
-        "distancia_km": 54.1,
+        "distancia_km": 52.5,
         "proximo": false
       },
       {
@@ -276,20 +216,20 @@
         "frete_rs": 5617.13,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.07 km de TSG- TRANSPORTES SILVEIRA GOMES LTDA - ITAPECERICA DA SERRA/SP",
-          "data_hora_posicao": "01/12/2026 13:28:32",
-          "lat": -23.745384,
-          "lon": -46.8999968
+          "referencia": "1.95 km de POSTO BATALHA - ITAPECERICA DA SERRA/SP",
+          "data_hora_posicao": "01/12/2026 13:44:32",
+          "lat": -23.7281152,
+          "lon": -46.8937408
         },
-        "distancia_km": 54.1,
+        "distancia_km": 52.5,
         "proximo": false
       }
     ],
     "por_origem": {
       "Itajaí": {
-        "peso_kg": 36279.69,
-        "frete_rs": 42381.04,
-        "qtde": 2
+        "peso_kg": 12573.46,
+        "frete_rs": 15340.39,
+        "qtde": 1
       },
       "Rio do Sul": {
         "peso_kg": 52526.48,
@@ -313,7 +253,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "01/12/2026 13:29:06",
+          "data_hora_posicao": "01/12/2026 13:45:06",
           "lat": -29.146352,
           "lon": -51.1648448
         },
@@ -325,37 +265,6 @@
       "Porto Alegre": {
         "peso_kg": 1025.4,
         "frete_rs": 976.4,
-        "qtde": 1
-      }
-    }
-  },
-  "CXS": {
-    "veiculos": [
-      {
-        "manif": "RSL044711-1",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "CXS",
-        "dest_city": "CAXIAS DO SUL/RS",
-        "placa": "RXW1A77",
-        "motorista": "FERNANDO DE OLIVEIRA",
-        "peso_real_kg": 6939.0,
-        "frete_rs": 4807.21,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "01/12/2026 13:28:04",
-          "lat": -29.1464032,
-          "lon": -51.16488
-        },
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Rio do Sul": {
-        "peso_kg": 6939.0,
-        "frete_rs": 4807.21,
         "qtde": 1
       }
     }
@@ -375,9 +284,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "01/12/2026 13:28:04",
-          "lat": -29.1464032,
-          "lon": -51.16488
+          "data_hora_posicao": "01/12/2026 13:44:04",
+          "lat": -29.146336,
+          "lon": -51.164944
         },
         "distancia_km": 93.1,
         "proximo": false
@@ -405,10 +314,10 @@
         "frete_rs": 7092.28,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.9 km de POSTO AVENIDA - SANTA CECILIA/SC",
-          "data_hora_posicao": "01/12/2026 13:29:14",
-          "lat": -26.9698911,
-          "lon": -50.4179393
+          "referencia": "5.78 km de POLÍCIA MILITAR DE SANTA CECÍLIA - SANTA CECILIA/SC",
+          "data_hora_posicao": "01/12/2026 13:44:31",
+          "lat": -27.001472,
+          "lon": -50.4649728
         },
         "distancia_km": null,
         "proximo": false
@@ -422,5 +331,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-01T13:32:30"
+  "_gerado_em": "2026-12-01T13:47:28"
 }
