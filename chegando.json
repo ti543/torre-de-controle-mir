@@ -13,12 +13,12 @@
         "frete_rs": 643.77,
         "grupo_origem": "ARR",
         "posicao_raster": {
-          "referencia": "0.33 km de POSTO IRMÃO DA ESTRADA (SIMON) - ARARANGUA/SC",
-          "data_hora_posicao": "01/12/2026 11:14:38",
-          "lat": -28.9753903,
-          "lon": -49.5333416
+          "referencia": "1.77 km de BPM - ARARANGUÁ / SC - ARARANGUA/SC",
+          "data_hora_posicao": "01/12/2026 11:29:56",
+          "lat": -28.917783,
+          "lon": -49.4885276
         },
-        "distancia_km": 245.5,
+        "distancia_km": 238.0,
         "proximo": false
       },
       {
@@ -46,77 +46,6 @@
       "Guarulhos": {
         "peso_kg": 3496.97,
         "frete_rs": 7870.49,
-        "qtde": 1
-      }
-    }
-  },
-  "RSL": {
-    "veiculos": [
-      {
-        "manif": "GRU075309-2",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "SXQ8C23",
-        "motorista": "CLAUDIOMIRO TAVARES DA SILVA",
-        "peso_real_kg": 9350.61,
-        "frete_rs": 9460.56,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "01/12/2026 11:15:15",
-          "lat": -27.2059072,
-          "lon": -49.6489152
-        },
-        "distancia_km": 0.1,
-        "proximo": true
-      },
-      {
-        "manif": "GRU075316-5",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "FWF0J53",
-        "motorista": "MARINO JOSE ODORIZZI",
-        "peso_real_kg": 9305.1,
-        "frete_rs": 13332.69,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "POA016325-2",
-        "origin_unit": "POA",
-        "origin_city": "PORTO ALEGRE/RS",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "SXM8A25",
-        "motorista": "CLAUDIOMIRO CORREA",
-        "peso_real_kg": 111.55,
-        "frete_rs": 615.54,
-        "grupo_origem": "Porto Alegre",
-        "posicao_raster": {
-          "referencia": "0.33 km de POSTO SQUIZZATO - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "01/12/2026 11:15:06",
-          "lat": -29.1769184,
-          "lon": -51.2493376
-        },
-        "distancia_km": 269.4,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Guarulhos": {
-        "peso_kg": 18655.71,
-        "frete_rs": 22793.25,
-        "qtde": 2
-      },
-      "Porto Alegre": {
-        "peso_kg": 111.55,
-        "frete_rs": 615.54,
         "qtde": 1
       }
     }
@@ -167,6 +96,57 @@
       }
     }
   },
+  "RSL": {
+    "veiculos": [
+      {
+        "manif": "GRU075316-5",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "FWF0J53",
+        "motorista": "MARINO JOSE ODORIZZI",
+        "peso_real_kg": 9305.1,
+        "frete_rs": 13332.69,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
+      },
+      {
+        "manif": "POA016325-2",
+        "origin_unit": "POA",
+        "origin_city": "PORTO ALEGRE/RS",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "SXM8A25",
+        "motorista": "CLAUDIOMIRO CORREA",
+        "peso_real_kg": 111.55,
+        "frete_rs": 615.54,
+        "grupo_origem": "Porto Alegre",
+        "posicao_raster": {
+          "referencia": "0.26 km de REUNIDAS TURISMO S/A - CX1 - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "01/12/2026 11:29:06",
+          "lat": -29.13368,
+          "lon": -51.185792
+        },
+        "distancia_km": 261.9,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Guarulhos": {
+        "peso_kg": 9305.1,
+        "frete_rs": 13332.69,
+        "qtde": 1
+      },
+      "Porto Alegre": {
+        "peso_kg": 111.55,
+        "frete_rs": 615.54,
+        "qtde": 1
+      }
+    }
+  },
   "GRU": {
     "veiculos": [
       {
@@ -181,12 +161,12 @@
         "frete_rs": 15340.39,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.73 km de REFRIO ARMAZÉNS GERAIS LTDA - ITAPECERICA DA SERRA/SP",
-          "data_hora_posicao": "01/12/2026 11:14:12",
-          "lat": -23.7573504,
-          "lon": -46.9024352
+          "referencia": "0.34 km de REFRIO ARMAZÉNS GERAIS LTDA - ITAPECERICA DA SERRA/SP",
+          "data_hora_posicao": "01/12/2026 11:28:12",
+          "lat": -23.7535216,
+          "lon": -46.9016224
         },
-        "distancia_km": 55.0,
+        "distancia_km": 54.7,
         "proximo": false
       },
       {
@@ -201,12 +181,12 @@
         "frete_rs": 27040.65,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.27 km de FILIAL TRANSPORTADORA PELLENZ LTDA - EMBU DAS ARTES/SP",
-          "data_hora_posicao": "01/12/2026 11:14:37",
-          "lat": -23.6374208,
-          "lon": -46.8335776
+          "referencia": "0.23 km de COLETA MAIS AMIGAS - EMBU DAS ARTES/SP",
+          "data_hora_posicao": "01/12/2026 11:28:37",
+          "lat": -23.633408,
+          "lon": -46.8293632
         },
-        "distancia_km": 42.2,
+        "distancia_km": 41.6,
         "proximo": false
       },
       {
@@ -222,7 +202,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.03 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "01/12/2026 11:15:17",
+          "data_hora_posicao": "01/12/2026 11:29:17",
           "lat": -23.470455,
           "lon": -46.46234
         },
@@ -271,12 +251,12 @@
         "frete_rs": 17619.31,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.64 km de POSTO 71 - JUQUITIBA/SP",
-          "data_hora_posicao": "01/12/2026 11:14:32",
-          "lat": -23.93876,
-          "lon": -47.0866816
+          "referencia": "0.38 km de POSTO 60 SHELL SELECT - SAO LOURENCO DA SERRA/SP",
+          "data_hora_posicao": "01/12/2026 11:28:32",
+          "lat": -23.8991584,
+          "lon": -46.9880224
         },
-        "distancia_km": 82.2,
+        "distancia_km": 71.7,
         "proximo": false
       },
       {
@@ -291,12 +271,12 @@
         "frete_rs": 5617.13,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.64 km de POSTO 71 - JUQUITIBA/SP",
-          "data_hora_posicao": "01/12/2026 11:14:32",
-          "lat": -23.93876,
-          "lon": -47.0866816
+          "referencia": "0.38 km de POSTO 60 SHELL SELECT - SAO LOURENCO DA SERRA/SP",
+          "data_hora_posicao": "01/12/2026 11:28:32",
+          "lat": -23.8991584,
+          "lon": -46.9880224
         },
-        "distancia_km": 82.2,
+        "distancia_km": 71.7,
         "proximo": false
       },
       {
@@ -347,10 +327,10 @@
         "frete_rs": 4279.64,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.33 km de POSTO IRMÃO DA ESTRADA (SIMON) - ARARANGUA/SC",
-          "data_hora_posicao": "01/12/2026 11:14:38",
-          "lat": -28.9753903,
-          "lon": -49.5333416
+          "referencia": "1.77 km de BPM - ARARANGUÁ / SC - ARARANGUA/SC",
+          "data_hora_posicao": "01/12/2026 11:29:56",
+          "lat": -28.917783,
+          "lon": -49.4885276
         },
         "distancia_km": null,
         "proximo": false
@@ -378,10 +358,10 @@
         "frete_rs": 976.4,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.33 km de POSTO SQUIZZATO - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "01/12/2026 11:15:06",
-          "lat": -29.1769184,
-          "lon": -51.2493376
+          "referencia": "0.26 km de REUNIDAS TURISMO S/A - CX1 - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "01/12/2026 11:29:06",
+          "lat": -29.13368,
+          "lon": -51.185792
         },
         "distancia_km": null,
         "proximo": false
@@ -471,10 +451,10 @@
         "frete_rs": 7092.28,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "4.31 km de POSTO AGRICOPEL (MIME 14) - POUSO REDONDO/SC",
-          "data_hora_posicao": "01/12/2026 11:14:39",
-          "lat": -27.2540958,
-          "lon": -50.0323138
+          "referencia": "10.48 km de POSTO AGRICOPEL (MIME 14) - POUSO REDONDO/SC",
+          "data_hora_posicao": "01/12/2026 11:29:27",
+          "lat": -27.3021,
+          "lon": -50.0769155
         },
         "distancia_km": null,
         "proximo": false
@@ -488,5 +468,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-01T11:17:27"
+  "_gerado_em": "2026-12-01T11:32:30"
 }
