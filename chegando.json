@@ -13,12 +13,12 @@
         "frete_rs": 643.77,
         "grupo_origem": "ARR",
         "posicao_raster": {
-          "referencia": "4.33 km de LAVAÇÃO FARIAS - BIGUACU/SC",
-          "data_hora_posicao": "01/12/2026 17:36:48",
-          "lat": -27.4561916,
-          "lon": -48.7163645
+          "referencia": "0.07 km de AVILAN TRANSPORTES - TIJUCAS/SC",
+          "data_hora_posicao": "01/12/2026 17:59:59",
+          "lat": -27.2336153,
+          "lon": -48.6301115
         },
-        "distancia_km": 63.2,
+        "distancia_km": 39.5,
         "proximo": false
       },
       {
@@ -33,12 +33,32 @@
         "frete_rs": 2496.72,
         "grupo_origem": "CRC",
         "posicao_raster": {
-          "referencia": "4.33 km de LAVAÇÃO FARIAS - BIGUACU/SC",
-          "data_hora_posicao": "01/12/2026 17:36:48",
-          "lat": -27.4561916,
-          "lon": -48.7163645
+          "referencia": "0.07 km de AVILAN TRANSPORTES - TIJUCAS/SC",
+          "data_hora_posicao": "01/12/2026 17:59:59",
+          "lat": -27.2336153,
+          "lon": -48.6301115
         },
-        "distancia_km": 63.2,
+        "distancia_km": 39.5,
+        "proximo": false
+      },
+      {
+        "manif": "POA016329-5",
+        "origin_unit": "POA",
+        "origin_city": "PORTO ALEGRE/RS",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "UMG2D54",
+        "motorista": "DANIEL DE LIMA EUFRAZIO",
+        "peso_real_kg": 4941.24,
+        "frete_rs": 6826.52,
+        "grupo_origem": "Porto Alegre",
+        "posicao_raster": {
+          "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
+          "data_hora_posicao": "01/12/2026 17:59:26",
+          "lat": -29.9834656,
+          "lon": -51.1866912
+        },
+        "distancia_km": 420.2,
         "proximo": false
       },
       {
@@ -53,12 +73,12 @@
         "frete_rs": 1701.74,
         "grupo_origem": "TUB",
         "posicao_raster": {
-          "referencia": "4.33 km de LAVAÇÃO FARIAS - BIGUACU/SC",
-          "data_hora_posicao": "01/12/2026 17:36:48",
-          "lat": -27.4561916,
-          "lon": -48.7163645
+          "referencia": "0.07 km de AVILAN TRANSPORTES - TIJUCAS/SC",
+          "data_hora_posicao": "01/12/2026 17:59:59",
+          "lat": -27.2336153,
+          "lon": -48.6301115
         },
-        "distancia_km": 63.2,
+        "distancia_km": 39.5,
         "proximo": false
       }
     ],
@@ -71,6 +91,11 @@
       "CRC": {
         "peso_kg": 1276.78,
         "frete_rs": 2496.72,
+        "qtde": 1
+      },
+      "Porto Alegre": {
+        "peso_kg": 4941.24,
+        "frete_rs": 6826.52,
         "qtde": 1
       },
       "TUB": {
@@ -94,12 +119,12 @@
         "frete_rs": 2912.34,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "2.23 km de POSTO BERNARDI - VACARIA/RS",
-          "data_hora_posicao": "01/12/2026 16:41:46",
-          "lat": -28.2998176,
-          "lon": -50.8038816
+          "referencia": "1.42 km de MULTI EXPRESS - LAGES/SC",
+          "data_hora_posicao": "01/12/2026 17:59:57",
+          "lat": -27.8306208,
+          "lon": -50.38104
         },
-        "distancia_km": 166.4,
+        "distancia_km": 100.1,
         "proximo": false
       },
       {
@@ -114,12 +139,12 @@
         "frete_rs": 7955.21,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.37 km de FILIAL TRANSPORTADORA PELLENZ LTDA - EMBU DAS ARTES/SP",
-          "data_hora_posicao": "01/12/2026 17:44:40",
-          "lat": -23.6364316666667,
-          "lon": -46.83304
+          "referencia": "0.52 km de FILIAL TIC TRANSPORTES - EMBU DAS ARTES/SP",
+          "data_hora_posicao": "01/12/2026 17:58:40",
+          "lat": -23.650095,
+          "lon": -46.846015
         },
-        "distancia_km": 487.4,
+        "distancia_km": 485.4,
         "proximo": false
       },
       {
@@ -134,12 +159,12 @@
         "frete_rs": 615.54,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "2.23 km de POSTO BERNARDI - VACARIA/RS",
-          "data_hora_posicao": "01/12/2026 16:41:46",
-          "lat": -28.2998176,
-          "lon": -50.8038816
+          "referencia": "1.42 km de MULTI EXPRESS - LAGES/SC",
+          "data_hora_posicao": "01/12/2026 17:59:57",
+          "lat": -27.8306208,
+          "lon": -50.38104
         },
-        "distancia_km": 166.4,
+        "distancia_km": 100.1,
         "proximo": false
       }
     ],
@@ -161,52 +186,6 @@
       }
     }
   },
-  "TBO": {
-    "veiculos": [
-      {
-        "manif": "GRU075315-7",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "TBO",
-        "dest_city": "TIMBO/SC",
-        "placa": "FTN2J59",
-        "motorista": "BRUNO KROENKE",
-        "peso_real_kg": 5090.24,
-        "frete_rs": 7471.48,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "ITJ024284-5",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "TBO",
-        "dest_city": "TIMBO/SC",
-        "placa": "FTN2J59",
-        "motorista": "BRUNO KROENKE",
-        "peso_real_kg": 4015.6,
-        "frete_rs": 3434.61,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Guarulhos": {
-        "peso_kg": 5090.24,
-        "frete_rs": 7471.48,
-        "qtde": 1
-      },
-      "Itajaí": {
-        "peso_kg": 4015.6,
-        "frete_rs": 3434.61,
-        "qtde": 1
-      }
-    }
-  },
   "GRU": {
     "veiculos": [
       {
@@ -222,7 +201,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.03 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "01/12/2026 17:44:12",
+          "data_hora_posicao": "01/12/2026 18:00:12",
           "lat": -23.4704704,
           "lon": -46.4622912
         },
@@ -242,7 +221,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "01/12/2026 17:44:09",
+          "data_hora_posicao": "01/12/2026 18:00:09",
           "lat": -26.887424,
           "lon": -48.721152
         },
@@ -262,7 +241,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "01/12/2026 17:44:09",
+          "data_hora_posicao": "01/12/2026 18:00:09",
           "lat": -26.887424,
           "lon": -48.721152
         },
@@ -282,7 +261,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.01 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "01/12/2026 17:44:32",
+          "data_hora_posicao": "01/12/2026 17:58:32",
           "lat": -23.4707168,
           "lon": -46.4622144
         },
@@ -302,7 +281,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.01 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "01/12/2026 17:44:32",
+          "data_hora_posicao": "01/12/2026 17:58:32",
           "lat": -23.4707168,
           "lon": -46.4622144
         },
@@ -321,12 +300,12 @@
         "frete_rs": 8839.97,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.74 km de CD RIO DO SUL - RDS - RIO DO SUL/SC",
-          "data_hora_posicao": "01/12/2026 17:43:46",
-          "lat": -27.1893568,
-          "lon": -49.6184
+          "referencia": "3.16 km de POSTO PILÃO - LONTRAS/SC",
+          "data_hora_posicao": "01/12/2026 18:00:00",
+          "lat": -27.0954176,
+          "lon": -49.5290464
         },
-        "distancia_km": 521.1,
+        "distancia_km": 507.4,
         "proximo": false
       }
     ],
@@ -357,10 +336,10 @@
         "frete_rs": 1543.95,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.33 km de ALFA TRANSPORTES ITAJAÍ - ITAJAI/SC",
-          "data_hora_posicao": "01/12/2026 17:43:46",
-          "lat": -26.9039215,
-          "lon": -48.7158495
+          "referencia": "2.82 km de BOMI  ITAJAI SC - ITAJAI/SC",
+          "data_hora_posicao": "01/12/2026 18:00:19",
+          "lat": -26.9643885,
+          "lon": -48.7770471
         },
         "distancia_km": null,
         "proximo": false
@@ -388,10 +367,10 @@
         "frete_rs": 976.4,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "2.23 km de POSTO BERNARDI - VACARIA/RS",
-          "data_hora_posicao": "01/12/2026 16:41:46",
-          "lat": -28.2998176,
-          "lon": -50.8038816
+          "referencia": "1.42 km de MULTI EXPRESS - LAGES/SC",
+          "data_hora_posicao": "01/12/2026 17:59:57",
+          "lat": -27.8306208,
+          "lon": -50.38104
         },
         "distancia_km": null,
         "proximo": false
@@ -419,13 +398,13 @@
         "frete_rs": 5741.37,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.39 km de MATRIZ UNIDÃO - PORTAO/RS",
-          "data_hora_posicao": "01/12/2026 17:44:04",
-          "lat": -29.6551104,
-          "lon": -51.2732064
+          "referencia": "0.94 km de E&F DIESEL - SAO LEOPOLDO/RS",
+          "data_hora_posicao": "01/12/2026 18:00:04",
+          "lat": -29.7466912,
+          "lon": -51.1511776
         },
-        "distancia_km": 37.4,
-        "proximo": false
+        "distancia_km": 26.5,
+        "proximo": true
       }
     ],
     "por_origem": {
@@ -451,7 +430,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.04 km de POSTO SERRANO X - CURITIBANOS/SC",
-          "data_hora_posicao": "01/12/2026 17:42:04",
+          "data_hora_posicao": "01/12/2026 17:58:03",
           "lat": -27.3125111,
           "lon": -50.5579693
         },
@@ -467,5 +446,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-01T17:47:26"
+  "_gerado_em": "2026-12-01T18:02:32"
 }
