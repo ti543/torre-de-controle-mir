@@ -13,12 +13,12 @@
         "frete_rs": 643.77,
         "grupo_origem": "ARR",
         "posicao_raster": {
-          "referencia": "2.26 km de POSTO SHELL - PALHOCA - PALHOCA/SC",
-          "data_hora_posicao": "01/12/2026 17:14:52",
-          "lat": -27.6685678,
-          "lon": -48.714862
+          "referencia": "4.56 km de FRIGORIFICO JBS S/A - SAO JOSE/SC",
+          "data_hora_posicao": "01/12/2026 17:28:57",
+          "lat": -27.542635,
+          "lon": -48.7044828
         },
-        "distancia_km": 86.9,
+        "distancia_km": 72.9,
         "proximo": false
       },
       {
@@ -33,12 +33,12 @@
         "frete_rs": 2496.72,
         "grupo_origem": "CRC",
         "posicao_raster": {
-          "referencia": "2.26 km de POSTO SHELL - PALHOCA - PALHOCA/SC",
-          "data_hora_posicao": "01/12/2026 17:14:52",
-          "lat": -27.6685678,
-          "lon": -48.714862
+          "referencia": "4.56 km de FRIGORIFICO JBS S/A - SAO JOSE/SC",
+          "data_hora_posicao": "01/12/2026 17:28:57",
+          "lat": -27.542635,
+          "lon": -48.7044828
         },
-        "distancia_km": 86.9,
+        "distancia_km": 72.9,
         "proximo": false
       },
       {
@@ -53,12 +53,12 @@
         "frete_rs": 1701.74,
         "grupo_origem": "TUB",
         "posicao_raster": {
-          "referencia": "2.26 km de POSTO SHELL - PALHOCA - PALHOCA/SC",
-          "data_hora_posicao": "01/12/2026 17:14:52",
-          "lat": -27.6685678,
-          "lon": -48.714862
+          "referencia": "4.56 km de FRIGORIFICO JBS S/A - SAO JOSE/SC",
+          "data_hora_posicao": "01/12/2026 17:28:57",
+          "lat": -27.542635,
+          "lon": -48.7044828
         },
-        "distancia_km": 86.9,
+        "distancia_km": 72.9,
         "proximo": false
       }
     ],
@@ -114,12 +114,12 @@
         "frete_rs": 7955.21,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.86 km de PEDAGIO - PRACA 13 (REGIS BITTENCOURT EXTERNA) - OSASCO/SP",
-          "data_hora_posicao": "01/12/2026 17:14:44",
-          "lat": -23.6076816666667,
-          "lon": -46.8145533333333
+          "referencia": "0.62 km de QUALITY LOGISTICA (FILIAL IND ANHEMBI) - EMBU DAS ARTES/SP",
+          "data_hora_posicao": "01/12/2026 17:29:14",
+          "lat": -23.6295483333333,
+          "lon": -46.8321966666667
         },
-        "distancia_km": 491.1,
+        "distancia_km": 488.0,
         "proximo": false
       },
       {
@@ -222,7 +222,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.03 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "01/12/2026 17:14:12",
+          "data_hora_posicao": "01/12/2026 17:28:12",
           "lat": -23.4704704,
           "lon": -46.4622912
         },
@@ -241,10 +241,10 @@
         "frete_rs": 17619.31,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.02 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "01/12/2026 17:14:32",
-          "lat": -23.470648,
-          "lon": -46.4622848
+          "referencia": "0.01 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "01/12/2026 17:28:32",
+          "lat": -23.4707168,
+          "lon": -46.4622144
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -261,13 +261,33 @@
         "frete_rs": 5617.13,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.02 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "01/12/2026 17:14:32",
-          "lat": -23.470648,
-          "lon": -46.4622848
+          "referencia": "0.01 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "01/12/2026 17:28:32",
+          "lat": -23.4707168,
+          "lon": -46.4622144
         },
         "distancia_km": 0.0,
         "proximo": true
+      },
+      {
+        "manif": "RSL044729-3",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "TPJ0A49",
+        "motorista": "EDMILSON MAGERANT DA SILVA",
+        "peso_real_kg": 16368.2,
+        "frete_rs": 8839.97,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
+          "data_hora_posicao": "01/12/2026 17:29:46",
+          "lat": -27.2060896,
+          "lon": -49.649408
+        },
+        "distancia_km": 524.5,
+        "proximo": false
       }
     ],
     "por_origem": {
@@ -277,9 +297,40 @@
         "qtde": 1
       },
       "Rio do Sul": {
-        "peso_kg": 24326.03,
-        "frete_rs": 23236.440000000002,
-        "qtde": 2
+        "peso_kg": 40694.229999999996,
+        "frete_rs": 32076.410000000003,
+        "qtde": 3
+      }
+    }
+  },
+  "BRQ": {
+    "veiculos": [
+      {
+        "manif": "ITJ024286-1",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "BRQ",
+        "dest_city": "BRUSQUE/SC",
+        "placa": "RDW1H87",
+        "motorista": "RHUAN RODRIGO ROMAN",
+        "peso_real_kg": 1140.11,
+        "frete_rs": 1543.95,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "0.25 km de LR TRANSPORTES DE CARGAS LTDA - ITAJAI/SC",
+          "data_hora_posicao": "01/12/2026 17:30:12",
+          "lat": -26.8901716,
+          "lon": -48.7204691
+        },
+        "distancia_km": null,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Itajaí": {
+        "peso_kg": 1140.11,
+        "frete_rs": 1543.95,
+        "qtde": 1
       }
     }
   },
@@ -328,12 +379,12 @@
         "frete_rs": 5741.37,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.66 km de POSTO CHARRUA - SAO VENDELINO/RS",
-          "data_hora_posicao": "01/12/2026 17:14:04",
-          "lat": -29.3634464,
-          "lon": -51.3723872
+          "referencia": "2.27 km de POSTO SIM RETRO - SAO SEBASTIAO DO CAI/RS",
+          "data_hora_posicao": "01/12/2026 17:30:04",
+          "lat": -29.5361888,
+          "lon": -51.3565696
         },
-        "distancia_km": 71.2,
+        "distancia_km": 52.4,
         "proximo": false
       }
     ],
@@ -359,10 +410,10 @@
         "frete_rs": 7092.28,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.24 km de POSTO SERRANO X - CURITIBANOS/SC",
-          "data_hora_posicao": "01/12/2026 17:14:55",
-          "lat": -27.3130808,
-          "lon": -50.5560188
+          "referencia": "0.03 km de POSTO SERRANO X - CURITIBANOS/SC",
+          "data_hora_posicao": "01/12/2026 17:26:56",
+          "lat": -27.3126983,
+          "lon": -50.5581015
         },
         "distancia_km": null,
         "proximo": false
@@ -376,5 +427,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-01T17:17:29"
+  "_gerado_em": "2026-12-01T17:32:38"
 }
