@@ -13,12 +13,12 @@
         "frete_rs": 643.77,
         "grupo_origem": "ARR",
         "posicao_raster": {
-          "referencia": "1.34 km de POSTO SIM CAMARÃO - LAGUNA/SC",
-          "data_hora_posicao": "01/12/2026 15:13:32",
-          "lat": -28.4117071,
-          "lon": -48.793211
+          "referencia": "2.88 km de POSTO RECANTO - IMBITUBA/SC",
+          "data_hora_posicao": "01/12/2026 15:29:32",
+          "lat": -28.2902386,
+          "lon": -48.7082128
         },
-        "distancia_km": 169.6,
+        "distancia_km": 156.0,
         "proximo": false
       },
       {
@@ -33,12 +33,12 @@
         "frete_rs": 2496.72,
         "grupo_origem": "CRC",
         "posicao_raster": {
-          "referencia": "1.34 km de POSTO SIM CAMARÃO - LAGUNA/SC",
-          "data_hora_posicao": "01/12/2026 15:13:32",
-          "lat": -28.4117071,
-          "lon": -48.793211
+          "referencia": "2.88 km de POSTO RECANTO - IMBITUBA/SC",
+          "data_hora_posicao": "01/12/2026 15:29:32",
+          "lat": -28.2902386,
+          "lon": -48.7082128
         },
-        "distancia_km": 169.6,
+        "distancia_km": 156.0,
         "proximo": false
       },
       {
@@ -53,12 +53,12 @@
         "frete_rs": 1701.74,
         "grupo_origem": "TUB",
         "posicao_raster": {
-          "referencia": "1.34 km de POSTO SIM CAMARÃO - LAGUNA/SC",
-          "data_hora_posicao": "01/12/2026 15:13:32",
-          "lat": -28.4117071,
-          "lon": -48.793211
+          "referencia": "2.88 km de POSTO RECANTO - IMBITUBA/SC",
+          "data_hora_posicao": "01/12/2026 15:29:32",
+          "lat": -28.2902386,
+          "lon": -48.7082128
         },
-        "distancia_km": 169.6,
+        "distancia_km": 156.0,
         "proximo": false
       }
     ],
@@ -94,12 +94,32 @@
         "frete_rs": 2912.34,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "0.94 km de POSTO KAMBOIN - ANTONIO PRADO/RS",
-          "data_hora_posicao": "01/12/2026 15:13:27",
-          "lat": -28.8457632,
-          "lon": -51.26136
+          "referencia": "1.11 km de POSTO ANDREZZA - IPE/RS",
+          "data_hora_posicao": "01/12/2026 15:25:53",
+          "lat": -28.8155872,
+          "lon": -51.2666656
         },
-        "distancia_km": 241.4,
+        "distancia_km": 239.2,
+        "proximo": false
+      },
+      {
+        "manif": "GRU075375-1",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "RXT0A19",
+        "motorista": "VINICIO EWALD",
+        "peso_real_kg": 3232.14,
+        "frete_rs": 7955.21,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "0.02 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "01/12/2026 15:29:00",
+          "lat": -23.470485,
+          "lon": -46.46208
+        },
+        "distancia_km": 524.5,
         "proximo": false
       },
       {
@@ -114,12 +134,12 @@
         "frete_rs": 615.54,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.94 km de POSTO KAMBOIN - ANTONIO PRADO/RS",
-          "data_hora_posicao": "01/12/2026 15:13:27",
-          "lat": -28.8457632,
-          "lon": -51.26136
+          "referencia": "1.11 km de POSTO ANDREZZA - IPE/RS",
+          "data_hora_posicao": "01/12/2026 15:25:53",
+          "lat": -28.8155872,
+          "lon": -51.2666656
         },
-        "distancia_km": 241.4,
+        "distancia_km": 239.2,
         "proximo": false
       }
     ],
@@ -127,6 +147,11 @@
       "Caxias do Sul / Lages": {
         "peso_kg": 1697.57,
         "frete_rs": 2912.34,
+        "qtde": 1
+      },
+      "Guarulhos": {
+        "peso_kg": 3232.14,
+        "frete_rs": 7955.21,
         "qtde": 1
       },
       "Porto Alegre": {
@@ -176,12 +201,12 @@
         "frete_rs": 15340.39,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.31 km de 3° BATALHÃO DE POLÍCIA DE CHOQUE - SAO PAULO/SP",
-          "data_hora_posicao": "01/12/2026 15:14:12",
-          "lat": -23.5294432,
-          "lon": -46.5908864
+          "referencia": "0.06 km de PACAEMBU AUTOPEÇAS LTDA - GUARULHOS/SP",
+          "data_hora_posicao": "01/12/2026 15:28:12",
+          "lat": -23.4607456,
+          "lon": -46.4707328
         },
-        "distancia_km": 14.7,
+        "distancia_km": 1.4,
         "proximo": true
       },
       {
@@ -196,12 +221,12 @@
         "frete_rs": 17619.31,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.59 km de PACAEMBU AUTOPEÇAS LTDA - SAO PAULO/SP",
-          "data_hora_posicao": "01/12/2026 15:14:32",
-          "lat": -23.516584,
-          "lon": -46.66064
+          "referencia": "0.54 km de POLI FILTRO IND E COM DE PECAS PARA AUTOS LTDA - SAO PAULO/SP",
+          "data_hora_posicao": "01/12/2026 15:28:32",
+          "lat": -23.518968,
+          "lon": -46.6400352
         },
-        "distancia_km": 20.9,
+        "distancia_km": 18.9,
         "proximo": true
       },
       {
@@ -216,12 +241,12 @@
         "frete_rs": 5617.13,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.59 km de PACAEMBU AUTOPEÇAS LTDA - SAO PAULO/SP",
-          "data_hora_posicao": "01/12/2026 15:14:32",
-          "lat": -23.516584,
-          "lon": -46.66064
+          "referencia": "0.54 km de POLI FILTRO IND E COM DE PECAS PARA AUTOS LTDA - SAO PAULO/SP",
+          "data_hora_posicao": "01/12/2026 15:28:32",
+          "lat": -23.518968,
+          "lon": -46.6400352
         },
-        "distancia_km": 20.9,
+        "distancia_km": 18.9,
         "proximo": true
       }
     ],
@@ -252,10 +277,10 @@
         "frete_rs": 976.4,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.94 km de POSTO KAMBOIN - ANTONIO PRADO/RS",
-          "data_hora_posicao": "01/12/2026 15:13:27",
-          "lat": -28.8457632,
-          "lon": -51.26136
+          "referencia": "1.11 km de POSTO ANDREZZA - IPE/RS",
+          "data_hora_posicao": "01/12/2026 15:25:53",
+          "lat": -28.8155872,
+          "lon": -51.2666656
         },
         "distancia_km": null,
         "proximo": false
@@ -284,7 +309,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "01/12/2026 15:14:04",
+          "data_hora_posicao": "01/12/2026 15:28:04",
           "lat": -29.1463552,
           "lon": -51.1648544
         },
@@ -314,10 +339,10 @@
         "frete_rs": 7092.28,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "7.07 km de POLÍCIA MILITAR DE SANTA CECÍLIA - SANTA CECILIA/SC",
-          "data_hora_posicao": "01/12/2026 15:14:03",
-          "lat": -27.0032896,
-          "lon": -50.4811776
+          "referencia": "0.6 km de 2ªRPM/GECT/2ºPEL/2ºGR - 2º GRUPO - SANTA CECILIA/SC",
+          "data_hora_posicao": "01/12/2026 15:29:28",
+          "lat": -26.967573,
+          "lon": -50.4248811
         },
         "distancia_km": null,
         "proximo": false
@@ -331,5 +356,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-01T15:17:27"
+  "_gerado_em": "2026-12-01T15:32:25"
 }
