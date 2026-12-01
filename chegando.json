@@ -1,4 +1,55 @@
 {
+  "ITJ": {
+    "veiculos": [
+      {
+        "manif": "ARR000255-1",
+        "origin_unit": "ARR",
+        "origin_city": "ARARANGUA/SC",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "RDY9A53",
+        "motorista": "ONESIO MARTINS",
+        "peso_real_kg": 153.88,
+        "frete_rs": 643.77,
+        "grupo_origem": "ARR",
+        "posicao_raster": {
+          "referencia": "0.33 km de POSTO IRMÃO DA ESTRADA (SIMON) - ARARANGUA/SC",
+          "data_hora_posicao": "01/12/2026 11:14:38",
+          "lat": -28.9753903,
+          "lon": -49.5333416
+        },
+        "distancia_km": 245.5,
+        "proximo": false
+      },
+      {
+        "manif": "GRU075317-3",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "FTN2J59",
+        "motorista": "BRUNO KROENKE",
+        "peso_real_kg": 3496.97,
+        "frete_rs": 7870.49,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "ARR": {
+        "peso_kg": 153.88,
+        "frete_rs": 643.77,
+        "qtde": 1
+      },
+      "Guarulhos": {
+        "peso_kg": 3496.97,
+        "frete_rs": 7870.49,
+        "qtde": 1
+      }
+    }
+  },
   "RSL": {
     "veiculos": [
       {
@@ -13,12 +64,12 @@
         "frete_rs": 9460.56,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.23 km de CONCESSIONARIA IVECO - RIO DO SUL/SC",
-          "data_hora_posicao": "01/12/2026 11:00:32",
-          "lat": -27.2039264,
-          "lon": -49.6360448
+          "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
+          "data_hora_posicao": "01/12/2026 11:15:15",
+          "lat": -27.2059072,
+          "lon": -49.6489152
         },
-        "distancia_km": 1.4,
+        "distancia_km": 0.1,
         "proximo": true
       },
       {
@@ -48,12 +99,12 @@
         "frete_rs": 615.54,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.62 km de POSTO PETROBRAS - FARROUPILHA/RS - FARROUPILHA/RS",
-          "data_hora_posicao": "01/12/2026 11:00:07",
-          "lat": -29.2573376,
-          "lon": -51.3403584
+          "referencia": "0.33 km de POSTO SQUIZZATO - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "01/12/2026 11:15:06",
+          "lat": -29.1769184,
+          "lon": -51.2493376
         },
-        "distancia_km": 281.9,
+        "distancia_km": 269.4,
         "proximo": false
       }
     ],
@@ -116,32 +167,6 @@
       }
     }
   },
-  "ITJ": {
-    "veiculos": [
-      {
-        "manif": "GRU075317-3",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "FTN2J59",
-        "motorista": "BRUNO KROENKE",
-        "peso_real_kg": 3496.97,
-        "frete_rs": 7870.49,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Guarulhos": {
-        "peso_kg": 3496.97,
-        "frete_rs": 7870.49,
-        "qtde": 1
-      }
-    }
-  },
   "GRU": {
     "veiculos": [
       {
@@ -156,12 +181,12 @@
         "frete_rs": 15340.39,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.72 km de BALANÇA - ITAPECERICA DA SERRA/SP",
-          "data_hora_posicao": "01/12/2026 11:00:12",
-          "lat": -23.7734256,
-          "lon": -46.9132416
+          "referencia": "0.73 km de REFRIO ARMAZÉNS GERAIS LTDA - ITAPECERICA DA SERRA/SP",
+          "data_hora_posicao": "01/12/2026 11:14:12",
+          "lat": -23.7573504,
+          "lon": -46.9024352
         },
-        "distancia_km": 57.0,
+        "distancia_km": 55.0,
         "proximo": false
       },
       {
@@ -176,12 +201,12 @@
         "frete_rs": 27040.65,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.62 km de IBEMA COMPANHIA BRASILEIRA DE PAPEL LTDA - EMBU DAS ARTES/SP",
-          "data_hora_posicao": "01/12/2026 10:58:37",
-          "lat": -23.6514256,
-          "lon": -46.8471328
+          "referencia": "0.27 km de FILIAL TRANSPORTADORA PELLENZ LTDA - EMBU DAS ARTES/SP",
+          "data_hora_posicao": "01/12/2026 11:14:37",
+          "lat": -23.6374208,
+          "lon": -46.8335776
         },
-        "distancia_km": 44.1,
+        "distancia_km": 42.2,
         "proximo": false
       },
       {
@@ -197,9 +222,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.03 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "01/12/2026 10:58:55",
-          "lat": -23.4703766666667,
-          "lon": -46.462115
+          "data_hora_posicao": "01/12/2026 11:15:17",
+          "lat": -23.470455,
+          "lon": -46.46234
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -246,12 +271,12 @@
         "frete_rs": 17619.31,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.19 km de PRF - POSTO DE FISCALIZAÇÃO - MIRACATU/SP",
-          "data_hora_posicao": "01/12/2026 11:00:32",
-          "lat": -24.0324704,
-          "lon": -47.1816864
+          "referencia": "1.64 km de POSTO 71 - JUQUITIBA/SP",
+          "data_hora_posicao": "01/12/2026 11:14:32",
+          "lat": -23.93876,
+          "lon": -47.0866816
         },
-        "distancia_km": 96.3,
+        "distancia_km": 82.2,
         "proximo": false
       },
       {
@@ -266,12 +291,12 @@
         "frete_rs": 5617.13,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.19 km de PRF - POSTO DE FISCALIZAÇÃO - MIRACATU/SP",
-          "data_hora_posicao": "01/12/2026 11:00:32",
-          "lat": -24.0324704,
-          "lon": -47.1816864
+          "referencia": "1.64 km de POSTO 71 - JUQUITIBA/SP",
+          "data_hora_posicao": "01/12/2026 11:14:32",
+          "lat": -23.93876,
+          "lon": -47.0866816
         },
-        "distancia_km": 96.3,
+        "distancia_km": 82.2,
         "proximo": false
       },
       {
@@ -308,37 +333,6 @@
       }
     }
   },
-  "ARR": {
-    "veiculos": [
-      {
-        "manif": "ITJ024274-8",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "ARR",
-        "dest_city": "ARARANGUA/SC",
-        "placa": "RDY9A53",
-        "motorista": "ONESIO MARTINS",
-        "peso_real_kg": 414.86,
-        "frete_rs": 1133.2,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.33 km de POSTO IRMÃO DA ESTRADA (SIMON) - ARARANGUA/SC",
-          "data_hora_posicao": "01/12/2026 11:00:01",
-          "lat": -28.9753903,
-          "lon": -49.5333416
-        },
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Itajaí": {
-        "peso_kg": 414.86,
-        "frete_rs": 1133.2,
-        "qtde": 1
-      }
-    }
-  },
   "CRC": {
     "veiculos": [
       {
@@ -354,7 +348,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.33 km de POSTO IRMÃO DA ESTRADA (SIMON) - ARARANGUA/SC",
-          "data_hora_posicao": "01/12/2026 11:00:01",
+          "data_hora_posicao": "01/12/2026 11:14:38",
           "lat": -28.9753903,
           "lon": -49.5333416
         },
@@ -384,10 +378,10 @@
         "frete_rs": 976.4,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.62 km de POSTO PETROBRAS - FARROUPILHA/RS - FARROUPILHA/RS",
-          "data_hora_posicao": "01/12/2026 11:00:07",
-          "lat": -29.2573376,
-          "lon": -51.3403584
+          "referencia": "0.33 km de POSTO SQUIZZATO - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "01/12/2026 11:15:06",
+          "lat": -29.1769184,
+          "lon": -51.2493376
         },
         "distancia_km": null,
         "proximo": false
@@ -416,7 +410,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.04 km de RESTAURANTE E LANCHERIA SANDI - IPE/RS",
-          "data_hora_posicao": "01/12/2026 11:00:04",
+          "data_hora_posicao": "01/12/2026 11:11:23",
           "lat": -28.66928,
           "lon": -51.1834976
         },
@@ -447,7 +441,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.04 km de RESTAURANTE E LANCHERIA SANDI - IPE/RS",
-          "data_hora_posicao": "01/12/2026 11:00:04",
+          "data_hora_posicao": "01/12/2026 11:11:23",
           "lat": -28.66928,
           "lon": -51.1834976
         },
@@ -477,10 +471,10 @@
         "frete_rs": 7092.28,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "2.02 km de RESTAURANTE BRASILEIRISSIMO - POUSO REDONDO/SC",
-          "data_hora_posicao": "01/12/2026 10:58:23",
-          "lat": -27.264769,
-          "lon": -49.8945653
+          "referencia": "4.31 km de POSTO AGRICOPEL (MIME 14) - POUSO REDONDO/SC",
+          "data_hora_posicao": "01/12/2026 11:14:39",
+          "lat": -27.2540958,
+          "lon": -50.0323138
         },
         "distancia_km": null,
         "proximo": false
@@ -494,5 +488,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-01T11:02:35"
+  "_gerado_em": "2026-12-01T11:17:27"
 }
