@@ -13,12 +13,12 @@
         "frete_rs": 5312.44,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.14 km de POSTO GRAAL GP NORTE - BALNEARIO PICARRAS/SC",
-          "data_hora_posicao": "01/12/2026 09:14:09",
-          "lat": -26.7778576,
-          "lon": -48.6854816
+          "referencia": "0.73 km de POSTO GRAAL GRANDE PARADA SUL - BALNEARIO PICARRAS/SC",
+          "data_hora_posicao": "01/12/2026 09:32:09",
+          "lat": -26.7865488,
+          "lon": -48.6822784
         },
-        "distancia_km": 12.7,
+        "distancia_km": 11.9,
         "proximo": true
       },
       {
@@ -59,12 +59,12 @@
         "frete_rs": 9460.56,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.61 km de MAGGIOR TEXTIL - INDAIAL/SC",
-          "data_hora_posicao": "01/12/2026 09:14:32",
-          "lat": -26.8699776,
-          "lon": -49.2009472
+          "referencia": "2.53 km de BORRACHARIA SOCORRO 24 H - RODEIO/SC",
+          "data_hora_posicao": "01/12/2026 09:32:57",
+          "lat": -26.9617152,
+          "lon": -49.3408128
         },
-        "distancia_km": 58.1,
+        "distancia_km": 40.9,
         "proximo": false
       },
       {
@@ -94,12 +94,12 @@
         "frete_rs": 615.54,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.03 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "01/12/2026 09:15:06",
-          "lat": -29.9835104,
-          "lon": -51.186816
+          "referencia": "1.77 km de MONTE SEU SOM - CANOAS/RS",
+          "data_hora_posicao": "01/12/2026 09:33:06",
+          "lat": -29.9311936,
+          "lon": -51.212832
         },
-        "distancia_km": 343.4,
+        "distancia_km": 339.3,
         "proximo": false
       }
     ],
@@ -142,62 +142,6 @@
       }
     }
   },
-  "POA": {
-    "veiculos": [
-      {
-        "manif": "ITJ024271-3",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "POA",
-        "dest_city": "PORTO ALEGRE/RS",
-        "placa": "UMG2D54",
-        "motorista": "DANIEL DE LIMA EUFRAZIO",
-        "peso_real_kg": 12025.1,
-        "frete_rs": 18672.51,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.06 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "01/12/2026 09:15:21",
-          "lat": -29.983872,
-          "lon": -51.1873888
-        },
-        "distancia_km": 0.1,
-        "proximo": true
-      },
-      {
-        "manif": "RSL044713-7",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "POA",
-        "dest_city": "PORTO ALEGRE/RS",
-        "placa": "RXW1A77",
-        "motorista": "FERNANDO DE OLIVEIRA",
-        "peso_real_kg": 6899.39,
-        "frete_rs": 5741.37,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "4.03 km de POSTO SERRA SUL - CAPAO ALTO/SC",
-          "data_hora_posicao": "01/12/2026 09:01:26",
-          "lat": -27.9796992,
-          "lon": -50.5120256
-        },
-        "distancia_km": 232.3,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Itajaí": {
-        "peso_kg": 12025.1,
-        "frete_rs": 18672.51,
-        "qtde": 1
-      },
-      "Rio do Sul": {
-        "peso_kg": 6899.39,
-        "frete_rs": 5741.37,
-        "qtde": 1
-      }
-    }
-  },
   "GRU": {
     "veiculos": [
       {
@@ -212,12 +156,12 @@
         "frete_rs": 15340.39,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.27 km de DO VALE PNEUS E RECAPAGEM - MIRACATU/SP",
-          "data_hora_posicao": "01/12/2026 09:15:02",
-          "lat": -24.3139984,
-          "lon": -47.5198528
+          "referencia": "0.26 km de MECÂNICA DO LUCIANO - MIRACATU/SP",
+          "data_hora_posicao": "01/12/2026 09:30:12",
+          "lat": -24.253704,
+          "lon": -47.3748288
         },
-        "distancia_km": 142.7,
+        "distancia_km": 127.3,
         "proximo": false
       },
       {
@@ -232,12 +176,12 @@
         "frete_rs": 27040.65,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "1.26 km de POSTO PANTERÃO 57 - SAO LOURENCO DA SERRA/SP",
-          "data_hora_posicao": "01/12/2026 09:14:37",
-          "lat": -23.8762512,
-          "lon": -46.9670496
+          "referencia": "0.54 km de TSG- TRANSPORTES SILVEIRA GOMES LTDA - ITAPECERICA DA SERRA/SP",
+          "data_hora_posicao": "01/12/2026 09:32:37",
+          "lat": -23.74104,
+          "lon": -46.898208
         },
-        "distancia_km": 68.4,
+        "distancia_km": 53.6,
         "proximo": false
       },
       {
@@ -253,7 +197,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.03 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "01/12/2026 09:14:57",
+          "data_hora_posicao": "01/12/2026 09:32:56",
           "lat": -23.4704316666667,
           "lon": -46.4620366666667
         },
@@ -302,12 +246,12 @@
         "frete_rs": 17619.31,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.52 km de POSTO 04 IRMÃOS SUL - JACUPIRANGA/SP",
-          "data_hora_posicao": "01/12/2026 09:14:32",
-          "lat": -24.6525312,
-          "lon": -47.9508512
+          "referencia": "0.2 km de DELEGACIA DE POLICIA - REGISTRO/SP",
+          "data_hora_posicao": "01/12/2026 09:32:32",
+          "lat": -24.4954384,
+          "lon": -47.8395968
         },
-        "distancia_km": 200.3,
+        "distancia_km": 180.5,
         "proximo": false
       },
       {
@@ -322,12 +266,12 @@
         "frete_rs": 5617.13,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.52 km de POSTO 04 IRMÃOS SUL - JACUPIRANGA/SP",
-          "data_hora_posicao": "01/12/2026 09:14:32",
-          "lat": -24.6525312,
-          "lon": -47.9508512
+          "referencia": "0.2 km de DELEGACIA DE POLICIA - REGISTRO/SP",
+          "data_hora_posicao": "01/12/2026 09:32:32",
+          "lat": -24.4954384,
+          "lon": -47.8395968
         },
-        "distancia_km": 200.3,
+        "distancia_km": 180.5,
         "proximo": false
       },
       {
@@ -378,10 +322,10 @@
         "frete_rs": 1133.2,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.01 km de EXPRESSO LEOMAR - TUBARÃO/SC (TUB) - TUBARAO/SC",
-          "data_hora_posicao": "01/12/2026 09:13:55",
-          "lat": -28.4687443,
-          "lon": -49.0189416
+          "referencia": "0.16 km de EXPRESSO LEOMAR - TUBARÃO/SC (TUB) - TUBARAO/SC",
+          "data_hora_posicao": "01/12/2026 09:33:19",
+          "lat": -28.4698651,
+          "lon": -49.0177546
         },
         "distancia_km": null,
         "proximo": false
@@ -409,10 +353,10 @@
         "frete_rs": 4279.64,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.01 km de EXPRESSO LEOMAR - TUBARÃO/SC (TUB) - TUBARAO/SC",
-          "data_hora_posicao": "01/12/2026 09:13:55",
-          "lat": -28.4687443,
-          "lon": -49.0189416
+          "referencia": "0.16 km de EXPRESSO LEOMAR - TUBARÃO/SC (TUB) - TUBARAO/SC",
+          "data_hora_posicao": "01/12/2026 09:33:19",
+          "lat": -28.4698651,
+          "lon": -49.0177546
         },
         "distancia_km": null,
         "proximo": false
@@ -440,10 +384,10 @@
         "frete_rs": 4316.55,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.01 km de EXPRESSO LEOMAR - TUBARÃO/SC (TUB) - TUBARAO/SC",
-          "data_hora_posicao": "01/12/2026 09:13:55",
-          "lat": -28.4687443,
-          "lon": -49.0189416
+          "referencia": "0.16 km de EXPRESSO LEOMAR - TUBARÃO/SC (TUB) - TUBARAO/SC",
+          "data_hora_posicao": "01/12/2026 09:33:19",
+          "lat": -28.4698651,
+          "lon": -49.0177546
         },
         "distancia_km": null,
         "proximo": false
@@ -471,10 +415,10 @@
         "frete_rs": 976.4,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.03 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "01/12/2026 09:15:06",
-          "lat": -29.9835104,
-          "lon": -51.186816
+          "referencia": "1.77 km de MONTE SEU SOM - CANOAS/RS",
+          "data_hora_posicao": "01/12/2026 09:33:06",
+          "lat": -29.9311936,
+          "lon": -51.212832
         },
         "distancia_km": null,
         "proximo": false
@@ -502,10 +446,10 @@
         "frete_rs": 4807.21,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "4.03 km de POSTO SERRA SUL - CAPAO ALTO/SC",
-          "data_hora_posicao": "01/12/2026 09:01:26",
-          "lat": -27.9796992,
-          "lon": -50.5120256
+          "referencia": "1.49 km de POSTO FISCAL (CIDASC) CAPAO ALTO - CAPAO ALTO/SC",
+          "data_hora_posicao": "01/12/2026 09:31:26",
+          "lat": -28.197504,
+          "lon": -50.7470592
         },
         "distancia_km": null,
         "proximo": false
@@ -519,5 +463,36 @@
       }
     }
   },
-  "_gerado_em": "2026-12-01T09:17:32"
+  "POA": {
+    "veiculos": [
+      {
+        "manif": "RSL044713-7",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "POA",
+        "dest_city": "PORTO ALEGRE/RS",
+        "placa": "RXW1A77",
+        "motorista": "FERNANDO DE OLIVEIRA",
+        "peso_real_kg": 6899.39,
+        "frete_rs": 5741.37,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "1.49 km de POSTO FISCAL (CIDASC) CAPAO ALTO - CAPAO ALTO/SC",
+          "data_hora_posicao": "01/12/2026 09:31:26",
+          "lat": -28.197504,
+          "lon": -50.7470592
+        },
+        "distancia_km": 203.1,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Rio do Sul": {
+        "peso_kg": 6899.39,
+        "frete_rs": 5741.37,
+        "qtde": 1
+      }
+    }
+  },
+  "_gerado_em": "2026-12-01T09:35:34"
 }
