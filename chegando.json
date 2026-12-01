@@ -14,7 +14,7 @@
         "grupo_origem": "ARR",
         "posicao_raster": {
           "referencia": "0.03 km de EXPRESSO LEOMAR - TUBARÃO/SC (TUB) - TUBARAO/SC",
-          "data_hora_posicao": "01/12/2026 14:29:07",
+          "data_hora_posicao": "01/12/2026 14:41:04",
           "lat": -28.4685551,
           "lon": -49.0189706
         },
@@ -34,7 +34,27 @@
         "grupo_origem": "CRC",
         "posicao_raster": {
           "referencia": "0.03 km de EXPRESSO LEOMAR - TUBARÃO/SC (TUB) - TUBARAO/SC",
-          "data_hora_posicao": "01/12/2026 14:29:07",
+          "data_hora_posicao": "01/12/2026 14:41:04",
+          "lat": -28.4685551,
+          "lon": -49.0189706
+        },
+        "distancia_km": 178.2,
+        "proximo": false
+      },
+      {
+        "manif": "TUB000417-1",
+        "origin_unit": "TUB",
+        "origin_city": "TUBARAO/SC",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "RDY9A53",
+        "motorista": "ONESIO MARTINS",
+        "peso_real_kg": 602.39,
+        "frete_rs": 1701.74,
+        "grupo_origem": "TUB",
+        "posicao_raster": {
+          "referencia": "0.03 km de EXPRESSO LEOMAR - TUBARÃO/SC (TUB) - TUBARAO/SC",
+          "data_hora_posicao": "01/12/2026 14:41:04",
           "lat": -28.4685551,
           "lon": -49.0189706
         },
@@ -51,6 +71,11 @@
       "CRC": {
         "peso_kg": 1276.78,
         "frete_rs": 2496.72,
+        "qtde": 1
+      },
+      "TUB": {
+        "peso_kg": 602.39,
+        "frete_rs": 1701.74,
         "qtde": 1
       }
     }
@@ -69,12 +94,12 @@
         "frete_rs": 2912.34,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "0.17 km de POSTO FLORES APARECIDA - FLORES DA CUNHA/RS",
-          "data_hora_posicao": "01/12/2026 14:29:38",
-          "lat": -29.0281984,
-          "lon": -51.1962368
+          "referencia": "2.02 km de PEDAGIO - FLORES DA CUNHA - FLORES DA CUNHA/RS",
+          "data_hora_posicao": "01/12/2026 14:36:13",
+          "lat": -28.977792,
+          "lon": -51.1786304
         },
-        "distancia_km": 253.1,
+        "distancia_km": 247.6,
         "proximo": false
       },
       {
@@ -89,12 +114,12 @@
         "frete_rs": 615.54,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.17 km de POSTO FLORES APARECIDA - FLORES DA CUNHA/RS",
-          "data_hora_posicao": "01/12/2026 14:29:38",
-          "lat": -29.0281984,
-          "lon": -51.1962368
+          "referencia": "2.02 km de PEDAGIO - FLORES DA CUNHA - FLORES DA CUNHA/RS",
+          "data_hora_posicao": "01/12/2026 14:36:13",
+          "lat": -28.977792,
+          "lon": -51.1786304
         },
-        "distancia_km": 253.1,
+        "distancia_km": 247.6,
         "proximo": false
       }
     ],
@@ -151,12 +176,12 @@
         "frete_rs": 15340.39,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.35 km de SPL CARREFOUR BAIRRO LIMÃO - SAO PAULO/SP",
-          "data_hora_posicao": "01/12/2026 14:30:12",
-          "lat": -23.5143664,
-          "lon": -46.6776832
+          "referencia": "0.52 km de BCV CARREFOUR CASA VERDE - SAO PAULO/SP",
+          "data_hora_posicao": "01/12/2026 14:44:12",
+          "lat": -23.5167696,
+          "lon": -46.6588672
         },
-        "distancia_km": 22.5,
+        "distancia_km": 20.7,
         "proximo": true
       },
       {
@@ -201,13 +226,13 @@
         "frete_rs": 17619.31,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.65 km de BASE DA POLICIA MILITAR - OSASCO/SP",
-          "data_hora_posicao": "01/12/2026 14:30:13",
-          "lat": -23.5811392,
-          "lon": -46.8083104
+          "referencia": "0.06 km de GT - PRE - SAO PAULO/SP",
+          "data_hora_posicao": "01/12/2026 14:44:32",
+          "lat": -23.5181376,
+          "lon": -46.7429504
         },
-        "distancia_km": 37.4,
-        "proximo": false
+        "distancia_km": 29.1,
+        "proximo": true
       },
       {
         "manif": "RSL044710-2",
@@ -221,13 +246,13 @@
         "frete_rs": 5617.13,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.65 km de BASE DA POLICIA MILITAR - OSASCO/SP",
-          "data_hora_posicao": "01/12/2026 14:30:13",
-          "lat": -23.5811392,
-          "lon": -46.8083104
+          "referencia": "0.06 km de GT - PRE - SAO PAULO/SP",
+          "data_hora_posicao": "01/12/2026 14:44:32",
+          "lat": -23.5181376,
+          "lon": -46.7429504
         },
-        "distancia_km": 37.4,
-        "proximo": false
+        "distancia_km": 29.1,
+        "proximo": true
       }
     ],
     "por_origem": {
@@ -257,10 +282,10 @@
         "frete_rs": 976.4,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.17 km de POSTO FLORES APARECIDA - FLORES DA CUNHA/RS",
-          "data_hora_posicao": "01/12/2026 14:29:38",
-          "lat": -29.0281984,
-          "lon": -51.1962368
+          "referencia": "2.02 km de PEDAGIO - FLORES DA CUNHA - FLORES DA CUNHA/RS",
+          "data_hora_posicao": "01/12/2026 14:36:13",
+          "lat": -28.977792,
+          "lon": -51.1786304
         },
         "distancia_km": null,
         "proximo": false
@@ -289,7 +314,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "01/12/2026 14:30:04",
+          "data_hora_posicao": "01/12/2026 14:44:04",
           "lat": -29.1462656,
           "lon": -51.1648608
         },
@@ -320,9 +345,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "14.57 km de PRE - POSTO 03 - LEBON REGIS/SC",
-          "data_hora_posicao": "01/12/2026 14:09:42",
+          "data_hora_posicao": "01/12/2026 14:41:15",
           "lat": -27.029376,
-          "lon": -50.5731328
+          "lon": -50.573184
         },
         "distancia_km": null,
         "proximo": false
@@ -336,5 +361,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-01T14:32:36"
+  "_gerado_em": "2026-12-01T14:47:23"
 }
