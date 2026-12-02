@@ -13,12 +13,12 @@
         "frete_rs": 3566.01,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "2.89 km de LANCHONETE KM 513 - CAJATI/SP",
-          "data_hora_posicao": "01/12/2026 22:26:12",
-          "lat": -24.8304896,
-          "lon": -48.2094848
+          "referencia": "1.36 km de PEDAGIO - CAJATI - CAJATI/SP",
+          "data_hora_posicao": "01/12/2026 22:43:48",
+          "lat": -24.7220192,
+          "lon": -48.069168
         },
-        "distancia_km": 233.0,
+        "distancia_km": 214.4,
         "proximo": false
       },
       {
@@ -34,7 +34,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "01/12/2026 22:28:09",
+          "data_hora_posicao": "01/12/2026 22:44:09",
           "lat": -26.8875008,
           "lon": -48.7211296
         },
@@ -54,7 +54,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "01/12/2026 22:28:09",
+          "data_hora_posicao": "01/12/2026 22:44:09",
           "lat": -26.8875008,
           "lon": -48.7211296
         },
@@ -74,7 +74,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "01/12/2026 22:28:09",
+          "data_hora_posicao": "01/12/2026 22:44:09",
           "lat": -26.8875008,
           "lon": -48.7211296
         },
@@ -94,7 +94,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "01/12/2026 22:29:46",
+          "data_hora_posicao": "01/12/2026 22:43:46",
           "lat": -26.8877184,
           "lon": -48.720704
         },
@@ -140,132 +140,6 @@
       }
     }
   },
-  "ITJ": {
-    "veiculos": [
-      {
-        "manif": "CTB013711-1",
-        "origin_unit": "CTB",
-        "origin_city": "CURITIBA/PR",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "RYD5B26",
-        "motorista": "CELIO PEREIRA",
-        "peso_real_kg": 4373.96,
-        "frete_rs": 4115.28,
-        "grupo_origem": "Curitiba",
-        "posicao_raster": {
-          "referencia": "1.71 km de BENDINI - OPERADOR LOGÍSTICO - PENHA/SC",
-          "data_hora_posicao": "01/12/2026 22:28:25",
-          "lat": -26.8006992,
-          "lon": -48.6789024
-        },
-        "distancia_km": 10.5,
-        "proximo": true
-      },
-      {
-        "manif": "GRU075380-7",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "RXT2B48",
-        "motorista": "ANDRE FILIPI HOLLER",
-        "peso_real_kg": 7268.48,
-        "frete_rs": 7254.29,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "2.01 km de AUTO POSTO FEDERAL - JUQUITIBA/SP",
-          "data_hora_posicao": "01/12/2026 22:28:46",
-          "lat": -24.0016516666667,
-          "lon": -47.1516133333333
-        },
-        "distancia_km": 357.5,
-        "proximo": false
-      },
-      {
-        "manif": "GRU075381-5",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "TQB5A94",
-        "motorista": "NILTON ABEL DA SILVA",
-        "peso_real_kg": 11698.96,
-        "frete_rs": 15048.54,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.82 km de BASE SAU 03 - SERVIÇO DE AJUDA AO USUÁRIO SPMAR - SUZANO/SP",
-          "data_hora_posicao": "01/12/2026 22:28:37",
-          "lat": -23.6218128,
-          "lon": -46.3671584
-        },
-        "distancia_km": 433.4,
-        "proximo": false
-      },
-      {
-        "manif": "POA016329-5",
-        "origin_unit": "POA",
-        "origin_city": "PORTO ALEGRE/RS",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "UMG2D54",
-        "motorista": "DANIEL DE LIMA EUFRAZIO",
-        "peso_real_kg": 4941.24,
-        "frete_rs": 6826.52,
-        "grupo_origem": "Porto Alegre",
-        "posicao_raster": {
-          "referencia": "0.03 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "01/12/2026 22:29:21",
-          "lat": -29.9835424,
-          "lon": -51.1869344
-        },
-        "distancia_km": 420.3,
-        "proximo": false
-      },
-      {
-        "manif": "RSL044731-5",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "RXT0B60",
-        "motorista": "DENIS VICENTIN",
-        "peso_real_kg": 265.8,
-        "frete_rs": 85.01,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "1.34 km de POSTO ZANDONÁ 09 - ASCURRA/SC",
-          "data_hora_posicao": "01/12/2026 22:23:40",
-          "lat": -26.9493636,
-          "lon": -49.3607735
-        },
-        "distancia_km": 63.8,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Curitiba": {
-        "peso_kg": 4373.96,
-        "frete_rs": 4115.28,
-        "qtde": 1
-      },
-      "Guarulhos": {
-        "peso_kg": 18967.44,
-        "frete_rs": 22302.83,
-        "qtde": 2
-      },
-      "Porto Alegre": {
-        "peso_kg": 4941.24,
-        "frete_rs": 6826.52,
-        "qtde": 1
-      },
-      "Rio do Sul": {
-        "peso_kg": 265.8,
-        "frete_rs": 85.01,
-        "qtde": 1
-      }
-    }
-  },
   "RSL": {
     "veiculos": [
       {
@@ -280,12 +154,12 @@
         "frete_rs": 6273.88,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "1.71 km de BENDINI - OPERADOR LOGÍSTICO - PENHA/SC",
-          "data_hora_posicao": "01/12/2026 22:28:25",
-          "lat": -26.8006992,
-          "lon": -48.6789024
+          "referencia": "0.01 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "01/12/2026 22:44:25",
+          "lat": -26.8873824,
+          "lon": -48.7208704
         },
-        "distancia_km": 106.2,
+        "distancia_km": 98.6,
         "proximo": false
       },
       {
@@ -300,12 +174,12 @@
         "frete_rs": 7955.21,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.33 km de RESTAURANTE E LANCHONETE BANDEIRA - CAMPINA GRANDE DO SUL/PR",
-          "data_hora_posicao": "01/12/2026 22:28:36",
-          "lat": -25.0977416666667,
-          "lon": -48.65777
+          "referencia": "1.28 km de BASE OPERACIONAL DA AUTOPISTA RÉGIS BITTENCOURT (BASE 08) - CAMPINA GRANDE DO SUL/PR",
+          "data_hora_posicao": "01/12/2026 22:44:09",
+          "lat": -25.1049266666667,
+          "lon": -48.8392483333333
         },
-        "distancia_km": 254.5,
+        "distancia_km": 247.2,
         "proximo": false
       },
       {
@@ -321,7 +195,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.01 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "01/12/2026 22:28:31",
+          "data_hora_posicao": "01/12/2026 22:44:31",
           "lat": -23.4705856,
           "lon": -46.4620032
         },
@@ -342,6 +216,107 @@
       }
     }
   },
+  "ITJ": {
+    "veiculos": [
+      {
+        "manif": "GRU075380-7",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "RXT2B48",
+        "motorista": "ANDRE FILIPI HOLLER",
+        "peso_real_kg": 7268.48,
+        "frete_rs": 7254.29,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "7.05 km de RESTAURANTE GRAAL JAPONÊS - MIRACATU/SP",
+          "data_hora_posicao": "01/12/2026 22:43:08",
+          "lat": -24.09592,
+          "lon": -47.2565566666667
+        },
+        "distancia_km": 343.4,
+        "proximo": false
+      },
+      {
+        "manif": "GRU075381-5",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "TQB5A94",
+        "motorista": "NILTON ABEL DA SILVA",
+        "peso_real_kg": 11698.96,
+        "frete_rs": 15048.54,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "3.53 km de PEDAGIO - P6 (MAUA) - RIBEIRAO PIRES/SP",
+          "data_hora_posicao": "01/12/2026 22:44:37",
+          "lat": -23.7371248,
+          "lon": -46.4901344
+        },
+        "distancia_km": 415.9,
+        "proximo": false
+      },
+      {
+        "manif": "POA016329-5",
+        "origin_unit": "POA",
+        "origin_city": "PORTO ALEGRE/RS",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "UMG2D54",
+        "motorista": "DANIEL DE LIMA EUFRAZIO",
+        "peso_real_kg": 4941.24,
+        "frete_rs": 6826.52,
+        "grupo_origem": "Porto Alegre",
+        "posicao_raster": {
+          "referencia": "0.03 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
+          "data_hora_posicao": "01/12/2026 22:43:21",
+          "lat": -29.9835424,
+          "lon": -51.1869344
+        },
+        "distancia_km": 420.3,
+        "proximo": false
+      },
+      {
+        "manif": "RSL044731-5",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "RXT0B60",
+        "motorista": "DENIS VICENTIN",
+        "peso_real_kg": 265.8,
+        "frete_rs": 85.01,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.92 km de MAGGIOR TEXTIL - INDAIAL/SC",
+          "data_hora_posicao": "01/12/2026 22:43:29",
+          "lat": -26.8713716,
+          "lon": -49.1981091
+        },
+        "distancia_km": 47.3,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Guarulhos": {
+        "peso_kg": 18967.44,
+        "frete_rs": 22302.83,
+        "qtde": 2
+      },
+      "Porto Alegre": {
+        "peso_kg": 4941.24,
+        "frete_rs": 6826.52,
+        "qtde": 1
+      },
+      "Rio do Sul": {
+        "peso_kg": 265.8,
+        "frete_rs": 85.01,
+        "qtde": 1
+      }
+    }
+  },
   "POA": {
     "veiculos": [
       {
@@ -357,7 +332,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "01/12/2026 22:28:04",
+          "data_hora_posicao": "01/12/2026 22:44:04",
           "lat": -29.9834176,
           "lon": -51.1866432
         },
@@ -388,7 +363,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.04 km de POSTO SERRANO X - CURITIBANOS/SC",
-          "data_hora_posicao": "01/12/2026 22:26:03",
+          "data_hora_posicao": "01/12/2026 22:42:03",
           "lat": -27.3125111,
           "lon": -50.5579693
         },
@@ -418,12 +393,12 @@
         "frete_rs": 3996.34,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.34 km de POSTO ZANDONÁ 09 - ASCURRA/SC",
-          "data_hora_posicao": "01/12/2026 22:23:40",
-          "lat": -26.9493636,
-          "lon": -49.3607735
+          "referencia": "0.92 km de MAGGIOR TEXTIL - INDAIAL/SC",
+          "data_hora_posicao": "01/12/2026 22:43:29",
+          "lat": -26.8713716,
+          "lon": -49.1981091
         },
-        "distancia_km": 158.2,
+        "distancia_km": 149.7,
         "proximo": false
       },
       {
@@ -438,12 +413,12 @@
         "frete_rs": 180.91,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.34 km de POSTO ZANDONÁ 09 - ASCURRA/SC",
-          "data_hora_posicao": "01/12/2026 22:23:40",
-          "lat": -26.9493636,
-          "lon": -49.3607735
+          "referencia": "0.92 km de MAGGIOR TEXTIL - INDAIAL/SC",
+          "data_hora_posicao": "01/12/2026 22:43:29",
+          "lat": -26.8713716,
+          "lon": -49.1981091
         },
-        "distancia_km": 158.2,
+        "distancia_km": 149.7,
         "proximo": false
       }
     ],
@@ -455,5 +430,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-01T22:32:30"
+  "_gerado_em": "2026-12-01T22:47:22"
 }
