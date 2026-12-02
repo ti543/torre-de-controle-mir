@@ -14,9 +14,9 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "02/12/2026 08:00:14",
-          "lat": -26.8876933333333,
-          "lon": -48.720705
+          "data_hora_posicao": "02/12/2026 08:13:53",
+          "lat": -26.887685,
+          "lon": -48.7207233333333
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -33,12 +33,12 @@
         "frete_rs": 15048.54,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.82 km de POSTO MONTE CARLO 01 - TIJUCAS DO SUL/PR",
-          "data_hora_posicao": "02/12/2026 07:58:37",
-          "lat": -25.8448848,
-          "lon": -49.0739296
+          "referencia": "1 km de AREA DE ESCAPE BR 376 - GUARATUBA/PR",
+          "data_hora_posicao": "02/12/2026 08:14:53",
+          "lat": -25.8723952,
+          "lon": -48.9368736
         },
-        "distancia_km": 121.1,
+        "distancia_km": 114.9,
         "proximo": false
       },
       {
@@ -69,7 +69,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "02/12/2026 07:59:21",
+          "data_hora_posicao": "02/12/2026 08:13:21",
           "lat": -26.8873824,
           "lon": -48.7211232
         },
@@ -104,12 +104,12 @@
         "frete_rs": 5836.09,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "1.02 km de BASE OPERACIONAL DA AUTOPISTA RÉGIS BITTENCOURT (BASE 08) - CAMPINA GRANDE DO SUL/PR",
-          "data_hora_posicao": "02/12/2026 07:58:31",
-          "lat": -25.1005312,
-          "lon": -48.82624
+          "referencia": "0.58 km de POSTO MAHLE CAMPINA (MESMO LUGAR) - CAMPINA GRANDE DO SUL/PR",
+          "data_hora_posicao": "02/12/2026 08:14:31",
+          "lat": -25.2233264,
+          "lon": -48.9060928
         },
-        "distancia_km": 248.1,
+        "distancia_km": 232.6,
         "proximo": false
       },
       {
@@ -124,12 +124,12 @@
         "frete_rs": 9518.34,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.38 km de POSTO REPRESA - CAMPINA GRANDE DO SUL/PR",
-          "data_hora_posicao": "02/12/2026 07:58:12",
-          "lat": -25.175352,
-          "lon": -48.8702208
+          "referencia": "0.29 km de SUPERMERCADO DO CAMINHONEIRO - QUATRO BARRAS/PR",
+          "data_hora_posicao": "02/12/2026 08:14:12",
+          "lat": -25.3035968,
+          "lon": -48.9576672
         },
-        "distancia_km": 238.8,
+        "distancia_km": 222.5,
         "proximo": false
       },
       {
@@ -172,12 +172,37 @@
         "posicao_raster": null,
         "distancia_km": null,
         "proximo": false
+      },
+      {
+        "manif": "RSL044734-0",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "TBO",
+        "dest_city": "TIMBO/SC",
+        "placa": "UMG2C94",
+        "motorista": "FELIPE ALVES DOS SANTOS",
+        "peso_real_kg": 733.31,
+        "frete_rs": 562.51,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.14 km de POSTO DO ENCONTRO - RIO DO SUL/SC",
+          "data_hora_posicao": "02/12/2026 08:13:06",
+          "lat": -27.2028064,
+          "lon": -49.6345824
+        },
+        "distancia_km": null,
+        "proximo": false
       }
     ],
     "por_origem": {
       "Guarulhos": {
         "peso_kg": 13113.91,
         "frete_rs": 12760.41,
+        "qtde": 1
+      },
+      "Rio do Sul": {
+        "peso_kg": 733.31,
+        "frete_rs": 562.51,
         "qtde": 1
       }
     }
@@ -196,12 +221,12 @@
         "frete_rs": 16373.97,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "4.19 km de PEDAGIO - JUQUIA - JUQUIA/SP",
-          "data_hora_posicao": "02/12/2026 08:00:09",
-          "lat": -24.4125216,
-          "lon": -47.7550048
+          "referencia": "0.47 km de POSTO FASE QUATTRO - JUQUIA/SP",
+          "data_hora_posicao": "02/12/2026 08:12:09",
+          "lat": -24.3318832,
+          "lon": -47.634416
         },
-        "distancia_km": 168.0,
+        "distancia_km": 152.9,
         "proximo": false
       },
       {
@@ -216,12 +241,12 @@
         "frete_rs": 9301.65,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "4.19 km de PEDAGIO - JUQUIA - JUQUIA/SP",
-          "data_hora_posicao": "02/12/2026 08:00:09",
-          "lat": -24.4125216,
-          "lon": -47.7550048
+          "referencia": "0.47 km de POSTO FASE QUATTRO - JUQUIA/SP",
+          "data_hora_posicao": "02/12/2026 08:12:09",
+          "lat": -24.3318832,
+          "lon": -47.634416
         },
-        "distancia_km": 168.0,
+        "distancia_km": 152.9,
         "proximo": false
       },
       {
@@ -236,12 +261,12 @@
         "frete_rs": 230.53,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "4.19 km de PEDAGIO - JUQUIA - JUQUIA/SP",
-          "data_hora_posicao": "02/12/2026 08:00:09",
-          "lat": -24.4125216,
-          "lon": -47.7550048
+          "referencia": "0.47 km de POSTO FASE QUATTRO - JUQUIA/SP",
+          "data_hora_posicao": "02/12/2026 08:12:09",
+          "lat": -24.3318832,
+          "lon": -47.634416
         },
-        "distancia_km": 168.0,
+        "distancia_km": 152.9,
         "proximo": false
       },
       {
@@ -256,12 +281,12 @@
         "frete_rs": 18591.76,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.26 km de LAVADOR PIPOCA - JUQUIA/SP",
-          "data_hora_posicao": "02/12/2026 07:59:57",
-          "lat": -24.3578064,
-          "lon": -47.685744
+          "referencia": "0.21 km de DO VALE PNEUS E RECAPAGEM - MIRACATU/SP",
+          "data_hora_posicao": "02/12/2026 08:13:46",
+          "lat": -24.314272,
+          "lon": -47.5205664
         },
-        "distancia_km": 158.7,
+        "distancia_km": 142.8,
         "proximo": false
       },
       {
@@ -276,12 +301,12 @@
         "frete_rs": 8839.97,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.26 km de LAVADOR PIPOCA - JUQUIA/SP",
-          "data_hora_posicao": "02/12/2026 07:59:57",
-          "lat": -24.3578064,
-          "lon": -47.685744
+          "referencia": "0.21 km de DO VALE PNEUS E RECAPAGEM - MIRACATU/SP",
+          "data_hora_posicao": "02/12/2026 08:13:46",
+          "lat": -24.314272,
+          "lon": -47.5205664
         },
-        "distancia_km": 158.7,
+        "distancia_km": 142.8,
         "proximo": false
       },
       {
@@ -362,12 +387,12 @@
         "frete_rs": 2720.94,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.11 km de POSTO CONSUL DIVISA - GUARATUBA/PR",
-          "data_hora_posicao": "02/12/2026 07:52:39",
-          "lat": -25.9807643,
-          "lon": -48.8869105
+          "referencia": "1.44 km de RESTAURANTE RODA DÁGUA - GUARATUBA/PR",
+          "data_hora_posicao": "02/12/2026 08:14:26",
+          "lat": -25.9606066,
+          "lon": -48.8995978
         },
-        "distancia_km": 64.9,
+        "distancia_km": 62.4,
         "proximo": false
       },
       {
@@ -382,12 +407,12 @@
         "frete_rs": 3996.34,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.11 km de POSTO CONSUL DIVISA - GUARATUBA/PR",
-          "data_hora_posicao": "02/12/2026 07:52:39",
-          "lat": -25.9807643,
-          "lon": -48.8869105
+          "referencia": "1.44 km de RESTAURANTE RODA DÁGUA - GUARATUBA/PR",
+          "data_hora_posicao": "02/12/2026 08:14:26",
+          "lat": -25.9606066,
+          "lon": -48.8995978
         },
-        "distancia_km": 64.9,
+        "distancia_km": 62.4,
         "proximo": false
       },
       {
@@ -402,12 +427,12 @@
         "frete_rs": 180.91,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.11 km de POSTO CONSUL DIVISA - GUARATUBA/PR",
-          "data_hora_posicao": "02/12/2026 07:52:39",
-          "lat": -25.9807643,
-          "lon": -48.8869105
+          "referencia": "1.44 km de RESTAURANTE RODA DÁGUA - GUARATUBA/PR",
+          "data_hora_posicao": "02/12/2026 08:14:26",
+          "lat": -25.9606066,
+          "lon": -48.8995978
         },
-        "distancia_km": 64.9,
+        "distancia_km": 62.4,
         "proximo": false
       }
     ],
@@ -439,9 +464,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "02/12/2026 08:00:03",
-          "lat": -29.9833664,
-          "lon": -51.1867168
+          "data_hora_posicao": "02/12/2026 08:14:03",
+          "lat": -29.9834176,
+          "lon": -51.1866272
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -459,7 +484,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "02/12/2026 07:56:32",
+          "data_hora_posicao": "02/12/2026 08:14:32",
           "lat": -27.823792,
           "lon": -50.362816
         },
@@ -489,10 +514,10 @@
         "frete_rs": 7092.28,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.33 km de MEDCHAP DISTRIBUIDORA DE MEDICAMENTOS - CURITIBANOS/SC",
-          "data_hora_posicao": "02/12/2026 07:53:02",
-          "lat": -27.2928578,
-          "lon": -50.5942941
+          "referencia": "1.78 km de POSTO TOMASONI - CURITIBANOS/SC",
+          "data_hora_posicao": "02/12/2026 08:13:28",
+          "lat": -27.2651295,
+          "lon": -50.5997356
         },
         "distancia_km": null,
         "proximo": false
@@ -503,6 +528,57 @@
         "peso_kg": 4583.32,
         "frete_rs": 7092.28,
         "qtde": 1
+      }
+    }
+  },
+  "CMP": {
+    "veiculos": [
+      {
+        "manif": "RSL044733-1",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "CMP",
+        "dest_city": "CAMPINAS/SP",
+        "placa": "UMG2C94",
+        "motorista": "FELIPE ALVES DOS SANTOS",
+        "peso_real_kg": 12249.82,
+        "frete_rs": 18826.5,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.14 km de POSTO DO ENCONTRO - RIO DO SUL/SC",
+          "data_hora_posicao": "02/12/2026 08:13:06",
+          "lat": -27.2028064,
+          "lon": -49.6345824
+        },
+        "distancia_km": null,
+        "proximo": false
+      },
+      {
+        "manif": "RSL044735-8",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "CMP",
+        "dest_city": "CAMPINAS/SP",
+        "placa": "UMG2C94",
+        "motorista": "FELIPE ALVES DOS SANTOS",
+        "peso_real_kg": 852.9,
+        "frete_rs": 938.58,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.14 km de POSTO DO ENCONTRO - RIO DO SUL/SC",
+          "data_hora_posicao": "02/12/2026 08:13:06",
+          "lat": -27.2028064,
+          "lon": -49.6345824
+        },
+        "distancia_km": null,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Rio do Sul": {
+        "peso_kg": 13102.72,
+        "frete_rs": 19765.08,
+        "qtde": 2
       }
     }
   },
@@ -521,7 +597,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "02/12/2026 07:56:32",
+          "data_hora_posicao": "02/12/2026 08:14:32",
           "lat": -27.823792,
           "lon": -50.362816
         },
@@ -552,7 +628,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "02/12/2026 07:56:32",
+          "data_hora_posicao": "02/12/2026 08:14:32",
           "lat": -27.823792,
           "lon": -50.362816
         },
@@ -572,7 +648,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "02/12/2026 07:56:32",
+          "data_hora_posicao": "02/12/2026 08:14:32",
           "lat": -27.823792,
           "lon": -50.362816
         },
@@ -588,5 +664,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-02T08:02:35"
+  "_gerado_em": "2026-12-02T08:17:37"
 }
