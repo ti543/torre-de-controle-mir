@@ -13,10 +13,10 @@
         "frete_rs": 220.31,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "10.9 km de POSTO FISCAL (CIDASC) CAPAO ALTO - CAPAO ALTO/SC",
-          "data_hora_posicao": "02/12/2026 17:43:48",
-          "lat": -28.153472,
-          "lon": -50.6646784
+          "referencia": "4.33 km de PRF - CAPÃO ALTO/SC - CAPAO ALTO/SC",
+          "data_hora_posicao": "02/12/2026 17:53:48",
+          "lat": -28.0682496,
+          "lon": -50.5767168
         },
         "distancia_km": null,
         "proximo": false
@@ -33,10 +33,10 @@
         "frete_rs": 2437.82,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "10.9 km de POSTO FISCAL (CIDASC) CAPAO ALTO - CAPAO ALTO/SC",
-          "data_hora_posicao": "02/12/2026 17:43:48",
-          "lat": -28.153472,
-          "lon": -50.6646784
+          "referencia": "4.33 km de PRF - CAPÃO ALTO/SC - CAPAO ALTO/SC",
+          "data_hora_posicao": "02/12/2026 17:53:48",
+          "lat": -28.0682496,
+          "lon": -50.5767168
         },
         "distancia_km": null,
         "proximo": false
@@ -69,12 +69,12 @@
         "frete_rs": 133.07,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "10.9 km de POSTO FISCAL (CIDASC) CAPAO ALTO - CAPAO ALTO/SC",
-          "data_hora_posicao": "02/12/2026 17:43:48",
-          "lat": -28.153472,
-          "lon": -50.6646784
+          "referencia": "4.33 km de PRF - CAPÃO ALTO/SC - CAPAO ALTO/SC",
+          "data_hora_posicao": "02/12/2026 17:53:48",
+          "lat": -28.0682496,
+          "lon": -50.5767168
         },
-        "distancia_km": 145.2,
+        "distancia_km": 132.4,
         "proximo": false
       },
       {
@@ -89,12 +89,32 @@
         "frete_rs": 12172.28,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "1.71 km de POSTO BATALHA - ITAPECERICA DA SERRA/SP",
-          "data_hora_posicao": "02/12/2026 17:44:32",
-          "lat": -23.72564,
-          "lon": -46.8930784
+          "referencia": "0.64 km de POSTO 41 - ITAPECERICA DA SERRA/SP",
+          "data_hora_posicao": "02/12/2026 17:58:32",
+          "lat": -23.7590528,
+          "lon": -46.9033664
         },
-        "distancia_km": 475.7,
+        "distancia_km": 472.1,
+        "proximo": false
+      },
+      {
+        "manif": "JCB000020-5",
+        "origin_unit": "JCB",
+        "origin_city": "JOACABA/SC",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "RXU6I96",
+        "motorista": "JEAN CARLOS VINICIOS FRANZOI",
+        "peso_real_kg": 387.58,
+        "frete_rs": 643.08,
+        "grupo_origem": "JCB",
+        "posicao_raster": {
+          "referencia": "1.19 km de MULTIEXPRESS - JOACABA/SC",
+          "data_hora_posicao": "02/12/2026 17:59:58",
+          "lat": -27.2058636,
+          "lon": -51.5013618
+        },
+        "distancia_km": 183.1,
         "proximo": false
       },
       {
@@ -109,12 +129,12 @@
         "frete_rs": 3954.23,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "10.9 km de POSTO FISCAL (CIDASC) CAPAO ALTO - CAPAO ALTO/SC",
-          "data_hora_posicao": "02/12/2026 17:43:48",
-          "lat": -28.153472,
-          "lon": -50.6646784
+          "referencia": "4.33 km de PRF - CAPÃO ALTO/SC - CAPAO ALTO/SC",
+          "data_hora_posicao": "02/12/2026 17:53:48",
+          "lat": -28.0682496,
+          "lon": -50.5767168
         },
-        "distancia_km": 145.2,
+        "distancia_km": 132.4,
         "proximo": false
       }
     ],
@@ -127,6 +147,11 @@
       "Guarulhos": {
         "peso_kg": 5986.12,
         "frete_rs": 12172.28,
+        "qtde": 1
+      },
+      "JCB": {
+        "peso_kg": 387.58,
+        "frete_rs": 643.08,
         "qtde": 1
       },
       "Porto Alegre": {
@@ -150,10 +175,10 @@
         "frete_rs": 284.75,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.64 km de MECANICA - TIJUCAS DO SUL/PR",
-          "data_hora_posicao": "02/12/2026 17:43:06",
-          "lat": -25.8535072,
-          "lon": -48.9650656
+          "referencia": "1.73 km de POSTO MONTE CARLO 01 - TIJUCAS DO SUL/PR",
+          "data_hora_posicao": "02/12/2026 17:59:06",
+          "lat": -25.8460576,
+          "lon": -49.083056
         },
         "distancia_km": null,
         "proximo": false
@@ -170,10 +195,10 @@
         "frete_rs": 18826.5,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.64 km de MECANICA - TIJUCAS DO SUL/PR",
-          "data_hora_posicao": "02/12/2026 17:43:06",
-          "lat": -25.8535072,
-          "lon": -48.9650656
+          "referencia": "1.73 km de POSTO MONTE CARLO 01 - TIJUCAS DO SUL/PR",
+          "data_hora_posicao": "02/12/2026 17:59:06",
+          "lat": -25.8460576,
+          "lon": -49.083056
         },
         "distancia_km": null,
         "proximo": false
@@ -190,10 +215,10 @@
         "frete_rs": 938.58,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.64 km de MECANICA - TIJUCAS DO SUL/PR",
-          "data_hora_posicao": "02/12/2026 17:43:06",
-          "lat": -25.8535072,
-          "lon": -48.9650656
+          "referencia": "1.73 km de POSTO MONTE CARLO 01 - TIJUCAS DO SUL/PR",
+          "data_hora_posicao": "02/12/2026 17:59:06",
+          "lat": -25.8460576,
+          "lon": -49.083056
         },
         "distancia_km": null,
         "proximo": false
@@ -210,10 +235,10 @@
         "frete_rs": 1722.01,
         "grupo_origem": "Timbó",
         "posicao_raster": {
-          "referencia": "0.64 km de MECANICA - TIJUCAS DO SUL/PR",
-          "data_hora_posicao": "02/12/2026 17:43:06",
-          "lat": -25.8535072,
-          "lon": -48.9650656
+          "referencia": "1.73 km de POSTO MONTE CARLO 01 - TIJUCAS DO SUL/PR",
+          "data_hora_posicao": "02/12/2026 17:59:06",
+          "lat": -25.8460576,
+          "lon": -49.083056
         },
         "distancia_km": null,
         "proximo": false
@@ -252,7 +277,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "02/12/2026 17:43:21",
+          "data_hora_posicao": "02/12/2026 17:59:21",
           "lat": -26.8874368,
           "lon": -48.7210624
         },
@@ -268,36 +293,5 @@
       }
     }
   },
-  "JCB": {
-    "veiculos": [
-      {
-        "manif": "RSL044720-0",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "JCB",
-        "dest_city": "JOACABA/SC",
-        "placa": "RXU6I96",
-        "motorista": "RENATO REIS RIBEIRO",
-        "peso_real_kg": 4583.32,
-        "frete_rs": 7092.28,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.06 km de REUNIDAS TURISMO S/A - JB1 - JOACABA/SC",
-          "data_hora_posicao": "02/12/2026 17:44:28",
-          "lat": -27.184583,
-          "lon": -51.5197526
-        },
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Rio do Sul": {
-        "peso_kg": 4583.32,
-        "frete_rs": 7092.28,
-        "qtde": 1
-      }
-    }
-  },
-  "_gerado_em": "2026-12-02T17:47:29"
+  "_gerado_em": "2026-12-02T18:02:30"
 }
