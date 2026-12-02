@@ -14,7 +14,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "02/12/2026 13:28:37",
+          "data_hora_posicao": "02/12/2026 13:44:37",
           "lat": -26.8877088,
           "lon": -48.720688
         },
@@ -34,7 +34,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "02/12/2026 13:29:21",
+          "data_hora_posicao": "02/12/2026 13:45:21",
           "lat": -26.887408,
           "lon": -48.7211488
         },
@@ -69,13 +69,13 @@
         "frete_rs": 5836.09,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "1.55 km de POSTO FERRARI - ASCURRA/SC",
-          "data_hora_posicao": "02/12/2026 13:25:52",
-          "lat": -26.9788928,
-          "lon": -49.3700096
+          "referencia": "4.25 km de POSTO PILÃO - IBIRAMA - IBIRAMA/SC",
+          "data_hora_posicao": "02/12/2026 13:45:08",
+          "lat": -27.0807232,
+          "lon": -49.4405984
         },
-        "distancia_km": 37.5,
-        "proximo": false
+        "distancia_km": 24.9,
+        "proximo": true
       },
       {
         "manif": "GRU075386-6",
@@ -89,12 +89,12 @@
         "frete_rs": 9518.34,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.69 km de POSTO PILÃO - IBIRAMA - IBIRAMA/SC",
-          "data_hora_posicao": "02/12/2026 13:28:12",
-          "lat": -27.0859776,
-          "lon": -49.4789472
+          "referencia": "0.02 km de POSTO RUSSI - LONTRAS/SC",
+          "data_hora_posicao": "02/12/2026 13:44:12",
+          "lat": -27.1357696,
+          "lon": -49.543584
         },
-        "distancia_km": 21.5,
+        "distancia_km": 13.1,
         "proximo": true
       },
       {
@@ -124,12 +124,12 @@
         "frete_rs": 3954.23,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.36 km de PCP SERVIÇOS DE CORTE AÇO LTDA - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "02/12/2026 13:28:03",
-          "lat": -29.1496448,
-          "lon": -51.1852736
+          "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "02/12/2026 13:44:03",
+          "lat": -29.1463808,
+          "lon": -51.1648864
         },
-        "distancia_km": 263.4,
+        "distancia_km": 261.9,
         "proximo": false
       }
     ],
@@ -192,77 +192,6 @@
       }
     }
   },
-  "GRU": {
-    "veiculos": [
-      {
-        "manif": "ITJ024285-3",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "TPV8F30",
-        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
-        "peso_real_kg": 15927.73,
-        "frete_rs": 16373.97,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.08 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "02/12/2026 13:29:57",
-          "lat": -23.4708208,
-          "lon": -46.4613344
-        },
-        "distancia_km": 0.1,
-        "proximo": true
-      },
-      {
-        "manif": "ITJ024287-0",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "TPV8F30",
-        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
-        "peso_real_kg": 5786.0,
-        "frete_rs": 9301.65,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.08 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "02/12/2026 13:29:57",
-          "lat": -23.4708208,
-          "lon": -46.4613344
-        },
-        "distancia_km": 0.1,
-        "proximo": true
-      },
-      {
-        "manif": "ITJ024288-8",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "TPV8F30",
-        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
-        "peso_real_kg": 150.0,
-        "frete_rs": 230.53,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.08 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "02/12/2026 13:29:57",
-          "lat": -23.4708208,
-          "lon": -46.4613344
-        },
-        "distancia_km": 0.1,
-        "proximo": true
-      }
-    ],
-    "por_origem": {
-      "Itajaí": {
-        "peso_kg": 21863.73,
-        "frete_rs": 25906.149999999998,
-        "qtde": 3
-      }
-    }
-  },
   "FLN": {
     "veiculos": [
       {
@@ -278,7 +207,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.93 km de POSTOS GALO ARIRIÚ - PALHOCA/SC",
-          "data_hora_posicao": "02/12/2026 13:26:38",
+          "data_hora_posicao": "02/12/2026 13:42:48",
           "lat": -27.6744206,
           "lon": -48.6978385
         },
@@ -308,10 +237,10 @@
         "frete_rs": 207.49,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "02/12/2026 13:29:08",
-          "lat": -29.1464,
-          "lon": -51.164832
+          "referencia": "0 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "02/12/2026 13:44:32",
+          "lat": -29.14632,
+          "lon": -51.1648672
         },
         "distancia_km": 93.1,
         "proximo": false
@@ -328,10 +257,10 @@
         "frete_rs": 4136.98,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "02/12/2026 13:29:08",
-          "lat": -29.1464,
-          "lon": -51.164832
+          "referencia": "0 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "02/12/2026 13:44:32",
+          "lat": -29.14632,
+          "lon": -51.1648672
         },
         "distancia_km": 93.1,
         "proximo": false
@@ -364,10 +293,10 @@
         "frete_rs": 1433.38,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.36 km de PCP SERVIÇOS DE CORTE AÇO LTDA - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "02/12/2026 13:28:03",
-          "lat": -29.1496448,
-          "lon": -51.1852736
+          "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "02/12/2026 13:44:03",
+          "lat": -29.1463808,
+          "lon": -51.1648864
         },
         "distancia_km": null,
         "proximo": false
@@ -384,10 +313,10 @@
         "frete_rs": 569.05,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.36 km de PCP SERVIÇOS DE CORTE AÇO LTDA - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "02/12/2026 13:28:03",
-          "lat": -29.1496448,
-          "lon": -51.1852736
+          "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "02/12/2026 13:44:03",
+          "lat": -29.1463808,
+          "lon": -51.1648864
         },
         "distancia_km": null,
         "proximo": false
@@ -404,10 +333,10 @@
         "frete_rs": 2335.01,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "02/12/2026 13:29:08",
-          "lat": -29.1464,
-          "lon": -51.164832
+          "referencia": "0 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "02/12/2026 13:44:32",
+          "lat": -29.14632,
+          "lon": -51.1648672
         },
         "distancia_km": null,
         "proximo": false
@@ -440,10 +369,10 @@
         "frete_rs": 2437.82,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.36 km de PCP SERVIÇOS DE CORTE AÇO LTDA - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "02/12/2026 13:28:03",
-          "lat": -29.1496448,
-          "lon": -51.1852736
+          "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "02/12/2026 13:44:03",
+          "lat": -29.1463808,
+          "lon": -51.1648864
         },
         "distancia_km": null,
         "proximo": false
@@ -472,7 +401,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.02 km de REUNIDAS TURISMO S/A - JB1 - JOACABA/SC",
-          "data_hora_posicao": "02/12/2026 13:29:00",
+          "data_hora_posicao": "02/12/2026 13:45:00",
           "lat": -27.1842536,
           "lon": -51.5198765
         },
@@ -503,7 +432,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "02/12/2026 13:29:06",
+          "data_hora_posicao": "02/12/2026 13:45:06",
           "lat": -26.8875936,
           "lon": -48.7207552
         },
@@ -523,7 +452,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "02/12/2026 13:29:06",
+          "data_hora_posicao": "02/12/2026 13:45:06",
           "lat": -26.8875936,
           "lon": -48.7207552
         },
@@ -543,7 +472,7 @@
         "grupo_origem": "Timbó",
         "posicao_raster": {
           "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "02/12/2026 13:29:06",
+          "data_hora_posicao": "02/12/2026 13:45:06",
           "lat": -26.8875936,
           "lon": -48.7207552
         },
@@ -564,5 +493,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-02T13:32:29"
+  "_gerado_em": "2026-12-02T13:47:30"
 }
