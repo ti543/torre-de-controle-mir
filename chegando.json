@@ -13,10 +13,10 @@
         "frete_rs": 220.31,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "2.14 km de RASIP AGRO PASTORIL S/A - VACARIA/RS",
-          "data_hora_posicao": "02/12/2026 17:00:03",
-          "lat": -28.451968,
-          "lon": -50.8829504
+          "referencia": "4.93 km de POSTO BERNARDI - VACARIA/RS",
+          "data_hora_posicao": "02/12/2026 17:14:03",
+          "lat": -28.3240864,
+          "lon": -50.8058688
         },
         "distancia_km": null,
         "proximo": false
@@ -33,10 +33,10 @@
         "frete_rs": 2437.82,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "2.14 km de RASIP AGRO PASTORIL S/A - VACARIA/RS",
-          "data_hora_posicao": "02/12/2026 17:00:03",
-          "lat": -28.451968,
-          "lon": -50.8829504
+          "referencia": "4.93 km de POSTO BERNARDI - VACARIA/RS",
+          "data_hora_posicao": "02/12/2026 17:14:03",
+          "lat": -28.3240864,
+          "lon": -50.8058688
         },
         "distancia_km": null,
         "proximo": false
@@ -69,12 +69,12 @@
         "frete_rs": 133.07,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "2.14 km de RASIP AGRO PASTORIL S/A - VACARIA/RS",
-          "data_hora_posicao": "02/12/2026 17:00:03",
-          "lat": -28.451968,
-          "lon": -50.8829504
+          "referencia": "4.93 km de POSTO BERNARDI - VACARIA/RS",
+          "data_hora_posicao": "02/12/2026 17:14:03",
+          "lat": -28.3240864,
+          "lon": -50.8058688
         },
-        "distancia_km": 184.1,
+        "distancia_km": 168.5,
         "proximo": false
       },
       {
@@ -90,7 +90,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.14 km de CLE - CENTRO LOGÍSTICO EMBU - EMBU DAS ARTES/SP",
-          "data_hora_posicao": "02/12/2026 16:58:32",
+          "data_hora_posicao": "02/12/2026 17:14:32",
           "lat": -23.6782336,
           "lon": -46.8580704
         },
@@ -109,12 +109,12 @@
         "frete_rs": 3954.23,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "2.14 km de RASIP AGRO PASTORIL S/A - VACARIA/RS",
-          "data_hora_posicao": "02/12/2026 17:00:03",
-          "lat": -28.451968,
-          "lon": -50.8829504
+          "referencia": "4.93 km de POSTO BERNARDI - VACARIA/RS",
+          "data_hora_posicao": "02/12/2026 17:14:03",
+          "lat": -28.3240864,
+          "lon": -50.8058688
         },
-        "distancia_km": 184.1,
+        "distancia_km": 168.5,
         "proximo": false
       }
     ],
@@ -136,62 +136,6 @@
       }
     }
   },
-  "ITJ": {
-    "veiculos": [
-      {
-        "manif": "FLN000145-7",
-        "origin_unit": "FLN",
-        "origin_city": "PALHOCA/SC",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "RDW1H87",
-        "motorista": "SEVERINO MIRANDA",
-        "peso_real_kg": 97.6,
-        "frete_rs": 347.65,
-        "grupo_origem": "FLN",
-        "posicao_raster": {
-          "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "02/12/2026 16:59:53",
-          "lat": -26.887722,
-          "lon": -48.7206295
-        },
-        "distancia_km": 0.1,
-        "proximo": true
-      },
-      {
-        "manif": "POA016329-5",
-        "origin_unit": "POA",
-        "origin_city": "PORTO ALEGRE/RS",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "UMG2D54",
-        "motorista": "DANIEL DE LIMA EUFRAZIO",
-        "peso_real_kg": 4941.24,
-        "frete_rs": 6826.52,
-        "grupo_origem": "Porto Alegre",
-        "posicao_raster": {
-          "referencia": "0.01 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "02/12/2026 16:59:21",
-          "lat": -26.8873696,
-          "lon": -48.7211328
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      }
-    ],
-    "por_origem": {
-      "FLN": {
-        "peso_kg": 97.6,
-        "frete_rs": 347.65,
-        "qtde": 1
-      },
-      "Porto Alegre": {
-        "peso_kg": 4941.24,
-        "frete_rs": 6826.52,
-        "qtde": 1
-      }
-    }
-  },
   "CMP": {
     "veiculos": [
       {
@@ -206,10 +150,10 @@
         "frete_rs": 284.75,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "1.39 km de RESTAURANTE RODA DÁGUA - GUARATUBA/PR",
-          "data_hora_posicao": "02/12/2026 16:59:06",
-          "lat": -25.9609104,
-          "lon": -48.8991712
+          "referencia": "0.86 km de RESTAURANTE DO GAÚCHO - GUARATUBA/PR",
+          "data_hora_posicao": "02/12/2026 17:15:06",
+          "lat": -25.9314864,
+          "lon": -48.910832
         },
         "distancia_km": null,
         "proximo": false
@@ -226,10 +170,10 @@
         "frete_rs": 18826.5,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.39 km de RESTAURANTE RODA DÁGUA - GUARATUBA/PR",
-          "data_hora_posicao": "02/12/2026 16:59:06",
-          "lat": -25.9609104,
-          "lon": -48.8991712
+          "referencia": "0.86 km de RESTAURANTE DO GAÚCHO - GUARATUBA/PR",
+          "data_hora_posicao": "02/12/2026 17:15:06",
+          "lat": -25.9314864,
+          "lon": -48.910832
         },
         "distancia_km": null,
         "proximo": false
@@ -246,10 +190,10 @@
         "frete_rs": 938.58,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.39 km de RESTAURANTE RODA DÁGUA - GUARATUBA/PR",
-          "data_hora_posicao": "02/12/2026 16:59:06",
-          "lat": -25.9609104,
-          "lon": -48.8991712
+          "referencia": "0.86 km de RESTAURANTE DO GAÚCHO - GUARATUBA/PR",
+          "data_hora_posicao": "02/12/2026 17:15:06",
+          "lat": -25.9314864,
+          "lon": -48.910832
         },
         "distancia_km": null,
         "proximo": false
@@ -266,10 +210,10 @@
         "frete_rs": 1722.01,
         "grupo_origem": "Timbó",
         "posicao_raster": {
-          "referencia": "1.39 km de RESTAURANTE RODA DÁGUA - GUARATUBA/PR",
-          "data_hora_posicao": "02/12/2026 16:59:06",
-          "lat": -25.9609104,
-          "lon": -48.8991712
+          "referencia": "0.86 km de RESTAURANTE DO GAÚCHO - GUARATUBA/PR",
+          "data_hora_posicao": "02/12/2026 17:15:06",
+          "lat": -25.9314864,
+          "lon": -48.910832
         },
         "distancia_km": null,
         "proximo": false
@@ -308,7 +252,7 @@
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
           "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "02/12/2026 17:00:17",
+          "data_hora_posicao": "02/12/2026 17:14:32",
           "lat": -29.9834656,
           "lon": -51.1867456
         },
@@ -328,7 +272,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "02/12/2026 17:00:17",
+          "data_hora_posicao": "02/12/2026 17:14:32",
           "lat": -29.9834656,
           "lon": -51.1867456
         },
@@ -349,6 +293,37 @@
       }
     }
   },
+  "ITJ": {
+    "veiculos": [
+      {
+        "manif": "POA016329-5",
+        "origin_unit": "POA",
+        "origin_city": "PORTO ALEGRE/RS",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "UMG2D54",
+        "motorista": "DANIEL DE LIMA EUFRAZIO",
+        "peso_real_kg": 4941.24,
+        "frete_rs": 6826.52,
+        "grupo_origem": "Porto Alegre",
+        "posicao_raster": {
+          "referencia": "0.01 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "02/12/2026 17:15:21",
+          "lat": -26.8873696,
+          "lon": -48.7211328
+        },
+        "distancia_km": 0.0,
+        "proximo": true
+      }
+    ],
+    "por_origem": {
+      "Porto Alegre": {
+        "peso_kg": 4941.24,
+        "frete_rs": 6826.52,
+        "qtde": 1
+      }
+    }
+  },
   "JCB": {
     "veiculos": [
       {
@@ -364,7 +339,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.06 km de REUNIDAS TURISMO S/A - JB1 - JOACABA/SC",
-          "data_hora_posicao": "02/12/2026 16:58:00",
+          "data_hora_posicao": "02/12/2026 17:14:00",
           "lat": -27.184688,
           "lon": -51.5197921
         },
@@ -380,36 +355,5 @@
       }
     }
   },
-  "GRU": {
-    "veiculos": [
-      {
-        "manif": "RSL044753-6",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "SXM8A25",
-        "motorista": "CLAUDIOMIRO CORREA",
-        "peso_real_kg": 27501.41,
-        "frete_rs": 18664.75,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.22 km de POSTO ESTRELA - GASPAR/SC",
-          "data_hora_posicao": "02/12/2026 16:59:06",
-          "lat": -26.9147072,
-          "lon": -48.972656
-        },
-        "distancia_km": 458.7,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Rio do Sul": {
-        "peso_kg": 27501.41,
-        "frete_rs": 18664.75,
-        "qtde": 1
-      }
-    }
-  },
-  "_gerado_em": "2026-12-02T17:02:31"
+  "_gerado_em": "2026-12-02T17:17:28"
 }
