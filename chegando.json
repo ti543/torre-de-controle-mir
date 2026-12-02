@@ -13,12 +13,12 @@
         "frete_rs": 7785.73,
         "grupo_origem": "Campinas",
         "posicao_raster": {
-          "referencia": "0.27 km de CPS CARREFOUR CAMPINAS DOM PEDRO - CAMPINAS/SP",
-          "data_hora_posicao": "02/12/2026 18:43:05",
-          "lat": -22.8516516666667,
-          "lon": -47.02697
+          "referencia": "3.32 km de ÁREA DE DESCANSO PARA CAMINHONEIROS - ITATIBA/SP",
+          "data_hora_posicao": "02/12/2026 18:59:41",
+          "lat": -22.935185,
+          "lon": -46.8970283333333
         },
-        "distancia_km": 89.8,
+        "distancia_km": 74.3,
         "proximo": false
       },
       {
@@ -33,12 +33,32 @@
         "frete_rs": 5352.49,
         "grupo_origem": "Campinas",
         "posicao_raster": {
-          "referencia": "0.27 km de CPS CARREFOUR CAMPINAS DOM PEDRO - CAMPINAS/SP",
-          "data_hora_posicao": "02/12/2026 18:43:05",
-          "lat": -22.8516516666667,
-          "lon": -47.02697
+          "referencia": "3.32 km de ÁREA DE DESCANSO PARA CAMINHONEIROS - ITATIBA/SP",
+          "data_hora_posicao": "02/12/2026 18:59:41",
+          "lat": -22.935185,
+          "lon": -46.8970283333333
         },
-        "distancia_km": 89.8,
+        "distancia_km": 74.3,
+        "proximo": false
+      },
+      {
+        "manif": "RSL044757-9",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "RXT0A19",
+        "motorista": "VINICIO EWALD",
+        "peso_real_kg": 29134.06,
+        "frete_rs": 18926.55,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.02 km de MATRIZ  MIRIN - RIO DO SUL/SC",
+          "data_hora_posicao": "02/12/2026 18:59:02",
+          "lat": -27.205865,
+          "lon": -49.64907
+        },
+        "distancia_km": 524.4,
         "proximo": false
       }
     ],
@@ -47,6 +67,11 @@
         "peso_kg": 10175.349999999999,
         "frete_rs": 13138.22,
         "qtde": 2
+      },
+      "Rio do Sul": {
+        "peso_kg": 29134.06,
+        "frete_rs": 18926.55,
+        "qtde": 1
       }
     }
   },
@@ -65,7 +90,7 @@
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
           "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "02/12/2026 18:44:03",
+          "data_hora_posicao": "02/12/2026 19:00:03",
           "lat": -27.82384,
           "lon": -50.3627968
         },
@@ -85,7 +110,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "02/12/2026 18:44:03",
+          "data_hora_posicao": "02/12/2026 19:00:03",
           "lat": -27.82384,
           "lon": -50.3627968
         },
@@ -121,7 +146,7 @@
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
           "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "02/12/2026 18:44:03",
+          "data_hora_posicao": "02/12/2026 19:00:03",
           "lat": -27.82384,
           "lon": -50.3627968
         },
@@ -140,12 +165,12 @@
         "frete_rs": 12172.28,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.71 km de RESTAURANTE GRAAL JAPONÊS - MIRACATU/SP",
-          "data_hora_posicao": "02/12/2026 18:38:57",
-          "lat": -24.0513792,
-          "lon": -47.2013824
+          "referencia": "1.29 km de BASE OPERACIONAL DA AUTOPISTA RÉGIS BITTENCOURT (BASE 04) - MIRACATU/SP",
+          "data_hora_posicao": "02/12/2026 18:58:32",
+          "lat": -24.1669936,
+          "lon": -47.3349728
         },
-        "distancia_km": 428.1,
+        "distancia_km": 409.8,
         "proximo": false
       },
       {
@@ -160,12 +185,12 @@
         "frete_rs": 643.08,
         "grupo_origem": "JCB",
         "posicao_raster": {
-          "referencia": "0.07 km de POSTO RUSSI - CAMPOS NOVOS/SC",
-          "data_hora_posicao": "02/12/2026 18:36:33",
-          "lat": -27.3820473,
-          "lon": -51.2391803
+          "referencia": "5.48 km de PRF BR 470 - CAMPOS NOVOS/SC",
+          "data_hora_posicao": "02/12/2026 18:58:13",
+          "lat": -27.3854976,
+          "lon": -51.0574848
         },
-        "distancia_km": 158.3,
+        "distancia_km": 140.5,
         "proximo": false
       },
       {
@@ -181,11 +206,26 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "02/12/2026 18:44:03",
+          "data_hora_posicao": "02/12/2026 19:00:03",
           "lat": -27.82384,
           "lon": -50.3627968
         },
         "distancia_km": 98.3,
+        "proximo": false
+      },
+      {
+        "manif": "TBO016603-1",
+        "origin_unit": "TBO",
+        "origin_city": "TIMBO/SC",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "MBR6B68",
+        "motorista": "VALDINEI PINHEIRO",
+        "peso_real_kg": 4133.98,
+        "frete_rs": 4586.59,
+        "grupo_origem": "Timbó",
+        "posicao_raster": null,
+        "distancia_km": null,
         "proximo": false
       }
     ],
@@ -209,6 +249,11 @@
         "peso_kg": 5401.0,
         "frete_rs": 3954.23,
         "qtde": 1
+      },
+      "Timbó": {
+        "peso_kg": 4133.98,
+        "frete_rs": 4586.59,
+        "qtde": 1
       }
     }
   },
@@ -226,10 +271,10 @@
         "frete_rs": 284.75,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.32 km de POSTO PELANDA 27 (ANTIGO IGUAÇU II) - SAO JOSE DOS PINHAIS/PR",
-          "data_hora_posicao": "02/12/2026 18:43:06",
-          "lat": -25.6781008,
-          "lon": -49.1494944
+          "referencia": "0.08 km de POSTO TIO ZICO VI - SAO JOSE DOS PINHAIS/PR",
+          "data_hora_posicao": "02/12/2026 18:59:06",
+          "lat": -25.6576192,
+          "lon": -49.155536
         },
         "distancia_km": null,
         "proximo": false
@@ -246,10 +291,10 @@
         "frete_rs": 18826.5,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.32 km de POSTO PELANDA 27 (ANTIGO IGUAÇU II) - SAO JOSE DOS PINHAIS/PR",
-          "data_hora_posicao": "02/12/2026 18:43:06",
-          "lat": -25.6781008,
-          "lon": -49.1494944
+          "referencia": "0.08 km de POSTO TIO ZICO VI - SAO JOSE DOS PINHAIS/PR",
+          "data_hora_posicao": "02/12/2026 18:59:06",
+          "lat": -25.6576192,
+          "lon": -49.155536
         },
         "distancia_km": null,
         "proximo": false
@@ -266,10 +311,10 @@
         "frete_rs": 938.58,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.32 km de POSTO PELANDA 27 (ANTIGO IGUAÇU II) - SAO JOSE DOS PINHAIS/PR",
-          "data_hora_posicao": "02/12/2026 18:43:06",
-          "lat": -25.6781008,
-          "lon": -49.1494944
+          "referencia": "0.08 km de POSTO TIO ZICO VI - SAO JOSE DOS PINHAIS/PR",
+          "data_hora_posicao": "02/12/2026 18:59:06",
+          "lat": -25.6576192,
+          "lon": -49.155536
         },
         "distancia_km": null,
         "proximo": false
@@ -286,10 +331,10 @@
         "frete_rs": 1722.01,
         "grupo_origem": "Timbó",
         "posicao_raster": {
-          "referencia": "0.32 km de POSTO PELANDA 27 (ANTIGO IGUAÇU II) - SAO JOSE DOS PINHAIS/PR",
-          "data_hora_posicao": "02/12/2026 18:43:06",
-          "lat": -25.6781008,
-          "lon": -49.1494944
+          "referencia": "0.08 km de POSTO TIO ZICO VI - SAO JOSE DOS PINHAIS/PR",
+          "data_hora_posicao": "02/12/2026 18:59:06",
+          "lat": -25.6576192,
+          "lon": -49.155536
         },
         "distancia_km": null,
         "proximo": false
@@ -328,7 +373,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "02/12/2026 18:43:21",
+          "data_hora_posicao": "02/12/2026 18:59:21",
           "lat": -26.8873728,
           "lon": -48.7211296
         },
@@ -344,5 +389,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-02T18:47:35"
+  "_gerado_em": "2026-12-02T19:02:19"
 }
