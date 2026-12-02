@@ -2,26 +2,6 @@
   "ITJ": {
     "veiculos": [
       {
-        "manif": "GRU075380-7",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "RXT2B48",
-        "motorista": "ANDRE FILIPI HOLLER",
-        "peso_real_kg": 7268.48,
-        "frete_rs": 7254.29,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "02/12/2026 08:28:47",
-          "lat": -26.88768,
-          "lon": -48.72072
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
         "manif": "GRU075381-5",
         "origin_unit": "GRU",
         "origin_city": "GUARULHOS/SP",
@@ -33,12 +13,12 @@
         "frete_rs": 15048.54,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.44 km de BANCA DA PEDRA - GARUVA/SC",
-          "data_hora_posicao": "02/12/2026 08:28:37",
-          "lat": -26.0074656,
-          "lon": -48.8655296
+          "referencia": "0.26 km de POSTO RICHTER - JOINVILLE/SC",
+          "data_hora_posicao": "02/12/2026 08:44:37",
+          "lat": -26.1813568,
+          "lon": -48.9097056
         },
-        "distancia_km": 98.9,
+        "distancia_km": 80.7,
         "proximo": false
       },
       {
@@ -69,9 +49,9 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "02/12/2026 08:29:21",
-          "lat": -26.8873824,
-          "lon": -48.7211232
+          "data_hora_posicao": "02/12/2026 08:43:21",
+          "lat": -26.8874592,
+          "lon": -48.7210656
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -79,9 +59,9 @@
     ],
     "por_origem": {
       "Guarulhos": {
-        "peso_kg": 27085.899999999998,
-        "frete_rs": 33321.16,
-        "qtde": 3
+        "peso_kg": 19817.42,
+        "frete_rs": 26066.870000000003,
+        "qtde": 2
       },
       "Porto Alegre": {
         "peso_kg": 4941.24,
@@ -104,12 +84,12 @@
         "frete_rs": 5836.09,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "1.14 km de SUPERMERCADO DO CAMINHONEIRO - QUATRO BARRAS/PR",
-          "data_hora_posicao": "02/12/2026 08:26:31",
-          "lat": -25.305184,
-          "lon": -48.9717952
+          "referencia": "1.78 km de BPG - PIRAQUARA, - PIRAQUARA/PR",
+          "data_hora_posicao": "02/12/2026 08:40:31",
+          "lat": -25.4056896,
+          "lon": -49.0605632
         },
-        "distancia_km": 221.9,
+        "distancia_km": 208.6,
         "proximo": false
       },
       {
@@ -124,12 +104,12 @@
         "frete_rs": 9518.34,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "2.02 km de BPG - PIRAQUARA, - PIRAQUARA/PR",
-          "data_hora_posicao": "02/12/2026 08:28:12",
-          "lat": -25.4037216,
-          "lon": -49.059584
+          "referencia": "0.13 km de DAF BARIGÜI CAMINHÕES - SAO JOSE DOS PINHAIS/PR",
+          "data_hora_posicao": "02/12/2026 08:44:12",
+          "lat": -25.5533264,
+          "lon": -49.1499968
         },
-        "distancia_km": 208.9,
+        "distancia_km": 190.4,
         "proximo": false
       },
       {
@@ -185,10 +165,10 @@
         "frete_rs": 562.51,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.97 km de POSTO PILÃO - LONTRAS/SC",
-          "data_hora_posicao": "02/12/2026 08:29:06",
-          "lat": -27.1151776,
-          "lon": -49.531872
+          "referencia": "2.76 km de POSTO PILÃO - IBIRAMA - IBIRAMA/SC",
+          "data_hora_posicao": "02/12/2026 08:45:06",
+          "lat": -27.0975328,
+          "lon": -49.462432
         },
         "distancia_km": null,
         "proximo": false
@@ -221,12 +201,12 @@
         "frete_rs": 16373.97,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.06 km de POSTO MORADA DO SOL - MIRACATU - MIRACATU/SP",
-          "data_hora_posicao": "02/12/2026 08:30:09",
-          "lat": -24.273144,
-          "lon": -47.4071264
+          "referencia": "0.03 km de BASE OPERACIONAL DA AUTOPISTA RÉGIS BITTENCOURT (BASE 04) - MIRACATU/SP",
+          "data_hora_posicao": "02/12/2026 08:45:08",
+          "lat": -24.1588288,
+          "lon": -47.3262496
         },
-        "distancia_km": 131.1,
+        "distancia_km": 116.5,
         "proximo": false
       },
       {
@@ -241,12 +221,12 @@
         "frete_rs": 9301.65,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.06 km de POSTO MORADA DO SOL - MIRACATU - MIRACATU/SP",
-          "data_hora_posicao": "02/12/2026 08:30:09",
-          "lat": -24.273144,
-          "lon": -47.4071264
+          "referencia": "0.03 km de BASE OPERACIONAL DA AUTOPISTA RÉGIS BITTENCOURT (BASE 04) - MIRACATU/SP",
+          "data_hora_posicao": "02/12/2026 08:45:08",
+          "lat": -24.1588288,
+          "lon": -47.3262496
         },
-        "distancia_km": 131.1,
+        "distancia_km": 116.5,
         "proximo": false
       },
       {
@@ -261,12 +241,12 @@
         "frete_rs": 230.53,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.06 km de POSTO MORADA DO SOL - MIRACATU - MIRACATU/SP",
-          "data_hora_posicao": "02/12/2026 08:30:09",
-          "lat": -24.273144,
-          "lon": -47.4071264
+          "referencia": "0.03 km de BASE OPERACIONAL DA AUTOPISTA RÉGIS BITTENCOURT (BASE 04) - MIRACATU/SP",
+          "data_hora_posicao": "02/12/2026 08:45:08",
+          "lat": -24.1588288,
+          "lon": -47.3262496
         },
-        "distancia_km": 131.1,
+        "distancia_km": 116.5,
         "proximo": false
       },
       {
@@ -281,12 +261,12 @@
         "frete_rs": 18591.76,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "2.23 km de MECÂNICA DO LUCIANO - MIRACATU/SP",
-          "data_hora_posicao": "02/12/2026 08:29:30",
-          "lat": -24.23868,
-          "lon": -47.3613504
+          "referencia": "5.1 km de POSTO DOM PEDRO MIRACATU NORTE REDE PELANDA - MIRACATU/SP",
+          "data_hora_posicao": "02/12/2026 08:44:51",
+          "lat": -24.1312912,
+          "lon": -47.2712832
         },
-        "distancia_km": 125.1,
+        "distancia_km": 110.3,
         "proximo": false
       },
       {
@@ -301,12 +281,12 @@
         "frete_rs": 8839.97,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "2.23 km de MECÂNICA DO LUCIANO - MIRACATU/SP",
-          "data_hora_posicao": "02/12/2026 08:29:30",
-          "lat": -24.23868,
-          "lon": -47.3613504
+          "referencia": "5.1 km de POSTO DOM PEDRO MIRACATU NORTE REDE PELANDA - MIRACATU/SP",
+          "data_hora_posicao": "02/12/2026 08:44:51",
+          "lat": -24.1312912,
+          "lon": -47.2712832
         },
-        "distancia_km": 125.1,
+        "distancia_km": 110.3,
         "proximo": false
       },
       {
@@ -387,12 +367,12 @@
         "frete_rs": 2720.94,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.47 km de RESTAURANTE DO GAÚCHO - GUARATUBA/PR",
-          "data_hora_posicao": "02/12/2026 08:29:50",
-          "lat": -25.9427888,
-          "lon": -48.9064918
+          "referencia": "0.9 km de RESTAURANTE DO GAÚCHO - GUARATUBA/PR",
+          "data_hora_posicao": "02/12/2026 08:42:49",
+          "lat": -25.9312143,
+          "lon": -48.910971
         },
-        "distancia_km": 60.4,
+        "distancia_km": 59.1,
         "proximo": false
       },
       {
@@ -407,12 +387,12 @@
         "frete_rs": 3996.34,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.47 km de RESTAURANTE DO GAÚCHO - GUARATUBA/PR",
-          "data_hora_posicao": "02/12/2026 08:29:50",
-          "lat": -25.9427888,
-          "lon": -48.9064918
+          "referencia": "0.9 km de RESTAURANTE DO GAÚCHO - GUARATUBA/PR",
+          "data_hora_posicao": "02/12/2026 08:42:49",
+          "lat": -25.9312143,
+          "lon": -48.910971
         },
-        "distancia_km": 60.4,
+        "distancia_km": 59.1,
         "proximo": false
       },
       {
@@ -427,12 +407,12 @@
         "frete_rs": 180.91,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.47 km de RESTAURANTE DO GAÚCHO - GUARATUBA/PR",
-          "data_hora_posicao": "02/12/2026 08:29:50",
-          "lat": -25.9427888,
-          "lon": -48.9064918
+          "referencia": "0.9 km de RESTAURANTE DO GAÚCHO - GUARATUBA/PR",
+          "data_hora_posicao": "02/12/2026 08:42:49",
+          "lat": -25.9312143,
+          "lon": -48.910971
         },
-        "distancia_km": 60.4,
+        "distancia_km": 59.1,
         "proximo": false
       }
     ],
@@ -446,6 +426,62 @@
         "peso_kg": 6695.02,
         "frete_rs": 4177.25,
         "qtde": 2
+      }
+    }
+  },
+  "POA": {
+    "veiculos": [
+      {
+        "manif": "LGS001622-5",
+        "origin_unit": "LGS",
+        "origin_city": "LAGES/SC",
+        "dest_unit": "POA",
+        "dest_city": "PORTO ALEGRE/RS",
+        "placa": "SXQ8C23",
+        "motorista": "CLAUDIOMIRO TAVARES DA SILVA",
+        "peso_real_kg": 178.8,
+        "frete_rs": 207.49,
+        "grupo_origem": "Caxias do Sul / Lages",
+        "posicao_raster": {
+          "referencia": "0.89 km de POSTO PALMEIRAS - LAGES/SC",
+          "data_hora_posicao": "02/12/2026 08:44:32",
+          "lat": -27.8228256,
+          "lon": -50.3769408
+        },
+        "distancia_km": 252.8,
+        "proximo": false
+      },
+      {
+        "manif": "RSL044739-1",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "POA",
+        "dest_city": "PORTO ALEGRE/RS",
+        "placa": "SXQ8C23",
+        "motorista": "CLAUDIOMIRO TAVARES DA SILVA",
+        "peso_real_kg": 2712.81,
+        "frete_rs": 4136.98,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.89 km de POSTO PALMEIRAS - LAGES/SC",
+          "data_hora_posicao": "02/12/2026 08:44:32",
+          "lat": -27.8228256,
+          "lon": -50.3769408
+        },
+        "distancia_km": 252.8,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Caxias do Sul / Lages": {
+        "peso_kg": 178.8,
+        "frete_rs": 207.49,
+        "qtde": 1
+      },
+      "Rio do Sul": {
+        "peso_kg": 2712.81,
+        "frete_rs": 4136.98,
+        "qtde": 1
       }
     }
   },
@@ -463,10 +499,10 @@
         "frete_rs": 7092.28,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.8 km de NDUSTRIA DE CARTAO SBRAVATI LTD B. - CURITIBANOS/SC - CURITIBANOS/SC",
-          "data_hora_posicao": "02/12/2026 08:23:40",
-          "lat": -27.1976704,
-          "lon": -50.6406912
+          "referencia": "6.11 km de NDUSTRIA DE CARTAO SBRAVATI LTD B. - CURITIBANOS/SC - CURITIBANOS/SC",
+          "data_hora_posicao": "02/12/2026 08:43:39",
+          "lat": -27.1469824,
+          "lon": -50.610048
         },
         "distancia_km": null,
         "proximo": false
@@ -494,10 +530,10 @@
         "frete_rs": 18826.5,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.97 km de POSTO PILÃO - LONTRAS/SC",
-          "data_hora_posicao": "02/12/2026 08:29:06",
-          "lat": -27.1151776,
-          "lon": -49.531872
+          "referencia": "2.76 km de POSTO PILÃO - IBIRAMA - IBIRAMA/SC",
+          "data_hora_posicao": "02/12/2026 08:45:06",
+          "lat": -27.0975328,
+          "lon": -49.462432
         },
         "distancia_km": null,
         "proximo": false
@@ -514,10 +550,10 @@
         "frete_rs": 938.58,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.97 km de POSTO PILÃO - LONTRAS/SC",
-          "data_hora_posicao": "02/12/2026 08:29:06",
-          "lat": -27.1151776,
-          "lon": -49.531872
+          "referencia": "2.76 km de POSTO PILÃO - IBIRAMA - IBIRAMA/SC",
+          "data_hora_posicao": "02/12/2026 08:45:06",
+          "lat": -27.0975328,
+          "lon": -49.462432
         },
         "distancia_km": null,
         "proximo": false
@@ -545,10 +581,10 @@
         "frete_rs": 2335.01,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "02/12/2026 08:28:32",
-          "lat": -27.8237984,
-          "lon": -50.3630432
+          "referencia": "0.89 km de POSTO PALMEIRAS - LAGES/SC",
+          "data_hora_posicao": "02/12/2026 08:44:32",
+          "lat": -27.8228256,
+          "lon": -50.3769408
         },
         "distancia_km": null,
         "proximo": false
@@ -562,87 +598,5 @@
       }
     }
   },
-  "LGS": {
-    "veiculos": [
-      {
-        "manif": "RSL044738-2",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "LGS",
-        "dest_city": "LAGES/SC",
-        "placa": "SXQ8C23",
-        "motorista": "CLAUDIOMIRO TAVARES DA SILVA",
-        "peso_real_kg": 3281.22,
-        "frete_rs": 4310.16,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "02/12/2026 08:28:32",
-          "lat": -27.8237984,
-          "lon": -50.3630432
-        },
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "RSL044740-4",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "LGS",
-        "dest_city": "LAGES/SC",
-        "placa": "SXQ8C23",
-        "motorista": "CLAUDIOMIRO TAVARES DA SILVA",
-        "peso_real_kg": 195.9,
-        "frete_rs": 309.02,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "02/12/2026 08:28:32",
-          "lat": -27.8237984,
-          "lon": -50.3630432
-        },
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Rio do Sul": {
-        "peso_kg": 3477.12,
-        "frete_rs": 4619.18,
-        "qtde": 2
-      }
-    }
-  },
-  "POA": {
-    "veiculos": [
-      {
-        "manif": "RSL044739-1",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "POA",
-        "dest_city": "PORTO ALEGRE/RS",
-        "placa": "SXQ8C23",
-        "motorista": "CLAUDIOMIRO TAVARES DA SILVA",
-        "peso_real_kg": 2712.81,
-        "frete_rs": 4136.98,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "02/12/2026 08:28:32",
-          "lat": -27.8237984,
-          "lon": -50.3630432
-        },
-        "distancia_km": 253.2,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Rio do Sul": {
-        "peso_kg": 2712.81,
-        "frete_rs": 4136.98,
-        "qtde": 1
-      }
-    }
-  },
-  "_gerado_em": "2026-12-02T08:32:30"
+  "_gerado_em": "2026-12-02T08:47:29"
 }
