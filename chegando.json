@@ -14,7 +14,7 @@
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "02/12/2026 14:30:03",
+          "data_hora_posicao": "02/12/2026 14:44:23",
           "lat": -29.1463584,
           "lon": -51.1648288
         },
@@ -34,7 +34,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "02/12/2026 14:30:03",
+          "data_hora_posicao": "02/12/2026 14:44:23",
           "lat": -29.1463584,
           "lon": -51.1648288
         },
@@ -70,7 +70,7 @@
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "02/12/2026 14:30:03",
+          "data_hora_posicao": "02/12/2026 14:44:23",
           "lat": -29.1463584,
           "lon": -51.1648288
         },
@@ -89,32 +89,12 @@
         "frete_rs": 5836.09,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.02 km de POSTO RUSSI - LONTRAS/SC",
-          "data_hora_posicao": "02/12/2026 14:28:31",
-          "lat": -27.1357472,
-          "lon": -49.5435904
+          "referencia": "0.94 km de POSTO COLIBRIS - LONTRAS/SC",
+          "data_hora_posicao": "02/12/2026 14:44:31",
+          "lat": -27.1629376,
+          "lon": -49.556656
         },
-        "distancia_km": 13.1,
-        "proximo": true
-      },
-      {
-        "manif": "GRU075386-6",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "SXQ3J83",
-        "motorista": "VOLMIR ANTONIO SANDER",
-        "peso_real_kg": 8182.81,
-        "frete_rs": 9518.34,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.02 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "02/12/2026 14:28:12",
-          "lat": -27.2057344,
-          "lon": -49.6490272
-        },
-        "distancia_km": 0.1,
+        "distancia_km": 10.4,
         "proximo": true
       },
       {
@@ -130,7 +110,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "02/12/2026 14:30:03",
+          "data_hora_posicao": "02/12/2026 14:44:23",
           "lat": -29.1463584,
           "lon": -51.1648288
         },
@@ -145,9 +125,9 @@
         "qtde": 1
       },
       "Guarulhos": {
-        "peso_kg": 12454.62,
-        "frete_rs": 15354.43,
-        "qtde": 2
+        "peso_kg": 4271.81,
+        "frete_rs": 5836.09,
+        "qtde": 1
       },
       "Porto Alegre": {
         "peso_kg": 5401.0,
@@ -185,10 +165,10 @@
         "frete_rs": 6826.52,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "02/12/2026 14:30:01",
-          "lat": -26.887408,
-          "lon": -48.7211488
+          "referencia": "0.01 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "02/12/2026 14:43:21",
+          "lat": -26.8873792,
+          "lon": -48.7211392
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -225,6 +205,21 @@
         "proximo": false
       },
       {
+        "manif": "ITJ024298-5",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "TBO",
+        "dest_city": "TIMBO/SC",
+        "placa": "RKX5I33",
+        "motorista": "REGINALDO ALAN ROHWEDER",
+        "peso_real_kg": 467.38,
+        "frete_rs": 759.23,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
+      },
+      {
         "manif": "RSL044745-5",
         "origin_unit": "RSL",
         "origin_city": "RIO DO SUL/SC",
@@ -244,6 +239,11 @@
       "Guarulhos": {
         "peso_kg": 13113.91,
         "frete_rs": 12760.41,
+        "qtde": 1
+      },
+      "Itajaí": {
+        "peso_kg": 467.38,
+        "frete_rs": 759.23,
         "qtde": 1
       },
       "Rio do Sul": {
@@ -267,12 +267,12 @@
         "frete_rs": 207.49,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "0.63 km de REUNIDAS TURISMO S/A - CX1 - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "02/12/2026 14:29:50",
-          "lat": -29.1324544,
-          "lon": -51.189632
+          "referencia": "0.22 km de FILIAL EXPRESSO LEOMAR - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "02/12/2026 14:44:32",
+          "lat": -29.13648,
+          "lon": -51.1972768
         },
-        "distancia_km": 94.6,
+        "distancia_km": 94.2,
         "proximo": false
       },
       {
@@ -287,12 +287,12 @@
         "frete_rs": 4136.98,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.63 km de REUNIDAS TURISMO S/A - CX1 - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "02/12/2026 14:29:50",
-          "lat": -29.1324544,
-          "lon": -51.189632
+          "referencia": "0.22 km de FILIAL EXPRESSO LEOMAR - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "02/12/2026 14:44:32",
+          "lat": -29.13648,
+          "lon": -51.1972768
         },
-        "distancia_km": 94.6,
+        "distancia_km": 94.2,
         "proximo": false
       }
     ],
@@ -323,10 +323,10 @@
         "frete_rs": 7092.28,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.05 km de REUNIDAS TURISMO S/A - JB1 - JOACABA/SC",
-          "data_hora_posicao": "02/12/2026 14:22:28",
-          "lat": -27.184537,
-          "lon": -51.5198181
+          "referencia": "0.06 km de REUNIDAS TURISMO S/A - JB1 - JOACABA/SC",
+          "data_hora_posicao": "02/12/2026 14:42:00",
+          "lat": -27.184688,
+          "lon": -51.5197921
         },
         "distancia_km": null,
         "proximo": false
@@ -355,7 +355,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "02/12/2026 14:29:06",
+          "data_hora_posicao": "02/12/2026 14:45:06",
           "lat": -26.8875936,
           "lon": -48.7207552
         },
@@ -375,7 +375,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "02/12/2026 14:29:06",
+          "data_hora_posicao": "02/12/2026 14:45:06",
           "lat": -26.8875936,
           "lon": -48.7207552
         },
@@ -395,7 +395,7 @@
         "grupo_origem": "Timbó",
         "posicao_raster": {
           "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "02/12/2026 14:29:06",
+          "data_hora_posicao": "02/12/2026 14:45:06",
           "lat": -26.8875936,
           "lon": -48.7207552
         },
@@ -431,11 +431,11 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "02/12/2026 14:29:06",
-          "lat": -27.2060704,
-          "lon": -49.6494112
+          "data_hora_posicao": "02/12/2026 14:45:06",
+          "lat": -27.2057216,
+          "lon": -49.6490208
         },
-        "distancia_km": 524.5,
+        "distancia_km": 524.4,
         "proximo": false
       }
     ],
@@ -447,5 +447,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-02T14:32:27"
+  "_gerado_em": "2026-12-02T14:47:29"
 }
