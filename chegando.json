@@ -1,195 +1,4 @@
 {
-  "GRU": {
-    "veiculos": [
-      {
-        "manif": "CTB013710-3",
-        "origin_unit": "CTB",
-        "origin_city": "CURITIBA/PR",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "TQM0A22",
-        "motorista": "DANIEL QUINA",
-        "peso_real_kg": 1516.15,
-        "frete_rs": 3566.01,
-        "grupo_origem": "Curitiba",
-        "posicao_raster": {
-          "referencia": "0.45 km de CONCESSIONARIA MERCEDES BENZ - GUARULHOS/SP",
-          "data_hora_posicao": "02/12/2026 01:43:48",
-          "lat": -23.4717696,
-          "lon": -46.5183072
-        },
-        "distancia_km": 5.7,
-        "proximo": true
-      },
-      {
-        "manif": "ITJ024285-3",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "TPV8F30",
-        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
-        "peso_real_kg": 15927.73,
-        "frete_rs": 16373.97,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "02/12/2026 01:44:09",
-          "lat": -26.8874144,
-          "lon": -48.7211616
-        },
-        "distancia_km": 442.7,
-        "proximo": false
-      },
-      {
-        "manif": "ITJ024287-0",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "TPV8F30",
-        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
-        "peso_real_kg": 5786.0,
-        "frete_rs": 9301.65,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "02/12/2026 01:44:09",
-          "lat": -26.8874144,
-          "lon": -48.7211616
-        },
-        "distancia_km": 442.7,
-        "proximo": false
-      },
-      {
-        "manif": "ITJ024288-8",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "TPV8F30",
-        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
-        "peso_real_kg": 150.0,
-        "frete_rs": 230.53,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "02/12/2026 01:44:09",
-          "lat": -26.8874144,
-          "lon": -48.7211616
-        },
-        "distancia_km": 442.7,
-        "proximo": false
-      },
-      {
-        "manif": "ITJ024290-0",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "TPJ0A49",
-        "motorista": "EDMILSON MAGERANT DA SILVA",
-        "peso_real_kg": 11269.22,
-        "frete_rs": 18591.76,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.28 km de POSTO MAIOCHI SUL - BARRA VELHA/SC",
-          "data_hora_posicao": "02/12/2026 01:43:46",
-          "lat": -26.6200272,
-          "lon": -48.7175104
-        },
-        "distancia_km": 417.4,
-        "proximo": false
-      },
-      {
-        "manif": "RSL044729-3",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "TPJ0A49",
-        "motorista": "EDMILSON MAGERANT DA SILVA",
-        "peso_real_kg": 16368.2,
-        "frete_rs": 8839.97,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.28 km de POSTO MAIOCHI SUL - BARRA VELHA/SC",
-          "data_hora_posicao": "02/12/2026 01:43:46",
-          "lat": -26.6200272,
-          "lon": -48.7175104
-        },
-        "distancia_km": 417.4,
-        "proximo": false
-      },
-      {
-        "manif": "RSL044741-2",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "FWF0J53",
-        "motorista": "MARINO JOSE ODORIZZI",
-        "peso_real_kg": 27625.14,
-        "frete_rs": 25402.23,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "RSL044742-1",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "FWF0J53",
-        "motorista": "MARINO JOSE ODORIZZI",
-        "peso_real_kg": 509.98,
-        "frete_rs": 436.69,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "TBO016594-8",
-        "origin_unit": "TBO",
-        "origin_city": "TIMBO/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "FTN2J59",
-        "motorista": "BRUNO KROENKE",
-        "peso_real_kg": 17935.08,
-        "frete_rs": 21600.31,
-        "grupo_origem": "Timbó",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Curitiba": {
-        "peso_kg": 1516.15,
-        "frete_rs": 3566.01,
-        "qtde": 1
-      },
-      "Itajaí": {
-        "peso_kg": 33132.95,
-        "frete_rs": 44497.909999999996,
-        "qtde": 4
-      },
-      "Rio do Sul": {
-        "peso_kg": 44503.32,
-        "frete_rs": 34678.89,
-        "qtde": 3
-      },
-      "Timbó": {
-        "peso_kg": 17935.08,
-        "frete_rs": 21600.31,
-        "qtde": 1
-      }
-    }
-  },
   "RSL": {
     "veiculos": [
       {
@@ -205,9 +14,9 @@
         "grupo_origem": "Curitiba",
         "posicao_raster": {
           "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "02/12/2026 01:44:25",
-          "lat": -26.8876768,
-          "lon": -48.7206752
+          "data_hora_posicao": "02/12/2026 01:58:25",
+          "lat": -26.8876992,
+          "lon": -48.7206912
         },
         "distancia_km": 98.6,
         "proximo": false
@@ -224,12 +33,12 @@
         "frete_rs": 7955.21,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.27 km de TVR TRANSPORTES - TOP FLORIPA TRANSPORTES E LOGÍSTICA LTDA - JOINVILLE/SC",
-          "data_hora_posicao": "02/12/2026 01:44:34",
-          "lat": -26.3717066666667,
-          "lon": -48.8567866666667
+          "referencia": "6.61 km de CRUZAMENTO DE LINHA FÉRREA - GUARAMIRIM/SC",
+          "data_hora_posicao": "02/12/2026 01:59:16",
+          "lat": -26.451975,
+          "lon": -48.8937566666667
         },
-        "distancia_km": 121.7,
+        "distancia_km": 112.5,
         "proximo": false
       },
       {
@@ -244,12 +53,12 @@
         "frete_rs": 5836.09,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.37 km de DAMM PRODUTOS ALIMENTÍCIOS - OSASCO/SP",
-          "data_hora_posicao": "02/12/2026 01:44:31",
-          "lat": -23.5175088,
-          "lon": -46.7874976
+          "referencia": "0.69 km de PEDAGIO - PRACA 13 (REGIS BITTENCOURT EXTERNA) - OSASCO/SP",
+          "data_hora_posicao": "02/12/2026 01:58:31",
+          "lat": -23.606192,
+          "lon": -46.8141856
         },
-        "distancia_km": 500.9,
+        "distancia_km": 491.2,
         "proximo": false
       },
       {
@@ -264,12 +73,12 @@
         "frete_rs": 9518.34,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "1.49 km de ATACADÃO - ITAPECERICA DA SERRA - ITAPECERICA DA SERRA/SP",
-          "data_hora_posicao": "02/12/2026 01:44:12",
-          "lat": -23.6815456,
-          "lon": -46.8198304
+          "referencia": "0.18 km de FILIAL TOMASI LOGÍSTICA LTDA - ITAPECERICA DA SERRA/SP",
+          "data_hora_posicao": "02/12/2026 01:58:12",
+          "lat": -23.7107184,
+          "lon": -46.8771392
         },
-        "distancia_km": 484.0,
+        "distancia_km": 478.0,
         "proximo": false
       },
       {
@@ -315,12 +124,12 @@
         "frete_rs": 7254.29,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "1.35 km de BASE OPERACIONAL DA AUTOPISTA RÉGIS BITTENCOURT (BASE 07) - BARRA DO TURVO/SP",
-          "data_hora_posicao": "02/12/2026 01:39:31",
-          "lat": -24.95488,
-          "lon": -48.4226666666667
+          "referencia": "0.58 km de B&B AUTO SOCORRO E MECANICA - CAMPINA GRANDE DO SUL/PR",
+          "data_hora_posicao": "02/12/2026 01:58:08",
+          "lat": -25.058045,
+          "lon": -48.5563433333333
         },
-        "distancia_km": 217.0,
+        "distancia_km": 204.1,
         "proximo": false
       },
       {
@@ -335,12 +144,12 @@
         "frete_rs": 15048.54,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.36 km de POSTO GRAAL OURO VERDE - REGISTRO/SP",
-          "data_hora_posicao": "02/12/2026 01:44:37",
-          "lat": -24.4788304,
-          "lon": -47.8295904
+          "referencia": "0.16 km de POSTO GRAAL PETROPEN - PARIQUERA-ACU/SP",
+          "data_hora_posicao": "02/12/2026 01:58:37",
+          "lat": -24.6222608,
+          "lon": -47.8955008
         },
-        "distancia_km": 282.3,
+        "distancia_km": 265.1,
         "proximo": false
       },
       {
@@ -370,12 +179,12 @@
         "frete_rs": 6826.52,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.03 km de POSTO FISCAL - TORRES - TORRES/RS",
-          "data_hora_posicao": "02/12/2026 01:43:21",
-          "lat": -29.3062592,
-          "lon": -49.7721632
+          "referencia": "2.44 km de POSTO SHELL REDE FURNAS - SAO JOAO DO SUL/SC",
+          "data_hora_posicao": "02/12/2026 01:59:21",
+          "lat": -29.1679872,
+          "lon": -49.7453568
         },
-        "distancia_km": 288.0,
+        "distancia_km": 272.8,
         "proximo": false
       }
     ],
@@ -432,12 +241,12 @@
         "frete_rs": 7931.95,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.21 km de BASE OPERACIONAL DA AUTOPISTA RÉGIS BITTENCOURT (BASE 03) - MIRACATU/SP",
-          "data_hora_posicao": "02/12/2026 01:43:42",
-          "lat": -24.0279248,
-          "lon": -47.174912
+          "referencia": "4.12 km de POSTO DOM PEDRO MIRACATU NORTE REDE PELANDA - MIRACATU/SP",
+          "data_hora_posicao": "02/12/2026 01:59:42",
+          "lat": -24.1452592,
+          "lon": -47.2763488
         },
-        "distancia_km": 271.4,
+        "distancia_km": 255.2,
         "proximo": false
       },
       {
@@ -453,7 +262,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "02/12/2026 01:43:51",
+          "data_hora_posicao": "02/12/2026 01:55:51",
           "lat": -26.8873951,
           "lon": -48.7209796
         },
@@ -473,7 +282,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "02/12/2026 01:43:51",
+          "data_hora_posicao": "02/12/2026 01:55:51",
           "lat": -26.8873951,
           "lon": -48.7209796
         },
@@ -493,7 +302,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "02/12/2026 01:43:51",
+          "data_hora_posicao": "02/12/2026 01:55:51",
           "lat": -26.8873951,
           "lon": -48.7209796
         },
@@ -519,6 +328,172 @@
       }
     }
   },
+  "GRU": {
+    "veiculos": [
+      {
+        "manif": "ITJ024285-3",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "TPV8F30",
+        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
+        "peso_real_kg": 15927.73,
+        "frete_rs": 16373.97,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "1.89 km de BENDINI - OPERADOR LOGÍSTICO - PENHA/SC",
+          "data_hora_posicao": "02/12/2026 01:58:09",
+          "lat": -26.7990208,
+          "lon": -48.6791808
+        },
+        "distancia_km": 432.2,
+        "proximo": false
+      },
+      {
+        "manif": "ITJ024287-0",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "TPV8F30",
+        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
+        "peso_real_kg": 5786.0,
+        "frete_rs": 9301.65,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "1.89 km de BENDINI - OPERADOR LOGÍSTICO - PENHA/SC",
+          "data_hora_posicao": "02/12/2026 01:58:09",
+          "lat": -26.7990208,
+          "lon": -48.6791808
+        },
+        "distancia_km": 432.2,
+        "proximo": false
+      },
+      {
+        "manif": "ITJ024288-8",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "TPV8F30",
+        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
+        "peso_real_kg": 150.0,
+        "frete_rs": 230.53,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "1.89 km de BENDINI - OPERADOR LOGÍSTICO - PENHA/SC",
+          "data_hora_posicao": "02/12/2026 01:58:09",
+          "lat": -26.7990208,
+          "lon": -48.6791808
+        },
+        "distancia_km": 432.2,
+        "proximo": false
+      },
+      {
+        "manif": "ITJ024290-0",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "TPJ0A49",
+        "motorista": "EDMILSON MAGERANT DA SILVA",
+        "peso_real_kg": 11269.22,
+        "frete_rs": 18591.76,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "1.16 km de FORTLEV - ARAQUARI/SC",
+          "data_hora_posicao": "02/12/2026 01:57:46",
+          "lat": -26.4763888,
+          "lon": -48.7401568
+        },
+        "distancia_km": 405.5,
+        "proximo": false
+      },
+      {
+        "manif": "RSL044729-3",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "TPJ0A49",
+        "motorista": "EDMILSON MAGERANT DA SILVA",
+        "peso_real_kg": 16368.2,
+        "frete_rs": 8839.97,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "1.16 km de FORTLEV - ARAQUARI/SC",
+          "data_hora_posicao": "02/12/2026 01:57:46",
+          "lat": -26.4763888,
+          "lon": -48.7401568
+        },
+        "distancia_km": 405.5,
+        "proximo": false
+      },
+      {
+        "manif": "RSL044741-2",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "FWF0J53",
+        "motorista": "MARINO JOSE ODORIZZI",
+        "peso_real_kg": 27625.14,
+        "frete_rs": 25402.23,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
+      },
+      {
+        "manif": "RSL044742-1",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "FWF0J53",
+        "motorista": "MARINO JOSE ODORIZZI",
+        "peso_real_kg": 509.98,
+        "frete_rs": 436.69,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
+      },
+      {
+        "manif": "TBO016594-8",
+        "origin_unit": "TBO",
+        "origin_city": "TIMBO/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "FTN2J59",
+        "motorista": "BRUNO KROENKE",
+        "peso_real_kg": 17935.08,
+        "frete_rs": 21600.31,
+        "grupo_origem": "Timbó",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Itajaí": {
+        "peso_kg": 33132.95,
+        "frete_rs": 44497.909999999996,
+        "qtde": 4
+      },
+      "Rio do Sul": {
+        "peso_kg": 44503.32,
+        "frete_rs": 34678.89,
+        "qtde": 3
+      },
+      "Timbó": {
+        "peso_kg": 17935.08,
+        "frete_rs": 21600.31,
+        "qtde": 1
+      }
+    }
+  },
   "POA": {
     "veiculos": [
       {
@@ -534,7 +509,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "02/12/2026 01:44:44",
+          "data_hora_posicao": "02/12/2026 01:56:44",
           "lat": -29.9833984,
           "lon": -51.1866304
         },
@@ -565,7 +540,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.04 km de POSTO SERRANO X - CURITIBANOS/SC",
-          "data_hora_posicao": "02/12/2026 01:42:03",
+          "data_hora_posicao": "02/12/2026 01:58:03",
           "lat": -27.3125111,
           "lon": -50.5579693
         },
@@ -581,5 +556,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-02T01:47:27"
+  "_gerado_em": "2026-12-02T02:02:27"
 }
