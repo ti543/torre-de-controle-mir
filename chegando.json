@@ -13,10 +13,10 @@
         "frete_rs": 220.31,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "0.93 km de RESTAURANTE QUIOSQUE DO GUARANÁ - VACARIA/RS",
-          "data_hora_posicao": "02/12/2026 16:44:03",
-          "lat": -28.5603424,
-          "lon": -50.989056
+          "referencia": "2.14 km de RASIP AGRO PASTORIL S/A - VACARIA/RS",
+          "data_hora_posicao": "02/12/2026 17:00:03",
+          "lat": -28.451968,
+          "lon": -50.8829504
         },
         "distancia_km": null,
         "proximo": false
@@ -33,10 +33,10 @@
         "frete_rs": 2437.82,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.93 km de RESTAURANTE QUIOSQUE DO GUARANÁ - VACARIA/RS",
-          "data_hora_posicao": "02/12/2026 16:44:03",
-          "lat": -28.5603424,
-          "lon": -50.989056
+          "referencia": "2.14 km de RASIP AGRO PASTORIL S/A - VACARIA/RS",
+          "data_hora_posicao": "02/12/2026 17:00:03",
+          "lat": -28.451968,
+          "lon": -50.8829504
         },
         "distancia_km": null,
         "proximo": false
@@ -69,12 +69,12 @@
         "frete_rs": 133.07,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "0.93 km de RESTAURANTE QUIOSQUE DO GUARANÁ - VACARIA/RS",
-          "data_hora_posicao": "02/12/2026 16:44:03",
-          "lat": -28.5603424,
-          "lon": -50.989056
+          "referencia": "2.14 km de RASIP AGRO PASTORIL S/A - VACARIA/RS",
+          "data_hora_posicao": "02/12/2026 17:00:03",
+          "lat": -28.451968,
+          "lon": -50.8829504
         },
-        "distancia_km": 200.0,
+        "distancia_km": 184.1,
         "proximo": false
       },
       {
@@ -90,7 +90,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.14 km de CLE - CENTRO LOGÍSTICO EMBU - EMBU DAS ARTES/SP",
-          "data_hora_posicao": "02/12/2026 16:44:32",
+          "data_hora_posicao": "02/12/2026 16:58:32",
           "lat": -23.6782336,
           "lon": -46.8580704
         },
@@ -109,12 +109,12 @@
         "frete_rs": 3954.23,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.93 km de RESTAURANTE QUIOSQUE DO GUARANÁ - VACARIA/RS",
-          "data_hora_posicao": "02/12/2026 16:44:03",
-          "lat": -28.5603424,
-          "lon": -50.989056
+          "referencia": "2.14 km de RASIP AGRO PASTORIL S/A - VACARIA/RS",
+          "data_hora_posicao": "02/12/2026 17:00:03",
+          "lat": -28.451968,
+          "lon": -50.8829504
         },
-        "distancia_km": 200.0,
+        "distancia_km": 184.1,
         "proximo": false
       }
     ],
@@ -150,12 +150,12 @@
         "frete_rs": 347.65,
         "grupo_origem": "FLN",
         "posicao_raster": {
-          "referencia": "0.25 km de CONCESSIONARIA IVECO - ITAJAI/SC",
-          "data_hora_posicao": "02/12/2026 16:45:09",
-          "lat": -26.9138096,
-          "lon": -48.7112991
+          "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "02/12/2026 16:59:53",
+          "lat": -26.887722,
+          "lon": -48.7206295
         },
-        "distancia_km": 3.1,
+        "distancia_km": 0.1,
         "proximo": true
       },
       {
@@ -171,9 +171,9 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "02/12/2026 16:43:21",
-          "lat": -26.88744,
-          "lon": -48.7210624
+          "data_hora_posicao": "02/12/2026 16:59:21",
+          "lat": -26.8873696,
+          "lon": -48.7211328
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -192,72 +192,6 @@
       }
     }
   },
-  "TBO": {
-    "veiculos": [
-      {
-        "manif": "GRU075385-8",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "TBO",
-        "dest_city": "TIMBO/SC",
-        "placa": "RKX5I33",
-        "motorista": "REGINALDO ALAN ROHWEDER",
-        "peso_real_kg": 13113.91,
-        "frete_rs": 12760.41,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "ITJ024298-5",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "TBO",
-        "dest_city": "TIMBO/SC",
-        "placa": "RKX5I33",
-        "motorista": "REGINALDO ALAN ROHWEDER",
-        "peso_real_kg": 467.38,
-        "frete_rs": 759.23,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "RSL044745-5",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "TBO",
-        "dest_city": "TIMBO/SC",
-        "placa": "MBR6B68",
-        "motorista": "VALDINEI PINHEIRO",
-        "peso_real_kg": 1720.27,
-        "frete_rs": 1003.9,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Guarulhos": {
-        "peso_kg": 13113.91,
-        "frete_rs": 12760.41,
-        "qtde": 1
-      },
-      "Itajaí": {
-        "peso_kg": 467.38,
-        "frete_rs": 759.23,
-        "qtde": 1
-      },
-      "Rio do Sul": {
-        "peso_kg": 1720.27,
-        "frete_rs": 1003.9,
-        "qtde": 1
-      }
-    }
-  },
   "CMP": {
     "veiculos": [
       {
@@ -272,10 +206,10 @@
         "frete_rs": 284.75,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "1.54 km de BALANÇA - GARUVA/SC",
-          "data_hora_posicao": "02/12/2026 16:45:06",
-          "lat": -26.0875168,
-          "lon": -48.8622272
+          "referencia": "1.39 km de RESTAURANTE RODA DÁGUA - GUARATUBA/PR",
+          "data_hora_posicao": "02/12/2026 16:59:06",
+          "lat": -25.9609104,
+          "lon": -48.8991712
         },
         "distancia_km": null,
         "proximo": false
@@ -292,10 +226,10 @@
         "frete_rs": 18826.5,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.54 km de BALANÇA - GARUVA/SC",
-          "data_hora_posicao": "02/12/2026 16:45:06",
-          "lat": -26.0875168,
-          "lon": -48.8622272
+          "referencia": "1.39 km de RESTAURANTE RODA DÁGUA - GUARATUBA/PR",
+          "data_hora_posicao": "02/12/2026 16:59:06",
+          "lat": -25.9609104,
+          "lon": -48.8991712
         },
         "distancia_km": null,
         "proximo": false
@@ -312,10 +246,10 @@
         "frete_rs": 938.58,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.54 km de BALANÇA - GARUVA/SC",
-          "data_hora_posicao": "02/12/2026 16:45:06",
-          "lat": -26.0875168,
-          "lon": -48.8622272
+          "referencia": "1.39 km de RESTAURANTE RODA DÁGUA - GUARATUBA/PR",
+          "data_hora_posicao": "02/12/2026 16:59:06",
+          "lat": -25.9609104,
+          "lon": -48.8991712
         },
         "distancia_km": null,
         "proximo": false
@@ -332,10 +266,10 @@
         "frete_rs": 1722.01,
         "grupo_origem": "Timbó",
         "posicao_raster": {
-          "referencia": "1.54 km de BALANÇA - GARUVA/SC",
-          "data_hora_posicao": "02/12/2026 16:45:06",
-          "lat": -26.0875168,
-          "lon": -48.8622272
+          "referencia": "1.39 km de RESTAURANTE RODA DÁGUA - GUARATUBA/PR",
+          "data_hora_posicao": "02/12/2026 16:59:06",
+          "lat": -25.9609104,
+          "lon": -48.8991712
         },
         "distancia_km": null,
         "proximo": false
@@ -373,12 +307,12 @@
         "frete_rs": 207.49,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "2.43 km de MATRIZ HB TRANSPORTES - NOVA SANTA RITA/RS",
-          "data_hora_posicao": "02/12/2026 16:44:32",
-          "lat": -29.8981568,
-          "lon": -51.2445344
+          "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
+          "data_hora_posicao": "02/12/2026 17:00:17",
+          "lat": -29.9834656,
+          "lon": -51.1867456
         },
-        "distancia_km": 11.0,
+        "distancia_km": 0.0,
         "proximo": true
       },
       {
@@ -393,12 +327,12 @@
         "frete_rs": 4136.98,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "2.43 km de MATRIZ HB TRANSPORTES - NOVA SANTA RITA/RS",
-          "data_hora_posicao": "02/12/2026 16:44:32",
-          "lat": -29.8981568,
-          "lon": -51.2445344
+          "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
+          "data_hora_posicao": "02/12/2026 17:00:17",
+          "lat": -29.9834656,
+          "lon": -51.1867456
         },
-        "distancia_km": 11.0,
+        "distancia_km": 0.0,
         "proximo": true
       }
     ],
@@ -430,7 +364,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.06 km de REUNIDAS TURISMO S/A - JB1 - JOACABA/SC",
-          "data_hora_posicao": "02/12/2026 16:42:00",
+          "data_hora_posicao": "02/12/2026 16:58:00",
           "lat": -27.184688,
           "lon": -51.5197921
         },
@@ -460,12 +394,12 @@
         "frete_rs": 18664.75,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.13 km de CD BLUMENAU - BNU - BLUMENAU/SC",
-          "data_hora_posicao": "02/12/2026 16:45:06",
-          "lat": -26.8649056,
-          "lon": -49.0993312
+          "referencia": "0.22 km de POSTO ESTRELA - GASPAR/SC",
+          "data_hora_posicao": "02/12/2026 16:59:06",
+          "lat": -26.9147072,
+          "lon": -48.972656
         },
-        "distancia_km": 461.4,
+        "distancia_km": 458.7,
         "proximo": false
       }
     ],
@@ -477,5 +411,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-02T16:47:37"
+  "_gerado_em": "2026-12-02T17:02:31"
 }
