@@ -13,10 +13,10 @@
         "frete_rs": 220.31,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "02/12/2026 14:44:23",
-          "lat": -29.1463584,
-          "lon": -51.1648288
+          "referencia": "0.23 km de PCP SERVIÇOS DE CORTE AÇO LTDA - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "02/12/2026 15:00:03",
+          "lat": -29.1493984,
+          "lon": -51.1838848
         },
         "distancia_km": null,
         "proximo": false
@@ -33,10 +33,10 @@
         "frete_rs": 2437.82,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "02/12/2026 14:44:23",
-          "lat": -29.1463584,
-          "lon": -51.1648288
+          "referencia": "0.23 km de PCP SERVIÇOS DE CORTE AÇO LTDA - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "02/12/2026 15:00:03",
+          "lat": -29.1493984,
+          "lon": -51.1838848
         },
         "distancia_km": null,
         "proximo": false
@@ -69,12 +69,12 @@
         "frete_rs": 133.07,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "02/12/2026 14:44:23",
-          "lat": -29.1463584,
-          "lon": -51.1648288
+          "referencia": "0.23 km de PCP SERVIÇOS DE CORTE AÇO LTDA - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "02/12/2026 15:00:03",
+          "lat": -29.1493984,
+          "lon": -51.1838848
         },
-        "distancia_km": 261.9,
+        "distancia_km": 263.3,
         "proximo": false
       },
       {
@@ -89,13 +89,33 @@
         "frete_rs": 5836.09,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.94 km de POSTO COLIBRIS - LONTRAS/SC",
-          "data_hora_posicao": "02/12/2026 14:44:31",
-          "lat": -27.1629376,
-          "lon": -49.556656
+          "referencia": "0.02 km de MATRIZ  MIRIN - RIO DO SUL/SC",
+          "data_hora_posicao": "02/12/2026 15:00:01",
+          "lat": -27.2057408,
+          "lon": -49.649024
         },
-        "distancia_km": 10.4,
+        "distancia_km": 0.1,
         "proximo": true
+      },
+      {
+        "manif": "GRU075447-1",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "SXS3A23",
+        "motorista": "NILSON PORTO",
+        "peso_real_kg": 5986.12,
+        "frete_rs": 12172.28,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "0.04 km de MARSUL TRANSPORTES - GUARULHOS/SP",
+          "data_hora_posicao": "02/12/2026 14:59:44",
+          "lat": -23.4743488,
+          "lon": -46.4610912
+        },
+        "distancia_km": 524.2,
+        "proximo": false
       },
       {
         "manif": "POA016335-0",
@@ -109,12 +129,12 @@
         "frete_rs": 3954.23,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "02/12/2026 14:44:23",
-          "lat": -29.1463584,
-          "lon": -51.1648288
+          "referencia": "0.23 km de PCP SERVIÇOS DE CORTE AÇO LTDA - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "02/12/2026 15:00:03",
+          "lat": -29.1493984,
+          "lon": -51.1838848
         },
-        "distancia_km": 261.9,
+        "distancia_km": 263.3,
         "proximo": false
       }
     ],
@@ -125,9 +145,9 @@
         "qtde": 1
       },
       "Guarulhos": {
-        "peso_kg": 4271.81,
-        "frete_rs": 5836.09,
-        "qtde": 1
+        "peso_kg": 10257.93,
+        "frete_rs": 18008.370000000003,
+        "qtde": 2
       },
       "Porto Alegre": {
         "peso_kg": 5401.0,
@@ -139,18 +159,23 @@
   "ITJ": {
     "veiculos": [
       {
-        "manif": "GRU075381-5",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
+        "manif": "FLN000145-7",
+        "origin_unit": "FLN",
+        "origin_city": "PALHOCA/SC",
         "dest_unit": "ITJ",
         "dest_city": "ITAJAI/SC",
-        "placa": "TQB5A94",
-        "motorista": "NILTON ABEL DA SILVA",
-        "peso_real_kg": 11698.96,
-        "frete_rs": 15048.54,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": null,
-        "distancia_km": null,
+        "placa": "RDW1H87",
+        "motorista": "SEVERINO MIRANDA",
+        "peso_real_kg": 97.6,
+        "frete_rs": 347.65,
+        "grupo_origem": "FLN",
+        "posicao_raster": {
+          "referencia": "0.98 km de MUNDIAL MIX COMERCIO - PALHOCA/SC - PALHOCA/SC",
+          "data_hora_posicao": "02/12/2026 14:59:48",
+          "lat": -27.6742956,
+          "lon": -48.697895
+        },
+        "distancia_km": 87.5,
         "proximo": false
       },
       {
@@ -166,7 +191,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "02/12/2026 14:43:21",
+          "data_hora_posicao": "02/12/2026 14:59:21",
           "lat": -26.8873792,
           "lon": -48.7211392
         },
@@ -175,9 +200,9 @@
       }
     ],
     "por_origem": {
-      "Guarulhos": {
-        "peso_kg": 11698.96,
-        "frete_rs": 15048.54,
+      "FLN": {
+        "peso_kg": 97.6,
+        "frete_rs": 347.65,
         "qtde": 1
       },
       "Porto Alegre": {
@@ -253,6 +278,107 @@
       }
     }
   },
+  "CMP": {
+    "veiculos": [
+      {
+        "manif": "ITJ024299-3",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "CMP",
+        "dest_city": "CAMPINAS/SP",
+        "placa": "UMG2C94",
+        "motorista": "FELIPE ALVES DOS SANTOS",
+        "peso_real_kg": 177.22,
+        "frete_rs": 284.75,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "02/12/2026 14:59:06",
+          "lat": -26.887616,
+          "lon": -48.7207008
+        },
+        "distancia_km": null,
+        "proximo": false
+      },
+      {
+        "manif": "RSL044733-1",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "CMP",
+        "dest_city": "CAMPINAS/SP",
+        "placa": "UMG2C94",
+        "motorista": "FELIPE ALVES DOS SANTOS",
+        "peso_real_kg": 12249.82,
+        "frete_rs": 18826.5,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "02/12/2026 14:59:06",
+          "lat": -26.887616,
+          "lon": -48.7207008
+        },
+        "distancia_km": null,
+        "proximo": false
+      },
+      {
+        "manif": "RSL044735-8",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "CMP",
+        "dest_city": "CAMPINAS/SP",
+        "placa": "UMG2C94",
+        "motorista": "FELIPE ALVES DOS SANTOS",
+        "peso_real_kg": 852.9,
+        "frete_rs": 938.58,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "02/12/2026 14:59:06",
+          "lat": -26.887616,
+          "lon": -48.7207008
+        },
+        "distancia_km": null,
+        "proximo": false
+      },
+      {
+        "manif": "TBO016598-1",
+        "origin_unit": "TBO",
+        "origin_city": "TIMBO/SC",
+        "dest_unit": "CMP",
+        "dest_city": "CAMPINAS/SP",
+        "placa": "UMG2C94",
+        "motorista": "FELIPE ALVES DOS SANTOS",
+        "peso_real_kg": 1158.5,
+        "frete_rs": 1722.01,
+        "grupo_origem": "Timbó",
+        "posicao_raster": {
+          "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "02/12/2026 14:59:06",
+          "lat": -26.887616,
+          "lon": -48.7207008
+        },
+        "distancia_km": null,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Itajaí": {
+        "peso_kg": 177.22,
+        "frete_rs": 284.75,
+        "qtde": 1
+      },
+      "Rio do Sul": {
+        "peso_kg": 13102.72,
+        "frete_rs": 19765.08,
+        "qtde": 2
+      },
+      "Timbó": {
+        "peso_kg": 1158.5,
+        "frete_rs": 1722.01,
+        "qtde": 1
+      }
+    }
+  },
   "POA": {
     "veiculos": [
       {
@@ -267,12 +393,12 @@
         "frete_rs": 207.49,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "0.22 km de FILIAL EXPRESSO LEOMAR - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "02/12/2026 14:44:32",
-          "lat": -29.13648,
-          "lon": -51.1972768
+          "referencia": "0.28 km de ESTRADA IMPLEMENTOS RODOVIÁRIOS - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "02/12/2026 14:59:25",
+          "lat": -29.1398656,
+          "lon": -51.2258944
         },
-        "distancia_km": 94.2,
+        "distancia_km": 93.9,
         "proximo": false
       },
       {
@@ -287,12 +413,12 @@
         "frete_rs": 4136.98,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.22 km de FILIAL EXPRESSO LEOMAR - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "02/12/2026 14:44:32",
-          "lat": -29.13648,
-          "lon": -51.1972768
+          "referencia": "0.28 km de ESTRADA IMPLEMENTOS RODOVIÁRIOS - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "02/12/2026 14:59:25",
+          "lat": -29.1398656,
+          "lon": -51.2258944
         },
-        "distancia_km": 94.2,
+        "distancia_km": 93.9,
         "proximo": false
       }
     ],
@@ -324,7 +450,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.06 km de REUNIDAS TURISMO S/A - JB1 - JOACABA/SC",
-          "data_hora_posicao": "02/12/2026 14:42:00",
+          "data_hora_posicao": "02/12/2026 14:58:00",
           "lat": -27.184688,
           "lon": -51.5197921
         },
@@ -336,82 +462,6 @@
       "Rio do Sul": {
         "peso_kg": 4583.32,
         "frete_rs": 7092.28,
-        "qtde": 1
-      }
-    }
-  },
-  "CMP": {
-    "veiculos": [
-      {
-        "manif": "RSL044733-1",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "CMP",
-        "dest_city": "CAMPINAS/SP",
-        "placa": "UMG2C94",
-        "motorista": "FELIPE ALVES DOS SANTOS",
-        "peso_real_kg": 12249.82,
-        "frete_rs": 18826.5,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "02/12/2026 14:45:06",
-          "lat": -26.8875936,
-          "lon": -48.7207552
-        },
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "RSL044735-8",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "CMP",
-        "dest_city": "CAMPINAS/SP",
-        "placa": "UMG2C94",
-        "motorista": "FELIPE ALVES DOS SANTOS",
-        "peso_real_kg": 852.9,
-        "frete_rs": 938.58,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "02/12/2026 14:45:06",
-          "lat": -26.8875936,
-          "lon": -48.7207552
-        },
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "TBO016598-1",
-        "origin_unit": "TBO",
-        "origin_city": "TIMBO/SC",
-        "dest_unit": "CMP",
-        "dest_city": "CAMPINAS/SP",
-        "placa": "UMG2C94",
-        "motorista": "FELIPE ALVES DOS SANTOS",
-        "peso_real_kg": 1158.5,
-        "frete_rs": 1722.01,
-        "grupo_origem": "Timbó",
-        "posicao_raster": {
-          "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "02/12/2026 14:45:06",
-          "lat": -26.8875936,
-          "lon": -48.7207552
-        },
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Rio do Sul": {
-        "peso_kg": 13102.72,
-        "frete_rs": 19765.08,
-        "qtde": 2
-      },
-      "Timbó": {
-        "peso_kg": 1158.5,
-        "frete_rs": 1722.01,
         "qtde": 1
       }
     }
@@ -430,12 +480,12 @@
         "frete_rs": 18664.75,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "02/12/2026 14:45:06",
-          "lat": -27.2057216,
-          "lon": -49.6490208
+          "referencia": "0.61 km de TRANSPORTES JR27 EIRELI - RIO DO SUL/SC",
+          "data_hora_posicao": "02/12/2026 14:59:06",
+          "lat": -27.1819328,
+          "lon": -49.600208
         },
-        "distancia_km": 524.4,
+        "distancia_km": 519.3,
         "proximo": false
       }
     ],
@@ -447,5 +497,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-02T14:47:29"
+  "_gerado_em": "2026-12-02T15:02:27"
 }
