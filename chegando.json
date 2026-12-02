@@ -13,12 +13,12 @@
         "frete_rs": 3566.01,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.25 km de O BOTICÁRIO - BOTICA COMERCIAL FARMACÊUTICA (CENTRO DE DISTRIBUIÇÃO) - REGISTRO/SP",
-          "data_hora_posicao": "01/12/2026 23:13:48",
-          "lat": -24.4461456,
-          "lon": -47.803392
+          "referencia": "0.15 km de LANCHONETE E RESTAURANTE ROTA SUL - JUQUIA/SP",
+          "data_hora_posicao": "01/12/2026 23:29:48",
+          "lat": -24.329904,
+          "lon": -47.6223232
         },
-        "distancia_km": 174.2,
+        "distancia_km": 151.8,
         "proximo": false
       },
       {
@@ -34,7 +34,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "01/12/2026 23:14:09",
+          "data_hora_posicao": "01/12/2026 23:30:09",
           "lat": -26.8874144,
           "lon": -48.7211616
         },
@@ -54,7 +54,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "01/12/2026 23:14:09",
+          "data_hora_posicao": "01/12/2026 23:30:09",
           "lat": -26.8874144,
           "lon": -48.7211616
         },
@@ -74,7 +74,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "01/12/2026 23:14:09",
+          "data_hora_posicao": "01/12/2026 23:30:09",
           "lat": -26.8874144,
           "lon": -48.7211616
         },
@@ -94,11 +94,41 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "01/12/2026 23:13:46",
+          "data_hora_posicao": "01/12/2026 23:29:46",
           "lat": -26.8877184,
           "lon": -48.720704
         },
         "distancia_km": 442.7,
+        "proximo": false
+      },
+      {
+        "manif": "RSL044741-2",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "FWF0J53",
+        "motorista": "MARINO JOSE ODORIZZI",
+        "peso_real_kg": 27625.14,
+        "frete_rs": 25402.23,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
+      },
+      {
+        "manif": "RSL044742-1",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "FWF0J53",
+        "motorista": "MARINO JOSE ODORIZZI",
+        "peso_real_kg": 509.98,
+        "frete_rs": 436.69,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": null,
+        "distancia_km": null,
         "proximo": false
       },
       {
@@ -129,9 +159,9 @@
         "qtde": 3
       },
       "Rio do Sul": {
-        "peso_kg": 16368.2,
-        "frete_rs": 8839.97,
-        "qtde": 1
+        "peso_kg": 44503.32,
+        "frete_rs": 34678.89,
+        "qtde": 3
       },
       "Timbó": {
         "peso_kg": 17935.08,
@@ -155,9 +185,9 @@
         "grupo_origem": "Curitiba",
         "posicao_raster": {
           "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "01/12/2026 23:14:25",
-          "lat": -26.8873984,
-          "lon": -48.7212064
+          "data_hora_posicao": "01/12/2026 23:28:25",
+          "lat": -26.8873792,
+          "lon": -48.7211904
         },
         "distancia_km": 98.5,
         "proximo": false
@@ -174,12 +204,12 @@
         "frete_rs": 7955.21,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.64 km de AIZT TRANSPORTADORA E LOCADORA DE VEÍCULOS LTDA - CAMPINA GRANDE DO SUL/PR",
-          "data_hora_posicao": "01/12/2026 23:15:13",
-          "lat": -25.3502466666667,
-          "lon": -49.0432033333333
+          "referencia": "0.61 km de BASE OPERACIONAL DA AUTOPISTA LITORAL SUL (BASE 01) - SAO JOSE DOS PINHAIS/PR",
+          "data_hora_posicao": "01/12/2026 23:29:49",
+          "lat": -25.4969966666667,
+          "lon": -49.1174533333333
         },
-        "distancia_km": 215.0,
+        "distancia_km": 197.3,
         "proximo": false
       },
       {
@@ -194,10 +224,30 @@
         "frete_rs": 5836.09,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
+          "referencia": "0.01 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "01/12/2026 23:28:31",
+          "lat": -23.4705792,
+          "lon": -46.4620032
+        },
+        "distancia_km": 524.5,
+        "proximo": false
+      },
+      {
+        "manif": "GRU075386-6",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "SXQ3J83",
+        "motorista": "VOLMIR ANTONIO SANDER",
+        "peso_real_kg": 8182.81,
+        "frete_rs": 9518.34,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
           "referencia": "0.02 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "01/12/2026 23:14:58",
-          "lat": -23.4706416,
-          "lon": -46.4619264
+          "data_hora_posicao": "01/12/2026 23:30:12",
+          "lat": -23.4704928,
+          "lon": -46.461984
         },
         "distancia_km": 524.5,
         "proximo": false
@@ -210,9 +260,9 @@
         "qtde": 1
       },
       "Guarulhos": {
-        "peso_kg": 7503.950000000001,
-        "frete_rs": 13791.3,
-        "qtde": 2
+        "peso_kg": 15686.760000000002,
+        "frete_rs": 23309.64,
+        "qtde": 3
       }
     }
   },
@@ -230,12 +280,12 @@
         "frete_rs": 7254.29,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.62 km de CHURRASCARIA REI DO CUPIM - MIRACATU/SP",
-          "data_hora_posicao": "01/12/2026 23:14:45",
-          "lat": -24.3108766666667,
-          "lon": -47.5116183333333
+          "referencia": "3.1 km de LAVADOR PIPOCA - JUQUIA/SP",
+          "data_hora_posicao": "01/12/2026 23:26:45",
+          "lat": -24.3501866666667,
+          "lon": -47.654015
         },
-        "distancia_km": 311.1,
+        "distancia_km": 301.7,
         "proximo": false
       },
       {
@@ -250,12 +300,12 @@
         "frete_rs": 15048.54,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.77 km de 8º BATALHÃO DA POLÍCIA MILITAR - ITAPECERICA DA SERRA/SP",
-          "data_hora_posicao": "01/12/2026 23:14:37",
-          "lat": -23.7534432,
-          "lon": -46.7974304
+          "referencia": "0.24 km de TREVISO TRANSPORTES LTDA - EMBU DAS ARTES/SP",
+          "data_hora_posicao": "01/12/2026 23:28:37",
+          "lat": -23.644504,
+          "lon": -46.8401408
         },
-        "distancia_km": 398.5,
+        "distancia_km": 407.2,
         "proximo": false
       },
       {
@@ -285,12 +335,12 @@
         "frete_rs": 6826.52,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.13 km de POLÍCIA RODOVIÁRIA FEDERAL - UOP - PORTO ALEGRE/RS",
-          "data_hora_posicao": "01/12/2026 23:15:31",
-          "lat": -29.9709728,
-          "lon": -51.1723648
+          "referencia": "1 km de POSTO PETROBRAS GRAVATAI - GRAVATAI/RS",
+          "data_hora_posicao": "01/12/2026 23:29:21",
+          "lat": -29.9531776,
+          "lon": -50.9897472
         },
-        "distancia_km": 418.3,
+        "distancia_km": 406.7,
         "proximo": false
       },
       {
@@ -305,12 +355,12 @@
         "frete_rs": 85.01,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.09 km de POSTO COLONIAL GASOLINA - ILHOTA/SC",
-          "data_hora_posicao": "01/12/2026 23:15:10",
-          "lat": -26.8914603,
-          "lon": -48.8855576
+          "referencia": "0.63 km de POSTO SANTA TEREZA - NAVEGANTES/SC",
+          "data_hora_posicao": "01/12/2026 23:29:57",
+          "lat": -26.8357585,
+          "lon": -48.7200573
         },
-        "distancia_km": 16.3,
+        "distancia_km": 5.8,
         "proximo": true
       }
     ],
@@ -358,6 +408,82 @@
       }
     }
   },
+  "CTB": {
+    "veiculos": [
+      {
+        "manif": "GRU075387-4",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "CTB",
+        "dest_city": "CURITIBA/PR",
+        "placa": "TQM0A99",
+        "motorista": "SAMUEL RAMOS DO NASCIMENTO",
+        "peso_real_kg": 6023.56,
+        "frete_rs": 7931.95,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "0.19 km de 2 COMPANHIA 44° BPM - GUARULHOS/SP",
+          "data_hora_posicao": "01/12/2026 23:30:00",
+          "lat": -23.4688992,
+          "lon": -46.4655616
+        },
+        "distancia_km": 366.6,
+        "proximo": false
+      },
+      {
+        "manif": "RSL044730-7",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "CTB",
+        "dest_city": "CURITIBA/PR",
+        "placa": "RXT0B60",
+        "motorista": "DENIS VICENTIN",
+        "peso_real_kg": 6691.02,
+        "frete_rs": 3996.34,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.63 km de POSTO SANTA TEREZA - NAVEGANTES/SC",
+          "data_hora_posicao": "01/12/2026 23:29:57",
+          "lat": -26.8357585,
+          "lon": -48.7200573
+        },
+        "distancia_km": 156.4,
+        "proximo": false
+      },
+      {
+        "manif": "RSL044732-3",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "CTB",
+        "dest_city": "CURITIBA/PR",
+        "placa": "RXT0B60",
+        "motorista": "DENIS VICENTIN",
+        "peso_real_kg": 4.0,
+        "frete_rs": 180.91,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.63 km de POSTO SANTA TEREZA - NAVEGANTES/SC",
+          "data_hora_posicao": "01/12/2026 23:29:57",
+          "lat": -26.8357585,
+          "lon": -48.7200573
+        },
+        "distancia_km": 156.4,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Guarulhos": {
+        "peso_kg": 6023.56,
+        "frete_rs": 7931.95,
+        "qtde": 1
+      },
+      "Rio do Sul": {
+        "peso_kg": 6695.02,
+        "frete_rs": 4177.25,
+        "qtde": 2
+      }
+    }
+  },
   "POA": {
     "veiculos": [
       {
@@ -373,7 +499,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "01/12/2026 23:14:04",
+          "data_hora_posicao": "01/12/2026 23:30:04",
           "lat": -29.983376,
           "lon": -51.1867328
         },
@@ -404,7 +530,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.04 km de POSTO SERRANO X - CURITIBANOS/SC",
-          "data_hora_posicao": "01/12/2026 23:14:03",
+          "data_hora_posicao": "01/12/2026 23:30:03",
           "lat": -27.3125111,
           "lon": -50.5579693
         },
@@ -420,56 +546,5 @@
       }
     }
   },
-  "CTB": {
-    "veiculos": [
-      {
-        "manif": "RSL044730-7",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "CTB",
-        "dest_city": "CURITIBA/PR",
-        "placa": "RXT0B60",
-        "motorista": "DENIS VICENTIN",
-        "peso_real_kg": 6691.02,
-        "frete_rs": 3996.34,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.09 km de POSTO COLONIAL GASOLINA - ILHOTA/SC",
-          "data_hora_posicao": "01/12/2026 23:15:10",
-          "lat": -26.8914603,
-          "lon": -48.8855576
-        },
-        "distancia_km": 157.1,
-        "proximo": false
-      },
-      {
-        "manif": "RSL044732-3",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "CTB",
-        "dest_city": "CURITIBA/PR",
-        "placa": "RXT0B60",
-        "motorista": "DENIS VICENTIN",
-        "peso_real_kg": 4.0,
-        "frete_rs": 180.91,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.09 km de POSTO COLONIAL GASOLINA - ILHOTA/SC",
-          "data_hora_posicao": "01/12/2026 23:15:10",
-          "lat": -26.8914603,
-          "lon": -48.8855576
-        },
-        "distancia_km": 157.1,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Rio do Sul": {
-        "peso_kg": 6695.02,
-        "frete_rs": 4177.25,
-        "qtde": 2
-      }
-    }
-  },
-  "_gerado_em": "2026-12-01T23:17:33"
+  "_gerado_em": "2026-12-01T23:32:26"
 }
