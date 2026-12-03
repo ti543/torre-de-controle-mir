@@ -13,12 +13,12 @@
         "frete_rs": 153.64,
         "grupo_origem": "ARR",
         "posicao_raster": {
-          "referencia": "0.02 km de EXPRESSO LEOMAR - TUBARÃO/SC (TUB) - TUBARAO/SC",
-          "data_hora_posicao": "03/12/2026 16:43:06",
-          "lat": -28.4686198,
-          "lon": -49.0189056
+          "referencia": "1.1 km de AUTO POSTO DISNEY LTDA - TUBARAO/SC",
+          "data_hora_posicao": "03/12/2026 16:59:12",
+          "lat": -28.4591966,
+          "lon": -48.98815
         },
-        "distancia_km": 178.2,
+        "distancia_km": 176.7,
         "proximo": false
       },
       {
@@ -33,12 +33,32 @@
         "frete_rs": 4712.81,
         "grupo_origem": "CRC",
         "posicao_raster": {
-          "referencia": "0.02 km de EXPRESSO LEOMAR - TUBARÃO/SC (TUB) - TUBARAO/SC",
-          "data_hora_posicao": "03/12/2026 16:43:06",
-          "lat": -28.4686198,
-          "lon": -49.0189056
+          "referencia": "1.1 km de AUTO POSTO DISNEY LTDA - TUBARAO/SC",
+          "data_hora_posicao": "03/12/2026 16:59:12",
+          "lat": -28.4591966,
+          "lon": -48.98815
         },
-        "distancia_km": 178.2,
+        "distancia_km": 176.7,
+        "proximo": false
+      },
+      {
+        "manif": "TUB000422-7",
+        "origin_unit": "TUB",
+        "origin_city": "TUBARAO/SC",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "RDW1H87",
+        "motorista": "RHUAN RODRIGO ROMAN",
+        "peso_real_kg": 3321.25,
+        "frete_rs": 3983.53,
+        "grupo_origem": "TUB",
+        "posicao_raster": {
+          "referencia": "1.1 km de AUTO POSTO DISNEY LTDA - TUBARAO/SC",
+          "data_hora_posicao": "03/12/2026 16:59:12",
+          "lat": -28.4591966,
+          "lon": -48.98815
+        },
+        "distancia_km": 176.7,
         "proximo": false
       }
     ],
@@ -51,6 +71,11 @@
       "CRC": {
         "peso_kg": 2468.94,
         "frete_rs": 4712.81,
+        "qtde": 1
+      },
+      "TUB": {
+        "peso_kg": 3321.25,
+        "frete_rs": 3983.53,
         "qtde": 1
       }
     }
@@ -69,10 +94,10 @@
         "frete_rs": 358.79,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "7.44 km de POSTO FISCAL (CIDASC) CAPAO ALTO - CAPAO ALTO/SC",
-          "data_hora_posicao": "03/12/2026 16:36:32",
-          "lat": -28.174112,
-          "lon": -50.6918016
+          "referencia": "0.12 km de AUTO POSTO AMERICAN OIL - CAPAO ALTO/SC",
+          "data_hora_posicao": "03/12/2026 16:57:45",
+          "lat": -28.00512,
+          "lon": -50.5396736
         },
         "distancia_km": null,
         "proximo": false
@@ -89,10 +114,10 @@
         "frete_rs": 2459.25,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "7.44 km de POSTO FISCAL (CIDASC) CAPAO ALTO - CAPAO ALTO/SC",
-          "data_hora_posicao": "03/12/2026 16:36:32",
-          "lat": -28.174112,
-          "lon": -50.6918016
+          "referencia": "0.12 km de AUTO POSTO AMERICAN OIL - CAPAO ALTO/SC",
+          "data_hora_posicao": "03/12/2026 16:57:45",
+          "lat": -28.00512,
+          "lon": -50.5396736
         },
         "distancia_km": null,
         "proximo": false
@@ -109,10 +134,10 @@
         "frete_rs": 263.17,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "7.44 km de POSTO FISCAL (CIDASC) CAPAO ALTO - CAPAO ALTO/SC",
-          "data_hora_posicao": "03/12/2026 16:36:32",
-          "lat": -28.174112,
-          "lon": -50.6918016
+          "referencia": "0.12 km de AUTO POSTO AMERICAN OIL - CAPAO ALTO/SC",
+          "data_hora_posicao": "03/12/2026 16:57:45",
+          "lat": -28.00512,
+          "lon": -50.5396736
         },
         "distancia_km": null,
         "proximo": false
@@ -145,12 +170,12 @@
         "frete_rs": 4199.81,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "7.44 km de POSTO FISCAL (CIDASC) CAPAO ALTO - CAPAO ALTO/SC",
-          "data_hora_posicao": "03/12/2026 16:36:32",
-          "lat": -28.174112,
-          "lon": -50.6918016
+          "referencia": "0.12 km de AUTO POSTO AMERICAN OIL - CAPAO ALTO/SC",
+          "data_hora_posicao": "03/12/2026 16:57:45",
+          "lat": -28.00512,
+          "lon": -50.5396736
         },
-        "distancia_km": 148.7,
+        "distancia_km": 124.8,
         "proximo": false
       },
       {
@@ -166,7 +191,7 @@
         "grupo_origem": "JCB",
         "posicao_raster": {
           "referencia": "0.1 km de POSTO SERRANO X - CURITIBANOS/SC",
-          "data_hora_posicao": "03/12/2026 16:43:57",
+          "data_hora_posicao": "03/12/2026 16:59:57",
           "lat": -27.3130528,
           "lon": -50.5590784
         },
@@ -185,12 +210,12 @@
         "frete_rs": 2252.92,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "7.44 km de POSTO FISCAL (CIDASC) CAPAO ALTO - CAPAO ALTO/SC",
-          "data_hora_posicao": "03/12/2026 16:36:32",
-          "lat": -28.174112,
-          "lon": -50.6918016
+          "referencia": "0.12 km de AUTO POSTO AMERICAN OIL - CAPAO ALTO/SC",
+          "data_hora_posicao": "03/12/2026 16:57:45",
+          "lat": -28.00512,
+          "lon": -50.5396736
         },
-        "distancia_km": 148.7,
+        "distancia_km": 124.8,
         "proximo": false
       },
       {
@@ -205,12 +230,12 @@
         "frete_rs": 405.28,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "7.44 km de POSTO FISCAL (CIDASC) CAPAO ALTO - CAPAO ALTO/SC",
-          "data_hora_posicao": "03/12/2026 16:36:32",
-          "lat": -28.174112,
-          "lon": -50.6918016
+          "referencia": "0.12 km de AUTO POSTO AMERICAN OIL - CAPAO ALTO/SC",
+          "data_hora_posicao": "03/12/2026 16:57:45",
+          "lat": -28.00512,
+          "lon": -50.5396736
         },
-        "distancia_km": 148.7,
+        "distancia_km": 124.8,
         "proximo": false
       }
     ],
@@ -273,7 +298,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.06 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "03/12/2026 16:44:49",
+          "data_hora_posicao": "03/12/2026 16:58:49",
           "lat": -23.4703666666667,
           "lon": -46.462595
         },
@@ -303,12 +328,12 @@
         "frete_rs": 5885.78,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.03 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "03/12/2026 16:45:19",
-          "lat": -29.98376,
-          "lon": -51.1871104
+          "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
+          "data_hora_posicao": "03/12/2026 17:00:12",
+          "lat": -29.983472,
+          "lon": -51.1867296
         },
-        "distancia_km": 0.1,
+        "distancia_km": 0.0,
         "proximo": true
       },
       {
@@ -323,12 +348,12 @@
         "frete_rs": 7161.98,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.03 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "03/12/2026 16:45:19",
-          "lat": -29.98376,
-          "lon": -51.1871104
+          "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
+          "data_hora_posicao": "03/12/2026 17:00:12",
+          "lat": -29.983472,
+          "lon": -51.1867296
         },
-        "distancia_km": 0.1,
+        "distancia_km": 0.0,
         "proximo": true
       }
     ],
@@ -355,7 +380,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.36 km de AUTO POSTO ÁGUIA - SHELL - CURITIBANOS/SC",
-          "data_hora_posicao": "03/12/2026 16:44:01",
+          "data_hora_posicao": "03/12/2026 17:00:01",
           "lat": -27.2918778,
           "lon": -50.5733796
         },
@@ -371,5 +396,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-03T16:47:16"
+  "_gerado_em": "2026-12-03T17:02:19"
 }
