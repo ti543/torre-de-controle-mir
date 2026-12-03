@@ -14,7 +14,7 @@
         "grupo_origem": "ARR",
         "posicao_raster": {
           "referencia": "0.2 km de CHROMO IND. E COM. DE EMBALAGENS PLASTICAS LTDA - ICARA/SC",
-          "data_hora_posicao": "03/12/2026 13:28:23",
+          "data_hora_posicao": "03/12/2026 13:43:26",
           "lat": -28.690068,
           "lon": -49.3156001
         },
@@ -34,7 +34,7 @@
         "grupo_origem": "CRC",
         "posicao_raster": {
           "referencia": "0.2 km de CHROMO IND. E COM. DE EMBALAGENS PLASTICAS LTDA - ICARA/SC",
-          "data_hora_posicao": "03/12/2026 13:28:23",
+          "data_hora_posicao": "03/12/2026 13:43:26",
           "lat": -28.690068,
           "lon": -49.3156001
         },
@@ -75,27 +75,103 @@
       }
     }
   },
+  "LGS": {
+    "veiculos": [
+      {
+        "manif": "CXS002264-1",
+        "origin_unit": "CXS",
+        "origin_city": "CAXIAS DO SUL/RS",
+        "dest_unit": "LGS",
+        "dest_city": "LAGES/SC",
+        "placa": "SXQ8C23",
+        "motorista": "CLAUDIOMIRO TAVARES DA SILVA",
+        "peso_real_kg": 348.47,
+        "frete_rs": 358.79,
+        "grupo_origem": "Caxias do Sul / Lages",
+        "posicao_raster": {
+          "referencia": "0.07 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "03/12/2026 13:44:32",
+          "lat": -29.1469088,
+          "lon": -51.1647488
+        },
+        "distancia_km": null,
+        "proximo": false
+      },
+      {
+        "manif": "POA016340-6",
+        "origin_unit": "POA",
+        "origin_city": "PORTO ALEGRE/RS",
+        "dest_unit": "LGS",
+        "dest_city": "LAGES/SC",
+        "placa": "SXQ8C23",
+        "motorista": "CLAUDIOMIRO TAVARES DA SILVA",
+        "peso_real_kg": 3052.92,
+        "frete_rs": 2459.25,
+        "grupo_origem": "Porto Alegre",
+        "posicao_raster": {
+          "referencia": "0.07 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "03/12/2026 13:44:32",
+          "lat": -29.1469088,
+          "lon": -51.1647488
+        },
+        "distancia_km": null,
+        "proximo": false
+      },
+      {
+        "manif": "POA016343-1",
+        "origin_unit": "POA",
+        "origin_city": "PORTO ALEGRE/RS",
+        "dest_unit": "LGS",
+        "dest_city": "LAGES/SC",
+        "placa": "SXQ8C23",
+        "motorista": "CLAUDIOMIRO TAVARES DA SILVA",
+        "peso_real_kg": 240.0,
+        "frete_rs": 263.17,
+        "grupo_origem": "Porto Alegre",
+        "posicao_raster": {
+          "referencia": "0.07 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "03/12/2026 13:44:32",
+          "lat": -29.1469088,
+          "lon": -51.1647488
+        },
+        "distancia_km": null,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Caxias do Sul / Lages": {
+        "peso_kg": 348.47,
+        "frete_rs": 358.79,
+        "qtde": 1
+      },
+      "Porto Alegre": {
+        "peso_kg": 3292.92,
+        "frete_rs": 2722.42,
+        "qtde": 2
+      }
+    }
+  },
   "RSL": {
     "veiculos": [
       {
-        "manif": "GRU075452-8",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
+        "manif": "CXS002265-9",
+        "origin_unit": "CXS",
+        "origin_city": "CAXIAS DO SUL/RS",
         "dest_unit": "RSL",
         "dest_city": "RIO DO SUL/SC",
-        "placa": "TPJ0A49",
-        "motorista": "EDMILSON MAGERANT DA SILVA",
-        "peso_real_kg": 5956.64,
-        "frete_rs": 7536.43,
-        "grupo_origem": "Guarulhos",
+        "placa": "SXQ8C23",
+        "motorista": "CLAUDIOMIRO TAVARES DA SILVA",
+        "peso_real_kg": 1658.76,
+        "frete_rs": 4199.81,
+        "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "0.05 km de CONCESSIONARIA MERCEDES BENZ - RIO DO SUL/SC",
-          "data_hora_posicao": "03/12/2026 13:29:46",
-          "lat": -27.2059424,
-          "lon": -49.648768
+          "referencia": "0.07 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "03/12/2026 13:44:32",
+          "lat": -29.1469088,
+          "lon": -51.1647488
         },
-        "distancia_km": 0.1,
-        "proximo": true
+        "distancia_km": 262.0,
+        "proximo": false
       },
       {
         "manif": "GRU075457-9",
@@ -128,6 +204,26 @@
         "proximo": false
       },
       {
+        "manif": "JCB000021-3",
+        "origin_unit": "JCB",
+        "origin_city": "JOACABA/SC",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "MIR1F19",
+        "motorista": "RAFAEL LUIS LOPES",
+        "peso_real_kg": 160.0,
+        "frete_rs": 199.99,
+        "grupo_origem": "JCB",
+        "posicao_raster": {
+          "referencia": "0.07 km de REUNIDAS TURISMO S/A - JB1 - JOACABA/SC",
+          "data_hora_posicao": "03/12/2026 13:43:57",
+          "lat": -27.18472,
+          "lon": -51.5198144
+        },
+        "distancia_km": 185.0,
+        "proximo": false
+      },
+      {
         "manif": "POA016341-4",
         "origin_unit": "POA",
         "origin_city": "PORTO ALEGRE/RS",
@@ -140,7 +236,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.07 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "03/12/2026 13:28:32",
+          "data_hora_posicao": "03/12/2026 13:44:32",
           "lat": -29.1469088,
           "lon": -51.1647488
         },
@@ -160,7 +256,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.07 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "03/12/2026 13:28:32",
+          "data_hora_posicao": "03/12/2026 13:44:32",
           "lat": -29.1469088,
           "lon": -51.1647488
         },
@@ -169,10 +265,20 @@
       }
     ],
     "por_origem": {
+      "Caxias do Sul / Lages": {
+        "peso_kg": 1658.76,
+        "frete_rs": 4199.81,
+        "qtde": 1
+      },
       "Guarulhos": {
-        "peso_kg": 17608.309999999998,
-        "frete_rs": 25217.65,
-        "qtde": 3
+        "peso_kg": 11651.67,
+        "frete_rs": 17681.22,
+        "qtde": 2
+      },
+      "JCB": {
+        "peso_kg": 160.0,
+        "frete_rs": 199.99,
+        "qtde": 1
       },
       "Porto Alegre": {
         "peso_kg": 1337.72,
@@ -241,12 +347,12 @@
         "frete_rs": 14147.93,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.07 km de POSTO 31 - ITAPECERICA DA SERRA/SP",
-          "data_hora_posicao": "03/12/2026 13:29:01",
-          "lat": -23.686055,
-          "lon": -46.8599766666667
+          "referencia": "0.46 km de IBEMA COMPANHIA BRASILEIRA DE PAPEL LTDA - EMBU DAS ARTES/SP",
+          "data_hora_posicao": "03/12/2026 13:45:01",
+          "lat": -23.6528516666667,
+          "lon": -46.8480766666667
         },
-        "distancia_km": 47.1,
+        "distancia_km": 44.2,
         "proximo": false
       },
       {
@@ -292,7 +398,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.03 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "03/12/2026 13:22:23",
+          "data_hora_posicao": "03/12/2026 13:42:18",
           "lat": -23.4704266666667,
           "lon": -46.4621333333333
         },
@@ -358,57 +464,6 @@
       }
     }
   },
-  "LGS": {
-    "veiculos": [
-      {
-        "manif": "POA016340-6",
-        "origin_unit": "POA",
-        "origin_city": "PORTO ALEGRE/RS",
-        "dest_unit": "LGS",
-        "dest_city": "LAGES/SC",
-        "placa": "SXQ8C23",
-        "motorista": "CLAUDIOMIRO TAVARES DA SILVA",
-        "peso_real_kg": 3052.92,
-        "frete_rs": 2459.25,
-        "grupo_origem": "Porto Alegre",
-        "posicao_raster": {
-          "referencia": "0.07 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "03/12/2026 13:28:32",
-          "lat": -29.1469088,
-          "lon": -51.1647488
-        },
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "POA016343-1",
-        "origin_unit": "POA",
-        "origin_city": "PORTO ALEGRE/RS",
-        "dest_unit": "LGS",
-        "dest_city": "LAGES/SC",
-        "placa": "SXQ8C23",
-        "motorista": "CLAUDIOMIRO TAVARES DA SILVA",
-        "peso_real_kg": 240.0,
-        "frete_rs": 263.17,
-        "grupo_origem": "Porto Alegre",
-        "posicao_raster": {
-          "referencia": "0.07 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "03/12/2026 13:28:32",
-          "lat": -29.1469088,
-          "lon": -51.1647488
-        },
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Porto Alegre": {
-        "peso_kg": 3292.92,
-        "frete_rs": 2722.42,
-        "qtde": 2
-      }
-    }
-  },
   "POA": {
     "veiculos": [
       {
@@ -424,9 +479,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "03/12/2026 13:30:12",
-          "lat": -29.1463232,
-          "lon": -51.1648384
+          "data_hora_posicao": "03/12/2026 13:44:12",
+          "lat": -29.146368,
+          "lon": -51.1648544
         },
         "distancia_km": 93.1,
         "proximo": false
@@ -444,9 +499,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "03/12/2026 13:30:12",
-          "lat": -29.1463232,
-          "lon": -51.1648384
+          "data_hora_posicao": "03/12/2026 13:44:12",
+          "lat": -29.146368,
+          "lon": -51.1648544
         },
         "distancia_km": 93.1,
         "proximo": false
@@ -474,10 +529,10 @@
         "frete_rs": 5262.31,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "6.45 km de SABOR DA SERRA - SAO CRISTOVAO DO SUL/SC",
-          "data_hora_posicao": "03/12/2026 13:29:36",
-          "lat": -27.289748,
-          "lon": -50.1715436
+          "referencia": "1.37 km de SETTI PAPELARIA PERSONALIZADA - SAO CRISTOVAO DO SUL/SC",
+          "data_hora_posicao": "03/12/2026 13:44:11",
+          "lat": -27.3138623,
+          "lon": -50.3140195
         },
         "distancia_km": null,
         "proximo": false
@@ -491,5 +546,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-03T13:32:36"
+  "_gerado_em": "2026-12-03T13:47:25"
 }
