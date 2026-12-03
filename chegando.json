@@ -13,13 +13,13 @@
         "frete_rs": 23275.97,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "2.69 km de HYOSUNG INDÚSTRIA E COMÉRCIO DE FIBRAS LTDA - ARAQUARI/SC",
-          "data_hora_posicao": "03/12/2026 08:44:09",
-          "lat": -26.489392,
-          "lon": -48.734176
+          "referencia": "0.26 km de CDH HAVAN - BARRA VELHA/SC",
+          "data_hora_posicao": "03/12/2026 08:58:09",
+          "lat": -26.6336976,
+          "lon": -48.701008
         },
-        "distancia_km": 44.3,
-        "proximo": false
+        "distancia_km": 28.3,
+        "proximo": true
       },
       {
         "manif": "GRU075453-6",
@@ -35,26 +35,6 @@
         "posicao_raster": null,
         "distancia_km": null,
         "proximo": false
-      },
-      {
-        "manif": "POA016329-5",
-        "origin_unit": "POA",
-        "origin_city": "PORTO ALEGRE/RS",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "UMG2D54",
-        "motorista": "DANIEL DE LIMA EUFRAZIO",
-        "peso_real_kg": 4941.24,
-        "frete_rs": 6826.52,
-        "grupo_origem": "Porto Alegre",
-        "posicao_raster": {
-          "referencia": "0.01 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "03/12/2026 08:43:21",
-          "lat": -26.8873248,
-          "lon": -48.7210656
-        },
-        "distancia_km": 0.0,
-        "proximo": true
       }
     ],
     "por_origem": {
@@ -62,11 +42,6 @@
         "peso_kg": 22428.949999999997,
         "frete_rs": 37199.53,
         "qtde": 2
-      },
-      "Porto Alegre": {
-        "peso_kg": 4941.24,
-        "frete_rs": 6826.52,
-        "qtde": 1
       }
     }
   },
@@ -84,12 +59,12 @@
         "frete_rs": 7536.43,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "2.23 km de POSTO MIME - GUARAMIRIM - GUARAMIRIM/SC",
-          "data_hora_posicao": "03/12/2026 08:39:49",
-          "lat": -26.4974224,
-          "lon": -48.9989472
+          "referencia": "4.49 km de 2ªCIA/1ºPEL/1ºGP - 1º GRUPO - MASSARANDUBA/SC",
+          "data_hora_posicao": "03/12/2026 08:59:46",
+          "lat": -26.648824,
+          "lon": -49.0208576
         },
-        "distancia_km": 101.9,
+        "distancia_km": 87.9,
         "proximo": false
       },
       {
@@ -177,107 +152,6 @@
       }
     }
   },
-  "CMP": {
-    "veiculos": [
-      {
-        "manif": "ITJ024299-3",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "CMP",
-        "dest_city": "CAMPINAS/SP",
-        "placa": "UMG2C94",
-        "motorista": "FELIPE ALVES DOS SANTOS",
-        "peso_real_kg": 177.22,
-        "frete_rs": 284.75,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.26 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
-          "data_hora_posicao": "03/12/2026 08:45:06",
-          "lat": -22.8502304,
-          "lon": -47.1177088
-        },
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "RSL044733-1",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "CMP",
-        "dest_city": "CAMPINAS/SP",
-        "placa": "UMG2C94",
-        "motorista": "FELIPE ALVES DOS SANTOS",
-        "peso_real_kg": 12249.82,
-        "frete_rs": 18826.5,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.26 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
-          "data_hora_posicao": "03/12/2026 08:45:06",
-          "lat": -22.8502304,
-          "lon": -47.1177088
-        },
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "RSL044735-8",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "CMP",
-        "dest_city": "CAMPINAS/SP",
-        "placa": "UMG2C94",
-        "motorista": "FELIPE ALVES DOS SANTOS",
-        "peso_real_kg": 852.9,
-        "frete_rs": 938.58,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.26 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
-          "data_hora_posicao": "03/12/2026 08:45:06",
-          "lat": -22.8502304,
-          "lon": -47.1177088
-        },
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "TBO016598-1",
-        "origin_unit": "TBO",
-        "origin_city": "TIMBO/SC",
-        "dest_unit": "CMP",
-        "dest_city": "CAMPINAS/SP",
-        "placa": "UMG2C94",
-        "motorista": "FELIPE ALVES DOS SANTOS",
-        "peso_real_kg": 1158.5,
-        "frete_rs": 1722.01,
-        "grupo_origem": "Timbó",
-        "posicao_raster": {
-          "referencia": "0.26 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
-          "data_hora_posicao": "03/12/2026 08:45:06",
-          "lat": -22.8502304,
-          "lon": -47.1177088
-        },
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Itajaí": {
-        "peso_kg": 177.22,
-        "frete_rs": 284.75,
-        "qtde": 1
-      },
-      "Rio do Sul": {
-        "peso_kg": 13102.72,
-        "frete_rs": 19765.08,
-        "qtde": 2
-      },
-      "Timbó": {
-        "peso_kg": 1158.5,
-        "frete_rs": 1722.01,
-        "qtde": 1
-      }
-    }
-  },
   "GRU": {
     "veiculos": [
       {
@@ -292,12 +166,12 @@
         "frete_rs": 14147.93,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "1.79 km de POSTO 04 IRMÃOS NORTE (SUBINDO SENTIDO SP) - JACUPIRANGA/SP",
-          "data_hora_posicao": "03/12/2026 08:44:11",
-          "lat": -24.64822,
-          "lon": -47.9243816666667
+          "referencia": "0.67 km de HOTEL GRAN VALLE - REGISTRO/SP",
+          "data_hora_posicao": "03/12/2026 08:58:11",
+          "lat": -24.5117633333333,
+          "lon": -47.85023
         },
-        "distancia_km": 198.0,
+        "distancia_km": 182.4,
         "proximo": false
       },
       {
@@ -312,12 +186,12 @@
         "frete_rs": 6511.63,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.13 km de HAUS ESTACIONAMENTO - EMBU DAS ARTES/SP",
-          "data_hora_posicao": "03/12/2026 08:45:06",
-          "lat": -23.677,
-          "lon": -46.8573408
+          "referencia": "0.23 km de COLETA MAIS AMIGAS - EMBU DAS ARTES/SP",
+          "data_hora_posicao": "03/12/2026 08:59:49",
+          "lat": -23.6338272,
+          "lon": -46.8291424
         },
-        "distancia_km": 46.4,
+        "distancia_km": 41.6,
         "proximo": false
       },
       {
@@ -332,12 +206,12 @@
         "frete_rs": 23373.0,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.11 km de BASE OPERACIONAL DA AUTOPISTA RÉGIS BITTENCOURT (BASE 02) - SAO LOURENCO DA SERRA/SP",
-          "data_hora_posicao": "03/12/2026 08:44:46",
-          "lat": -23.7866496,
-          "lon": -46.9133024
+          "referencia": "0.31 km de BASE OPERACIONAL DA AUTOPISTA RÉGIS BITTENCOURT (BASE 02) - SAO LOURENCO DA SERRA/SP",
+          "data_hora_posicao": "03/12/2026 08:58:37",
+          "lat": -23.783952,
+          "lon": -46.9140288
         },
-        "distancia_km": 57.9,
+        "distancia_km": 57.7,
         "proximo": false
       },
       {
@@ -352,12 +226,12 @@
         "frete_rs": 76.44,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.11 km de BASE OPERACIONAL DA AUTOPISTA RÉGIS BITTENCOURT (BASE 02) - SAO LOURENCO DA SERRA/SP",
-          "data_hora_posicao": "03/12/2026 08:44:46",
-          "lat": -23.7866496,
-          "lon": -46.9133024
+          "referencia": "0.31 km de BASE OPERACIONAL DA AUTOPISTA RÉGIS BITTENCOURT (BASE 02) - SAO LOURENCO DA SERRA/SP",
+          "data_hora_posicao": "03/12/2026 08:58:37",
+          "lat": -23.783952,
+          "lon": -46.9140288
         },
-        "distancia_km": 57.9,
+        "distancia_km": 57.7,
         "proximo": false
       },
       {
@@ -372,12 +246,12 @@
         "frete_rs": 18926.55,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.18 km de CLE - CENTRO LOGÍSTICO EMBU - EMBU DAS ARTES/SP",
-          "data_hora_posicao": "03/12/2026 08:44:07",
-          "lat": -23.6787316666667,
-          "lon": -46.8581166666667
+          "referencia": "0.48 km de CONFECCOES CAEDU LTDA - EMBU DAS ARTES/SP",
+          "data_hora_posicao": "03/12/2026 08:52:07",
+          "lat": -23.6585016666667,
+          "lon": -46.8508466666667
         },
-        "distancia_km": 46.5,
+        "distancia_km": 44.8,
         "proximo": false
       },
       {
@@ -392,12 +266,12 @@
         "frete_rs": 18664.75,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.13 km de HAUS ESTACIONAMENTO - EMBU DAS ARTES/SP",
-          "data_hora_posicao": "03/12/2026 08:45:06",
-          "lat": -23.677,
-          "lon": -46.8573408
+          "referencia": "0.23 km de COLETA MAIS AMIGAS - EMBU DAS ARTES/SP",
+          "data_hora_posicao": "03/12/2026 08:59:49",
+          "lat": -23.6338272,
+          "lon": -46.8291424
         },
-        "distancia_km": 46.4,
+        "distancia_km": 41.6,
         "proximo": false
       },
       {
@@ -493,10 +367,10 @@
         "frete_rs": 7989.51,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "1.79 km de CALDO DE CANA KIDO - PAULO LOPES/SC",
-          "data_hora_posicao": "03/12/2026 08:44:24",
-          "lat": -28.019096,
-          "lon": -48.6963566
+          "referencia": "0.17 km de FILIAL TRANSPORTES PAIS E FILHOS LTDA (DIOGO BRAMBILA) - IMBITUBA/SC",
+          "data_hora_posicao": "03/12/2026 08:59:52",
+          "lat": -28.1910743,
+          "lon": -48.6969671
         },
         "distancia_km": null,
         "proximo": false
@@ -524,10 +398,10 @@
         "frete_rs": 2694.86,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "1.79 km de CALDO DE CANA KIDO - PAULO LOPES/SC",
-          "data_hora_posicao": "03/12/2026 08:44:24",
-          "lat": -28.019096,
-          "lon": -48.6963566
+          "referencia": "0.17 km de FILIAL TRANSPORTES PAIS E FILHOS LTDA (DIOGO BRAMBILA) - IMBITUBA/SC",
+          "data_hora_posicao": "03/12/2026 08:59:52",
+          "lat": -28.1910743,
+          "lon": -48.6969671
         },
         "distancia_km": null,
         "proximo": false
@@ -555,10 +429,10 @@
         "frete_rs": 2173.56,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "4.62 km de 1ªCIA/2ºPEL/4ºGP - 4º GRUPO - CAPAO ALTO/SC",
-          "data_hora_posicao": "03/12/2026 08:41:39",
-          "lat": -27.9331072,
-          "lon": -50.4647936
+          "referencia": "0.17 km de BASE OPERACIONAL DA AUTOPISTA PLANALTO SUL (BASE 09) - CAPAO ALTO/SC",
+          "data_hora_posicao": "03/12/2026 08:51:39",
+          "lat": -28.0155648,
+          "lon": -50.5513472
         },
         "distancia_km": null,
         "proximo": false
@@ -575,10 +449,10 @@
         "frete_rs": 104.56,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "4.62 km de 1ªCIA/2ºPEL/4ºGP - 4º GRUPO - CAPAO ALTO/SC",
-          "data_hora_posicao": "03/12/2026 08:41:39",
-          "lat": -27.9331072,
-          "lon": -50.4647936
+          "referencia": "0.17 km de BASE OPERACIONAL DA AUTOPISTA PLANALTO SUL (BASE 09) - CAPAO ALTO/SC",
+          "data_hora_posicao": "03/12/2026 08:51:39",
+          "lat": -28.0155648,
+          "lon": -50.5513472
         },
         "distancia_km": null,
         "proximo": false
@@ -606,12 +480,12 @@
         "frete_rs": 5885.78,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "4.62 km de 1ªCIA/2ºPEL/4ºGP - 4º GRUPO - CAPAO ALTO/SC",
-          "data_hora_posicao": "03/12/2026 08:41:39",
-          "lat": -27.9331072,
-          "lon": -50.4647936
+          "referencia": "0.17 km de BASE OPERACIONAL DA AUTOPISTA PLANALTO SUL (BASE 09) - CAPAO ALTO/SC",
+          "data_hora_posicao": "03/12/2026 08:51:39",
+          "lat": -28.0155648,
+          "lon": -50.5513472
         },
-        "distancia_km": 238.5,
+        "distancia_km": 227.4,
         "proximo": false
       },
       {
@@ -626,12 +500,12 @@
         "frete_rs": 7161.98,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "4.62 km de 1ªCIA/2ºPEL/4ºGP - 4º GRUPO - CAPAO ALTO/SC",
-          "data_hora_posicao": "03/12/2026 08:41:39",
-          "lat": -27.9331072,
-          "lon": -50.4647936
+          "referencia": "0.17 km de BASE OPERACIONAL DA AUTOPISTA PLANALTO SUL (BASE 09) - CAPAO ALTO/SC",
+          "data_hora_posicao": "03/12/2026 08:51:39",
+          "lat": -28.0155648,
+          "lon": -50.5513472
         },
-        "distancia_km": 238.5,
+        "distancia_km": 227.4,
         "proximo": false
       }
     ],
@@ -643,5 +517,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-03T08:47:31"
+  "_gerado_em": "2026-12-03T09:02:29"
 }
