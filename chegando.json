@@ -1,50 +1,4 @@
 {
-  "ITJ": {
-    "veiculos": [
-      {
-        "manif": "GRU075451-0",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "TPV8F30",
-        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
-        "peso_real_kg": 13451.81,
-        "frete_rs": 23275.97,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.01 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "03/12/2026 10:14:09",
-          "lat": -26.8873536,
-          "lon": -48.7211232
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "GRU075453-6",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "FTN2J59",
-        "motorista": "BRUNO KROENKE",
-        "peso_real_kg": 8977.14,
-        "frete_rs": 13923.56,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Guarulhos": {
-        "peso_kg": 22428.949999999997,
-        "frete_rs": 37199.53,
-        "qtde": 2
-      }
-    }
-  },
   "RSL": {
     "veiculos": [
       {
@@ -59,12 +13,12 @@
         "frete_rs": 7536.43,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "2.03 km de POSTO FERRARI - ASCURRA/SC",
-          "data_hora_posicao": "03/12/2026 10:13:46",
-          "lat": -26.982992,
-          "lon": -49.3720896
+          "referencia": "0.88 km de RESTAURANTE PARADA BEIJA FLOR - APIUNA/SC",
+          "data_hora_posicao": "03/12/2026 10:29:46",
+          "lat": -27.0472256,
+          "lon": -49.392144
         },
-        "distancia_km": 37.0,
+        "distancia_km": 31.0,
         "proximo": false
       },
       {
@@ -109,12 +63,12 @@
         "frete_rs": 2252.92,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.51 km de POSTO PHOENIX - SAO LEOPOLDO/RS",
-          "data_hora_posicao": "03/12/2026 10:14:32",
-          "lat": -29.7114752,
-          "lon": -51.1840544
+          "referencia": "0.37 km de POSTO VALE DO CAÍ - SAO SEBASTIAO DO CAI/RS",
+          "data_hora_posicao": "03/12/2026 10:28:32",
+          "lat": -29.6227744,
+          "lon": -51.3153344
         },
-        "distancia_km": 316.4,
+        "distancia_km": 314.2,
         "proximo": false
       },
       {
@@ -129,12 +83,12 @@
         "frete_rs": 405.28,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.51 km de POSTO PHOENIX - SAO LEOPOLDO/RS",
-          "data_hora_posicao": "03/12/2026 10:14:32",
-          "lat": -29.7114752,
-          "lon": -51.1840544
+          "referencia": "0.37 km de POSTO VALE DO CAÍ - SAO SEBASTIAO DO CAI/RS",
+          "data_hora_posicao": "03/12/2026 10:28:32",
+          "lat": -29.6227744,
+          "lon": -51.3153344
         },
-        "distancia_km": 316.4,
+        "distancia_km": 314.2,
         "proximo": false
       }
     ],
@@ -148,6 +102,32 @@
         "peso_kg": 1337.72,
         "frete_rs": 2658.2,
         "qtde": 2
+      }
+    }
+  },
+  "ITJ": {
+    "veiculos": [
+      {
+        "manif": "GRU075453-6",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "FTN2J59",
+        "motorista": "BRUNO KROENKE",
+        "peso_real_kg": 8977.14,
+        "frete_rs": 13923.56,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Guarulhos": {
+        "peso_kg": 8977.14,
+        "frete_rs": 13923.56,
+        "qtde": 1
       }
     }
   },
@@ -211,12 +191,12 @@
         "frete_rs": 14147.93,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.86 km de RESTAURANTE GRAAL JAPONÊS - MIRACATU/SP",
-          "data_hora_posicao": "03/12/2026 10:15:24",
-          "lat": -24.0540533333333,
-          "lon": -47.2157333333333
+          "referencia": "2.58 km de POSTO 81 - JUQUITIBA/SP",
+          "data_hora_posicao": "03/12/2026 10:28:36",
+          "lat": -23.96629,
+          "lon": -47.13021
         },
-        "distancia_km": 100.4,
+        "distancia_km": 87.5,
         "proximo": false
       },
       {
@@ -231,12 +211,12 @@
         "frete_rs": 6511.63,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.74 km de PLIMOR - GUARULHOS/SP",
-          "data_hora_posicao": "03/12/2026 10:15:06",
-          "lat": -23.4963632,
-          "lon": -46.5565248
+          "referencia": "0.05 km de CVS COM. DE ALIMENTOS E SERVS. DE CARTOES LTDA - GUARULHOS/SP",
+          "data_hora_posicao": "03/12/2026 10:29:39",
+          "lat": -23.4729424,
+          "lon": -46.4628608
         },
-        "distancia_km": 10.0,
+        "distancia_km": 0.3,
         "proximo": true
       },
       {
@@ -251,12 +231,12 @@
         "frete_rs": 23373.0,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.18 km de POSTO BATALHA - ITAPECERICA DA SERRA/SP",
-          "data_hora_posicao": "03/12/2026 10:14:37",
-          "lat": -23.714344,
-          "lon": -46.8792864
+          "referencia": "0.19 km de FILIAL TOMASI LOGÍSTICA LTDA - ITAPECERICA DA SERRA/SP",
+          "data_hora_posicao": "03/12/2026 10:28:37",
+          "lat": -23.7105216,
+          "lon": -46.8767712
         },
-        "distancia_km": 50.4,
+        "distancia_km": 50.0,
         "proximo": false
       },
       {
@@ -271,12 +251,12 @@
         "frete_rs": 76.44,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.18 km de POSTO BATALHA - ITAPECERICA DA SERRA/SP",
-          "data_hora_posicao": "03/12/2026 10:14:37",
-          "lat": -23.714344,
-          "lon": -46.8792864
+          "referencia": "0.19 km de FILIAL TOMASI LOGÍSTICA LTDA - ITAPECERICA DA SERRA/SP",
+          "data_hora_posicao": "03/12/2026 10:28:37",
+          "lat": -23.7105216,
+          "lon": -46.8767712
         },
-        "distancia_km": 50.4,
+        "distancia_km": 50.0,
         "proximo": false
       },
       {
@@ -291,12 +271,12 @@
         "frete_rs": 18926.55,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.27 km de CONTINENTAL BRASIL INDÚSTRIA AUTOMOTIVA LTDA - GUARULHOS/SP",
-          "data_hora_posicao": "03/12/2026 10:15:35",
-          "lat": -23.4932266666667,
-          "lon": -46.5521683333333
+          "referencia": "0.1 km de CVS COM. DE ALIMENTOS E SERVS. DE CARTOES LTDA - GUARULHOS/SP",
+          "data_hora_posicao": "03/12/2026 10:29:35",
+          "lat": -23.4727166666667,
+          "lon": -46.4633183333333
         },
-        "distancia_km": 9.5,
+        "distancia_km": 0.3,
         "proximo": true
       },
       {
@@ -311,12 +291,12 @@
         "frete_rs": 18664.75,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.74 km de PLIMOR - GUARULHOS/SP",
-          "data_hora_posicao": "03/12/2026 10:15:06",
-          "lat": -23.4963632,
-          "lon": -46.5565248
+          "referencia": "0.05 km de CVS COM. DE ALIMENTOS E SERVS. DE CARTOES LTDA - GUARULHOS/SP",
+          "data_hora_posicao": "03/12/2026 10:29:39",
+          "lat": -23.4729424,
+          "lon": -46.4628608
         },
-        "distancia_km": 10.0,
+        "distancia_km": 0.3,
         "proximo": true
       },
       {
@@ -413,9 +393,9 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.01 km de EXPRESSO LEOMAR - TUBARÃO/SC (TUB) - TUBARAO/SC",
-          "data_hora_posicao": "03/12/2026 10:14:48",
-          "lat": -28.4687193,
-          "lon": -49.0188933
+          "data_hora_posicao": "03/12/2026 10:29:43",
+          "lat": -28.468871,
+          "lon": -49.0187953
         },
         "distancia_km": null,
         "proximo": false
@@ -425,37 +405,6 @@
       "Itajaí": {
         "peso_kg": 7609.73,
         "frete_rs": 7989.51,
-        "qtde": 1
-      }
-    }
-  },
-  "TUB": {
-    "veiculos": [
-      {
-        "manif": "ITJ024304-3",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "TUB",
-        "dest_city": "TUBARAO/SC",
-        "placa": "RDW1H87",
-        "motorista": "RHUAN RODRIGO ROMAN",
-        "peso_real_kg": 1998.16,
-        "frete_rs": 2694.86,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.01 km de EXPRESSO LEOMAR - TUBARÃO/SC (TUB) - TUBARAO/SC",
-          "data_hora_posicao": "03/12/2026 10:14:48",
-          "lat": -28.4687193,
-          "lon": -49.0188933
-        },
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Itajaí": {
-        "peso_kg": 1998.16,
-        "frete_rs": 2694.86,
         "qtde": 1
       }
     }
@@ -474,10 +423,10 @@
         "frete_rs": 2459.25,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.51 km de POSTO PHOENIX - SAO LEOPOLDO/RS",
-          "data_hora_posicao": "03/12/2026 10:14:32",
-          "lat": -29.7114752,
-          "lon": -51.1840544
+          "referencia": "0.37 km de POSTO VALE DO CAÍ - SAO SEBASTIAO DO CAI/RS",
+          "data_hora_posicao": "03/12/2026 10:28:32",
+          "lat": -29.6227744,
+          "lon": -51.3153344
         },
         "distancia_km": null,
         "proximo": false
@@ -494,10 +443,10 @@
         "frete_rs": 263.17,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.51 km de POSTO PHOENIX - SAO LEOPOLDO/RS",
-          "data_hora_posicao": "03/12/2026 10:14:32",
-          "lat": -29.7114752,
-          "lon": -51.1840544
+          "referencia": "0.37 km de POSTO VALE DO CAÍ - SAO SEBASTIAO DO CAI/RS",
+          "data_hora_posicao": "03/12/2026 10:28:32",
+          "lat": -29.6227744,
+          "lon": -51.3153344
         },
         "distancia_km": null,
         "proximo": false
@@ -525,10 +474,10 @@
         "frete_rs": 150.7,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.51 km de POSTO PHOENIX - SAO LEOPOLDO/RS",
-          "data_hora_posicao": "03/12/2026 10:14:32",
-          "lat": -29.7114752,
-          "lon": -51.1840544
+          "referencia": "0.37 km de POSTO VALE DO CAÍ - SAO SEBASTIAO DO CAI/RS",
+          "data_hora_posicao": "03/12/2026 10:28:32",
+          "lat": -29.6227744,
+          "lon": -51.3153344
         },
         "distancia_km": null,
         "proximo": false
@@ -545,10 +494,10 @@
         "frete_rs": 2173.56,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.19 km de POSTO ANDREAZZA 01 - VACARIA/RS",
-          "data_hora_posicao": "03/12/2026 10:14:46",
-          "lat": -28.5351456,
-          "lon": -50.9633856
+          "referencia": "0.14 km de POSTO ANDREAZZA 01 - VACARIA/RS",
+          "data_hora_posicao": "03/12/2026 10:28:12",
+          "lat": -28.5350528,
+          "lon": -50.962752
         },
         "distancia_km": null,
         "proximo": false
@@ -565,10 +514,10 @@
         "frete_rs": 104.56,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.19 km de POSTO ANDREAZZA 01 - VACARIA/RS",
-          "data_hora_posicao": "03/12/2026 10:14:46",
-          "lat": -28.5351456,
-          "lon": -50.9633856
+          "referencia": "0.14 km de POSTO ANDREAZZA 01 - VACARIA/RS",
+          "data_hora_posicao": "03/12/2026 10:28:12",
+          "lat": -28.5350528,
+          "lon": -50.962752
         },
         "distancia_km": null,
         "proximo": false
@@ -601,10 +550,10 @@
         "frete_rs": 5885.78,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.19 km de POSTO ANDREAZZA 01 - VACARIA/RS",
-          "data_hora_posicao": "03/12/2026 10:14:46",
-          "lat": -28.5351456,
-          "lon": -50.9633856
+          "referencia": "0.14 km de POSTO ANDREAZZA 01 - VACARIA/RS",
+          "data_hora_posicao": "03/12/2026 10:28:12",
+          "lat": -28.5350528,
+          "lon": -50.962752
         },
         "distancia_km": 162.5,
         "proximo": false
@@ -621,10 +570,10 @@
         "frete_rs": 7161.98,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.19 km de POSTO ANDREAZZA 01 - VACARIA/RS",
-          "data_hora_posicao": "03/12/2026 10:14:46",
-          "lat": -28.5351456,
-          "lon": -50.9633856
+          "referencia": "0.14 km de POSTO ANDREAZZA 01 - VACARIA/RS",
+          "data_hora_posicao": "03/12/2026 10:28:12",
+          "lat": -28.5350528,
+          "lon": -50.962752
         },
         "distancia_km": 162.5,
         "proximo": false
@@ -638,5 +587,36 @@
       }
     }
   },
-  "_gerado_em": "2026-12-03T10:17:36"
+  "ARR": {
+    "veiculos": [
+      {
+        "manif": "TUB000420-1",
+        "origin_unit": "TUB",
+        "origin_city": "TUBARAO/SC",
+        "dest_unit": "ARR",
+        "dest_city": "ARARANGUA/SC",
+        "placa": "RDW1H87",
+        "motorista": "RHUAN RODRIGO ROMAN",
+        "peso_real_kg": 195.0,
+        "frete_rs": 235.15,
+        "grupo_origem": "TUB",
+        "posicao_raster": {
+          "referencia": "0.01 km de EXPRESSO LEOMAR - TUBARÃO/SC (TUB) - TUBARAO/SC",
+          "data_hora_posicao": "03/12/2026 10:29:43",
+          "lat": -28.468871,
+          "lon": -49.0187953
+        },
+        "distancia_km": null,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "TUB": {
+        "peso_kg": 195.0,
+        "frete_rs": 235.15,
+        "qtde": 1
+      }
+    }
+  },
+  "_gerado_em": "2026-12-03T10:32:29"
 }
