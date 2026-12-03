@@ -14,7 +14,27 @@
         "grupo_origem": "ARR",
         "posicao_raster": {
           "referencia": "0.2 km de CHROMO IND. E COM. DE EMBALAGENS PLASTICAS LTDA - ICARA/SC",
-          "data_hora_posicao": "03/12/2026 13:12:23",
+          "data_hora_posicao": "03/12/2026 13:28:23",
+          "lat": -28.690068,
+          "lon": -49.3156001
+        },
+        "distancia_km": 208.8,
+        "proximo": false
+      },
+      {
+        "manif": "CRC000403-1",
+        "origin_unit": "CRC",
+        "origin_city": "ICARA/SC",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "RDW1H87",
+        "motorista": "RHUAN RODRIGO ROMAN",
+        "peso_real_kg": 2468.94,
+        "frete_rs": 4712.81,
+        "grupo_origem": "CRC",
+        "posicao_raster": {
+          "referencia": "0.2 km de CHROMO IND. E COM. DE EMBALAGENS PLASTICAS LTDA - ICARA/SC",
+          "data_hora_posicao": "03/12/2026 13:28:23",
           "lat": -28.690068,
           "lon": -49.3156001
         },
@@ -43,6 +63,11 @@
         "frete_rs": 153.64,
         "qtde": 1
       },
+      "CRC": {
+        "peso_kg": 2468.94,
+        "frete_rs": 4712.81,
+        "qtde": 1
+      },
       "Guarulhos": {
         "peso_kg": 8977.14,
         "frete_rs": 13923.56,
@@ -65,7 +90,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.05 km de CONCESSIONARIA MERCEDES BENZ - RIO DO SUL/SC",
-          "data_hora_posicao": "03/12/2026 13:13:46",
+          "data_hora_posicao": "03/12/2026 13:29:46",
           "lat": -27.2059424,
           "lon": -49.648768
         },
@@ -115,7 +140,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.07 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "03/12/2026 13:14:40",
+          "data_hora_posicao": "03/12/2026 13:28:32",
           "lat": -29.1469088,
           "lon": -51.1647488
         },
@@ -135,7 +160,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.07 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "03/12/2026 13:14:40",
+          "data_hora_posicao": "03/12/2026 13:28:32",
           "lat": -29.1469088,
           "lon": -51.1647488
         },
@@ -216,12 +241,12 @@
         "frete_rs": 14147.93,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.1 km de ESTACIONAMENTO 35 - ITAPECERICA DA SERRA/SP",
-          "data_hora_posicao": "03/12/2026 13:13:18",
-          "lat": -23.712695,
-          "lon": -46.87823
+          "referencia": "0.07 km de POSTO 31 - ITAPECERICA DA SERRA/SP",
+          "data_hora_posicao": "03/12/2026 13:29:01",
+          "lat": -23.686055,
+          "lon": -46.8599766666667
         },
-        "distancia_km": 50.2,
+        "distancia_km": 47.1,
         "proximo": false
       },
       {
@@ -235,14 +260,9 @@
         "peso_real_kg": 17907.5,
         "frete_rs": 23373.0,
         "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.18 km de CRUZEIRO DO SUL POSTO SERVIÇO - GUARULHOS/SP",
-          "data_hora_posicao": "03/12/2026 13:14:37",
-          "lat": -23.4684848,
-          "lon": -46.466016
-        },
-        "distancia_km": 0.4,
-        "proximo": true
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
       },
       {
         "manif": "ITJ024306-0",
@@ -255,14 +275,9 @@
         "peso_real_kg": 81.35,
         "frete_rs": 76.44,
         "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.18 km de CRUZEIRO DO SUL POSTO SERVIÇO - GUARULHOS/SP",
-          "data_hora_posicao": "03/12/2026 13:14:37",
-          "lat": -23.4684848,
-          "lon": -46.466016
-        },
-        "distancia_km": 0.4,
-        "proximo": true
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
       },
       {
         "manif": "RSL044757-9",
@@ -277,7 +292,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.03 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "03/12/2026 13:12:23",
+          "data_hora_posicao": "03/12/2026 13:22:23",
           "lat": -23.4704266666667,
           "lon": -46.4621333333333
         },
@@ -343,37 +358,6 @@
       }
     }
   },
-  "CRC": {
-    "veiculos": [
-      {
-        "manif": "ITJ024303-5",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "CRC",
-        "dest_city": "ICARA/SC",
-        "placa": "RDW1H87",
-        "motorista": "RHUAN RODRIGO ROMAN",
-        "peso_real_kg": 7609.73,
-        "frete_rs": 7989.51,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.2 km de CHROMO IND. E COM. DE EMBALAGENS PLASTICAS LTDA - ICARA/SC",
-          "data_hora_posicao": "03/12/2026 13:12:23",
-          "lat": -28.690068,
-          "lon": -49.3156001
-        },
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Itajaí": {
-        "peso_kg": 7609.73,
-        "frete_rs": 7989.51,
-        "qtde": 1
-      }
-    }
-  },
   "LGS": {
     "veiculos": [
       {
@@ -389,7 +373,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.07 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "03/12/2026 13:14:40",
+          "data_hora_posicao": "03/12/2026 13:28:32",
           "lat": -29.1469088,
           "lon": -51.1647488
         },
@@ -409,7 +393,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.07 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "03/12/2026 13:14:40",
+          "data_hora_posicao": "03/12/2026 13:28:32",
           "lat": -29.1469088,
           "lon": -51.1647488
         },
@@ -421,82 +405,6 @@
       "Porto Alegre": {
         "peso_kg": 3292.92,
         "frete_rs": 2722.42,
-        "qtde": 2
-      }
-    }
-  },
-  "CXS": {
-    "veiculos": [
-      {
-        "manif": "POA016342-2",
-        "origin_unit": "POA",
-        "origin_city": "PORTO ALEGRE/RS",
-        "dest_unit": "CXS",
-        "dest_city": "CAXIAS DO SUL/RS",
-        "placa": "SXQ8C23",
-        "motorista": "CLAUDIOMIRO TAVARES DA SILVA",
-        "peso_real_kg": 200.0,
-        "frete_rs": 150.7,
-        "grupo_origem": "Porto Alegre",
-        "posicao_raster": {
-          "referencia": "0.07 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "03/12/2026 13:14:40",
-          "lat": -29.1469088,
-          "lon": -51.1647488
-        },
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "RSL044765-0",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "CXS",
-        "dest_city": "CAXIAS DO SUL/RS",
-        "placa": "SXQ3J83",
-        "motorista": "VOLMIR ANTONIO SANDER",
-        "peso_real_kg": 2695.86,
-        "frete_rs": 2173.56,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "03/12/2026 13:15:11",
-          "lat": -29.1463904,
-          "lon": -51.1648096
-        },
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "RSL044768-4",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "CXS",
-        "dest_city": "CAXIAS DO SUL/RS",
-        "placa": "SXQ3J83",
-        "motorista": "VOLMIR ANTONIO SANDER",
-        "peso_real_kg": 9.28,
-        "frete_rs": 104.56,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "03/12/2026 13:15:11",
-          "lat": -29.1463904,
-          "lon": -51.1648096
-        },
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Porto Alegre": {
-        "peso_kg": 200.0,
-        "frete_rs": 150.7,
-        "qtde": 1
-      },
-      "Rio do Sul": {
-        "peso_kg": 2705.1400000000003,
-        "frete_rs": 2278.12,
         "qtde": 2
       }
     }
@@ -516,9 +424,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "03/12/2026 13:15:11",
-          "lat": -29.1463904,
-          "lon": -51.1648096
+          "data_hora_posicao": "03/12/2026 13:30:12",
+          "lat": -29.1463232,
+          "lon": -51.1648384
         },
         "distancia_km": 93.1,
         "proximo": false
@@ -536,9 +444,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "03/12/2026 13:15:11",
-          "lat": -29.1463904,
-          "lon": -51.1648096
+          "data_hora_posicao": "03/12/2026 13:30:12",
+          "lat": -29.1463232,
+          "lon": -51.1648384
         },
         "distancia_km": 93.1,
         "proximo": false
@@ -566,10 +474,10 @@
         "frete_rs": 5262.31,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "9.62 km de POSTO AGRICOPEL (MIME 14) - POUSO REDONDO/SC",
-          "data_hora_posicao": "03/12/2026 13:14:31",
-          "lat": -27.284923,
-          "lon": -50.0777811
+          "referencia": "6.45 km de SABOR DA SERRA - SAO CRISTOVAO DO SUL/SC",
+          "data_hora_posicao": "03/12/2026 13:29:36",
+          "lat": -27.289748,
+          "lon": -50.1715436
         },
         "distancia_km": null,
         "proximo": false
@@ -583,5 +491,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-03T13:17:29"
+  "_gerado_em": "2026-12-03T13:32:36"
 }
