@@ -2,46 +2,6 @@
   "GRU": {
     "veiculos": [
       {
-        "manif": "CMP010502-3",
-        "origin_unit": "CMP",
-        "origin_city": "CAMPINAS/SP",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "RKW3J80",
-        "motorista": "MATEUS CARDOSO CHAVES",
-        "peso_real_kg": 4926.95,
-        "frete_rs": 7785.73,
-        "grupo_origem": "Campinas",
-        "posicao_raster": {
-          "referencia": "0.04 km de PACAEMBU AUTOPEÇAS LTDA - GUARULHOS/SP",
-          "data_hora_posicao": "02/12/2026 20:46:46",
-          "lat": -23.4608983333333,
-          "lon": -46.4706866666667
-        },
-        "distancia_km": 1.4,
-        "proximo": true
-      },
-      {
-        "manif": "CMP010503-1",
-        "origin_unit": "CMP",
-        "origin_city": "CAMPINAS/SP",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "RKW3J80",
-        "motorista": "MATEUS CARDOSO CHAVES",
-        "peso_real_kg": 5248.4,
-        "frete_rs": 5352.49,
-        "grupo_origem": "Campinas",
-        "posicao_raster": {
-          "referencia": "0.04 km de PACAEMBU AUTOPEÇAS LTDA - GUARULHOS/SP",
-          "data_hora_posicao": "02/12/2026 20:46:46",
-          "lat": -23.4608983333333,
-          "lon": -46.4706866666667
-        },
-        "distancia_km": 1.4,
-        "proximo": true
-      },
-      {
         "manif": "CTB013719-7",
         "origin_unit": "CTB",
         "origin_city": "CURITIBA/PR",
@@ -53,12 +13,12 @@
         "frete_rs": 5863.64,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.26 km de NOVO NORDISK FARMACEUTICA DO BRASIL LTDA - QUATRO BARRAS/PR",
-          "data_hora_posicao": "02/12/2026 20:45:42",
-          "lat": -25.3502256,
-          "lon": -49.0564736
+          "referencia": "1.55 km de PRF - UOP CAMPINA GRANDE DO SUL - CAMPINA GRANDE DO SUL/PR",
+          "data_hora_posicao": "02/12/2026 20:59:42",
+          "lat": -25.268552,
+          "lon": -48.9178528
         },
-        "distancia_km": 335.7,
+        "distancia_km": 319.1,
         "proximo": false
       },
       {
@@ -73,12 +33,12 @@
         "frete_rs": 6511.63,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "02/12/2026 20:45:06",
-          "lat": -26.8876832,
-          "lon": -48.7206688
+          "referencia": "0.14 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "02/12/2026 21:00:11",
+          "lat": -26.8870816,
+          "lon": -48.7223808
         },
-        "distancia_km": 442.7,
+        "distancia_km": 442.8,
         "proximo": false
       },
       {
@@ -93,12 +53,12 @@
         "frete_rs": 18926.55,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.05 km de RESTAURANTE E LANCHONETE CENTRAL - APIUNA/SC",
-          "data_hora_posicao": "02/12/2026 20:46:47",
-          "lat": -27.0338916666667,
-          "lon": -49.3872433333333
+          "referencia": "1.19 km de POSTO ZANDONÁ 09 - ASCURRA/SC",
+          "data_hora_posicao": "02/12/2026 20:59:25",
+          "lat": -26.9484866666667,
+          "lon": -49.3633
         },
-        "distancia_km": 493.4,
+        "distancia_km": 484.5,
         "proximo": false
       },
       {
@@ -113,21 +73,16 @@
         "frete_rs": 18664.75,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "02/12/2026 20:45:06",
-          "lat": -26.8876832,
-          "lon": -48.7206688
+          "referencia": "0.14 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "02/12/2026 21:00:11",
+          "lat": -26.8870816,
+          "lon": -48.7223808
         },
-        "distancia_km": 442.7,
+        "distancia_km": 442.8,
         "proximo": false
       }
     ],
     "por_origem": {
-      "Campinas": {
-        "peso_kg": 10175.349999999999,
-        "frete_rs": 13138.22,
-        "qtde": 2
-      },
       "Curitiba": {
         "peso_kg": 8108.2,
         "frete_rs": 5863.64,
@@ -159,12 +114,32 @@
         "frete_rs": 1513.92,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "2.77 km de POSTO BOGO 02 - TIJUCAS DO SUL/PR",
-          "data_hora_posicao": "02/12/2026 20:39:33",
-          "lat": -25.800687,
-          "lon": -49.1334388
+          "referencia": "0.93 km de MECANICA - TIJUCAS DO SUL/PR",
+          "data_hora_posicao": "02/12/2026 20:59:18",
+          "lat": -25.8523688,
+          "lon": -48.9679063
         },
-        "distancia_km": 127.6,
+        "distancia_km": 117.7,
+        "proximo": false
+      },
+      {
+        "manif": "GRU075451-0",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "TPV8F30",
+        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
+        "peso_real_kg": 13451.81,
+        "frete_rs": 23275.97,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "0.03 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "02/12/2026 21:00:09",
+          "lat": -23.4706368,
+          "lon": -46.4623872
+        },
+        "distancia_km": 442.7,
         "proximo": false
       },
       {
@@ -180,7 +155,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "02/12/2026 20:45:21",
+          "data_hora_posicao": "02/12/2026 20:59:21",
           "lat": -26.8873728,
           "lon": -48.7211424
         },
@@ -192,6 +167,11 @@
       "Curitiba": {
         "peso_kg": 1630.02,
         "frete_rs": 1513.92,
+        "qtde": 1
+      },
+      "Guarulhos": {
+        "peso_kg": 13451.81,
+        "frete_rs": 23275.97,
         "qtde": 1
       },
       "Porto Alegre": {
@@ -215,12 +195,12 @@
         "frete_rs": 5988.66,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "2.77 km de POSTO BOGO 02 - TIJUCAS DO SUL/PR",
-          "data_hora_posicao": "02/12/2026 20:39:33",
-          "lat": -25.800687,
-          "lon": -49.1334388
+          "referencia": "0.93 km de MECANICA - TIJUCAS DO SUL/PR",
+          "data_hora_posicao": "02/12/2026 20:59:18",
+          "lat": -25.8523688,
+          "lon": -48.9679063
         },
-        "distancia_km": 164.5,
+        "distancia_km": 165.1,
         "proximo": false
       },
       {
@@ -235,12 +215,12 @@
         "frete_rs": 133.07,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "3.4 km de SABOR DA SERRA - SAO CRISTOVAO DO SUL/SC",
-          "data_hora_posicao": "02/12/2026 20:39:17",
-          "lat": -27.2918528,
-          "lon": -50.2043648
+          "referencia": "12.08 km de SABOR DA SERRA - SAO CRISTOVAO DO SUL/SC",
+          "data_hora_posicao": "02/12/2026 20:49:17",
+          "lat": -27.3068288,
+          "lon": -50.1110528
         },
-        "distancia_km": 55.7,
+        "distancia_km": 47.0,
         "proximo": false
       },
       {
@@ -255,12 +235,12 @@
         "frete_rs": 12172.28,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.27 km de LANCHONETE E HOTEL CORTESIA - CAJATI/SP",
-          "data_hora_posicao": "02/12/2026 20:45:49",
-          "lat": -24.7520368,
-          "lon": -48.1561408
+          "referencia": "0.06 km de POSTO E RESTAURANTE ONGARATO 500 - CAJATI/SP",
+          "data_hora_posicao": "02/12/2026 20:58:32",
+          "lat": -24.7800752,
+          "lon": -48.1859488
         },
-        "distancia_km": 311.0,
+        "distancia_km": 306.9,
         "proximo": false
       },
       {
@@ -275,12 +255,12 @@
         "frete_rs": 643.08,
         "grupo_origem": "JCB",
         "posicao_raster": {
-          "referencia": "0.97 km de 2ªCIA/3ºPEL - 3º PELOTÃO - CORREIA PINTO/SC",
-          "data_hora_posicao": "02/12/2026 20:44:46",
-          "lat": -27.5815468,
-          "lon": -50.3678178
+          "referencia": "2.02 km de PRF - PONTE ALTA/SC",
+          "data_hora_posicao": "02/12/2026 21:00:07",
+          "lat": -27.440891,
+          "lon": -50.3959263
         },
-        "distancia_km": 82.3,
+        "distancia_km": 78.2,
         "proximo": false
       },
       {
@@ -295,12 +275,12 @@
         "frete_rs": 3954.23,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "3.4 km de SABOR DA SERRA - SAO CRISTOVAO DO SUL/SC",
-          "data_hora_posicao": "02/12/2026 20:39:17",
-          "lat": -27.2918528,
-          "lon": -50.2043648
+          "referencia": "12.08 km de SABOR DA SERRA - SAO CRISTOVAO DO SUL/SC",
+          "data_hora_posicao": "02/12/2026 20:49:17",
+          "lat": -27.3068288,
+          "lon": -50.1110528
         },
-        "distancia_km": 55.7,
+        "distancia_km": 47.0,
         "proximo": false
       }
     ],
@@ -346,10 +326,10 @@
         "frete_rs": 220.31,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "3.4 km de SABOR DA SERRA - SAO CRISTOVAO DO SUL/SC",
-          "data_hora_posicao": "02/12/2026 20:39:17",
-          "lat": -27.2918528,
-          "lon": -50.2043648
+          "referencia": "12.08 km de SABOR DA SERRA - SAO CRISTOVAO DO SUL/SC",
+          "data_hora_posicao": "02/12/2026 20:49:17",
+          "lat": -27.3068288,
+          "lon": -50.1110528
         },
         "distancia_km": null,
         "proximo": false
@@ -366,10 +346,10 @@
         "frete_rs": 2437.82,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "3.4 km de SABOR DA SERRA - SAO CRISTOVAO DO SUL/SC",
-          "data_hora_posicao": "02/12/2026 20:39:17",
-          "lat": -27.2918528,
-          "lon": -50.2043648
+          "referencia": "12.08 km de SABOR DA SERRA - SAO CRISTOVAO DO SUL/SC",
+          "data_hora_posicao": "02/12/2026 20:49:17",
+          "lat": -27.3068288,
+          "lon": -50.1110528
         },
         "distancia_km": null,
         "proximo": false
@@ -402,10 +382,10 @@
         "frete_rs": 284.75,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.88 km de MERCADO DO POVO - CAMPINA GRANDE DO SUL/PR",
-          "data_hora_posicao": "02/12/2026 20:45:06",
-          "lat": -25.2119728,
-          "lon": -48.8976256
+          "referencia": "2.3 km de POSTO REPRESA - CAMPINA GRANDE DO SUL/PR",
+          "data_hora_posicao": "02/12/2026 21:00:10",
+          "lat": -25.1590496,
+          "lon": -48.8617984
         },
         "distancia_km": null,
         "proximo": false
@@ -422,10 +402,10 @@
         "frete_rs": 18826.5,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.88 km de MERCADO DO POVO - CAMPINA GRANDE DO SUL/PR",
-          "data_hora_posicao": "02/12/2026 20:45:06",
-          "lat": -25.2119728,
-          "lon": -48.8976256
+          "referencia": "2.3 km de POSTO REPRESA - CAMPINA GRANDE DO SUL/PR",
+          "data_hora_posicao": "02/12/2026 21:00:10",
+          "lat": -25.1590496,
+          "lon": -48.8617984
         },
         "distancia_km": null,
         "proximo": false
@@ -442,10 +422,10 @@
         "frete_rs": 938.58,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.88 km de MERCADO DO POVO - CAMPINA GRANDE DO SUL/PR",
-          "data_hora_posicao": "02/12/2026 20:45:06",
-          "lat": -25.2119728,
-          "lon": -48.8976256
+          "referencia": "2.3 km de POSTO REPRESA - CAMPINA GRANDE DO SUL/PR",
+          "data_hora_posicao": "02/12/2026 21:00:10",
+          "lat": -25.1590496,
+          "lon": -48.8617984
         },
         "distancia_km": null,
         "proximo": false
@@ -462,10 +442,10 @@
         "frete_rs": 1722.01,
         "grupo_origem": "Timbó",
         "posicao_raster": {
-          "referencia": "0.88 km de MERCADO DO POVO - CAMPINA GRANDE DO SUL/PR",
-          "data_hora_posicao": "02/12/2026 20:45:06",
-          "lat": -25.2119728,
-          "lon": -48.8976256
+          "referencia": "2.3 km de POSTO REPRESA - CAMPINA GRANDE DO SUL/PR",
+          "data_hora_posicao": "02/12/2026 21:00:10",
+          "lat": -25.1590496,
+          "lon": -48.8617984
         },
         "distancia_km": null,
         "proximo": false
@@ -489,5 +469,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-02T20:49:15"
+  "_gerado_em": "2026-12-02T21:02:27"
 }
