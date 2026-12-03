@@ -13,13 +13,28 @@
         "frete_rs": 153.64,
         "grupo_origem": "ARR",
         "posicao_raster": {
-          "referencia": "0.74 km de PRF - ITAPEMA/SC",
-          "data_hora_posicao": "03/12/2026 19:28:36",
-          "lat": -27.05937,
-          "lon": -48.5967545
+          "referencia": "0.12 km de ESTACIONAMENTO -  VILSONEI - ITAJAI/SC",
+          "data_hora_posicao": "03/12/2026 19:43:42",
+          "lat": -26.944051,
+          "lon": -48.6905855
         },
-        "distancia_km": 22.7,
+        "distancia_km": 7.0,
         "proximo": true
+      },
+      {
+        "manif": "BRQ000779-0",
+        "origin_unit": "BRQ",
+        "origin_city": "BRUSQUE/SC",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "OKD7820",
+        "motorista": "DANIEL BANHOLINE",
+        "peso_real_kg": 8669.49,
+        "frete_rs": 9643.93,
+        "grupo_origem": "Brusque",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
       },
       {
         "manif": "CRC000403-1",
@@ -33,13 +48,33 @@
         "frete_rs": 4712.81,
         "grupo_origem": "CRC",
         "posicao_raster": {
-          "referencia": "0.74 km de PRF - ITAPEMA/SC",
-          "data_hora_posicao": "03/12/2026 19:28:36",
-          "lat": -27.05937,
-          "lon": -48.5967545
+          "referencia": "0.12 km de ESTACIONAMENTO -  VILSONEI - ITAJAI/SC",
+          "data_hora_posicao": "03/12/2026 19:43:42",
+          "lat": -26.944051,
+          "lon": -48.6905855
         },
-        "distancia_km": 22.7,
+        "distancia_km": 7.0,
         "proximo": true
+      },
+      {
+        "manif": "CTB013729-4",
+        "origin_unit": "CTB",
+        "origin_city": "CURITIBA/PR",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "RYD5B26",
+        "motorista": "CELIO PEREIRA",
+        "peso_real_kg": 1343.99,
+        "frete_rs": 1669.47,
+        "grupo_origem": "Curitiba",
+        "posicao_raster": {
+          "referencia": "0.13 km de A.J. FUCHS TRANSPORTES LTDA (MATRIZ) - JF TRANSPORTES - CURITIBA/PR",
+          "data_hora_posicao": "03/12/2026 19:44:25",
+          "lat": -25.526304,
+          "lon": -49.2963936
+        },
+        "distancia_km": 161.9,
+        "proximo": false
       },
       {
         "manif": "GRU075513-3",
@@ -53,12 +88,12 @@
         "frete_rs": 9454.75,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.24 km de DALLA VALLE TRANSPORTES - SAO PAULO/SP",
-          "data_hora_posicao": "03/12/2026 19:24:48",
-          "lat": -23.5040883333333,
-          "lon": -46.4581433333333
+          "referencia": "0.5 km de ESTACIONAMENTO MENSAL AVULSO - SAO PAULO/SP",
+          "data_hora_posicao": "03/12/2026 19:41:58",
+          "lat": -23.5546233333333,
+          "lon": -46.44602
         },
-        "distancia_km": 439.7,
+        "distancia_km": 435.5,
         "proximo": false
       },
       {
@@ -73,12 +108,12 @@
         "frete_rs": 3983.53,
         "grupo_origem": "TUB",
         "posicao_raster": {
-          "referencia": "0.74 km de PRF - ITAPEMA/SC",
-          "data_hora_posicao": "03/12/2026 19:28:36",
-          "lat": -27.05937,
-          "lon": -48.5967545
+          "referencia": "0.12 km de ESTACIONAMENTO -  VILSONEI - ITAJAI/SC",
+          "data_hora_posicao": "03/12/2026 19:43:42",
+          "lat": -26.944051,
+          "lon": -48.6905855
         },
-        "distancia_km": 22.7,
+        "distancia_km": 7.0,
         "proximo": true
       }
     ],
@@ -88,9 +123,19 @@
         "frete_rs": 153.64,
         "qtde": 1
       },
+      "Brusque": {
+        "peso_kg": 8669.49,
+        "frete_rs": 9643.93,
+        "qtde": 1
+      },
       "CRC": {
         "peso_kg": 2468.94,
         "frete_rs": 4712.81,
+        "qtde": 1
+      },
+      "Curitiba": {
+        "peso_kg": 1343.99,
+        "frete_rs": 1669.47,
         "qtde": 1
       },
       "Guarulhos": {
@@ -119,12 +164,52 @@
         "frete_rs": 8589.29,
         "grupo_origem": "Campinas",
         "posicao_raster": {
-          "referencia": "3.58 km de POSTO PETROBRAS - VALINHOS - VALINHOS/SP",
-          "data_hora_posicao": "03/12/2026 19:28:40",
-          "lat": -22.9308933333333,
-          "lon": -46.9373933333333
+          "referencia": "0.1 km de LAVA RÁPIDO SÃO ROQUE - ITATIBA/SP",
+          "data_hora_posicao": "03/12/2026 19:43:36",
+          "lat": -22.9891216666667,
+          "lon": -46.8014416666667
         },
-        "distancia_km": 77.2,
+        "distancia_km": 63.8,
+        "proximo": false
+      },
+      {
+        "manif": "CTB013727-8",
+        "origin_unit": "CTB",
+        "origin_city": "CURITIBA/PR",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "TQM0A22",
+        "motorista": "DANIEL QUINA",
+        "peso_real_kg": 1209.1,
+        "frete_rs": 2104.35,
+        "grupo_origem": "Curitiba",
+        "posicao_raster": {
+          "referencia": "0.16 km de POSTO PINHEIROS SHELL - CURITIBA/PR",
+          "data_hora_posicao": "03/12/2026 19:43:48",
+          "lat": -25.5247632,
+          "lon": -49.296192
+        },
+        "distancia_km": 366.6,
+        "proximo": false
+      },
+      {
+        "manif": "CTB013728-6",
+        "origin_unit": "CTB",
+        "origin_city": "CURITIBA/PR",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "TQM0A22",
+        "motorista": "DANIEL QUINA",
+        "peso_real_kg": 179.6,
+        "frete_rs": 1077.15,
+        "grupo_origem": "Curitiba",
+        "posicao_raster": {
+          "referencia": "0.16 km de POSTO PINHEIROS SHELL - CURITIBA/PR",
+          "data_hora_posicao": "03/12/2026 19:43:48",
+          "lat": -25.5247632,
+          "lon": -49.296192
+        },
+        "distancia_km": 366.6,
         "proximo": false
       },
       {
@@ -139,12 +224,12 @@
         "frete_rs": 9718.66,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.3 km de CONCESSIONARIA IVECO - RIO DO SUL/SC",
-          "data_hora_posicao": "03/12/2026 19:28:32",
-          "lat": -27.2050336,
-          "lon": -49.6411904
+          "referencia": "0.86 km de POSTO PILÃO - LONTRAS/SC",
+          "data_hora_posicao": "03/12/2026 19:44:32",
+          "lat": -27.1160448,
+          "lon": -49.5324832
         },
-        "distancia_km": 523.9,
+        "distancia_km": 509.4,
         "proximo": false
       },
       {
@@ -159,12 +244,12 @@
         "frete_rs": 431.7,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.3 km de CONCESSIONARIA IVECO - RIO DO SUL/SC",
-          "data_hora_posicao": "03/12/2026 19:28:32",
-          "lat": -27.2050336,
-          "lon": -49.6411904
+          "referencia": "0.86 km de POSTO PILÃO - LONTRAS/SC",
+          "data_hora_posicao": "03/12/2026 19:44:32",
+          "lat": -27.1160448,
+          "lon": -49.5324832
         },
-        "distancia_km": 523.9,
+        "distancia_km": 509.4,
         "proximo": false
       }
     ],
@@ -173,6 +258,11 @@
         "peso_kg": 5860.35,
         "frete_rs": 8589.29,
         "qtde": 1
+      },
+      "Curitiba": {
+        "peso_kg": 1388.6999999999998,
+        "frete_rs": 3181.5,
+        "qtde": 2
       },
       "Rio do Sul": {
         "peso_kg": 16370.300000000001,
@@ -183,6 +273,26 @@
   },
   "RSL": {
     "veiculos": [
+      {
+        "manif": "CTB013730-8",
+        "origin_unit": "CTB",
+        "origin_city": "CURITIBA/PR",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "RYD5B26",
+        "motorista": "CELIO PEREIRA",
+        "peso_real_kg": 5045.34,
+        "frete_rs": 4359.26,
+        "grupo_origem": "Curitiba",
+        "posicao_raster": {
+          "referencia": "0.13 km de A.J. FUCHS TRANSPORTES LTDA (MATRIZ) - JF TRANSPORTES - CURITIBA/PR",
+          "data_hora_posicao": "03/12/2026 19:44:25",
+          "lat": -25.526304,
+          "lon": -49.2963936
+        },
+        "distancia_km": 190.1,
+        "proximo": false
+      },
       {
         "manif": "CXS002265-9",
         "origin_unit": "CXS",
@@ -195,12 +305,12 @@
         "frete_rs": 4199.81,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "3.38 km de POSTO AMERICAN OIL - CORREIA PINTO - CORREIA PINTO/SC",
-          "data_hora_posicao": "03/12/2026 19:23:55",
-          "lat": -27.6656544,
-          "lon": -50.336144
+          "referencia": "1.71 km de POSTO 300 - PONTE ALTA/SC",
+          "data_hora_posicao": "03/12/2026 19:43:36",
+          "lat": -27.485952,
+          "lon": -50.377216
         },
-        "distancia_km": 84.9,
+        "distancia_km": 78.3,
         "proximo": false
       },
       {
@@ -216,7 +326,7 @@
         "grupo_origem": "JCB",
         "posicao_raster": {
           "referencia": "0.02 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "03/12/2026 19:29:57",
+          "data_hora_posicao": "03/12/2026 19:43:57",
           "lat": -27.2059872,
           "lon": -49.6493536
         },
@@ -236,7 +346,7 @@
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
           "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "03/12/2026 19:30:04",
+          "data_hora_posicao": "03/12/2026 19:44:04",
           "lat": -27.2060768,
           "lon": -49.6494112
         },
@@ -255,12 +365,12 @@
         "frete_rs": 971.93,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "3.38 km de POSTO AMERICAN OIL - CORREIA PINTO - CORREIA PINTO/SC",
-          "data_hora_posicao": "03/12/2026 19:23:55",
-          "lat": -27.6656544,
-          "lon": -50.336144
+          "referencia": "1.71 km de POSTO 300 - PONTE ALTA/SC",
+          "data_hora_posicao": "03/12/2026 19:43:36",
+          "lat": -27.485952,
+          "lon": -50.377216
         },
-        "distancia_km": 84.9,
+        "distancia_km": 78.3,
         "proximo": false
       },
       {
@@ -275,12 +385,12 @@
         "frete_rs": 2252.92,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "3.38 km de POSTO AMERICAN OIL - CORREIA PINTO - CORREIA PINTO/SC",
-          "data_hora_posicao": "03/12/2026 19:23:55",
-          "lat": -27.6656544,
-          "lon": -50.336144
+          "referencia": "1.71 km de POSTO 300 - PONTE ALTA/SC",
+          "data_hora_posicao": "03/12/2026 19:43:36",
+          "lat": -27.485952,
+          "lon": -50.377216
         },
-        "distancia_km": 84.9,
+        "distancia_km": 78.3,
         "proximo": false
       },
       {
@@ -295,12 +405,12 @@
         "frete_rs": 405.28,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "3.38 km de POSTO AMERICAN OIL - CORREIA PINTO - CORREIA PINTO/SC",
-          "data_hora_posicao": "03/12/2026 19:23:55",
-          "lat": -27.6656544,
-          "lon": -50.336144
+          "referencia": "1.71 km de POSTO 300 - PONTE ALTA/SC",
+          "data_hora_posicao": "03/12/2026 19:43:36",
+          "lat": -27.485952,
+          "lon": -50.377216
         },
-        "distancia_km": 84.9,
+        "distancia_km": 78.3,
         "proximo": false
       },
       {
@@ -320,6 +430,11 @@
       }
     ],
     "por_origem": {
+      "Curitiba": {
+        "peso_kg": 5045.34,
+        "frete_rs": 4359.26,
+        "qtde": 1
+      },
       "Caxias do Sul / Lages": {
         "peso_kg": 5039.2,
         "frete_rs": 8737.68,
@@ -417,12 +532,12 @@
         "frete_rs": 18656.66,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.15 km de AUTO POSTO EXPRESS - BIGUACU/SC",
-          "data_hora_posicao": "03/12/2026 19:29:21",
-          "lat": -27.505152,
-          "lon": -48.6495808
+          "referencia": "0.39 km de ML FLORIANÓPOLIS - FORQUILHINHA/SC",
+          "data_hora_posicao": "03/12/2026 19:43:21",
+          "lat": -27.6045632,
+          "lon": -48.6334688
         },
-        "distancia_km": 370.3,
+        "distancia_km": 363.1,
         "proximo": false
       }
     ],
@@ -449,7 +564,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.42 km de POSTO COELHO - CAMPOS NOVOS/SC",
-          "data_hora_posicao": "03/12/2026 19:30:01",
+          "data_hora_posicao": "03/12/2026 19:42:01",
           "lat": -27.3927088,
           "lon": -51.2202833
         },
@@ -465,5 +580,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-03T19:32:34"
+  "_gerado_em": "2026-12-03T19:47:17"
 }
