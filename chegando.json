@@ -13,12 +13,12 @@
         "frete_rs": 4504.19,
         "grupo_origem": "Campinas",
         "posicao_raster": {
-          "referencia": "1.11 km de BARBOSA AUTO POSTO - MAIRIPORA/SP",
-          "data_hora_posicao": "04/12/2026 15:43:07",
-          "lat": -23.3079072,
-          "lon": -46.57824
+          "referencia": "2.44 km de BASE OPERACIONAL DA AUTOPISTA FERNÃO DIAS (BASE 01) - SAO PAULO/SP",
+          "data_hora_posicao": "04/12/2026 15:59:39",
+          "lat": -23.4051568,
+          "lon": -46.5798144
         },
-        "distancia_km": 21.6,
+        "distancia_km": 14.0,
         "proximo": true
       }
     ],
@@ -44,32 +44,12 @@
         "frete_rs": 1291.36,
         "grupo_origem": "CRC",
         "posicao_raster": {
-          "referencia": "0.22 km de HUB ITAJAÍ - ITJ - ITAJAI/SC",
-          "data_hora_posicao": "04/12/2026 15:43:14",
-          "lat": -26.9412473,
-          "lon": -48.6939191
+          "referencia": "0.23 km de RECH IMPORTADORA E DISTRIBUIDORA - ITAJAI/SC",
+          "data_hora_posicao": "04/12/2026 15:59:29",
+          "lat": -26.9183155,
+          "lon": -48.7094998
         },
-        "distancia_km": 6.6,
-        "proximo": true
-      },
-      {
-        "manif": "GRU075514-1",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "RXT2B48",
-        "motorista": "ANDRE FILIPI HOLLER",
-        "peso_real_kg": 4089.08,
-        "frete_rs": 2751.49,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.79 km de PATIO - ARMAZEM NELSON HEUSI 470 - NAVEGANTE - NAVEGANTES/SC",
-          "data_hora_posicao": "04/12/2026 15:43:50",
-          "lat": -26.8382033333333,
-          "lon": -48.7493116666667
-        },
-        "distancia_km": 6.2,
+        "distancia_km": 3.6,
         "proximo": true
       },
       {
@@ -84,12 +64,12 @@
         "frete_rs": 3231.35,
         "grupo_origem": "TUB",
         "posicao_raster": {
-          "referencia": "0.22 km de HUB ITAJAÍ - ITJ - ITAJAI/SC",
-          "data_hora_posicao": "04/12/2026 15:43:14",
-          "lat": -26.9412473,
-          "lon": -48.6939191
+          "referencia": "0.23 km de RECH IMPORTADORA E DISTRIBUIDORA - ITAJAI/SC",
+          "data_hora_posicao": "04/12/2026 15:59:29",
+          "lat": -26.9183155,
+          "lon": -48.7094998
         },
-        "distancia_km": 6.6,
+        "distancia_km": 3.6,
         "proximo": true
       }
     ],
@@ -97,11 +77,6 @@
       "CRC": {
         "peso_kg": 1211.55,
         "frete_rs": 1291.36,
-        "qtde": 1
-      },
-      "Guarulhos": {
-        "peso_kg": 4089.08,
-        "frete_rs": 2751.49,
         "qtde": 1
       },
       "TUB": {
@@ -181,10 +156,10 @@
         "frete_rs": 5262.31,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "5.6 km de PRE - POSTO 08 - IBICARE/SC",
-          "data_hora_posicao": "04/12/2026 15:44:33",
-          "lat": -27.0847336,
-          "lon": -51.3334745
+          "referencia": "3.6 km de PRE - POSTO 08 - IBICARE/SC",
+          "data_hora_posicao": "04/12/2026 15:56:53",
+          "lat": -27.112448,
+          "lon": -51.4200576
         },
         "distancia_km": null,
         "proximo": false
@@ -224,5 +199,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-04T15:47:23"
+  "_gerado_em": "2026-12-04T16:02:52"
 }
