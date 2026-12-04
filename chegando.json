@@ -1,46 +1,327 @@
 {
-  "GRU": {
+  "RSL": {
     "veiculos": [
       {
-        "manif": "CTB013727-8",
+        "manif": "CTB013730-8",
         "origin_unit": "CTB",
         "origin_city": "CURITIBA/PR",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "TQM0A22",
-        "motorista": "DANIEL QUINA",
-        "peso_real_kg": 1209.1,
-        "frete_rs": 2104.35,
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "RYD5B26",
+        "motorista": "CELIO PEREIRA",
+        "peso_real_kg": 5045.34,
+        "frete_rs": 4359.26,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.09 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "04/12/2026 02:14:14",
-          "lat": -23.4710448,
-          "lon": -46.4613888
+          "referencia": "0.46 km de CAPIM BRANCO TRANSPORTE - ILHOTA/SC",
+          "data_hora_posicao": "04/12/2026 02:28:25",
+          "lat": -26.8798976,
+          "lon": -48.8370752
         },
-        "distancia_km": 0.1,
-        "proximo": true
+        "distancia_km": 88.3,
+        "proximo": false
       },
       {
-        "manif": "CTB013728-6",
-        "origin_unit": "CTB",
-        "origin_city": "CURITIBA/PR",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "TQM0A22",
-        "motorista": "DANIEL QUINA",
-        "peso_real_kg": 179.6,
-        "frete_rs": 1077.15,
-        "grupo_origem": "Curitiba",
+        "manif": "GRU075517-6",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "SXM8A25",
+        "motorista": "CLAUDIOMIRO CORREA",
+        "peso_real_kg": 8380.94,
+        "frete_rs": 20367.68,
+        "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.09 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "04/12/2026 02:14:14",
-          "lat": -23.4710448,
-          "lon": -46.4613888
+          "referencia": "0.3 km de ESTACIONAMENTO E RESTAURANTE DIONISIO 88 - MIRACATU/SP",
+          "data_hora_posicao": "04/12/2026 02:29:06",
+          "lat": -24.0181936,
+          "lon": -47.1700256
         },
-        "distancia_km": 0.1,
-        "proximo": true
+        "distancia_km": 432.9,
+        "proximo": false
       },
+      {
+        "manif": "GRU075519-2",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "DCU9H14",
+        "motorista": "ADALBERTO KICH",
+        "peso_real_kg": 14454.81,
+        "frete_rs": 21564.43,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
+      },
+      {
+        "manif": "ITJ024325-6",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "RYD5B26",
+        "motorista": "CELIO PEREIRA",
+        "peso_real_kg": 1655.35,
+        "frete_rs": 1695.38,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "0.46 km de CAPIM BRANCO TRANSPORTE - ILHOTA/SC",
+          "data_hora_posicao": "04/12/2026 02:28:25",
+          "lat": -26.8798976,
+          "lon": -48.8370752
+        },
+        "distancia_km": 88.3,
+        "proximo": false
+      },
+      {
+        "manif": "ITJ024326-4",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "RYD5B26",
+        "motorista": "CELIO PEREIRA",
+        "peso_real_kg": 4037.98,
+        "frete_rs": 6236.04,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "0.46 km de CAPIM BRANCO TRANSPORTE - ILHOTA/SC",
+          "data_hora_posicao": "04/12/2026 02:28:25",
+          "lat": -26.8798976,
+          "lon": -48.8370752
+        },
+        "distancia_km": 88.3,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Curitiba": {
+        "peso_kg": 5045.34,
+        "frete_rs": 4359.26,
+        "qtde": 1
+      },
+      "Guarulhos": {
+        "peso_kg": 22835.75,
+        "frete_rs": 41932.11,
+        "qtde": 2
+      },
+      "Itajaí": {
+        "peso_kg": 5693.33,
+        "frete_rs": 7931.42,
+        "qtde": 2
+      }
+    }
+  },
+  "ITJ": {
+    "veiculos": [
+      {
+        "manif": "GRU075513-3",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "RXT0A19",
+        "motorista": "VINICIO EWALD",
+        "peso_real_kg": 5307.98,
+        "frete_rs": 9454.75,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "4.29 km de CONCESSIONARIA SCANIA - REGISTRO/SP",
+          "data_hora_posicao": "04/12/2026 02:29:43",
+          "lat": -24.5664516666667,
+          "lon": -47.8736366666667
+        },
+        "distancia_km": 271.7,
+        "proximo": false
+      },
+      {
+        "manif": "GRU075514-1",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "RXT2B48",
+        "motorista": "ANDRE FILIPI HOLLER",
+        "peso_real_kg": 4089.08,
+        "frete_rs": 2751.49,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "5.99 km de 50°BPM - SAO PAULO/SP",
+          "data_hora_posicao": "04/12/2026 02:24:53",
+          "lat": -23.80701,
+          "lon": -46.67744
+        },
+        "distancia_km": 399.4,
+        "proximo": false
+      },
+      {
+        "manif": "GRU075515-0",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "RKX5I33",
+        "motorista": "REGINALDO ALAN ROHWEDER",
+        "peso_real_kg": 4022.42,
+        "frete_rs": 6017.12,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Guarulhos": {
+        "peso_kg": 13419.48,
+        "frete_rs": 18223.36,
+        "qtde": 3
+      }
+    }
+  },
+  "TBO": {
+    "veiculos": [
+      {
+        "manif": "GRU075516-8",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "TBO",
+        "dest_city": "TIMBO/SC",
+        "placa": "RKX5I33",
+        "motorista": "REGINALDO ALAN ROHWEDER",
+        "peso_real_kg": 18895.88,
+        "frete_rs": 18908.22,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Guarulhos": {
+        "peso_kg": 18895.88,
+        "frete_rs": 18908.22,
+        "qtde": 1
+      }
+    }
+  },
+  "CTB": {
+    "veiculos": [
+      {
+        "manif": "GRU075520-6",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "CTB",
+        "dest_city": "CURITIBA/PR",
+        "placa": "TQM0A99",
+        "motorista": "SAMUEL RAMOS DO NASCIMENTO",
+        "peso_real_kg": 8422.26,
+        "frete_rs": 9149.7,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "2.52 km de POSTO LAMBARI - MIRACATU/SP",
+          "data_hora_posicao": "04/12/2026 02:27:42",
+          "lat": -24.2203392,
+          "lon": -47.3654144
+        },
+        "distancia_km": 243.0,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Guarulhos": {
+        "peso_kg": 8422.26,
+        "frete_rs": 9149.7,
+        "qtde": 1
+      }
+    }
+  },
+  "CMP": {
+    "veiculos": [
+      {
+        "manif": "GRU075521-4",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "CMP",
+        "dest_city": "CAMPINAS/SP",
+        "placa": "RKW3J80",
+        "motorista": "MATEUS CARDOSO CHAVES",
+        "peso_real_kg": 6810.43,
+        "frete_rs": 8739.28,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "1.05 km de RODA BRASIL LOGÍSTICA - CAMPINAS/SP",
+          "data_hora_posicao": "04/12/2026 02:28:36",
+          "lat": -22.9976883333333,
+          "lon": -47.10289
+        },
+        "distancia_km": null,
+        "proximo": false
+      },
+      {
+        "manif": "GRU075522-2",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "CMP",
+        "dest_city": "CAMPINAS/SP",
+        "placa": "RKW3J80",
+        "motorista": "MATEUS CARDOSO CHAVES",
+        "peso_real_kg": 1614.1,
+        "frete_rs": 1458.85,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "1.05 km de RODA BRASIL LOGÍSTICA - CAMPINAS/SP",
+          "data_hora_posicao": "04/12/2026 02:28:36",
+          "lat": -22.9976883333333,
+          "lon": -47.10289
+        },
+        "distancia_km": null,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Guarulhos": {
+        "peso_kg": 8424.53,
+        "frete_rs": 10198.130000000001,
+        "qtde": 2
+      }
+    }
+  },
+  "POA": {
+    "veiculos": [
+      {
+        "manif": "ITJ024315-9",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "POA",
+        "dest_city": "PORTO ALEGRE/RS",
+        "placa": "UMG2D54",
+        "motorista": "DANIEL DE LIMA EUFRAZIO",
+        "peso_real_kg": 13471.43,
+        "frete_rs": 18656.66,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "0.07 km de POSTO VALE MATRIZ - PASSO DE TORRES/SC",
+          "data_hora_posicao": "04/12/2026 02:29:21",
+          "lat": -29.2526496,
+          "lon": -49.7546784
+        },
+        "distancia_km": 160.5,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Itajaí": {
+        "peso_kg": 13471.43,
+        "frete_rs": 18656.66,
+        "qtde": 1
+      }
+    }
+  },
+  "GRU": {
+    "veiculos": [
       {
         "manif": "ITJ024318-3",
         "origin_unit": "ITJ",
@@ -53,12 +334,12 @@
         "frete_rs": 2677.36,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.41 km de HOTEL RESTAURANTE PALHOÇA - CAMPINA GRANDE DO SUL/PR",
-          "data_hora_posicao": "04/12/2026 02:14:09",
-          "lat": -25.097824,
-          "lon": -48.6729824
+          "referencia": "3.42 km de B&B AUTO SOCORRO E MECANICA - CAMPINA GRANDE DO SUL/PR",
+          "data_hora_posicao": "04/12/2026 02:28:09",
+          "lat": -25.0391216,
+          "lon": -48.5367328
         },
-        "distancia_km": 288.0,
+        "distancia_km": 273.2,
         "proximo": false
       },
       {
@@ -73,12 +354,12 @@
         "frete_rs": 21177.2,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.41 km de HOTEL RESTAURANTE PALHOÇA - CAMPINA GRANDE DO SUL/PR",
-          "data_hora_posicao": "04/12/2026 02:14:09",
-          "lat": -25.097824,
-          "lon": -48.6729824
+          "referencia": "3.42 km de B&B AUTO SOCORRO E MECANICA - CAMPINA GRANDE DO SUL/PR",
+          "data_hora_posicao": "04/12/2026 02:28:09",
+          "lat": -25.0391216,
+          "lon": -48.5367328
         },
-        "distancia_km": 288.0,
+        "distancia_km": 273.2,
         "proximo": false
       },
       {
@@ -93,12 +374,12 @@
         "frete_rs": 20155.55,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.32 km de MEVEPI - CONCESSIONARIA SCANIA - BALNEARIO PICARRAS/SC",
-          "data_hora_posicao": "04/12/2026 02:12:31",
-          "lat": -26.764736,
-          "lon": -48.6863904
+          "referencia": "0.25 km de BASE OPERACIONAL DA AUTOPISTA LITORAL SUL (BASE 05) - ARAQUARI/SC",
+          "data_hora_posicao": "04/12/2026 02:30:02",
+          "lat": -26.5888688,
+          "lon": -48.7216256
         },
-        "distancia_km": 429.3,
+        "distancia_km": 414.8,
         "proximo": false
       },
       {
@@ -114,7 +395,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "04/12/2026 02:14:32",
+          "data_hora_posicao": "04/12/2026 02:28:32",
           "lat": -26.8876576,
           "lon": -48.7206816
         },
@@ -134,7 +415,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "04/12/2026 02:14:32",
+          "data_hora_posicao": "04/12/2026 02:28:32",
           "lat": -26.8876576,
           "lon": -48.7206816
         },
@@ -203,11 +484,6 @@
       }
     ],
     "por_origem": {
-      "Curitiba": {
-        "peso_kg": 1388.6999999999998,
-        "frete_rs": 3181.5,
-        "qtde": 2
-      },
       "Itajaí": {
         "peso_kg": 35252.62,
         "frete_rs": 44010.11,
@@ -222,327 +498,6 @@
         "peso_kg": 14380.94,
         "frete_rs": 23738.6,
         "qtde": 2
-      }
-    }
-  },
-  "RSL": {
-    "veiculos": [
-      {
-        "manif": "CTB013730-8",
-        "origin_unit": "CTB",
-        "origin_city": "CURITIBA/PR",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "RYD5B26",
-        "motorista": "CELIO PEREIRA",
-        "peso_real_kg": 5045.34,
-        "frete_rs": 4359.26,
-        "grupo_origem": "Curitiba",
-        "posicao_raster": {
-          "referencia": "0.32 km de POSTO PONTE AÇU - NAVEGANTES/SC",
-          "data_hora_posicao": "04/12/2026 02:14:27",
-          "lat": -26.8419296,
-          "lon": -48.7151104
-        },
-        "distancia_km": 101.0,
-        "proximo": false
-      },
-      {
-        "manif": "GRU075517-6",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "SXM8A25",
-        "motorista": "CLAUDIOMIRO CORREA",
-        "peso_real_kg": 8380.94,
-        "frete_rs": 20367.68,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.02 km de POSTO 70 - JUQUITIBA/SP",
-          "data_hora_posicao": "04/12/2026 02:14:38",
-          "lat": -23.9381792,
-          "lon": -47.0396032
-        },
-        "distancia_km": 447.8,
-        "proximo": false
-      },
-      {
-        "manif": "GRU075519-2",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "DCU9H14",
-        "motorista": "ADALBERTO KICH",
-        "peso_real_kg": 14454.81,
-        "frete_rs": 21564.43,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "ITJ024325-6",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "RYD5B26",
-        "motorista": "CELIO PEREIRA",
-        "peso_real_kg": 1655.35,
-        "frete_rs": 1695.38,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.32 km de POSTO PONTE AÇU - NAVEGANTES/SC",
-          "data_hora_posicao": "04/12/2026 02:14:27",
-          "lat": -26.8419296,
-          "lon": -48.7151104
-        },
-        "distancia_km": 101.0,
-        "proximo": false
-      },
-      {
-        "manif": "ITJ024326-4",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "RYD5B26",
-        "motorista": "CELIO PEREIRA",
-        "peso_real_kg": 4037.98,
-        "frete_rs": 6236.04,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.32 km de POSTO PONTE AÇU - NAVEGANTES/SC",
-          "data_hora_posicao": "04/12/2026 02:14:27",
-          "lat": -26.8419296,
-          "lon": -48.7151104
-        },
-        "distancia_km": 101.0,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Curitiba": {
-        "peso_kg": 5045.34,
-        "frete_rs": 4359.26,
-        "qtde": 1
-      },
-      "Guarulhos": {
-        "peso_kg": 22835.75,
-        "frete_rs": 41932.11,
-        "qtde": 2
-      },
-      "Itajaí": {
-        "peso_kg": 5693.33,
-        "frete_rs": 7931.42,
-        "qtde": 2
-      }
-    }
-  },
-  "ITJ": {
-    "veiculos": [
-      {
-        "manif": "GRU075513-3",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "RXT0A19",
-        "motorista": "VINICIO EWALD",
-        "peso_real_kg": 5307.98,
-        "frete_rs": 9454.75,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "5.05 km de PEDAGIO - JUQUIA - JUQUIA/SP",
-          "data_hora_posicao": "04/12/2026 02:13:43",
-          "lat": -24.4165883333333,
-          "lon": -47.762355
-        },
-        "distancia_km": 291.1,
-        "proximo": false
-      },
-      {
-        "manif": "GRU075514-1",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "RXT2B48",
-        "motorista": "ANDRE FILIPI HOLLER",
-        "peso_real_kg": 4089.08,
-        "frete_rs": 2751.49,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.8 km de PEDAGIO - P5 (SENTIDO ANCHIETA SP) - SAO BERNARDO DO CAMPO/SP",
-          "data_hora_posicao": "04/12/2026 02:12:44",
-          "lat": -23.7636333333333,
-          "lon": -46.54108
-        },
-        "distancia_km": 410.7,
-        "proximo": false
-      },
-      {
-        "manif": "GRU075515-0",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "RKX5I33",
-        "motorista": "REGINALDO ALAN ROHWEDER",
-        "peso_real_kg": 4022.42,
-        "frete_rs": 6017.12,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Guarulhos": {
-        "peso_kg": 13419.48,
-        "frete_rs": 18223.36,
-        "qtde": 3
-      }
-    }
-  },
-  "TBO": {
-    "veiculos": [
-      {
-        "manif": "GRU075516-8",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "TBO",
-        "dest_city": "TIMBO/SC",
-        "placa": "RKX5I33",
-        "motorista": "REGINALDO ALAN ROHWEDER",
-        "peso_real_kg": 18895.88,
-        "frete_rs": 18908.22,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Guarulhos": {
-        "peso_kg": 18895.88,
-        "frete_rs": 18908.22,
-        "qtde": 1
-      }
-    }
-  },
-  "CTB": {
-    "veiculos": [
-      {
-        "manif": "GRU075520-6",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "CTB",
-        "dest_city": "CURITIBA/PR",
-        "placa": "TQM0A99",
-        "motorista": "SAMUEL RAMOS DO NASCIMENTO",
-        "peso_real_kg": 8422.26,
-        "frete_rs": 9149.7,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "1.99 km de POSTO DOM PEDRO MIRACATU NORTE REDE PELANDA - MIRACATU/SP",
-          "data_hora_posicao": "04/12/2026 02:13:42",
-          "lat": -24.1469536,
-          "lon": -47.2973632
-        },
-        "distancia_km": 253.4,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Guarulhos": {
-        "peso_kg": 8422.26,
-        "frete_rs": 9149.7,
-        "qtde": 1
-      }
-    }
-  },
-  "CMP": {
-    "veiculos": [
-      {
-        "manif": "GRU075521-4",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "CMP",
-        "dest_city": "CAMPINAS/SP",
-        "placa": "RKW3J80",
-        "motorista": "MATEUS CARDOSO CHAVES",
-        "peso_real_kg": 6810.43,
-        "frete_rs": 8739.28,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.67 km de POSTO LAGO AZUL SUL - JUNDIAI/SP",
-          "data_hora_posicao": "04/12/2026 02:12:52",
-          "lat": -23.1452933333333,
-          "lon": -46.9660016666667
-        },
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "GRU075522-2",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "CMP",
-        "dest_city": "CAMPINAS/SP",
-        "placa": "RKW3J80",
-        "motorista": "MATEUS CARDOSO CHAVES",
-        "peso_real_kg": 1614.1,
-        "frete_rs": 1458.85,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.67 km de POSTO LAGO AZUL SUL - JUNDIAI/SP",
-          "data_hora_posicao": "04/12/2026 02:12:52",
-          "lat": -23.1452933333333,
-          "lon": -46.9660016666667
-        },
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Guarulhos": {
-        "peso_kg": 8424.53,
-        "frete_rs": 10198.130000000001,
-        "qtde": 2
-      }
-    }
-  },
-  "POA": {
-    "veiculos": [
-      {
-        "manif": "ITJ024315-9",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "POA",
-        "dest_city": "PORTO ALEGRE/RS",
-        "placa": "UMG2D54",
-        "motorista": "DANIEL DE LIMA EUFRAZIO",
-        "peso_real_kg": 13471.43,
-        "frete_rs": 18656.66,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.07 km de POSTO VALE MATRIZ - PASSO DE TORRES/SC",
-          "data_hora_posicao": "04/12/2026 02:13:21",
-          "lat": -29.2526496,
-          "lon": -49.7546784
-        },
-        "distancia_km": 160.5,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Itajaí": {
-        "peso_kg": 13471.43,
-        "frete_rs": 18656.66,
-        "qtde": 1
       }
     }
   },
@@ -561,7 +516,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.42 km de POSTO COELHO - CAMPOS NOVOS/SC",
-          "data_hora_posicao": "04/12/2026 02:14:01",
+          "data_hora_posicao": "04/12/2026 02:30:01",
           "lat": -27.3927088,
           "lon": -51.2202833
         },
@@ -592,7 +547,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "04/12/2026 02:13:01",
+          "data_hora_posicao": "04/12/2026 02:29:01",
           "lat": -27.206075,
           "lon": -49.6494015
         },
@@ -623,7 +578,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "04/12/2026 02:13:01",
+          "data_hora_posicao": "04/12/2026 02:29:01",
           "lat": -27.206075,
           "lon": -49.6494015
         },
@@ -639,5 +594,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-04T02:17:23"
+  "_gerado_em": "2026-12-04T02:32:18"
 }
