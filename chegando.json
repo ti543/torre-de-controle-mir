@@ -13,12 +13,12 @@
         "frete_rs": 5588.04,
         "grupo_origem": "Brusque",
         "posicao_raster": {
-          "referencia": "0.1 km de FINNI ITAJAÍ - ITAJAI/SC",
-          "data_hora_posicao": "04/12/2026 19:59:44",
-          "lat": -26.946396,
-          "lon": -48.7347301
+          "referencia": "0.31 km de PATIO PASETTO - ITAJAI - ITAJAI/SC",
+          "data_hora_posicao": "04/12/2026 20:14:41",
+          "lat": -26.9043735,
+          "lon": -48.7153541
         },
-        "distancia_km": 6.7,
+        "distancia_km": 2.0,
         "proximo": true
       },
       {
@@ -33,12 +33,12 @@
         "frete_rs": 1164.91,
         "grupo_origem": "Brusque",
         "posicao_raster": {
-          "referencia": "0.1 km de FINNI ITAJAÍ - ITAJAI/SC",
-          "data_hora_posicao": "04/12/2026 19:59:44",
-          "lat": -26.946396,
-          "lon": -48.7347301
+          "referencia": "0.31 km de PATIO PASETTO - ITAJAI - ITAJAI/SC",
+          "data_hora_posicao": "04/12/2026 20:14:41",
+          "lat": -26.9043735,
+          "lon": -48.7153541
         },
-        "distancia_km": 6.7,
+        "distancia_km": 2.0,
         "proximo": true
       },
       {
@@ -53,12 +53,12 @@
         "frete_rs": 3754.66,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "2.02 km de POSTO BOGO 02 - TIJUCAS DO SUL/PR",
-          "data_hora_posicao": "04/12/2026 19:53:26",
-          "lat": -25.80872,
-          "lon": -49.1344
+          "referencia": "1.14 km de MECANICA - TIJUCAS DO SUL/PR",
+          "data_hora_posicao": "04/12/2026 20:13:00",
+          "lat": -25.8608266666667,
+          "lon": -48.9505066666667
         },
-        "distancia_km": 126.8,
+        "distancia_km": 116.4,
         "proximo": false
       }
     ],
@@ -78,26 +78,6 @@
   "GRU": {
     "veiculos": [
       {
-        "manif": "CMP010512-1",
-        "origin_unit": "CMP",
-        "origin_city": "CAMPINAS/SP",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "UMG2C94",
-        "motorista": "FELIPE ALVES DOS SANTOS",
-        "peso_real_kg": 3818.0,
-        "frete_rs": 4504.19,
-        "grupo_origem": "Campinas",
-        "posicao_raster": {
-          "referencia": "0.02 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "04/12/2026 19:59:07",
-          "lat": -23.4704528,
-          "lon": -46.4620928
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
         "manif": "CMP010519-8",
         "origin_unit": "CMP",
         "origin_city": "CAMPINAS/SP",
@@ -109,13 +89,13 @@
         "frete_rs": 7888.46,
         "grupo_origem": "Campinas",
         "posicao_raster": {
-          "referencia": "0.58 km de POSTO NOVO HORIZONTE - MAIRIPORA/SP",
-          "data_hora_posicao": "04/12/2026 19:59:08",
-          "lat": -23.2312216666667,
-          "lon": -46.600615
+          "referencia": "0.71 km de POSTO GRAAL MAIRIPORA - MAIRIPORA/SP",
+          "data_hora_posicao": "04/12/2026 20:12:50",
+          "lat": -23.298865,
+          "lon": -46.571845
         },
-        "distancia_km": 30.1,
-        "proximo": false
+        "distancia_km": 22.1,
+        "proximo": true
       },
       {
         "manif": "CTB013743-0",
@@ -130,7 +110,7 @@
         "grupo_origem": "Curitiba",
         "posicao_raster": {
           "referencia": "0.02 km de FILIAL MIRIN - CURITIBA/PR",
-          "data_hora_posicao": "04/12/2026 19:59:42",
+          "data_hora_posicao": "04/12/2026 20:13:42",
           "lat": -25.5277792,
           "lon": -49.2954624
         },
@@ -140,9 +120,9 @@
     ],
     "por_origem": {
       "Campinas": {
-        "peso_kg": 6301.280000000001,
-        "frete_rs": 12392.65,
-        "qtde": 2
+        "peso_kg": 2483.28,
+        "frete_rs": 7888.46,
+        "qtde": 1
       },
       "Curitiba": {
         "peso_kg": 5721.55,
@@ -165,12 +145,12 @@
         "frete_rs": 3064.82,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "2.02 km de POSTO BOGO 02 - TIJUCAS DO SUL/PR",
-          "data_hora_posicao": "04/12/2026 19:53:26",
-          "lat": -25.80872,
-          "lon": -49.1344
+          "referencia": "1.14 km de MECANICA - TIJUCAS DO SUL/PR",
+          "data_hora_posicao": "04/12/2026 20:13:00",
+          "lat": -25.8608266666667,
+          "lon": -48.9505066666667
         },
-        "distancia_km": 163.6,
+        "distancia_km": 165.0,
         "proximo": false
       },
       {
@@ -185,12 +165,12 @@
         "frete_rs": 357.99,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "2.02 km de POSTO BOGO 02 - TIJUCAS DO SUL/PR",
-          "data_hora_posicao": "04/12/2026 19:53:26",
-          "lat": -25.80872,
-          "lon": -49.1344
+          "referencia": "1.14 km de MECANICA - TIJUCAS DO SUL/PR",
+          "data_hora_posicao": "04/12/2026 20:13:00",
+          "lat": -25.8608266666667,
+          "lon": -48.9505066666667
         },
-        "distancia_km": 163.6,
+        "distancia_km": 165.0,
         "proximo": false
       },
       {
@@ -206,11 +186,31 @@
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "04/12/2026 19:59:39",
+          "data_hora_posicao": "04/12/2026 20:11:39",
           "lat": -29.1463528,
           "lon": -51.164847
         },
         "distancia_km": 261.9,
+        "proximo": false
+      },
+      {
+        "manif": "GRU075580-0",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "UMG2C94",
+        "motorista": "FELIPE ALVES DOS SANTOS",
+        "peso_real_kg": 10857.5,
+        "frete_rs": 8921.66,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "0.01 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "04/12/2026 20:13:07",
+          "lat": -23.4705424,
+          "lon": -46.4620832
+        },
+        "distancia_km": 524.5,
         "proximo": false
       },
       {
@@ -225,12 +225,12 @@
         "frete_rs": 1018.92,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "0.61 km de POSTO SERRANO IV - PONTE ALTA/SC",
-          "data_hora_posicao": "04/12/2026 19:49:31",
-          "lat": -27.4665368,
-          "lon": -50.3854961
+          "referencia": "0.09 km de ESTACIONAMENTO DO POSTO SERRANO (R70) - SAO CRISTOVAO DO SUL/SC",
+          "data_hora_posicao": "04/12/2026 20:14:47",
+          "lat": -27.3015041,
+          "lon": -50.4217365
         },
-        "distancia_km": 78.2,
+        "distancia_km": 77.0,
         "proximo": false
       },
       {
@@ -245,12 +245,12 @@
         "frete_rs": 8648.46,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "6.14 km de COCA COLA FEMSA - FARROUPILHA/RS",
-          "data_hora_posicao": "04/12/2026 19:53:38",
-          "lat": -29.3213632,
-          "lon": -51.3431968
+          "referencia": "0.47 km de FRAS-LE S/A - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "04/12/2026 20:13:21",
+          "lat": -29.2042688,
+          "lon": -51.2754464
         },
-        "distancia_km": 287.8,
+        "distancia_km": 273.4,
         "proximo": false
       },
       {
@@ -265,12 +265,12 @@
         "frete_rs": 8426.08,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "2.02 km de COCA COLA FEMSA - FARROUPILHA/RS",
-          "data_hora_posicao": "04/12/2026 19:59:43",
-          "lat": -29.2825856,
-          "lon": -51.3299872
+          "referencia": "0.11 km de CONCESSIONARIA MERCEDES BENZ - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "04/12/2026 20:14:12",
+          "lat": -29.1995968,
+          "lon": -51.2628704
         },
-        "distancia_km": 283.5,
+        "distancia_km": 272.3,
         "proximo": false
       },
       {
@@ -300,6 +300,11 @@
         "frete_rs": 8505.56,
         "qtde": 2
       },
+      "Guarulhos": {
+        "peso_kg": 10857.5,
+        "frete_rs": 8921.66,
+        "qtde": 1
+      },
       "Porto Alegre": {
         "peso_kg": 12969.8,
         "frete_rs": 17074.54,
@@ -326,10 +331,10 @@
         "frete_rs": 5262.31,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.61 km de POSTO SERRANO IV - PONTE ALTA/SC",
-          "data_hora_posicao": "04/12/2026 19:49:31",
-          "lat": -27.4665368,
-          "lon": -50.3854961
+          "referencia": "0.09 km de ESTACIONAMENTO DO POSTO SERRANO (R70) - SAO CRISTOVAO DO SUL/SC",
+          "data_hora_posicao": "04/12/2026 20:14:47",
+          "lat": -27.3015041,
+          "lon": -50.4217365
         },
         "distancia_km": null,
         "proximo": false
@@ -343,5 +348,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-04T20:02:27"
+  "_gerado_em": "2026-12-04T20:17:26"
 }
