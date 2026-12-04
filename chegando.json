@@ -2,26 +2,6 @@
   "GRU": {
     "veiculos": [
       {
-        "manif": "CMP010511-2",
-        "origin_unit": "CMP",
-        "origin_city": "CAMPINAS/SP",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "RKW3J80",
-        "motorista": "MATEUS CARDOSO CHAVES",
-        "peso_real_kg": 5860.35,
-        "frete_rs": 8589.29,
-        "grupo_origem": "Campinas",
-        "posicao_raster": {
-          "referencia": "0.03 km de 2 COMPANHIA 44° BPM - GUARULHOS/SP",
-          "data_hora_posicao": "03/12/2026 21:14:33",
-          "lat": -23.4699233333333,
-          "lon": -46.4667
-        },
-        "distancia_km": 0.5,
-        "proximo": true
-      },
-      {
         "manif": "CTB013727-8",
         "origin_unit": "CTB",
         "origin_city": "CURITIBA/PR",
@@ -33,12 +13,12 @@
         "frete_rs": 2104.35,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "1.23 km de POSTO MAHLE CAMPINA (MESMO LUGAR) - CAMPINA GRANDE DO SUL/PR",
-          "data_hora_posicao": "03/12/2026 21:15:07",
-          "lat": -25.2291472,
-          "lon": -48.9076512
+          "referencia": "0.14 km de POSTO ALPINO 01 (REDE PELANDA) - CAMPINA GRANDE DO SUL/PR",
+          "data_hora_posicao": "03/12/2026 21:29:48",
+          "lat": -25.1081792,
+          "lon": -48.818784
         },
-        "distancia_km": 315.6,
+        "distancia_km": 300.3,
         "proximo": false
       },
       {
@@ -53,12 +33,12 @@
         "frete_rs": 1077.15,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "1.23 km de POSTO MAHLE CAMPINA (MESMO LUGAR) - CAMPINA GRANDE DO SUL/PR",
-          "data_hora_posicao": "03/12/2026 21:15:07",
-          "lat": -25.2291472,
-          "lon": -48.9076512
+          "referencia": "0.14 km de POSTO ALPINO 01 (REDE PELANDA) - CAMPINA GRANDE DO SUL/PR",
+          "data_hora_posicao": "03/12/2026 21:29:48",
+          "lat": -25.1081792,
+          "lon": -48.818784
         },
-        "distancia_km": 315.6,
+        "distancia_km": 300.3,
         "proximo": false
       },
       {
@@ -73,12 +53,12 @@
         "frete_rs": 2677.36,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.2 km de MEVEPI SCANIA - BALNEARIO PICARRAS/SC",
-          "data_hora_posicao": "03/12/2026 21:14:09",
-          "lat": -26.7725904,
-          "lon": -48.6858528
+          "referencia": "1.01 km de PEDAGIO - ARAQUARI - ARAQUARI/SC",
+          "data_hora_posicao": "03/12/2026 21:29:47",
+          "lat": -26.6003088,
+          "lon": -48.7249984
         },
-        "distancia_km": 430.0,
+        "distancia_km": 416.0,
         "proximo": false
       },
       {
@@ -93,12 +73,12 @@
         "frete_rs": 21177.2,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.2 km de MEVEPI SCANIA - BALNEARIO PICARRAS/SC",
-          "data_hora_posicao": "03/12/2026 21:14:09",
-          "lat": -26.7725904,
-          "lon": -48.6858528
+          "referencia": "1.01 km de PEDAGIO - ARAQUARI - ARAQUARI/SC",
+          "data_hora_posicao": "03/12/2026 21:29:47",
+          "lat": -26.6003088,
+          "lon": -48.7249984
         },
-        "distancia_km": 430.0,
+        "distancia_km": 416.0,
         "proximo": false
       },
       {
@@ -112,8 +92,13 @@
         "peso_real_kg": 12182.26,
         "frete_rs": 20155.55,
         "grupo_origem": "Itajaí",
-        "posicao_raster": null,
-        "distancia_km": null,
+        "posicao_raster": {
+          "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "03/12/2026 21:28:31",
+          "lat": -26.8874304,
+          "lon": -48.721152
+        },
+        "distancia_km": 442.7,
         "proximo": false
       },
       {
@@ -129,7 +114,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "2.39 km de BORRACHARIA SOCORRO 24 H - RODEIO/SC",
-          "data_hora_posicao": "03/12/2026 21:14:32",
+          "data_hora_posicao": "03/12/2026 21:25:46",
           "lat": -26.9623456,
           "lon": -49.3385728
         },
@@ -149,7 +134,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "2.39 km de BORRACHARIA SOCORRO 24 H - RODEIO/SC",
-          "data_hora_posicao": "03/12/2026 21:14:32",
+          "data_hora_posicao": "03/12/2026 21:25:46",
           "lat": -26.9623456,
           "lon": -49.3385728
         },
@@ -158,11 +143,6 @@
       }
     ],
     "por_origem": {
-      "Campinas": {
-        "peso_kg": 5860.35,
-        "frete_rs": 8589.29,
-        "qtde": 1
-      },
       "Curitiba": {
         "peso_kg": 1388.6999999999998,
         "frete_rs": 3181.5,
@@ -194,12 +174,12 @@
         "frete_rs": 1669.47,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.19 km de AUTO POSTO THEODORO - GARUVA/SC",
-          "data_hora_posicao": "03/12/2026 21:14:25",
-          "lat": -26.0302928,
-          "lon": -48.8609632
+          "referencia": "0.75 km de BRITÂNIA LOGÍSTICA - JOINVILLE/SC",
+          "data_hora_posicao": "03/12/2026 21:28:25",
+          "lat": -26.156712,
+          "lon": -48.9078816
         },
-        "distancia_km": 96.3,
+        "distancia_km": 83.4,
         "proximo": false
       },
       {
@@ -214,12 +194,12 @@
         "frete_rs": 9454.75,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "1.64 km de ATACADÃO - ITAPECERICA DA SERRA - ITAPECERICA DA SERRA/SP",
-          "data_hora_posicao": "03/12/2026 21:13:46",
-          "lat": -23.680135,
-          "lon": -46.820565
+          "referencia": "1.1 km de CD WMS SUPERMERCADOS DO BRASIL S/A - WALMART - EMBU DAS ARTES/SP",
+          "data_hora_posicao": "03/12/2026 21:29:46",
+          "lat": -23.6634083333333,
+          "lon": -46.8233433333333
         },
-        "distancia_km": 404.6,
+        "distancia_km": 406.1,
         "proximo": false
       },
       {
@@ -235,7 +215,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.01 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "03/12/2026 21:13:37",
+          "data_hora_posicao": "03/12/2026 21:29:06",
           "lat": -23.4705183333333,
           "lon": -46.462105
         },
@@ -270,12 +250,12 @@
         "frete_rs": 4359.26,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.19 km de AUTO POSTO THEODORO - GARUVA/SC",
-          "data_hora_posicao": "03/12/2026 21:14:25",
-          "lat": -26.0302928,
-          "lon": -48.8609632
+          "referencia": "0.75 km de BRITÂNIA LOGÍSTICA - JOINVILLE/SC",
+          "data_hora_posicao": "03/12/2026 21:28:25",
+          "lat": -26.156712,
+          "lon": -48.9078816
         },
-        "distancia_km": 152.4,
+        "distancia_km": 138.0,
         "proximo": false
       },
       {
@@ -290,12 +270,12 @@
         "frete_rs": 4199.81,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "0.15 km de RESTAURANTE BRASILEIRISSIMO - POUSO REDONDO/SC",
-          "data_hora_posicao": "03/12/2026 21:09:23",
-          "lat": -27.2589088,
-          "lon": -49.9154304
+          "referencia": "1.29 km de POLÍCIA CIVIL E POLÍCIA MILITAR - AGRONOMICA/SC",
+          "data_hora_posicao": "03/12/2026 21:28:32",
+          "lat": -27.264608,
+          "lon": -49.72568
         },
-        "distancia_km": 26.9,
+        "distancia_km": 9.9,
         "proximo": true
       },
       {
@@ -310,12 +290,12 @@
         "frete_rs": 971.93,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "0.15 km de RESTAURANTE BRASILEIRISSIMO - POUSO REDONDO/SC",
-          "data_hora_posicao": "03/12/2026 21:09:23",
-          "lat": -27.2589088,
-          "lon": -49.9154304
+          "referencia": "1.29 km de POLÍCIA CIVIL E POLÍCIA MILITAR - AGRONOMICA/SC",
+          "data_hora_posicao": "03/12/2026 21:28:32",
+          "lat": -27.264608,
+          "lon": -49.72568
         },
-        "distancia_km": 26.9,
+        "distancia_km": 9.9,
         "proximo": true
       },
       {
@@ -330,12 +310,12 @@
         "frete_rs": 2252.92,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.15 km de RESTAURANTE BRASILEIRISSIMO - POUSO REDONDO/SC",
-          "data_hora_posicao": "03/12/2026 21:09:23",
-          "lat": -27.2589088,
-          "lon": -49.9154304
+          "referencia": "1.29 km de POLÍCIA CIVIL E POLÍCIA MILITAR - AGRONOMICA/SC",
+          "data_hora_posicao": "03/12/2026 21:28:32",
+          "lat": -27.264608,
+          "lon": -49.72568
         },
-        "distancia_km": 26.9,
+        "distancia_km": 9.9,
         "proximo": true
       },
       {
@@ -350,12 +330,12 @@
         "frete_rs": 405.28,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.15 km de RESTAURANTE BRASILEIRISSIMO - POUSO REDONDO/SC",
-          "data_hora_posicao": "03/12/2026 21:09:23",
-          "lat": -27.2589088,
-          "lon": -49.9154304
+          "referencia": "1.29 km de POLÍCIA CIVIL E POLÍCIA MILITAR - AGRONOMICA/SC",
+          "data_hora_posicao": "03/12/2026 21:28:32",
+          "lat": -27.264608,
+          "lon": -49.72568
         },
-        "distancia_km": 26.9,
+        "distancia_km": 9.9,
         "proximo": true
       }
     ],
@@ -391,12 +371,12 @@
         "frete_rs": 18656.66,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "3.01 km de LAGO PESCA IND. E COM. DE PESCADOS - LAGUNA/SC",
-          "data_hora_posicao": "03/12/2026 21:13:21",
-          "lat": -28.427584,
-          "lon": -48.8515296
+          "referencia": "0.98 km de ZANOTTO DIESEL TRUCK - TUBARAO/SC",
+          "data_hora_posicao": "03/12/2026 21:29:51",
+          "lat": -28.4862656,
+          "lon": -49.037872
         },
-        "distancia_km": 285.1,
+        "distancia_km": 266.8,
         "proximo": false
       }
     ],
@@ -423,7 +403,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.42 km de POSTO COELHO - CAMPOS NOVOS/SC",
-          "data_hora_posicao": "03/12/2026 21:14:01",
+          "data_hora_posicao": "03/12/2026 21:26:01",
           "lat": -27.3927088,
           "lon": -51.2202833
         },
@@ -439,5 +419,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-03T21:17:27"
+  "_gerado_em": "2026-12-03T21:32:25"
 }
