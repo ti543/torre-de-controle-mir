@@ -14,19 +14,39 @@
         "grupo_origem": "Campinas",
         "posicao_raster": {
           "referencia": "0.02 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "04/12/2026 17:59:07",
+          "data_hora_posicao": "04/12/2026 18:13:07",
           "lat": -23.4704528,
           "lon": -46.4620928
         },
         "distancia_km": 0.0,
         "proximo": true
+      },
+      {
+        "manif": "CMP010519-8",
+        "origin_unit": "CMP",
+        "origin_city": "CAMPINAS/SP",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "RKW3J80",
+        "motorista": "MATEUS CARDOSO CHAVES",
+        "peso_real_kg": 2483.28,
+        "frete_rs": 7888.46,
+        "grupo_origem": "Campinas",
+        "posicao_raster": {
+          "referencia": "1.06 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
+          "data_hora_posicao": "04/12/2026 18:13:27",
+          "lat": -22.84696,
+          "lon": -47.1247466666667
+        },
+        "distancia_km": 96.9,
+        "proximo": false
       }
     ],
     "por_origem": {
       "Campinas": {
-        "peso_kg": 3818.0,
-        "frete_rs": 4504.19,
-        "qtde": 1
+        "peso_kg": 6301.280000000001,
+        "frete_rs": 12392.65,
+        "qtde": 2
       }
     }
   },
@@ -100,10 +120,10 @@
         "frete_rs": 4167.51,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.29 km de ALFA TRANSPORTES ITAJAÍ - ITAJAI/SC",
-          "data_hora_posicao": "04/12/2026 17:59:59",
-          "lat": -26.903374,
-          "lon": -48.7161346
+          "referencia": "3.8 km de BOMI  ITAJAI SC - ITAJAI/SC",
+          "data_hora_posicao": "04/12/2026 18:14:33",
+          "lat": -26.9698696,
+          "lon": -48.784855
         },
         "distancia_km": null,
         "proximo": false
@@ -132,9 +152,29 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "04/12/2026 17:59:21",
+          "data_hora_posicao": "04/12/2026 18:13:21",
           "lat": -29.9834912,
           "lon": -51.186976
+        },
+        "distancia_km": 343.4,
+        "proximo": false
+      },
+      {
+        "manif": "POA016353-8",
+        "origin_unit": "POA",
+        "origin_city": "PORTO ALEGRE/RS",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "SXQ3J83",
+        "motorista": "VOLMIR ANTONIO SANDER",
+        "peso_real_kg": 7215.68,
+        "frete_rs": 8426.08,
+        "grupo_origem": "Porto Alegre",
+        "posicao_raster": {
+          "referencia": "0.03 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
+          "data_hora_posicao": "04/12/2026 18:14:12",
+          "lat": -29.98352,
+          "lon": -51.1867104
         },
         "distancia_km": 343.4,
         "proximo": false
@@ -142,9 +182,9 @@
     ],
     "por_origem": {
       "Porto Alegre": {
-        "peso_kg": 5754.12,
-        "frete_rs": 8648.46,
-        "qtde": 1
+        "peso_kg": 12969.8,
+        "frete_rs": 17074.54,
+        "qtde": 2
       }
     }
   },
@@ -162,10 +202,10 @@
         "frete_rs": 5262.31,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.9 km de POSTO SALTO DOS MARIANOS - SAO JOSE DO CERRITO/SC",
-          "data_hora_posicao": "04/12/2026 17:58:39",
-          "lat": -27.5852288,
-          "lon": -50.7438592
+          "referencia": "2.62 km de POSTO LIDER - ALE - SAO JOSE DO CERRITO/SC",
+          "data_hora_posicao": "04/12/2026 18:13:39",
+          "lat": -27.632256,
+          "lon": -50.6150144
         },
         "distancia_km": null,
         "proximo": false
@@ -179,5 +219,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-04T18:02:28"
+  "_gerado_em": "2026-12-04T18:17:25"
 }
