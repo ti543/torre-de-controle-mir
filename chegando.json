@@ -14,7 +14,7 @@
         "grupo_origem": "Campinas",
         "posicao_raster": {
           "referencia": "0.02 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "04/12/2026 17:27:07",
+          "data_hora_posicao": "04/12/2026 17:43:07",
           "lat": -23.4704528,
           "lon": -46.4620928
         },
@@ -26,62 +26,6 @@
       "Campinas": {
         "peso_kg": 3818.0,
         "frete_rs": 4504.19,
-        "qtde": 1
-      }
-    }
-  },
-  "ITJ": {
-    "veiculos": [
-      {
-        "manif": "CRC000404-9",
-        "origin_unit": "CRC",
-        "origin_city": "ICARA/SC",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "RDW1H87",
-        "motorista": "ONESIO MARTINS",
-        "peso_real_kg": 1211.55,
-        "frete_rs": 1291.36,
-        "grupo_origem": "CRC",
-        "posicao_raster": {
-          "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "04/12/2026 17:27:25",
-          "lat": -26.887717,
-          "lon": -48.7206488
-        },
-        "distancia_km": 0.1,
-        "proximo": true
-      },
-      {
-        "manif": "TUB000425-1",
-        "origin_unit": "TUB",
-        "origin_city": "TUBARAO/SC",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "RDW1H87",
-        "motorista": "ONESIO MARTINS",
-        "peso_real_kg": 1274.95,
-        "frete_rs": 3231.35,
-        "grupo_origem": "TUB",
-        "posicao_raster": {
-          "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "04/12/2026 17:27:25",
-          "lat": -26.887717,
-          "lon": -48.7206488
-        },
-        "distancia_km": 0.1,
-        "proximo": true
-      }
-    ],
-    "por_origem": {
-      "CRC": {
-        "peso_kg": 1211.55,
-        "frete_rs": 1291.36,
-        "qtde": 1
-      },
-      "TUB": {
-        "peso_kg": 1274.95,
-        "frete_rs": 3231.35,
         "qtde": 1
       }
     }
@@ -142,6 +86,37 @@
       }
     }
   },
+  "BRQ": {
+    "veiculos": [
+      {
+        "manif": "ITJ024338-8",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "BRQ",
+        "dest_city": "BRUSQUE/SC",
+        "placa": "RDY9A53",
+        "motorista": "RHUAN RODRIGO ROMAN",
+        "peso_real_kg": 4023.12,
+        "frete_rs": 4167.51,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "0.06 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "04/12/2026 17:44:02",
+          "lat": -26.8877746,
+          "lon": -48.7206905
+        },
+        "distancia_km": null,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Itajaí": {
+        "peso_kg": 4023.12,
+        "frete_rs": 4167.51,
+        "qtde": 1
+      }
+    }
+  },
   "JCB": {
     "veiculos": [
       {
@@ -156,10 +131,10 @@
         "frete_rs": 5262.31,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "6.13 km de PRF BR 470 - CAMPOS NOVOS/SC",
-          "data_hora_posicao": "04/12/2026 17:22:26",
-          "lat": -27.3929728,
-          "lon": -51.0512896
+          "referencia": "4.88 km de 3ªCIA/3ºPEL/2º GRUPO - VARGEM/SC",
+          "data_hora_posicao": "04/12/2026 17:38:24",
+          "lat": -27.4996896,
+          "lon": -50.9296026
         },
         "distancia_km": null,
         "proximo": false
@@ -173,5 +148,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-04T17:32:27"
+  "_gerado_em": "2026-12-04T17:47:18"
 }
