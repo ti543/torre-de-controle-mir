@@ -1,80 +1,4 @@
 {
-  "ITJ": {
-    "veiculos": [
-      {
-        "manif": "CTB013740-5",
-        "origin_unit": "CTB",
-        "origin_city": "CURITIBA/PR",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "QJR4I97",
-        "motorista": "CARLOS SOARES DOS REIS",
-        "peso_real_kg": 2670.97,
-        "frete_rs": 3754.66,
-        "grupo_origem": "Curitiba",
-        "posicao_raster": {
-          "referencia": "0.58 km de MEVEPI - CONCESSIONARIA SCANIA - BALNEARIO PICARRAS/SC",
-          "data_hora_posicao": "04/12/2026 21:43:00",
-          "lat": -26.75736,
-          "lon": -48.6885866666667
-        },
-        "distancia_km": 14.8,
-        "proximo": true
-      },
-      {
-        "manif": "GRU075581-8",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "TQB5B04",
-        "motorista": "FABIANO FISCHER",
-        "peso_real_kg": 910.04,
-        "frete_rs": 3464.04,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.96 km de MOGIANA MINERADORA – SUZANO - SUZANO/SP",
-          "data_hora_posicao": "04/12/2026 21:44:31",
-          "lat": -23.5023152,
-          "lon": -46.3354848
-        },
-        "distancia_km": 446.4,
-        "proximo": false
-      },
-      {
-        "manif": "GRU075582-6",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "SXS3A23",
-        "motorista": "NILSON PORTO",
-        "peso_real_kg": 8555.5,
-        "frete_rs": 18553.48,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.02 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "04/12/2026 21:44:32",
-          "lat": -23.4707024,
-          "lon": -46.4623296
-        },
-        "distancia_km": 442.7,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Curitiba": {
-        "peso_kg": 2670.97,
-        "frete_rs": 3754.66,
-        "qtde": 1
-      },
-      "Guarulhos": {
-        "peso_kg": 9465.54,
-        "frete_rs": 22017.52,
-        "qtde": 2
-      }
-    }
-  },
   "RSL": {
     "veiculos": [
       {
@@ -89,12 +13,12 @@
         "frete_rs": 3064.82,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.58 km de MEVEPI - CONCESSIONARIA SCANIA - BALNEARIO PICARRAS/SC",
-          "data_hora_posicao": "04/12/2026 21:43:00",
-          "lat": -26.75736,
-          "lon": -48.6885866666667
+          "referencia": "0.01 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "04/12/2026 21:58:05",
+          "lat": -26.88736,
+          "lon": -48.7210666666667
         },
-        "distancia_km": 107.5,
+        "distancia_km": 98.6,
         "proximo": false
       },
       {
@@ -109,12 +33,12 @@
         "frete_rs": 357.99,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.58 km de MEVEPI - CONCESSIONARIA SCANIA - BALNEARIO PICARRAS/SC",
-          "data_hora_posicao": "04/12/2026 21:43:00",
-          "lat": -26.75736,
-          "lon": -48.6885866666667
+          "referencia": "0.01 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "04/12/2026 21:58:05",
+          "lat": -26.88736,
+          "lon": -48.7210666666667
         },
-        "distancia_km": 107.5,
+        "distancia_km": 98.6,
         "proximo": false
       },
       {
@@ -130,9 +54,9 @@
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "04/12/2026 21:43:39",
-          "lat": -29.1463528,
-          "lon": -51.164847
+          "data_hora_posicao": "04/12/2026 21:59:43",
+          "lat": -29.1464151,
+          "lon": -51.1648581
         },
         "distancia_km": 261.9,
         "proximo": false
@@ -150,11 +74,26 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.02 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "04/12/2026 21:45:07",
-          "lat": -23.4705536,
-          "lon": -46.461952
+          "data_hora_posicao": "04/12/2026 21:59:07",
+          "lat": -23.4706,
+          "lon": -46.4618656
         },
         "distancia_km": 524.5,
+        "proximo": false
+      },
+      {
+        "manif": "GRU075583-4",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "FWF0J53",
+        "motorista": "MARINO JOSE ODORIZZI",
+        "peso_real_kg": 6218.81,
+        "frete_rs": 12299.32,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": null,
+        "distancia_km": null,
         "proximo": false
       },
       {
@@ -169,12 +108,12 @@
         "frete_rs": 1018.92,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "0.01 km de POSTO RUSSI 4 PAMPLONA RIO DO SUL - RIO DO SUL/SC",
-          "data_hora_posicao": "04/12/2026 21:43:36",
-          "lat": -27.2427415,
-          "lon": -49.6881876
+          "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
+          "data_hora_posicao": "04/12/2026 21:59:05",
+          "lat": -27.2061153,
+          "lon": -49.6494518
         },
-        "distancia_km": 5.6,
+        "distancia_km": 0.0,
         "proximo": true
       },
       {
@@ -189,10 +128,10 @@
         "frete_rs": 8648.46,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.09 km de RESTAURANTE E LANCHERIA DO ZÉCA - ANTONIO PRADO/RS",
-          "data_hora_posicao": "04/12/2026 21:45:21",
-          "lat": -28.9080768,
-          "lon": -51.1929408
+          "referencia": "0.08 km de RESTAURANTE E LANCHERIA DO ZÉCA - ANTONIO PRADO/RS",
+          "data_hora_posicao": "04/12/2026 21:59:21",
+          "lat": -28.9081664,
+          "lon": -51.1929248
         },
         "distancia_km": 242.4,
         "proximo": false
@@ -210,7 +149,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.08 km de RESTAURANTE E LANCHERIA DO ZÉCA - ANTONIO PRADO/RS",
-          "data_hora_posicao": "04/12/2026 21:40:03",
+          "data_hora_posicao": "04/12/2026 21:50:03",
           "lat": -28.9082112,
           "lon": -51.1929856
         },
@@ -230,9 +169,9 @@
         "qtde": 2
       },
       "Guarulhos": {
-        "peso_kg": 10857.5,
-        "frete_rs": 8921.66,
-        "qtde": 1
+        "peso_kg": 17076.31,
+        "frete_rs": 21220.98,
+        "qtde": 2
       },
       "Porto Alegre": {
         "peso_kg": 12969.8,
@@ -255,12 +194,12 @@
         "frete_rs": 7467.52,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.55 km de BASE OPERACIONAL DA AUTOPISTA RÉGIS BITTENCOURT (BASE 10) - CAMPINA GRANDE DO SUL/PR",
-          "data_hora_posicao": "04/12/2026 21:43:42",
-          "lat": -25.3409712,
-          "lon": -49.0400672
+          "referencia": "1.08 km de POSTO MAHLE CAMPINA (MESMO LUGAR) - CAMPINA GRANDE DO SUL/PR",
+          "data_hora_posicao": "04/12/2026 21:59:42",
+          "lat": -25.22784,
+          "lon": -48.9072288
         },
-        "distancia_km": 333.7,
+        "distancia_km": 315.5,
         "proximo": false
       },
       {
@@ -292,6 +231,57 @@
       }
     }
   },
+  "ITJ": {
+    "veiculos": [
+      {
+        "manif": "GRU075581-8",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "TQB5B04",
+        "motorista": "FABIANO FISCHER",
+        "peso_real_kg": 910.04,
+        "frete_rs": 3464.04,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "2.7 km de BASE SAU 03 - SERVIÇO DE AJUDA AO USUÁRIO SPMAR - SUZANO/SP",
+          "data_hora_posicao": "04/12/2026 21:58:31",
+          "lat": -23.6440128,
+          "lon": -46.3917184
+        },
+        "distancia_km": 430.0,
+        "proximo": false
+      },
+      {
+        "manif": "GRU075582-6",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "SXS3A23",
+        "motorista": "NILSON PORTO",
+        "peso_real_kg": 8555.5,
+        "frete_rs": 18553.48,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "0.62 km de POSTO CARRETEIRO SUL - GUARULHOS/SP",
+          "data_hora_posicao": "04/12/2026 21:59:57",
+          "lat": -23.4733424,
+          "lon": -46.5084672
+        },
+        "distancia_km": 440.1,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Guarulhos": {
+        "peso_kg": 9465.54,
+        "frete_rs": 22017.52,
+        "qtde": 2
+      }
+    }
+  },
   "JCB": {
     "veiculos": [
       {
@@ -306,10 +296,10 @@
         "frete_rs": 5262.31,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.01 km de POSTO RUSSI 4 PAMPLONA RIO DO SUL - RIO DO SUL/SC",
-          "data_hora_posicao": "04/12/2026 21:43:36",
-          "lat": -27.2427415,
-          "lon": -49.6881876
+          "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
+          "data_hora_posicao": "04/12/2026 21:59:05",
+          "lat": -27.2061153,
+          "lon": -49.6494518
         },
         "distancia_km": null,
         "proximo": false
@@ -323,5 +313,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-04T21:47:24"
+  "_gerado_em": "2026-12-04T22:02:27"
 }
