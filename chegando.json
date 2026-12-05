@@ -13,12 +13,12 @@
         "frete_rs": 7888.46,
         "grupo_origem": "Campinas",
         "posicao_raster": {
-          "referencia": "0.15 km de MAKRO ATACADISTA S/A - GUARULHOS/SP",
-          "data_hora_posicao": "04/12/2026 20:45:00",
-          "lat": -23.4800066666667,
-          "lon": -46.5314566666667
+          "referencia": "0.01 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "04/12/2026 21:00:05",
+          "lat": -23.4707483333333,
+          "lon": -46.4621883333333
         },
-        "distancia_km": 7.1,
+        "distancia_km": 0.0,
         "proximo": true
       },
       {
@@ -33,12 +33,12 @@
         "frete_rs": 7467.52,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.69 km de SUPERINTENDÊNCIA DA POLÍCIA RODOVIÁRIA FEDERAL NO PARANÁ - CURITIBA/PR",
-          "data_hora_posicao": "04/12/2026 20:43:42",
-          "lat": -25.4580064,
-          "lon": -49.2491136
+          "referencia": "0.23 km de POSTO TREVO III - COLOMBO/PR",
+          "data_hora_posicao": "04/12/2026 20:59:42",
+          "lat": -25.3785088,
+          "lon": -49.1564
         },
-        "distancia_km": 358.3,
+        "distancia_km": 345.5,
         "proximo": false
       }
     ],
@@ -69,12 +69,32 @@
         "frete_rs": 3754.66,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "1.66 km de KRONA TUBOS E ACESSÓRIOS - JOINVILLE/SC",
-          "data_hora_posicao": "04/12/2026 20:43:07",
-          "lat": -26.13456,
-          "lon": -48.8972266666667
+          "referencia": "0.52 km de POSTO 37 - JOINVILLE/SC",
+          "data_hora_posicao": "04/12/2026 20:58:15",
+          "lat": -26.3005333333333,
+          "lon": -48.88336
         },
-        "distancia_km": 85.5,
+        "distancia_km": 67.2,
+        "proximo": false
+      },
+      {
+        "manif": "GRU075581-8",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "TQB5B04",
+        "motorista": "FABIANO FISCHER",
+        "peso_real_kg": 910.04,
+        "frete_rs": 3464.04,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "0.02 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "04/12/2026 20:58:31",
+          "lat": -23.47048,
+          "lon": -46.4620704
+        },
+        "distancia_km": 442.7,
         "proximo": false
       }
     ],
@@ -82,6 +102,11 @@
       "Curitiba": {
         "peso_kg": 2670.97,
         "frete_rs": 3754.66,
+        "qtde": 1
+      },
+      "Guarulhos": {
+        "peso_kg": 910.04,
+        "frete_rs": 3464.04,
         "qtde": 1
       }
     }
@@ -100,12 +125,12 @@
         "frete_rs": 3064.82,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "1.66 km de KRONA TUBOS E ACESSÓRIOS - JOINVILLE/SC",
-          "data_hora_posicao": "04/12/2026 20:43:07",
-          "lat": -26.13456,
-          "lon": -48.8972266666667
+          "referencia": "0.52 km de POSTO 37 - JOINVILLE/SC",
+          "data_hora_posicao": "04/12/2026 20:58:15",
+          "lat": -26.3005333333333,
+          "lon": -48.88336
         },
-        "distancia_km": 140.7,
+        "distancia_km": 126.2,
         "proximo": false
       },
       {
@@ -120,12 +145,12 @@
         "frete_rs": 357.99,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "1.66 km de KRONA TUBOS E ACESSÓRIOS - JOINVILLE/SC",
-          "data_hora_posicao": "04/12/2026 20:43:07",
-          "lat": -26.13456,
-          "lon": -48.8972266666667
+          "referencia": "0.52 km de POSTO 37 - JOINVILLE/SC",
+          "data_hora_posicao": "04/12/2026 20:58:15",
+          "lat": -26.3005333333333,
+          "lon": -48.88336
         },
-        "distancia_km": 140.7,
+        "distancia_km": 126.2,
         "proximo": false
       },
       {
@@ -141,7 +166,7 @@
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "04/12/2026 20:43:39",
+          "data_hora_posicao": "04/12/2026 20:59:39",
           "lat": -29.1463528,
           "lon": -51.164847
         },
@@ -161,7 +186,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.02 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "04/12/2026 20:45:07",
+          "data_hora_posicao": "04/12/2026 20:59:07",
           "lat": -23.4704976,
           "lon": -46.4621696
         },
@@ -180,12 +205,12 @@
         "frete_rs": 1018.92,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "9.45 km de SABOR DA SERRA - SAO CRISTOVAO DO SUL/SC",
-          "data_hora_posicao": "04/12/2026 20:44:35",
-          "lat": -27.3041788,
-          "lon": -50.137807
+          "referencia": "6.67 km de POSTO AGRICOPEL (MIME 14) - POUSO REDONDO/SC",
+          "data_hora_posicao": "04/12/2026 20:58:59",
+          "lat": -27.2611961,
+          "lon": -50.0551528
         },
-        "distancia_km": 49.5,
+        "distancia_km": 40.6,
         "proximo": false
       },
       {
@@ -200,12 +225,12 @@
         "frete_rs": 8648.46,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.12 km de METALÚRGICA SANDRIZZO - FLORES DA CUNHA/RS",
-          "data_hora_posicao": "04/12/2026 20:45:21",
-          "lat": -29.0414848,
-          "lon": -51.1983104
+          "referencia": "4.01 km de RESTAURANTE E LANCHERIA DO ZÉCA - ANTONIO PRADO/RS",
+          "data_hora_posicao": "04/12/2026 21:00:13",
+          "lat": -28.9440096,
+          "lon": -51.1874016
         },
-        "distancia_km": 254.4,
+        "distancia_km": 245.2,
         "proximo": false
       },
       {
@@ -220,12 +245,12 @@
         "frete_rs": 8426.08,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.27 km de METALÚRGICA SANDRIZZO - FLORES DA CUNHA/RS",
-          "data_hora_posicao": "04/12/2026 20:45:16",
-          "lat": -29.0401312,
-          "lon": -51.1983488
+          "referencia": "3.94 km de RESTAURANTE E LANCHERIA DO ZÉCA - ANTONIO PRADO/RS",
+          "data_hora_posicao": "04/12/2026 21:00:20",
+          "lat": -28.9436224,
+          "lon": -51.1894432
         },
-        "distancia_km": 254.3,
+        "distancia_km": 245.2,
         "proximo": false
       },
       {
@@ -286,10 +311,10 @@
         "frete_rs": 5262.31,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "9.45 km de SABOR DA SERRA - SAO CRISTOVAO DO SUL/SC",
-          "data_hora_posicao": "04/12/2026 20:44:35",
-          "lat": -27.3041788,
-          "lon": -50.137807
+          "referencia": "6.67 km de POSTO AGRICOPEL (MIME 14) - POUSO REDONDO/SC",
+          "data_hora_posicao": "04/12/2026 20:58:59",
+          "lat": -27.2611961,
+          "lon": -50.0551528
         },
         "distancia_km": null,
         "proximo": false
@@ -303,5 +328,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-04T20:47:25"
+  "_gerado_em": "2026-12-04T21:02:36"
 }
