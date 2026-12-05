@@ -1,60 +1,4 @@
 {
-  "GRU": {
-    "veiculos": [
-      {
-        "manif": "CMP010519-8",
-        "origin_unit": "CMP",
-        "origin_city": "CAMPINAS/SP",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "RKW3J80",
-        "motorista": "MATEUS CARDOSO CHAVES",
-        "peso_real_kg": 2483.28,
-        "frete_rs": 7888.46,
-        "grupo_origem": "Campinas",
-        "posicao_raster": {
-          "referencia": "0.01 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "04/12/2026 21:00:05",
-          "lat": -23.4707483333333,
-          "lon": -46.4621883333333
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "CTB013743-0",
-        "origin_unit": "CTB",
-        "origin_city": "CURITIBA/PR",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "TQM0A99",
-        "motorista": "SAMUEL RAMOS DO NASCIMENTO",
-        "peso_real_kg": 5721.55,
-        "frete_rs": 7467.52,
-        "grupo_origem": "Curitiba",
-        "posicao_raster": {
-          "referencia": "0.23 km de POSTO TREVO III - COLOMBO/PR",
-          "data_hora_posicao": "04/12/2026 20:59:42",
-          "lat": -25.3785088,
-          "lon": -49.1564
-        },
-        "distancia_km": 345.5,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Campinas": {
-        "peso_kg": 2483.28,
-        "frete_rs": 7888.46,
-        "qtde": 1
-      },
-      "Curitiba": {
-        "peso_kg": 5721.55,
-        "frete_rs": 7467.52,
-        "qtde": 1
-      }
-    }
-  },
   "ITJ": {
     "veiculos": [
       {
@@ -69,12 +13,12 @@
         "frete_rs": 3754.66,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.52 km de POSTO 37 - JOINVILLE/SC",
-          "data_hora_posicao": "04/12/2026 20:58:15",
-          "lat": -26.3005333333333,
-          "lon": -48.88336
+          "referencia": "0.34 km de BRITANIA CENTRO DE LOGISTICA - ARAQUARI/SC",
+          "data_hora_posicao": "04/12/2026 21:13:04",
+          "lat": -26.44616,
+          "lon": -48.7946133333333
         },
-        "distancia_km": 67.2,
+        "distancia_km": 49.6,
         "proximo": false
       },
       {
@@ -89,12 +33,12 @@
         "frete_rs": 3464.04,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.02 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "04/12/2026 20:58:31",
-          "lat": -23.47048,
-          "lon": -46.4620704
+          "referencia": "0.04 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "04/12/2026 21:14:56",
+          "lat": -23.4703024,
+          "lon": -46.461888
         },
-        "distancia_km": 442.7,
+        "distancia_km": 442.8,
         "proximo": false
       }
     ],
@@ -125,12 +69,12 @@
         "frete_rs": 3064.82,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.52 km de POSTO 37 - JOINVILLE/SC",
-          "data_hora_posicao": "04/12/2026 20:58:15",
-          "lat": -26.3005333333333,
-          "lon": -48.88336
+          "referencia": "0.34 km de BRITANIA CENTRO DE LOGISTICA - ARAQUARI/SC",
+          "data_hora_posicao": "04/12/2026 21:13:04",
+          "lat": -26.44616,
+          "lon": -48.7946133333333
         },
-        "distancia_km": 126.2,
+        "distancia_km": 119.7,
         "proximo": false
       },
       {
@@ -145,12 +89,12 @@
         "frete_rs": 357.99,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.52 km de POSTO 37 - JOINVILLE/SC",
-          "data_hora_posicao": "04/12/2026 20:58:15",
-          "lat": -26.3005333333333,
-          "lon": -48.88336
+          "referencia": "0.34 km de BRITANIA CENTRO DE LOGISTICA - ARAQUARI/SC",
+          "data_hora_posicao": "04/12/2026 21:13:04",
+          "lat": -26.44616,
+          "lon": -48.7946133333333
         },
-        "distancia_km": 126.2,
+        "distancia_km": 119.7,
         "proximo": false
       },
       {
@@ -166,7 +110,7 @@
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "04/12/2026 20:59:39",
+          "data_hora_posicao": "04/12/2026 21:11:39",
           "lat": -29.1463528,
           "lon": -51.164847
         },
@@ -185,10 +129,10 @@
         "frete_rs": 8921.66,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.02 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "04/12/2026 20:59:07",
-          "lat": -23.4704976,
-          "lon": -46.4621696
+          "referencia": "0.01 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "04/12/2026 21:15:07",
+          "lat": -23.4705392,
+          "lon": -46.4620832
         },
         "distancia_km": 524.5,
         "proximo": false
@@ -205,13 +149,13 @@
         "frete_rs": 1018.92,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "6.67 km de POSTO AGRICOPEL (MIME 14) - POUSO REDONDO/SC",
-          "data_hora_posicao": "04/12/2026 20:58:59",
-          "lat": -27.2611961,
-          "lon": -50.0551528
+          "referencia": "0.34 km de RESTAURANTE BRASILEIRISSIMO - POUSO REDONDO/SC",
+          "data_hora_posicao": "04/12/2026 21:15:16",
+          "lat": -27.2594191,
+          "lon": -49.9173538
         },
-        "distancia_km": 40.6,
-        "proximo": false
+        "distancia_km": 27.1,
+        "proximo": true
       },
       {
         "manif": "POA016352-0",
@@ -225,12 +169,12 @@
         "frete_rs": 8648.46,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "4.01 km de RESTAURANTE E LANCHERIA DO ZÉCA - ANTONIO PRADO/RS",
-          "data_hora_posicao": "04/12/2026 21:00:13",
-          "lat": -28.9440096,
-          "lon": -51.1874016
+          "referencia": "0.08 km de RESTAURANTE E LANCHERIA DO ZÉCA - ANTONIO PRADO/RS",
+          "data_hora_posicao": "04/12/2026 21:12:24",
+          "lat": -28.9081696,
+          "lon": -51.1929248
         },
-        "distancia_km": 245.2,
+        "distancia_km": 242.4,
         "proximo": false
       },
       {
@@ -245,12 +189,12 @@
         "frete_rs": 8426.08,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "3.94 km de RESTAURANTE E LANCHERIA DO ZÉCA - ANTONIO PRADO/RS",
-          "data_hora_posicao": "04/12/2026 21:00:20",
-          "lat": -28.9436224,
-          "lon": -51.1894432
+          "referencia": "0.55 km de RESTAURANTE E LANCHERIA DO ZÉCA - ANTONIO PRADO/RS",
+          "data_hora_posicao": "04/12/2026 21:08:47",
+          "lat": -28.9126432,
+          "lon": -51.1909056
         },
-        "distancia_km": 245.2,
+        "distancia_km": 242.6,
         "proximo": false
       },
       {
@@ -297,6 +241,57 @@
       }
     }
   },
+  "GRU": {
+    "veiculos": [
+      {
+        "manif": "CTB013743-0",
+        "origin_unit": "CTB",
+        "origin_city": "CURITIBA/PR",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "TQM0A99",
+        "motorista": "SAMUEL RAMOS DO NASCIMENTO",
+        "peso_real_kg": 5721.55,
+        "frete_rs": 7467.52,
+        "grupo_origem": "Curitiba",
+        "posicao_raster": {
+          "referencia": "0.02 km de POSTO MEGA POSTO CURITIBA - CAMPINA GRANDE DO SUL/PR",
+          "data_hora_posicao": "04/12/2026 21:13:57",
+          "lat": -25.350664,
+          "lon": -49.0601184
+        },
+        "distancia_km": 336.0,
+        "proximo": false
+      },
+      {
+        "manif": "TBO016630-8",
+        "origin_unit": "TBO",
+        "origin_city": "TIMBO/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "RKX5I33",
+        "motorista": "REGINALDO ALAN ROHWEDER",
+        "peso_real_kg": 12917.36,
+        "frete_rs": 21399.33,
+        "grupo_origem": "Timbó",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Curitiba": {
+        "peso_kg": 5721.55,
+        "frete_rs": 7467.52,
+        "qtde": 1
+      },
+      "Timbó": {
+        "peso_kg": 12917.36,
+        "frete_rs": 21399.33,
+        "qtde": 1
+      }
+    }
+  },
   "JCB": {
     "veiculos": [
       {
@@ -311,10 +306,10 @@
         "frete_rs": 5262.31,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "6.67 km de POSTO AGRICOPEL (MIME 14) - POUSO REDONDO/SC",
-          "data_hora_posicao": "04/12/2026 20:58:59",
-          "lat": -27.2611961,
-          "lon": -50.0551528
+          "referencia": "0.34 km de RESTAURANTE BRASILEIRISSIMO - POUSO REDONDO/SC",
+          "data_hora_posicao": "04/12/2026 21:15:16",
+          "lat": -27.2594191,
+          "lon": -49.9173538
         },
         "distancia_km": null,
         "proximo": false
@@ -328,5 +323,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-04T21:02:36"
+  "_gerado_em": "2026-12-04T21:17:27"
 }
