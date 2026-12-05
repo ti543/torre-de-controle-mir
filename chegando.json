@@ -53,12 +53,12 @@
         "frete_rs": 7486.64,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "0.21 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "04/12/2026 22:30:07",
-          "lat": -29.1481613,
-          "lon": -51.1647736
+          "referencia": "1.13 km de INDUSTRIAL METALURGICA ROTAMIL EIRELI - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "04/12/2026 22:43:31",
+          "lat": -29.108089,
+          "lon": -51.190212
         },
-        "distancia_km": 262.1,
+        "distancia_km": 259.9,
         "proximo": false
       },
       {
@@ -73,10 +73,10 @@
         "frete_rs": 8921.66,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.05 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "04/12/2026 22:29:07",
-          "lat": -23.4707504,
-          "lon": -46.4616192
+          "referencia": "0.04 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "04/12/2026 22:45:07",
+          "lat": -23.4707312,
+          "lon": -46.4617184
         },
         "distancia_km": 524.5,
         "proximo": false
@@ -108,12 +108,12 @@
         "frete_rs": 8648.46,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "5.3 km de POSTO A B L - IPE/RS",
-          "data_hora_posicao": "04/12/2026 22:29:21",
-          "lat": -28.7148736,
-          "lon": -51.2361952
+          "referencia": "0.57 km de CAFETERIA TENDA DO BELEZA - CAMPESTRE DA SERRA/RS",
+          "data_hora_posicao": "04/12/2026 22:44:45",
+          "lat": -28.6499104,
+          "lon": -51.0997632
         },
-        "distancia_km": 229.0,
+        "distancia_km": 214.6,
         "proximo": false
       },
       {
@@ -128,12 +128,12 @@
         "frete_rs": 8426.08,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "8.45 km de POSTO A B L - IPE/RS",
-          "data_hora_posicao": "04/12/2026 22:26:45",
-          "lat": -28.7354368,
-          "lon": -51.2583168
+          "referencia": "0.59 km de CAFETERIA TENDA DO BELEZA - CAMPESTRE DA SERRA/RS",
+          "data_hora_posicao": "04/12/2026 22:44:38",
+          "lat": -28.6497664,
+          "lon": -51.099728
         },
-        "distancia_km": 232.1,
+        "distancia_km": 214.6,
         "proximo": false
       }
     ],
@@ -174,12 +174,12 @@
         "frete_rs": 7467.52,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "1.67 km de RESTAURANTE E LANCHONETE BANDEIRA - CAMPINA GRANDE DO SUL/PR",
-          "data_hora_posicao": "04/12/2026 22:29:42",
-          "lat": -25.0896656,
-          "lon": -48.6458432
+          "referencia": "0.95 km de B&B AUTO SOCORRO E MECANICA - CAMPINA GRANDE DO SUL/PR",
+          "data_hora_posicao": "04/12/2026 22:38:03",
+          "lat": -25.055256,
+          "lon": -48.5538432
         },
-        "distancia_km": 285.3,
+        "distancia_km": 275.7,
         "proximo": false
       },
       {
@@ -225,12 +225,12 @@
         "frete_rs": 3464.04,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "4.57 km de POLICIA MILITAR - SAO PAULO/SP",
-          "data_hora_posicao": "04/12/2026 22:30:31",
-          "lat": -23.8056128,
-          "lon": -46.6935392
+          "referencia": "0.66 km de BASE SAU 01 - SERVIÇO DE AJUDA AO USUÁRIO SPMAR - ITAPECERICA DA SERRA/SP",
+          "data_hora_posicao": "04/12/2026 22:45:04",
+          "lat": -23.7185808,
+          "lon": -46.8059936
         },
-        "distancia_km": 398.7,
+        "distancia_km": 401.5,
         "proximo": false
       },
       {
@@ -245,20 +245,61 @@
         "frete_rs": 18553.48,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.38 km de SUPER FRANCE  MACHADO - PEUGEOUT - SAO PAULO/SP",
-          "data_hora_posicao": "04/12/2026 22:30:32",
-          "lat": -23.5207504,
-          "lon": -46.6136832
+          "referencia": "0.29 km de CUMMINS VENDAS E SERVIÇOS DE MOTORES E GERADORES LTDA (BC624) - SAO PAULO/SP",
+          "data_hora_posicao": "04/12/2026 22:44:32",
+          "lat": -23.51488,
+          "lon": -46.6655744
         },
-        "distancia_km": 430.2,
+        "distancia_km": 428.2,
+        "proximo": false
+      },
+      {
+        "manif": "GRU075584-2",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "FTN2J59",
+        "motorista": "BRUNO KROENKE",
+        "peso_real_kg": 417.27,
+        "frete_rs": 1500.77,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": null,
+        "distancia_km": null,
         "proximo": false
       }
     ],
     "por_origem": {
       "Guarulhos": {
-        "peso_kg": 9465.54,
-        "frete_rs": 22017.52,
-        "qtde": 2
+        "peso_kg": 9882.810000000001,
+        "frete_rs": 23518.29,
+        "qtde": 3
+      }
+    }
+  },
+  "TBO": {
+    "veiculos": [
+      {
+        "manif": "GRU075585-1",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "TBO",
+        "dest_city": "TIMBO/SC",
+        "placa": "FTN2J59",
+        "motorista": "BRUNO KROENKE",
+        "peso_real_kg": 9588.77,
+        "frete_rs": 16506.14,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Guarulhos": {
+        "peso_kg": 9588.77,
+        "frete_rs": 16506.14,
+        "qtde": 1
       }
     }
   },
@@ -277,7 +318,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.06 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "04/12/2026 22:28:02",
+          "data_hora_posicao": "04/12/2026 22:44:02",
           "lat": -27.2059398,
           "lon": -49.6498485
         },
@@ -293,5 +334,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-04T22:32:30"
+  "_gerado_em": "2026-12-04T22:47:27"
 }
