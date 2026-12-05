@@ -13,13 +13,13 @@
         "frete_rs": 3754.66,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.08 km de PEDAGIO - ARAQUARI - ARAQUARI/SC",
-          "data_hora_posicao": "04/12/2026 21:28:00",
-          "lat": -26.5922133333333,
-          "lon": -48.7225066666667
+          "referencia": "0.58 km de MEVEPI - CONCESSIONARIA SCANIA - BALNEARIO PICARRAS/SC",
+          "data_hora_posicao": "04/12/2026 21:43:00",
+          "lat": -26.75736,
+          "lon": -48.6885866666667
         },
-        "distancia_km": 32.8,
-        "proximo": false
+        "distancia_km": 14.8,
+        "proximo": true
       },
       {
         "manif": "GRU075581-8",
@@ -33,12 +33,32 @@
         "frete_rs": 3464.04,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.23 km de CLG CENTRO LOGÍSTICO GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "04/12/2026 21:28:31",
-          "lat": -23.4378208,
-          "lon": -46.4325216
+          "referencia": "0.96 km de MOGIANA MINERADORA – SUZANO - SUZANO/SP",
+          "data_hora_posicao": "04/12/2026 21:44:31",
+          "lat": -23.5023152,
+          "lon": -46.3354848
         },
-        "distancia_km": 447.4,
+        "distancia_km": 446.4,
+        "proximo": false
+      },
+      {
+        "manif": "GRU075582-6",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "SXS3A23",
+        "motorista": "NILSON PORTO",
+        "peso_real_kg": 8555.5,
+        "frete_rs": 18553.48,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "0.02 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "04/12/2026 21:44:32",
+          "lat": -23.4707024,
+          "lon": -46.4623296
+        },
+        "distancia_km": 442.7,
         "proximo": false
       }
     ],
@@ -49,9 +69,9 @@
         "qtde": 1
       },
       "Guarulhos": {
-        "peso_kg": 910.04,
-        "frete_rs": 3464.04,
-        "qtde": 1
+        "peso_kg": 9465.54,
+        "frete_rs": 22017.52,
+        "qtde": 2
       }
     }
   },
@@ -69,12 +89,12 @@
         "frete_rs": 3064.82,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.08 km de PEDAGIO - ARAQUARI - ARAQUARI/SC",
-          "data_hora_posicao": "04/12/2026 21:28:00",
-          "lat": -26.5922133333333,
-          "lon": -48.7225066666667
+          "referencia": "0.58 km de MEVEPI - CONCESSIONARIA SCANIA - BALNEARIO PICARRAS/SC",
+          "data_hora_posicao": "04/12/2026 21:43:00",
+          "lat": -26.75736,
+          "lon": -48.6885866666667
         },
-        "distancia_km": 114.5,
+        "distancia_km": 107.5,
         "proximo": false
       },
       {
@@ -89,12 +109,12 @@
         "frete_rs": 357.99,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.08 km de PEDAGIO - ARAQUARI - ARAQUARI/SC",
-          "data_hora_posicao": "04/12/2026 21:28:00",
-          "lat": -26.5922133333333,
-          "lon": -48.7225066666667
+          "referencia": "0.58 km de MEVEPI - CONCESSIONARIA SCANIA - BALNEARIO PICARRAS/SC",
+          "data_hora_posicao": "04/12/2026 21:43:00",
+          "lat": -26.75736,
+          "lon": -48.6885866666667
         },
-        "distancia_km": 114.5,
+        "distancia_km": 107.5,
         "proximo": false
       },
       {
@@ -110,7 +130,7 @@
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "04/12/2026 21:27:39",
+          "data_hora_posicao": "04/12/2026 21:43:39",
           "lat": -29.1463528,
           "lon": -51.164847
         },
@@ -130,9 +150,9 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.02 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "04/12/2026 21:29:07",
-          "lat": -23.470536,
-          "lon": -46.4619872
+          "data_hora_posicao": "04/12/2026 21:45:07",
+          "lat": -23.4705536,
+          "lon": -46.461952
         },
         "distancia_km": 524.5,
         "proximo": false
@@ -149,12 +169,12 @@
         "frete_rs": 1018.92,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "0.73 km de METALBO 5,0·2 CO - TROMBUDO CENTRAL/SC",
-          "data_hora_posicao": "04/12/2026 21:27:41",
-          "lat": -27.2863085,
-          "lon": -49.7912108
+          "referencia": "0.01 km de POSTO RUSSI 4 PAMPLONA RIO DO SUL - RIO DO SUL/SC",
+          "data_hora_posicao": "04/12/2026 21:43:36",
+          "lat": -27.2427415,
+          "lon": -49.6881876
         },
-        "distancia_km": 16.6,
+        "distancia_km": 5.6,
         "proximo": true
       },
       {
@@ -169,10 +189,10 @@
         "frete_rs": 8648.46,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.08 km de RESTAURANTE E LANCHERIA DO ZÉCA - ANTONIO PRADO/RS",
-          "data_hora_posicao": "04/12/2026 21:29:42",
-          "lat": -28.9081696,
-          "lon": -51.1929248
+          "referencia": "0.09 km de RESTAURANTE E LANCHERIA DO ZÉCA - ANTONIO PRADO/RS",
+          "data_hora_posicao": "04/12/2026 21:45:21",
+          "lat": -28.9080768,
+          "lon": -51.1929408
         },
         "distancia_km": 242.4,
         "proximo": false
@@ -190,7 +210,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.08 km de RESTAURANTE E LANCHERIA DO ZÉCA - ANTONIO PRADO/RS",
-          "data_hora_posicao": "04/12/2026 21:20:03",
+          "data_hora_posicao": "04/12/2026 21:40:03",
           "lat": -28.9082112,
           "lon": -51.1929856
         },
@@ -235,12 +255,12 @@
         "frete_rs": 7467.52,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.01 km de POSTO MEGA POSTO CURITIBA - CAMPINA GRANDE DO SUL/PR",
-          "data_hora_posicao": "04/12/2026 21:29:42",
-          "lat": -25.350664,
-          "lon": -49.0602304
+          "referencia": "0.55 km de BASE OPERACIONAL DA AUTOPISTA RÉGIS BITTENCOURT (BASE 10) - CAMPINA GRANDE DO SUL/PR",
+          "data_hora_posicao": "04/12/2026 21:43:42",
+          "lat": -25.3409712,
+          "lon": -49.0400672
         },
-        "distancia_km": 336.0,
+        "distancia_km": 333.7,
         "proximo": false
       },
       {
@@ -286,10 +306,10 @@
         "frete_rs": 5262.31,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.73 km de METALBO 5,0·2 CO - TROMBUDO CENTRAL/SC",
-          "data_hora_posicao": "04/12/2026 21:27:41",
-          "lat": -27.2863085,
-          "lon": -49.7912108
+          "referencia": "0.01 km de POSTO RUSSI 4 PAMPLONA RIO DO SUL - RIO DO SUL/SC",
+          "data_hora_posicao": "04/12/2026 21:43:36",
+          "lat": -27.2427415,
+          "lon": -49.6881876
         },
         "distancia_km": null,
         "proximo": false
@@ -303,5 +323,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-04T21:32:28"
+  "_gerado_em": "2026-12-04T21:47:24"
 }
