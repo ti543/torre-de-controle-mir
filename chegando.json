@@ -13,10 +13,10 @@
         "frete_rs": 3064.82,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.01 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "04/12/2026 21:58:05",
-          "lat": -26.88736,
-          "lon": -48.7210666666667
+          "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "04/12/2026 22:58:06",
+          "lat": -26.8877066666667,
+          "lon": -48.7207466666667
         },
         "distancia_km": 98.6,
         "proximo": false
@@ -33,10 +33,10 @@
         "frete_rs": 357.99,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.01 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "04/12/2026 21:58:05",
-          "lat": -26.88736,
-          "lon": -48.7210666666667
+          "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "04/12/2026 22:58:06",
+          "lat": -26.8877066666667,
+          "lon": -48.7207466666667
         },
         "distancia_km": 98.6,
         "proximo": false
@@ -53,12 +53,12 @@
         "frete_rs": 7486.64,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "1.13 km de INDUSTRIAL METALURGICA ROTAMIL EIRELI - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "04/12/2026 22:43:31",
-          "lat": -29.108089,
-          "lon": -51.190212
+          "referencia": "0.29 km de PEDAGIO - FLORES DA CUNHA - FLORES DA CUNHA/RS",
+          "data_hora_posicao": "04/12/2026 22:59:45",
+          "lat": -28.9931516,
+          "lon": -51.1822641
         },
-        "distancia_km": 259.9,
+        "distancia_km": 249.2,
         "proximo": false
       },
       {
@@ -74,7 +74,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.04 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "04/12/2026 22:45:07",
+          "data_hora_posicao": "04/12/2026 22:59:07",
           "lat": -23.4707312,
           "lon": -46.4617184
         },
@@ -97,6 +97,26 @@
         "proximo": false
       },
       {
+        "manif": "GRU075586-9",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "TPV8F30",
+        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
+        "peso_real_kg": 11051.16,
+        "frete_rs": 12609.05,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "0.02 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "04/12/2026 22:58:23",
+          "lat": -23.4706688,
+          "lon": -46.462272
+        },
+        "distancia_km": 524.5,
+        "proximo": false
+      },
+      {
         "manif": "POA016352-0",
         "origin_unit": "POA",
         "origin_city": "PORTO ALEGRE/RS",
@@ -108,12 +128,12 @@
         "frete_rs": 8648.46,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.57 km de CAFETERIA TENDA DO BELEZA - CAMPESTRE DA SERRA/RS",
-          "data_hora_posicao": "04/12/2026 22:44:45",
-          "lat": -28.6499104,
-          "lon": -51.0997632
+          "referencia": "2.3 km de RESTAURANTE QUIOSQUE DO GUARANÁ - VACARIA/RS",
+          "data_hora_posicao": "04/12/2026 22:59:55",
+          "lat": -28.5770912,
+          "lon": -51.0159424
         },
-        "distancia_km": 214.6,
+        "distancia_km": 203.1,
         "proximo": false
       },
       {
@@ -128,12 +148,12 @@
         "frete_rs": 8426.08,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.59 km de CAFETERIA TENDA DO BELEZA - CAMPESTRE DA SERRA/RS",
-          "data_hora_posicao": "04/12/2026 22:44:38",
-          "lat": -28.6497664,
-          "lon": -51.099728
+          "referencia": "4.16 km de RESTAURANTE QUIOSQUE DO GUARANÁ - VACARIA/RS",
+          "data_hora_posicao": "04/12/2026 22:56:46",
+          "lat": -28.5896224,
+          "lon": -51.0291328
         },
-        "distancia_km": 214.6,
+        "distancia_km": 205.0,
         "proximo": false
       }
     ],
@@ -149,9 +169,9 @@
         "qtde": 1
       },
       "Guarulhos": {
-        "peso_kg": 17076.31,
-        "frete_rs": 21220.98,
-        "qtde": 2
+        "peso_kg": 28127.47,
+        "frete_rs": 33830.03,
+        "qtde": 3
       },
       "Porto Alegre": {
         "peso_kg": 12969.8,
@@ -174,12 +194,42 @@
         "frete_rs": 7467.52,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.95 km de B&B AUTO SOCORRO E MECANICA - CAMPINA GRANDE DO SUL/PR",
-          "data_hora_posicao": "04/12/2026 22:38:03",
-          "lat": -25.055256,
-          "lon": -48.5538432
+          "referencia": "3.7 km de PEDAGIO BARRA DO TURVO - BARRA DO TURVO/SP",
+          "data_hora_posicao": "04/12/2026 22:58:27",
+          "lat": -24.9711872,
+          "lon": -48.3761408
         },
-        "distancia_km": 275.7,
+        "distancia_km": 255.9,
+        "proximo": false
+      },
+      {
+        "manif": "RSL044813-3",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "DCU9H14",
+        "motorista": "ADALBERTO KICH",
+        "peso_real_kg": 8693.25,
+        "frete_rs": 17230.97,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
+      },
+      {
+        "manif": "RSL044814-1",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "DCU9H14",
+        "motorista": "ADALBERTO KICH",
+        "peso_real_kg": 19284.9,
+        "frete_rs": 12253.45,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": null,
+        "distancia_km": null,
         "proximo": false
       },
       {
@@ -204,6 +254,11 @@
         "frete_rs": 7467.52,
         "qtde": 1
       },
+      "Rio do Sul": {
+        "peso_kg": 27978.15,
+        "frete_rs": 29484.420000000002,
+        "qtde": 2
+      },
       "Timbó": {
         "peso_kg": 12917.36,
         "frete_rs": 21399.33,
@@ -225,12 +280,12 @@
         "frete_rs": 3464.04,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.66 km de BASE SAU 01 - SERVIÇO DE AJUDA AO USUÁRIO SPMAR - ITAPECERICA DA SERRA/SP",
-          "data_hora_posicao": "04/12/2026 22:45:04",
-          "lat": -23.7185808,
-          "lon": -46.8059936
+          "referencia": "1.35 km de CD WMS SUPERMERCADOS DO BRASIL S/A - WALMART - EMBU DAS ARTES/SP",
+          "data_hora_posicao": "04/12/2026 22:58:31",
+          "lat": -23.6683648,
+          "lon": -46.8239136
         },
-        "distancia_km": 401.5,
+        "distancia_km": 405.6,
         "proximo": false
       },
       {
@@ -245,12 +300,12 @@
         "frete_rs": 18553.48,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.29 km de CUMMINS VENDAS E SERVIÇOS DE MOTORES E GERADORES LTDA (BC624) - SAO PAULO/SP",
-          "data_hora_posicao": "04/12/2026 22:44:32",
-          "lat": -23.51488,
-          "lon": -46.6655744
+          "referencia": "0.49 km de POSTO ATENCIOSO - OSASCO/SP",
+          "data_hora_posicao": "04/12/2026 22:58:32",
+          "lat": -23.5183264,
+          "lon": -46.7855136
         },
-        "distancia_km": 428.2,
+        "distancia_km": 422.2,
         "proximo": false
       },
       {
@@ -303,6 +358,37 @@
       }
     }
   },
+  "CTB": {
+    "veiculos": [
+      {
+        "manif": "GRU075587-7",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "CTB",
+        "dest_city": "CURITIBA/PR",
+        "placa": "TQM0A22",
+        "motorista": "DANIEL QUINA",
+        "peso_real_kg": 2078.53,
+        "frete_rs": 5678.25,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "0.08 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "04/12/2026 22:59:48",
+          "lat": -23.4709456,
+          "lon": -46.4613504
+        },
+        "distancia_km": 366.8,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Guarulhos": {
+        "peso_kg": 2078.53,
+        "frete_rs": 5678.25,
+        "qtde": 1
+      }
+    }
+  },
   "JCB": {
     "veiculos": [
       {
@@ -318,7 +404,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.06 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "04/12/2026 22:44:02",
+          "data_hora_posicao": "04/12/2026 23:00:01",
           "lat": -27.2059398,
           "lon": -49.6498485
         },
@@ -334,5 +420,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-04T22:47:27"
+  "_gerado_em": "2026-12-04T23:02:34"
 }
