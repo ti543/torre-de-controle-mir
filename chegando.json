@@ -14,7 +14,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.01 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "06/12/2026 17:59:07",
+          "data_hora_posicao": "06/12/2026 18:13:07",
           "lat": -27.2058304,
           "lon": -49.649312
         },
@@ -49,7 +49,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "06/12/2026 18:00:10",
+          "data_hora_posicao": "06/12/2026 18:14:10",
           "lat": -27.2059296,
           "lon": -49.6489024
         },
@@ -80,9 +80,9 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.1 km de POSTO SIM SANTA ROSA - ITAJAI/SC",
-          "data_hora_posicao": "06/12/2026 17:58:32",
-          "lat": -26.8880672,
-          "lon": -48.7239296
+          "data_hora_posicao": "06/12/2026 18:14:32",
+          "lat": -26.8880608,
+          "lon": -48.723952
         },
         "distancia_km": 0.3,
         "proximo": true
@@ -152,11 +152,31 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.03 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "06/12/2026 17:59:48",
+          "data_hora_posicao": "06/12/2026 18:13:48",
           "lat": -23.4703984,
           "lon": -46.4621376
         },
         "distancia_km": 366.7,
+        "proximo": false
+      },
+      {
+        "manif": "RSL044816-8",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "CTB",
+        "dest_city": "CURITIBA/PR",
+        "placa": "UMG2D54",
+        "motorista": "DANIEL DE LIMA EUFRAZIO",
+        "peso_real_kg": 10899.79,
+        "frete_rs": 6641.71,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.09 km de CONCESSIONARIA MERCEDES BENZ - RIO DO SUL/SC",
+          "data_hora_posicao": "06/12/2026 18:14:25",
+          "lat": -27.2071072,
+          "lon": -49.6486784
+        },
+        "distancia_km": 190.0,
         "proximo": false
       }
     ],
@@ -164,6 +184,11 @@
       "Guarulhos": {
         "peso_kg": 2078.53,
         "frete_rs": 5678.25,
+        "qtde": 1
+      },
+      "Rio do Sul": {
+        "peso_kg": 10899.79,
+        "frete_rs": 6641.71,
         "qtde": 1
       }
     }
@@ -183,7 +208,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "1.07 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
-          "data_hora_posicao": "06/12/2026 17:59:27",
+          "data_hora_posicao": "06/12/2026 18:13:26",
           "lat": -22.8466816666667,
           "lon": -47.124715
         },
@@ -203,7 +228,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "1.07 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
-          "data_hora_posicao": "06/12/2026 17:59:27",
+          "data_hora_posicao": "06/12/2026 18:13:26",
           "lat": -22.8466816666667,
           "lon": -47.124715
         },
@@ -222,10 +247,10 @@
         "frete_rs": 18116.35,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.09 km de PEDAGIO - CAJATI - CAJATI/SP",
-          "data_hora_posicao": "06/12/2026 17:58:41",
-          "lat": -24.7218992,
-          "lon": -48.0718112
+          "referencia": "0.32 km de POSTO BUFALO DO VALE - PARIQUERA-ACU/SP",
+          "data_hora_posicao": "06/12/2026 18:14:41",
+          "lat": -24.6288464,
+          "lon": -47.902016
         },
         "distancia_km": null,
         "proximo": false
@@ -242,10 +267,10 @@
         "frete_rs": 3565.93,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.09 km de PEDAGIO - CAJATI - CAJATI/SP",
-          "data_hora_posicao": "06/12/2026 17:58:41",
-          "lat": -24.7218992,
-          "lon": -48.0718112
+          "referencia": "0.32 km de POSTO BUFALO DO VALE - PARIQUERA-ACU/SP",
+          "data_hora_posicao": "06/12/2026 18:14:41",
+          "lat": -24.6288464,
+          "lon": -47.902016
         },
         "distancia_km": null,
         "proximo": false
@@ -278,12 +303,12 @@
         "frete_rs": 15271.25,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "2.46 km de BORRACHARIA ITORORÓ - JACUPIRANGA/SP",
-          "data_hora_posicao": "06/12/2026 17:59:46",
-          "lat": -24.7229633333333,
-          "lon": -48.0489883333333
+          "referencia": "1.55 km de POSTO IPIRANGA MENEGUETTI - PARIQUERA-ACU/SP",
+          "data_hora_posicao": "06/12/2026 18:13:06",
+          "lat": -24.6427266666667,
+          "lon": -47.9166766666667
         },
-        "distancia_km": 212.9,
+        "distancia_km": 197.0,
         "proximo": false
       },
       {
@@ -298,12 +323,12 @@
         "frete_rs": 19088.5,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "2.11 km de BORRACHARIA ITORORÓ - JACUPIRANGA/SP",
-          "data_hora_posicao": "06/12/2026 18:00:08",
-          "lat": -24.7228533333333,
-          "lon": -48.0450633333333
+          "referencia": "0.31 km de POSTO BUFALO DO VALE - PARIQUERA-ACU/SP",
+          "data_hora_posicao": "06/12/2026 18:14:49",
+          "lat": -24.628735,
+          "lon": -47.9019483333333
         },
-        "distancia_km": 212.6,
+        "distancia_km": 194.8,
         "proximo": false
       },
       {
@@ -318,12 +343,12 @@
         "frete_rs": 1746.56,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "2.11 km de BORRACHARIA ITORORÓ - JACUPIRANGA/SP",
-          "data_hora_posicao": "06/12/2026 18:00:08",
-          "lat": -24.7228533333333,
-          "lon": -48.0450633333333
+          "referencia": "0.31 km de POSTO BUFALO DO VALE - PARIQUERA-ACU/SP",
+          "data_hora_posicao": "06/12/2026 18:14:49",
+          "lat": -24.628735,
+          "lon": -47.9019483333333
         },
-        "distancia_km": 212.6,
+        "distancia_km": 194.8,
         "proximo": false
       },
       {
@@ -368,12 +393,12 @@
         "frete_rs": 16689.64,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "2.28 km de POSTO DOM PEDRO MIRACATU NORTE REDE PELANDA - MIRACATU/SP",
-          "data_hora_posicao": "06/12/2026 17:59:46",
-          "lat": -24.1465568,
-          "lon": -47.2945824
+          "referencia": "4.4 km de RESTAURANTE GRAAL JAPONÊS - MIRACATU/SP",
+          "data_hora_posicao": "06/12/2026 18:13:46",
+          "lat": -24.0708064,
+          "lon": -47.2453504
         },
-        "distancia_km": 113.2,
+        "distancia_km": 103.9,
         "proximo": false
       },
       {
@@ -388,12 +413,12 @@
         "frete_rs": 9580.4,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.09 km de PEDAGIO - CAJATI - CAJATI/SP",
-          "data_hora_posicao": "06/12/2026 17:58:41",
-          "lat": -24.7218992,
-          "lon": -48.0718112
+          "referencia": "0.32 km de POSTO BUFALO DO VALE - PARIQUERA-ACU/SP",
+          "data_hora_posicao": "06/12/2026 18:14:41",
+          "lat": -24.6288464,
+          "lon": -47.902016
         },
-        "distancia_km": 214.6,
+        "distancia_km": 194.8,
         "proximo": false
       },
       {
@@ -408,12 +433,12 @@
         "frete_rs": 1041.62,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.09 km de PEDAGIO - CAJATI - CAJATI/SP",
-          "data_hora_posicao": "06/12/2026 17:58:41",
-          "lat": -24.7218992,
-          "lon": -48.0718112
+          "referencia": "0.32 km de POSTO BUFALO DO VALE - PARIQUERA-ACU/SP",
+          "data_hora_posicao": "06/12/2026 18:14:41",
+          "lat": -24.6288464,
+          "lon": -47.902016
         },
-        "distancia_km": 214.6,
+        "distancia_km": 194.8,
         "proximo": false
       },
       {
@@ -428,12 +453,12 @@
         "frete_rs": 10948.08,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.09 km de PEDAGIO - CAJATI - CAJATI/SP",
-          "data_hora_posicao": "06/12/2026 17:58:41",
-          "lat": -24.7218992,
-          "lon": -48.0718112
+          "referencia": "0.32 km de POSTO BUFALO DO VALE - PARIQUERA-ACU/SP",
+          "data_hora_posicao": "06/12/2026 18:14:41",
+          "lat": -24.6288464,
+          "lon": -47.902016
         },
-        "distancia_km": 214.6,
+        "distancia_km": 194.8,
         "proximo": false
       },
       {
@@ -485,7 +510,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "06/12/2026 17:58:55",
+          "data_hora_posicao": "06/12/2026 18:10:55",
           "lat": -26.8876025,
           "lon": -48.7211415
         },
@@ -516,7 +541,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "06/12/2026 17:58:01",
+          "data_hora_posicao": "06/12/2026 18:14:01",
           "lat": -27.2061408,
           "lon": -49.6493493
         },
@@ -532,5 +557,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-06T18:02:25"
+  "_gerado_em": "2026-12-06T18:17:28"
 }
