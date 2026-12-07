@@ -28,12 +28,12 @@
         "frete_rs": 8330.35,
         "grupo_origem": "Campinas",
         "posicao_raster": {
-          "referencia": "1.61 km de ÁREA DE DESCANSO PARA CAMINHONEIROS - ITATIBA/SP",
-          "data_hora_posicao": "07/12/2026 19:29:36",
-          "lat": -22.9388716666667,
-          "lon": -46.8797316666667
+          "referencia": "1.46 km de POSTO MORRO AZUL - ITATIBA/SP",
+          "data_hora_posicao": "07/12/2026 19:44:24",
+          "lat": -23.0317566666667,
+          "lon": -46.7343933333333
         },
-        "distancia_km": 72.9,
+        "distancia_km": 56.2,
         "proximo": false
       },
       {
@@ -48,12 +48,12 @@
         "frete_rs": 2818.88,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.03 km de FILIAL MIRIN - CURITIBA/PR",
-          "data_hora_posicao": "07/12/2026 19:29:53",
-          "lat": -25.52776,
-          "lon": -49.2954592
+          "referencia": "0.14 km de FRIGORIFICO DIPLOMATA - CURITIBA/PR",
+          "data_hora_posicao": "07/12/2026 19:43:48",
+          "lat": -25.4666336,
+          "lon": -49.2525088
         },
-        "distancia_km": 366.7,
+        "distancia_km": 359.2,
         "proximo": false
       },
       {
@@ -68,12 +68,12 @@
         "frete_rs": 2385.2,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.03 km de FILIAL MIRIN - CURITIBA/PR",
-          "data_hora_posicao": "07/12/2026 19:29:53",
-          "lat": -25.52776,
-          "lon": -49.2954592
+          "referencia": "0.14 km de FRIGORIFICO DIPLOMATA - CURITIBA/PR",
+          "data_hora_posicao": "07/12/2026 19:43:48",
+          "lat": -25.4666336,
+          "lon": -49.2525088
         },
-        "distancia_km": 366.7,
+        "distancia_km": 359.2,
         "proximo": false
       }
     ],
@@ -113,6 +113,26 @@
         "proximo": false
       },
       {
+        "manif": "CTB013750-2",
+        "origin_unit": "CTB",
+        "origin_city": "CURITIBA/PR",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "UMG2D54",
+        "motorista": "DANIEL DE LIMA EUFRAZIO",
+        "peso_real_kg": 1030.27,
+        "frete_rs": 1440.55,
+        "grupo_origem": "Curitiba",
+        "posicao_raster": {
+          "referencia": "0.11 km de SERVOPA CAMINHÕES - CURITIBA/PR",
+          "data_hora_posicao": "07/12/2026 19:45:22",
+          "lat": -25.5363968,
+          "lon": -49.3014304
+        },
+        "distancia_km": 161.0,
+        "proximo": false
+      },
+      {
         "manif": "GRU075647-4",
         "origin_unit": "GRU",
         "origin_city": "GUARULHOS/SP",
@@ -124,12 +144,12 @@
         "frete_rs": 10012.32,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.1 km de 2 COMPANHIA 44° BPM - GUARULHOS/SP",
-          "data_hora_posicao": "07/12/2026 19:29:46",
-          "lat": -23.4700912,
-          "lon": -46.4658592
+          "referencia": "0.13 km de DALLA VALLE TRANSPORTES - SAO PAULO/SP",
+          "data_hora_posicao": "07/12/2026 19:43:46",
+          "lat": -23.5011024,
+          "lon": -46.458688
         },
-        "distancia_km": 442.6,
+        "distancia_km": 440.0,
         "proximo": false
       },
       {
@@ -144,12 +164,12 @@
         "frete_rs": 12513.05,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.33 km de POSTO PILÃO - IBIRAMA - IBIRAMA/SC",
-          "data_hora_posicao": "07/12/2026 19:29:50",
-          "lat": -27.0881568,
-          "lon": -49.4725152
+          "referencia": "0.13 km de TRANSPORTES APIUNA LTDA - APIUNA/SC",
+          "data_hora_posicao": "07/12/2026 19:44:23",
+          "lat": -27.0397056,
+          "lon": -49.3958976
         },
-        "distancia_km": 77.7,
+        "distancia_km": 69.0,
         "proximo": false
       }
     ],
@@ -157,6 +177,11 @@
       "Brusque": {
         "peso_kg": 3180.6,
         "frete_rs": 1739.93,
+        "qtde": 1
+      },
+      "Curitiba": {
+        "peso_kg": 1030.27,
+        "frete_rs": 1440.55,
         "qtde": 1
       },
       "Guarulhos": {
@@ -171,84 +196,28 @@
       }
     }
   },
-  "POA": {
-    "veiculos": [
-      {
-        "manif": "CXS002267-5",
-        "origin_unit": "CXS",
-        "origin_city": "CAXIAS DO SUL/RS",
-        "dest_unit": "POA",
-        "dest_city": "PORTO ALEGRE/RS",
-        "placa": "RYD5B26",
-        "motorista": "CELIO PEREIRA",
-        "peso_real_kg": 130.0,
-        "frete_rs": 119.71,
-        "grupo_origem": "Caxias do Sul / Lages",
-        "posicao_raster": {
-          "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "07/12/2026 19:28:24",
-          "lat": -29.9834176,
-          "lon": -51.1866336
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "RSL044820-6",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "POA",
-        "dest_city": "PORTO ALEGRE/RS",
-        "placa": "RYD5B26",
-        "motorista": "CELIO PEREIRA",
-        "peso_real_kg": 10057.01,
-        "frete_rs": 13507.32,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "07/12/2026 19:28:24",
-          "lat": -29.9834176,
-          "lon": -51.1866336
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "RSL044821-4",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "POA",
-        "dest_city": "PORTO ALEGRE/RS",
-        "placa": "RYD5B26",
-        "motorista": "CELIO PEREIRA",
-        "peso_real_kg": 350.68,
-        "frete_rs": 412.53,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "07/12/2026 19:28:24",
-          "lat": -29.9834176,
-          "lon": -51.1866336
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      }
-    ],
-    "por_origem": {
-      "Caxias do Sul / Lages": {
-        "peso_kg": 130.0,
-        "frete_rs": 119.71,
-        "qtde": 1
-      },
-      "Rio do Sul": {
-        "peso_kg": 10407.69,
-        "frete_rs": 13919.85,
-        "qtde": 2
-      }
-    }
-  },
   "RSL": {
     "veiculos": [
+      {
+        "manif": "CTB013751-1",
+        "origin_unit": "CTB",
+        "origin_city": "CURITIBA/PR",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "UMG2D54",
+        "motorista": "DANIEL DE LIMA EUFRAZIO",
+        "peso_real_kg": 3045.11,
+        "frete_rs": 3537.67,
+        "grupo_origem": "Curitiba",
+        "posicao_raster": {
+          "referencia": "0.11 km de SERVOPA CAMINHÕES - CURITIBA/PR",
+          "data_hora_posicao": "07/12/2026 19:45:22",
+          "lat": -25.5363968,
+          "lon": -49.3014304
+        },
+        "distancia_km": 188.9,
+        "proximo": false
+      },
       {
         "manif": "GRU075646-6",
         "origin_unit": "GRU",
@@ -261,12 +230,12 @@
         "frete_rs": 11074.54,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.55 km de 5ª DELEGACIA PRF - REGISTRO/SP",
-          "data_hora_posicao": "07/12/2026 19:28:46",
-          "lat": -24.5098464,
-          "lon": -47.8497376
+          "referencia": "0.4 km de POSTO 04 IRMÃOS SUL - JACUPIRANGA/SP",
+          "data_hora_posicao": "07/12/2026 19:44:46",
+          "lat": -24.6522,
+          "lon": -47.9496608
         },
-        "distancia_km": 349.7,
+        "distancia_km": 331.0,
         "proximo": false
       },
       {
@@ -281,12 +250,12 @@
         "frete_rs": 3180.3,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "1.33 km de MATRIZ HB TRANSPORTES - NOVA SANTA RITA/RS",
-          "data_hora_posicao": "07/12/2026 19:29:52",
-          "lat": -29.886824,
-          "lon": -51.2390323
+          "referencia": "0.25 km de POSTO TIGRÃO - SAPUCAIA DO SUL/RS",
+          "data_hora_posicao": "07/12/2026 19:45:26",
+          "lat": -29.8112726,
+          "lon": -51.1680986
         },
-        "distancia_km": 336.1,
+        "distancia_km": 325.5,
         "proximo": false
       },
       {
@@ -306,6 +275,11 @@
       }
     ],
     "por_origem": {
+      "Curitiba": {
+        "peso_kg": 3045.11,
+        "frete_rs": 3537.67,
+        "qtde": 1
+      },
       "Guarulhos": {
         "peso_kg": 7332.58,
         "frete_rs": 11074.54,
@@ -323,6 +297,82 @@
       }
     }
   },
+  "POA": {
+    "veiculos": [
+      {
+        "manif": "CXS002267-5",
+        "origin_unit": "CXS",
+        "origin_city": "CAXIAS DO SUL/RS",
+        "dest_unit": "POA",
+        "dest_city": "PORTO ALEGRE/RS",
+        "placa": "RYD5B26",
+        "motorista": "CELIO PEREIRA",
+        "peso_real_kg": 130.0,
+        "frete_rs": 119.71,
+        "grupo_origem": "Caxias do Sul / Lages",
+        "posicao_raster": {
+          "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
+          "data_hora_posicao": "07/12/2026 19:44:24",
+          "lat": -29.98344,
+          "lon": -51.1866176
+        },
+        "distancia_km": 0.0,
+        "proximo": true
+      },
+      {
+        "manif": "RSL044820-6",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "POA",
+        "dest_city": "PORTO ALEGRE/RS",
+        "placa": "RYD5B26",
+        "motorista": "CELIO PEREIRA",
+        "peso_real_kg": 10057.01,
+        "frete_rs": 13507.32,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
+          "data_hora_posicao": "07/12/2026 19:44:24",
+          "lat": -29.98344,
+          "lon": -51.1866176
+        },
+        "distancia_km": 0.0,
+        "proximo": true
+      },
+      {
+        "manif": "RSL044821-4",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "POA",
+        "dest_city": "PORTO ALEGRE/RS",
+        "placa": "RYD5B26",
+        "motorista": "CELIO PEREIRA",
+        "peso_real_kg": 350.68,
+        "frete_rs": 412.53,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
+          "data_hora_posicao": "07/12/2026 19:44:24",
+          "lat": -29.98344,
+          "lon": -51.1866176
+        },
+        "distancia_km": 0.0,
+        "proximo": true
+      }
+    ],
+    "por_origem": {
+      "Caxias do Sul / Lages": {
+        "peso_kg": 130.0,
+        "frete_rs": 119.71,
+        "qtde": 1
+      },
+      "Rio do Sul": {
+        "peso_kg": 10407.69,
+        "frete_rs": 13919.85,
+        "qtde": 2
+      }
+    }
+  },
   "CXS": {
     "veiculos": [
       {
@@ -337,10 +387,10 @@
         "frete_rs": 430.0,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "1.33 km de MATRIZ HB TRANSPORTES - NOVA SANTA RITA/RS",
-          "data_hora_posicao": "07/12/2026 19:29:52",
-          "lat": -29.886824,
-          "lon": -51.2390323
+          "referencia": "0.25 km de POSTO TIGRÃO - SAPUCAIA DO SUL/RS",
+          "data_hora_posicao": "07/12/2026 19:45:26",
+          "lat": -29.8112726,
+          "lon": -51.1680986
         },
         "distancia_km": null,
         "proximo": false
@@ -357,10 +407,10 @@
         "frete_rs": 2854.72,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "1.33 km de MATRIZ HB TRANSPORTES - NOVA SANTA RITA/RS",
-          "data_hora_posicao": "07/12/2026 19:29:52",
-          "lat": -29.886824,
-          "lon": -51.2390323
+          "referencia": "0.25 km de POSTO TIGRÃO - SAPUCAIA DO SUL/RS",
+          "data_hora_posicao": "07/12/2026 19:45:26",
+          "lat": -29.8112726,
+          "lon": -51.1680986
         },
         "distancia_km": null,
         "proximo": false
@@ -388,10 +438,10 @@
         "frete_rs": 122.11,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "1.33 km de MATRIZ HB TRANSPORTES - NOVA SANTA RITA/RS",
-          "data_hora_posicao": "07/12/2026 19:29:52",
-          "lat": -29.886824,
-          "lon": -51.2390323
+          "referencia": "0.25 km de POSTO TIGRÃO - SAPUCAIA DO SUL/RS",
+          "data_hora_posicao": "07/12/2026 19:45:26",
+          "lat": -29.8112726,
+          "lon": -51.1680986
         },
         "distancia_km": null,
         "proximo": false
@@ -420,7 +470,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "9.16 km de POSTO DELTA - SC - IRINEOPOLIS/SC",
-          "data_hora_posicao": "07/12/2026 19:28:07",
+          "data_hora_posicao": "07/12/2026 19:44:07",
           "lat": -26.2392418,
           "lon": -50.8017095
         },
@@ -436,5 +486,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-07T19:32:25"
+  "_gerado_em": "2026-12-07T19:47:28"
 }
