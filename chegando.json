@@ -14,7 +14,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "07/12/2026 05:29:07",
+          "data_hora_posicao": "07/12/2026 05:45:07",
           "lat": -27.2055424,
           "lon": -49.6494016
         },
@@ -49,7 +49,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "07/12/2026 05:28:10",
+          "data_hora_posicao": "07/12/2026 05:44:10",
           "lat": -27.2059488,
           "lon": -49.6489056
         },
@@ -80,7 +80,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "07/12/2026 05:28:32",
+          "data_hora_posicao": "07/12/2026 05:44:32",
           "lat": -26.8873568,
           "lon": -48.7212384
         },
@@ -152,7 +152,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.04 km de FILIAL MIRIN - CURITIBA/PR",
-          "data_hora_posicao": "07/12/2026 05:29:48",
+          "data_hora_posicao": "07/12/2026 05:43:48",
           "lat": -25.527624,
           "lon": -49.2953408
         },
@@ -171,12 +171,12 @@
         "frete_rs": 6641.71,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.72 km de COOPERATIVA CENTRAL AURORA ALIMENTOS - FILIAL DE VENDAS - SAO JOSE DOS PINHAIS/PR",
-          "data_hora_posicao": "07/12/2026 05:29:22",
-          "lat": -25.5956496,
-          "lon": -49.1733984
+          "referencia": "0.51 km de MILI S.A - CURITIBA/PR",
+          "data_hora_posicao": "07/12/2026 05:44:31",
+          "lat": -25.5450864,
+          "lon": -49.2987744
         },
-        "distancia_km": 14.4,
+        "distancia_km": 2.0,
         "proximo": true
       }
     ],
@@ -208,7 +208,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "1.07 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
-          "data_hora_posicao": "07/12/2026 05:29:17",
+          "data_hora_posicao": "07/12/2026 05:43:16",
           "lat": -22.8466816666667,
           "lon": -47.124715
         },
@@ -228,7 +228,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "1.07 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
-          "data_hora_posicao": "07/12/2026 05:29:17",
+          "data_hora_posicao": "07/12/2026 05:43:16",
           "lat": -22.8466816666667,
           "lon": -47.124715
         },
@@ -248,7 +248,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "1.08 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
-          "data_hora_posicao": "07/12/2026 05:27:54",
+          "data_hora_posicao": "07/12/2026 05:43:54",
           "lat": -22.8462928,
           "lon": -47.1246496
         },
@@ -268,7 +268,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "1.08 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
-          "data_hora_posicao": "07/12/2026 05:27:54",
+          "data_hora_posicao": "07/12/2026 05:43:54",
           "lat": -22.8462928,
           "lon": -47.1246496
         },
@@ -289,182 +289,6 @@
       }
     }
   },
-  "GRU": {
-    "veiculos": [
-      {
-        "manif": "ITJ024339-6",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "RXT2B48",
-        "motorista": "ANDRE FILIPI HOLLER",
-        "peso_real_kg": 11699.17,
-        "frete_rs": 15271.25,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.02 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "07/12/2026 05:28:57",
-          "lat": -23.47077,
-          "lon": -46.462255
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "ITJ024340-0",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "RXT0A19",
-        "motorista": "VINICIO EWALD",
-        "peso_real_kg": 15759.83,
-        "frete_rs": 19088.5,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.01 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "07/12/2026 05:28:08",
-          "lat": -23.4706283333333,
-          "lon": -46.4621616666667
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "ITJ024341-8",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "RXT0A19",
-        "motorista": "VINICIO EWALD",
-        "peso_real_kg": 1372.67,
-        "frete_rs": 1746.56,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.01 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "07/12/2026 05:28:08",
-          "lat": -23.4706283333333,
-          "lon": -46.4621616666667
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "RSL044815-0",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "TPJ0A49",
-        "motorista": "EDMILSON MAGERANT DA SILVA",
-        "peso_real_kg": 29464.44,
-        "frete_rs": 16689.64,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.02 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "07/12/2026 05:29:46",
-          "lat": -23.4704576,
-          "lon": -46.4620064
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "RSL044832-0",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "RXW1A77",
-        "motorista": "FERNANDO DE OLIVEIRA",
-        "peso_real_kg": 7955.18,
-        "frete_rs": 9580.4,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "1.08 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
-          "data_hora_posicao": "07/12/2026 05:27:54",
-          "lat": -22.8462928,
-          "lon": -47.1246496
-        },
-        "distancia_km": 97.0,
-        "proximo": false
-      },
-      {
-        "manif": "RSL044834-6",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "RXW1A77",
-        "motorista": "FERNANDO DE OLIVEIRA",
-        "peso_real_kg": 800.0,
-        "frete_rs": 1041.62,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "1.08 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
-          "data_hora_posicao": "07/12/2026 05:27:54",
-          "lat": -22.8462928,
-          "lon": -47.1246496
-        },
-        "distancia_km": 97.0,
-        "proximo": false
-      },
-      {
-        "manif": "RSL044835-4",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "RXW1A77",
-        "motorista": "FERNANDO DE OLIVEIRA",
-        "peso_real_kg": 9040.02,
-        "frete_rs": 10948.08,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "1.08 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
-          "data_hora_posicao": "07/12/2026 05:27:54",
-          "lat": -22.8462928,
-          "lon": -47.1246496
-        },
-        "distancia_km": 97.0,
-        "proximo": false
-      },
-      {
-        "manif": "TBO016630-8",
-        "origin_unit": "TBO",
-        "origin_city": "TIMBO/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "RKX5I33",
-        "motorista": "REGINALDO ALAN ROHWEDER",
-        "peso_real_kg": 12917.36,
-        "frete_rs": 21399.33,
-        "grupo_origem": "Timbó",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Itajaí": {
-        "peso_kg": 28831.67,
-        "frete_rs": 36106.31,
-        "qtde": 3
-      },
-      "Rio do Sul": {
-        "peso_kg": 47259.64,
-        "frete_rs": 38259.74,
-        "qtde": 4
-      },
-      "Timbó": {
-        "peso_kg": 12917.36,
-        "frete_rs": 21399.33,
-        "qtde": 1
-      }
-    }
-  },
   "POA": {
     "veiculos": [
       {
@@ -479,12 +303,12 @@
         "frete_rs": 19103.26,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.1 km de POSTO QUERENCIA - OSORIO/RS",
-          "data_hora_posicao": "07/12/2026 05:28:49",
-          "lat": -29.8763975,
-          "lon": -50.2582285
+          "referencia": "0.32 km de POSTO ROTA FREEWAY - SANTO ANTONIO DA PATRULHA/RS",
+          "data_hora_posicao": "07/12/2026 05:43:58",
+          "lat": -29.8807886,
+          "lon": -50.4345373
         },
-        "distancia_km": 90.3,
+        "distancia_km": 73.4,
         "proximo": false
       },
       {
@@ -499,12 +323,12 @@
         "frete_rs": 13507.32,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "2.54 km de POSTO AGRICOPEL (MIME 14) - POUSO REDONDO/SC",
-          "data_hora_posicao": "07/12/2026 05:28:24",
-          "lat": -27.2520224,
-          "lon": -50.0146176
+          "referencia": "10.41 km de POSTO AGRICOPEL (MIME 14) - POUSO REDONDO/SC",
+          "data_hora_posicao": "07/12/2026 05:42:46",
+          "lat": -27.3021408,
+          "lon": -50.0759424
         },
-        "distancia_km": 324.5,
+        "distancia_km": 317.2,
         "proximo": false
       },
       {
@@ -519,12 +343,12 @@
         "frete_rs": 412.53,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "2.54 km de POSTO AGRICOPEL (MIME 14) - POUSO REDONDO/SC",
-          "data_hora_posicao": "07/12/2026 05:28:24",
-          "lat": -27.2520224,
-          "lon": -50.0146176
+          "referencia": "10.41 km de POSTO AGRICOPEL (MIME 14) - POUSO REDONDO/SC",
+          "data_hora_posicao": "07/12/2026 05:42:46",
+          "lat": -27.3021408,
+          "lon": -50.0759424
         },
-        "distancia_km": 324.5,
+        "distancia_km": 317.2,
         "proximo": false
       }
     ],
@@ -555,10 +379,10 @@
         "frete_rs": 7714.39,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "2.54 km de POSTO AGRICOPEL (MIME 14) - POUSO REDONDO/SC",
-          "data_hora_posicao": "07/12/2026 05:28:24",
-          "lat": -27.2520224,
-          "lon": -50.0146176
+          "referencia": "10.41 km de POSTO AGRICOPEL (MIME 14) - POUSO REDONDO/SC",
+          "data_hora_posicao": "07/12/2026 05:42:46",
+          "lat": -27.3021408,
+          "lon": -50.0759424
         },
         "distancia_km": null,
         "proximo": false
@@ -586,10 +410,10 @@
         "frete_rs": 12686.91,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "2.37 km de METALBO 5,0·2 CO - TROMBUDO CENTRAL/SC",
-          "data_hora_posicao": "07/12/2026 05:28:33",
-          "lat": -27.2852928,
-          "lon": -49.8077664
+          "referencia": "0.28 km de HOTEL E RESTAURANTE SCOZ - POUSO REDONDO/SC",
+          "data_hora_posicao": "07/12/2026 05:42:33",
+          "lat": -27.2561408,
+          "lon": -49.9386688
         },
         "distancia_km": null,
         "proximo": false
@@ -606,10 +430,10 @@
         "frete_rs": 1038.7,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "2.37 km de METALBO 5,0·2 CO - TROMBUDO CENTRAL/SC",
-          "data_hora_posicao": "07/12/2026 05:28:33",
-          "lat": -27.2852928,
-          "lon": -49.8077664
+          "referencia": "0.28 km de HOTEL E RESTAURANTE SCOZ - POUSO REDONDO/SC",
+          "data_hora_posicao": "07/12/2026 05:42:33",
+          "lat": -27.2561408,
+          "lon": -49.9386688
         },
         "distancia_km": null,
         "proximo": false
@@ -637,10 +461,10 @@
         "frete_rs": 5398.54,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.09 km de CONCESSIONARIA MERCEDES BENZ - RIO DO SUL/SC",
-          "data_hora_posicao": "07/12/2026 05:29:49",
-          "lat": -27.2070081,
-          "lon": -49.6489056
+          "referencia": "0.42 km de CONCESSIONARIA MERCEDES BENZ - RIO DO SUL/SC",
+          "data_hora_posicao": "07/12/2026 05:43:53",
+          "lat": -27.2054068,
+          "lon": -49.6443576
         },
         "distancia_km": null,
         "proximo": false
@@ -654,5 +478,76 @@
       }
     }
   },
-  "_gerado_em": "2026-12-07T05:32:24"
+  "GRU": {
+    "veiculos": [
+      {
+        "manif": "RSL044832-0",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "RXW1A77",
+        "motorista": "FERNANDO DE OLIVEIRA",
+        "peso_real_kg": 7955.18,
+        "frete_rs": 9580.4,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "1.08 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
+          "data_hora_posicao": "07/12/2026 05:43:54",
+          "lat": -22.8462928,
+          "lon": -47.1246496
+        },
+        "distancia_km": 97.0,
+        "proximo": false
+      },
+      {
+        "manif": "RSL044834-6",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "RXW1A77",
+        "motorista": "FERNANDO DE OLIVEIRA",
+        "peso_real_kg": 800.0,
+        "frete_rs": 1041.62,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "1.08 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
+          "data_hora_posicao": "07/12/2026 05:43:54",
+          "lat": -22.8462928,
+          "lon": -47.1246496
+        },
+        "distancia_km": 97.0,
+        "proximo": false
+      },
+      {
+        "manif": "RSL044835-4",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "RXW1A77",
+        "motorista": "FERNANDO DE OLIVEIRA",
+        "peso_real_kg": 9040.02,
+        "frete_rs": 10948.08,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "1.08 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
+          "data_hora_posicao": "07/12/2026 05:43:54",
+          "lat": -22.8462928,
+          "lon": -47.1246496
+        },
+        "distancia_km": 97.0,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Rio do Sul": {
+        "peso_kg": 17795.2,
+        "frete_rs": 21570.1,
+        "qtde": 3
+      }
+    }
+  },
+  "_gerado_em": "2026-12-07T05:47:22"
 }
