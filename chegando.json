@@ -14,9 +14,9 @@
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "07/12/2026 14:28:24",
-          "lat": -29.1463456,
-          "lon": -51.16488
+          "data_hora_posicao": "07/12/2026 14:44:24",
+          "lat": -29.1463872,
+          "lon": -51.164848
         },
         "distancia_km": 93.1,
         "proximo": false
@@ -34,9 +34,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "07/12/2026 14:28:24",
-          "lat": -29.1463456,
-          "lon": -51.16488
+          "data_hora_posicao": "07/12/2026 14:44:24",
+          "lat": -29.1463872,
+          "lon": -51.164848
         },
         "distancia_km": 93.1,
         "proximo": false
@@ -54,9 +54,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "07/12/2026 14:28:24",
-          "lat": -29.1463456,
-          "lon": -51.16488
+          "data_hora_posicao": "07/12/2026 14:44:24",
+          "lat": -29.1463872,
+          "lon": -51.164848
         },
         "distancia_km": 93.1,
         "proximo": false
@@ -121,37 +121,6 @@
       }
     }
   },
-  "ITJ": {
-    "veiculos": [
-      {
-        "manif": "GRU075645-8",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "RDW1H87",
-        "motorista": "NILSON PORTO",
-        "peso_real_kg": 1120.0,
-        "frete_rs": 1700.01,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.01 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "07/12/2026 14:27:50",
-          "lat": -26.8874593,
-          "lon": -48.7209691
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      }
-    ],
-    "por_origem": {
-      "Guarulhos": {
-        "peso_kg": 1120.0,
-        "frete_rs": 1700.01,
-        "qtde": 1
-      }
-    }
-  },
   "JCB": {
     "veiculos": [
       {
@@ -166,10 +135,10 @@
         "frete_rs": 5398.54,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.24 km de PÁTIO GILSON HANTSCHEL - RIO NEGRINHO/SC",
-          "data_hora_posicao": "07/12/2026 14:18:41",
-          "lat": -26.2743751,
-          "lon": -49.5674978
+          "referencia": "4.15 km de MULTI EXPRESS - MAFRA/SC",
+          "data_hora_posicao": "07/12/2026 14:44:40",
+          "lat": -26.1934592,
+          "lon": -49.802368
         },
         "distancia_km": null,
         "proximo": false
@@ -183,5 +152,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-07T14:32:28"
+  "_gerado_em": "2026-12-07T14:47:29"
 }
