@@ -28,13 +28,13 @@
         "frete_rs": 8330.35,
         "grupo_origem": "Campinas",
         "posicao_raster": {
-          "referencia": "0.82 km de POSTO NOVO HORIZONTE - MAIRIPORA/SP",
-          "data_hora_posicao": "07/12/2026 20:13:27",
-          "lat": -23.2293816666667,
-          "lon": -46.5990783333333
+          "referencia": "0.33 km de POSTO GRAAL MAIRIPORA - MAIRIPORA/SP",
+          "data_hora_posicao": "07/12/2026 20:25:46",
+          "lat": -23.2952816666667,
+          "lon": -46.5718066666667
         },
-        "distancia_km": 30.2,
-        "proximo": false
+        "distancia_km": 22.5,
+        "proximo": true
       },
       {
         "manif": "CTB013748-1",
@@ -48,10 +48,10 @@
         "frete_rs": 2818.88,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.05 km de POSTO MEGA POSTO CURITIBA - CAMPINA GRANDE DO SUL/PR",
-          "data_hora_posicao": "07/12/2026 20:14:51",
-          "lat": -25.350784,
-          "lon": -49.0598688
+          "referencia": "0.03 km de POSTO MEGA POSTO CURITIBA - CAMPINA GRANDE DO SUL/PR",
+          "data_hora_posicao": "07/12/2026 20:29:48",
+          "lat": -25.350616,
+          "lon": -49.0601344
         },
         "distancia_km": 336.0,
         "proximo": false
@@ -68,10 +68,10 @@
         "frete_rs": 2385.2,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.05 km de POSTO MEGA POSTO CURITIBA - CAMPINA GRANDE DO SUL/PR",
-          "data_hora_posicao": "07/12/2026 20:14:51",
-          "lat": -25.350784,
-          "lon": -49.0598688
+          "referencia": "0.03 km de POSTO MEGA POSTO CURITIBA - CAMPINA GRANDE DO SUL/PR",
+          "data_hora_posicao": "07/12/2026 20:29:48",
+          "lat": -25.350616,
+          "lon": -49.0601344
         },
         "distancia_km": 336.0,
         "proximo": false
@@ -98,21 +98,6 @@
   "ITJ": {
     "veiculos": [
       {
-        "manif": "BRQ000783-8",
-        "origin_unit": "BRQ",
-        "origin_city": "BRUSQUE/SC",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "TQB5B04",
-        "motorista": "FABIANO FISCHER",
-        "peso_real_kg": 3180.6,
-        "frete_rs": 1739.93,
-        "grupo_origem": "Brusque",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
         "manif": "CTB013750-2",
         "origin_unit": "CTB",
         "origin_city": "CURITIBA/PR",
@@ -124,12 +109,12 @@
         "frete_rs": 1440.55,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.56 km de PEDAGIO - SAO JOSE DOS PINHAIS (BR 376) - SAO JOSE DOS PINHAIS/PR",
-          "data_hora_posicao": "07/12/2026 20:14:55",
-          "lat": -25.7426496,
-          "lon": -49.1301952
+          "referencia": "1.01 km de POSTO MONTE CARLO 01 - TIJUCAS DO SUL/PR",
+          "data_hora_posicao": "07/12/2026 20:29:22",
+          "lat": -25.8425776,
+          "lon": -49.0563776
         },
-        "distancia_km": 133.7,
+        "distancia_km": 120.9,
         "proximo": false
       },
       {
@@ -144,12 +129,12 @@
         "frete_rs": 10012.32,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.17 km de POLICIA MILITAR - MAUA/SP",
-          "data_hora_posicao": "07/12/2026 20:14:30",
-          "lat": -23.6704224,
-          "lon": -46.4694592
+          "referencia": "0.84 km de PEDAGIO - P5 (SENTIDO ANCHIETA SP) - SAO BERNARDO DO CAMPO/SP",
+          "data_hora_posicao": "07/12/2026 20:27:18",
+          "lat": -23.7638352,
+          "lon": -46.54
         },
-        "distancia_km": 423.3,
+        "distancia_km": 410.7,
         "proximo": false
       },
       {
@@ -164,21 +149,16 @@
         "frete_rs": 12513.05,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.26 km de POSTO ZANDONÁ 03 - INDAIAL/SC",
-          "data_hora_posicao": "07/12/2026 20:13:50",
-          "lat": -26.8819584,
-          "lon": -49.2447616
+          "referencia": "0.19 km de CD BLUMENAU - BNU - BLUMENAU/SC",
+          "data_hora_posicao": "07/12/2026 20:29:50",
+          "lat": -26.865552,
+          "lon": -49.1000928
         },
-        "distancia_km": 51.9,
+        "distancia_km": 37.7,
         "proximo": false
       }
     ],
     "por_origem": {
-      "Brusque": {
-        "peso_kg": 3180.6,
-        "frete_rs": 1739.93,
-        "qtde": 1
-      },
       "Curitiba": {
         "peso_kg": 1030.27,
         "frete_rs": 1440.55,
@@ -210,12 +190,12 @@
         "frete_rs": 3537.67,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.56 km de PEDAGIO - SAO JOSE DOS PINHAIS (BR 376) - SAO JOSE DOS PINHAIS/PR",
-          "data_hora_posicao": "07/12/2026 20:14:55",
-          "lat": -25.7426496,
-          "lon": -49.1301952
+          "referencia": "1.01 km de POSTO MONTE CARLO 01 - TIJUCAS DO SUL/PR",
+          "data_hora_posicao": "07/12/2026 20:29:22",
+          "lat": -25.8425776,
+          "lon": -49.0563776
         },
-        "distancia_km": 170.7,
+        "distancia_km": 162.7,
         "proximo": false
       },
       {
@@ -231,7 +211,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.08 km de POSTO E RESTAURANTE ONGARATO 500 - CAJATI/SP",
-          "data_hora_posicao": "07/12/2026 20:14:46",
+          "data_hora_posicao": "07/12/2026 20:28:46",
           "lat": -24.7802528,
           "lon": -48.1857536
         },
@@ -250,12 +230,12 @@
         "frete_rs": 3180.3,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.18 km de POSTO SIM RETRÔ - SAO SEBASTIAO DO CAI/RS",
-          "data_hora_posicao": "07/12/2026 20:14:23",
-          "lat": -29.6273968,
-          "lon": -51.3093451
+          "referencia": "3.15 km de PRE - BOM PRINCIPIO/RS",
+          "data_hora_posicao": "07/12/2026 20:28:51",
+          "lat": -29.5051443,
+          "lon": -51.3554278
         },
-        "distancia_km": 314.4,
+        "distancia_km": 305.3,
         "proximo": false
       }
     ],
@@ -291,10 +271,10 @@
         "frete_rs": 119.71,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "07/12/2026 20:14:24",
-          "lat": -29.9834496,
-          "lon": -51.1866048
+          "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
+          "data_hora_posicao": "07/12/2026 20:28:24",
+          "lat": -29.9834272,
+          "lon": -51.1865952
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -311,10 +291,10 @@
         "frete_rs": 13507.32,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "07/12/2026 20:14:24",
-          "lat": -29.9834496,
-          "lon": -51.1866048
+          "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
+          "data_hora_posicao": "07/12/2026 20:28:24",
+          "lat": -29.9834272,
+          "lon": -51.1865952
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -331,10 +311,10 @@
         "frete_rs": 412.53,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "07/12/2026 20:14:24",
-          "lat": -29.9834496,
-          "lon": -51.1866048
+          "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
+          "data_hora_posicao": "07/12/2026 20:28:24",
+          "lat": -29.9834272,
+          "lon": -51.1865952
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -367,10 +347,10 @@
         "frete_rs": 430.0,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.18 km de POSTO SIM RETRÔ - SAO SEBASTIAO DO CAI/RS",
-          "data_hora_posicao": "07/12/2026 20:14:23",
-          "lat": -29.6273968,
-          "lon": -51.3093451
+          "referencia": "3.15 km de PRE - BOM PRINCIPIO/RS",
+          "data_hora_posicao": "07/12/2026 20:28:51",
+          "lat": -29.5051443,
+          "lon": -51.3554278
         },
         "distancia_km": null,
         "proximo": false
@@ -387,10 +367,10 @@
         "frete_rs": 2854.72,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.18 km de POSTO SIM RETRÔ - SAO SEBASTIAO DO CAI/RS",
-          "data_hora_posicao": "07/12/2026 20:14:23",
-          "lat": -29.6273968,
-          "lon": -51.3093451
+          "referencia": "3.15 km de PRE - BOM PRINCIPIO/RS",
+          "data_hora_posicao": "07/12/2026 20:28:51",
+          "lat": -29.5051443,
+          "lon": -51.3554278
         },
         "distancia_km": null,
         "proximo": false
@@ -418,10 +398,10 @@
         "frete_rs": 122.11,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.18 km de POSTO SIM RETRÔ - SAO SEBASTIAO DO CAI/RS",
-          "data_hora_posicao": "07/12/2026 20:14:23",
-          "lat": -29.6273968,
-          "lon": -51.3093451
+          "referencia": "3.15 km de PRE - BOM PRINCIPIO/RS",
+          "data_hora_posicao": "07/12/2026 20:28:51",
+          "lat": -29.5051443,
+          "lon": -51.3554278
         },
         "distancia_km": null,
         "proximo": false
@@ -450,7 +430,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "9.16 km de POSTO DELTA - SC - IRINEOPOLIS/SC",
-          "data_hora_posicao": "07/12/2026 20:12:08",
+          "data_hora_posicao": "07/12/2026 20:28:08",
           "lat": -26.2392801,
           "lon": -50.801665
         },
@@ -466,5 +446,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-07T20:17:25"
+  "_gerado_em": "2026-12-07T20:32:26"
 }
