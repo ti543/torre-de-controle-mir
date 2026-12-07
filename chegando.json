@@ -14,9 +14,9 @@
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
           "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "07/12/2026 17:58:24",
-          "lat": -29.9838688,
-          "lon": -51.187328
+          "data_hora_posicao": "07/12/2026 18:14:24",
+          "lat": -29.9838976,
+          "lon": -51.1873184
         },
         "distancia_km": 0.1,
         "proximo": true
@@ -34,9 +34,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "07/12/2026 17:58:24",
-          "lat": -29.9838688,
-          "lon": -51.187328
+          "data_hora_posicao": "07/12/2026 18:14:24",
+          "lat": -29.9838976,
+          "lon": -51.1873184
         },
         "distancia_km": 0.1,
         "proximo": true
@@ -54,9 +54,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "07/12/2026 17:58:24",
-          "lat": -29.9838688,
-          "lon": -51.187328
+          "data_hora_posicao": "07/12/2026 18:14:24",
+          "lat": -29.9838976,
+          "lon": -51.1873184
         },
         "distancia_km": 0.1,
         "proximo": true
@@ -89,12 +89,32 @@
         "frete_rs": 11074.54,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "4.39 km de POSTO 81 - JUQUITIBA/SP",
-          "data_hora_posicao": "07/12/2026 17:58:46",
-          "lat": -23.9577184,
-          "lon": -47.1143328
+          "referencia": "0.35 km de AUTO POSTO RUFF - MIRACATU/SP",
+          "data_hora_posicao": "07/12/2026 18:08:46",
+          "lat": -24.0388032,
+          "lon": -47.1928256
         },
-        "distancia_km": 441.7,
+        "distancia_km": 429.7,
+        "proximo": false
+      },
+      {
+        "manif": "POA016364-3",
+        "origin_unit": "POA",
+        "origin_city": "PORTO ALEGRE/RS",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "RDY9A53",
+        "motorista": "ONESIO MARTINS",
+        "peso_real_kg": 3211.75,
+        "frete_rs": 3180.3,
+        "grupo_origem": "Porto Alegre",
+        "posicao_raster": {
+          "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
+          "data_hora_posicao": "07/12/2026 18:12:44",
+          "lat": -29.9834043,
+          "lon": -51.1867281
+        },
+        "distancia_km": 343.3,
         "proximo": false
       }
     ],
@@ -102,6 +122,11 @@
       "Guarulhos": {
         "peso_kg": 7332.58,
         "frete_rs": 11074.54,
+        "qtde": 1
+      },
+      "Porto Alegre": {
+        "peso_kg": 3211.75,
+        "frete_rs": 3180.3,
         "qtde": 1
       }
     }
@@ -132,6 +157,88 @@
       }
     }
   },
+  "CXS": {
+    "veiculos": [
+      {
+        "manif": "POA016362-7",
+        "origin_unit": "POA",
+        "origin_city": "PORTO ALEGRE/RS",
+        "dest_unit": "CXS",
+        "dest_city": "CAXIAS DO SUL/RS",
+        "placa": "RDY9A53",
+        "motorista": "ONESIO MARTINS",
+        "peso_real_kg": 60.0,
+        "frete_rs": 430.0,
+        "grupo_origem": "Porto Alegre",
+        "posicao_raster": {
+          "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
+          "data_hora_posicao": "07/12/2026 18:12:44",
+          "lat": -29.9834043,
+          "lon": -51.1867281
+        },
+        "distancia_km": null,
+        "proximo": false
+      },
+      {
+        "manif": "POA016365-1",
+        "origin_unit": "POA",
+        "origin_city": "PORTO ALEGRE/RS",
+        "dest_unit": "CXS",
+        "dest_city": "CAXIAS DO SUL/RS",
+        "placa": "RDY9A53",
+        "motorista": "ONESIO MARTINS",
+        "peso_real_kg": 3090.44,
+        "frete_rs": 2854.72,
+        "grupo_origem": "Porto Alegre",
+        "posicao_raster": {
+          "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
+          "data_hora_posicao": "07/12/2026 18:12:44",
+          "lat": -29.9834043,
+          "lon": -51.1867281
+        },
+        "distancia_km": null,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Porto Alegre": {
+        "peso_kg": 3150.44,
+        "frete_rs": 3284.72,
+        "qtde": 2
+      }
+    }
+  },
+  "LGS": {
+    "veiculos": [
+      {
+        "manif": "POA016363-5",
+        "origin_unit": "POA",
+        "origin_city": "PORTO ALEGRE/RS",
+        "dest_unit": "LGS",
+        "dest_city": "LAGES/SC",
+        "placa": "RDY9A53",
+        "motorista": "ONESIO MARTINS",
+        "peso_real_kg": 33.2,
+        "frete_rs": 122.11,
+        "grupo_origem": "Porto Alegre",
+        "posicao_raster": {
+          "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
+          "data_hora_posicao": "07/12/2026 18:12:44",
+          "lat": -29.9834043,
+          "lon": -51.1867281
+        },
+        "distancia_km": null,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Porto Alegre": {
+        "peso_kg": 33.2,
+        "frete_rs": 122.11,
+        "qtde": 1
+      }
+    }
+  },
   "JCB": {
     "veiculos": [
       {
@@ -146,10 +253,10 @@
         "frete_rs": 5398.54,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "9.22 km de POSTO DELTA - SC - IRINEOPOLIS/SC",
-          "data_hora_posicao": "07/12/2026 17:58:13",
-          "lat": -26.2389481,
-          "lon": -50.802214
+          "referencia": "9.16 km de POSTO DELTA - SC - IRINEOPOLIS/SC",
+          "data_hora_posicao": "07/12/2026 18:12:07",
+          "lat": -26.2392418,
+          "lon": -50.8017095
         },
         "distancia_km": null,
         "proximo": false
@@ -163,5 +270,36 @@
       }
     }
   },
-  "_gerado_em": "2026-12-07T18:02:25"
+  "ITJ": {
+    "veiculos": [
+      {
+        "manif": "RSL044853-2",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "UMG2C94",
+        "motorista": "FELIPE ALVES DOS SANTOS",
+        "peso_real_kg": 11339.26,
+        "frete_rs": 12513.05,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.01 km de MATRIZ  MIRIN - RIO DO SUL/SC",
+          "data_hora_posicao": "07/12/2026 18:13:50",
+          "lat": -27.2057088,
+          "lon": -49.6492352
+        },
+        "distancia_km": 98.5,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Rio do Sul": {
+        "peso_kg": 11339.26,
+        "frete_rs": 12513.05,
+        "qtde": 1
+      }
+    }
+  },
+  "_gerado_em": "2026-12-07T18:17:22"
 }
