@@ -13,12 +13,12 @@
         "frete_rs": 119.71,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "0.18 km de VIDROFORTE IND. E COM. DE VIDRO S/A - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "07/12/2026 15:28:24",
-          "lat": -29.1906368,
-          "lon": -51.2489152
+          "referencia": "1.01 km de 36º BATALHÃO DE POLÍCIA - BRIGADA MILITAR - FARROUPILHA/RS",
+          "data_hora_posicao": "07/12/2026 15:44:24",
+          "lat": -29.2383008,
+          "lon": -51.3350976
         },
-        "distancia_km": 88.4,
+        "distancia_km": 84.1,
         "proximo": false
       },
       {
@@ -33,12 +33,12 @@
         "frete_rs": 13507.32,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.18 km de VIDROFORTE IND. E COM. DE VIDRO S/A - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "07/12/2026 15:28:24",
-          "lat": -29.1906368,
-          "lon": -51.2489152
+          "referencia": "1.01 km de 36º BATALHÃO DE POLÍCIA - BRIGADA MILITAR - FARROUPILHA/RS",
+          "data_hora_posicao": "07/12/2026 15:44:24",
+          "lat": -29.2383008,
+          "lon": -51.3350976
         },
-        "distancia_km": 88.4,
+        "distancia_km": 84.1,
         "proximo": false
       },
       {
@@ -53,12 +53,12 @@
         "frete_rs": 412.53,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.18 km de VIDROFORTE IND. E COM. DE VIDRO S/A - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "07/12/2026 15:28:24",
-          "lat": -29.1906368,
-          "lon": -51.2489152
+          "referencia": "1.01 km de 36º BATALHÃO DE POLÍCIA - BRIGADA MILITAR - FARROUPILHA/RS",
+          "data_hora_posicao": "07/12/2026 15:44:24",
+          "lat": -29.2383008,
+          "lon": -51.3350976
         },
-        "distancia_km": 88.4,
+        "distancia_km": 84.1,
         "proximo": false
       }
     ],
@@ -121,6 +121,37 @@
       }
     }
   },
+  "RSL": {
+    "veiculos": [
+      {
+        "manif": "GRU075646-6",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "TQB5A94",
+        "motorista": "NILTON ABEL DA SILVA",
+        "peso_real_kg": 7332.58,
+        "frete_rs": 11074.54,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "0.02 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "07/12/2026 15:42:46",
+          "lat": -23.4705184,
+          "lon": -46.4619104
+        },
+        "distancia_km": 524.5,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Guarulhos": {
+        "peso_kg": 7332.58,
+        "frete_rs": 11074.54,
+        "qtde": 1
+      }
+    }
+  },
   "BRQ": {
     "veiculos": [
       {
@@ -161,10 +192,10 @@
         "frete_rs": 5398.54,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.03 km de POSTO DELTA - MAFRA - MAFRA/SC",
-          "data_hora_posicao": "07/12/2026 15:26:13",
-          "lat": -26.1741568,
-          "lon": -50.0717824
+          "referencia": "10.17 km de POSTO PETROBRAS - TRES BARRAS/SC",
+          "data_hora_posicao": "07/12/2026 15:41:52",
+          "lat": -26.1807616,
+          "lon": -50.225152
         },
         "distancia_km": null,
         "proximo": false
@@ -178,5 +209,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-07T15:32:26"
+  "_gerado_em": "2026-12-07T15:47:28"
 }
