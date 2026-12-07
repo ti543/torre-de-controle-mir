@@ -14,34 +14,19 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "07/12/2026 09:14:32",
-          "lat": -26.887632,
-          "lon": -48.7206816
+          "data_hora_posicao": "07/12/2026 09:28:32",
+          "lat": -26.8876128,
+          "lon": -48.720688
         },
         "distancia_km": 0.0,
         "proximo": true
-      },
-      {
-        "manif": "GRU075584-2",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "FTN2J59",
-        "motorista": "BRUNO KROENKE",
-        "peso_real_kg": 417.27,
-        "frete_rs": 1500.77,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
       }
     ],
     "por_origem": {
       "Guarulhos": {
-        "peso_kg": 8972.77,
-        "frete_rs": 20054.25,
-        "qtde": 2
+        "peso_kg": 8555.5,
+        "frete_rs": 18553.48,
+        "qtde": 1
       }
     }
   },
@@ -91,28 +76,39 @@
       }
     }
   },
-  "POA": {
+  "CXS": {
     "veiculos": [
       {
-        "manif": "ITJ024343-4",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "POA",
-        "dest_city": "PORTO ALEGRE/RS",
-        "placa": "RDY9A53",
-        "motorista": "ONESIO MARTINS",
-        "peso_real_kg": 9468.38,
-        "frete_rs": 19103.26,
-        "grupo_origem": "Itajaí",
+        "manif": "RSL044819-2",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "CXS",
+        "dest_city": "CAXIAS DO SUL/RS",
+        "placa": "RYD5B26",
+        "motorista": "CELIO PEREIRA",
+        "peso_real_kg": 11267.34,
+        "frete_rs": 7714.39,
+        "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.02 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "07/12/2026 09:12:50",
-          "lat": -29.9837335,
-          "lon": -51.1870165
+          "referencia": "0.06 km de EXPRESSO LEOMAR - VACARIA/RS - VACARIA/RS",
+          "data_hora_posicao": "07/12/2026 09:28:24",
+          "lat": -28.525584,
+          "lon": -50.9488672
         },
-        "distancia_km": 0.1,
-        "proximo": true
-      },
+        "distancia_km": null,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Rio do Sul": {
+        "peso_kg": 11267.34,
+        "frete_rs": 7714.39,
+        "qtde": 1
+      }
+    }
+  },
+  "POA": {
+    "veiculos": [
       {
         "manif": "RSL044820-6",
         "origin_unit": "RSL",
@@ -126,9 +122,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.06 km de EXPRESSO LEOMAR - VACARIA/RS - VACARIA/RS",
-          "data_hora_posicao": "07/12/2026 09:15:05",
-          "lat": -28.525504,
-          "lon": -50.9490016
+          "data_hora_posicao": "07/12/2026 09:28:24",
+          "lat": -28.525584,
+          "lon": -50.9488672
         },
         "distancia_km": 163.7,
         "proximo": false
@@ -146,105 +142,18 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.06 km de EXPRESSO LEOMAR - VACARIA/RS - VACARIA/RS",
-          "data_hora_posicao": "07/12/2026 09:15:05",
-          "lat": -28.525504,
-          "lon": -50.9490016
+          "data_hora_posicao": "07/12/2026 09:28:24",
+          "lat": -28.525584,
+          "lon": -50.9488672
         },
         "distancia_km": 163.7,
         "proximo": false
       }
     ],
     "por_origem": {
-      "Itajaí": {
-        "peso_kg": 9468.38,
-        "frete_rs": 19103.26,
-        "qtde": 1
-      },
       "Rio do Sul": {
         "peso_kg": 10407.69,
         "frete_rs": 13919.85,
-        "qtde": 2
-      }
-    }
-  },
-  "CXS": {
-    "veiculos": [
-      {
-        "manif": "RSL044819-2",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "CXS",
-        "dest_city": "CAXIAS DO SUL/RS",
-        "placa": "RYD5B26",
-        "motorista": "CELIO PEREIRA",
-        "peso_real_kg": 11267.34,
-        "frete_rs": 7714.39,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.06 km de EXPRESSO LEOMAR - VACARIA/RS - VACARIA/RS",
-          "data_hora_posicao": "07/12/2026 09:15:05",
-          "lat": -28.525504,
-          "lon": -50.9490016
-        },
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Rio do Sul": {
-        "peso_kg": 11267.34,
-        "frete_rs": 7714.39,
-        "qtde": 1
-      }
-    }
-  },
-  "LGS": {
-    "veiculos": [
-      {
-        "manif": "RSL044826-5",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "LGS",
-        "dest_city": "LAGES/SC",
-        "placa": "SXQ8C23",
-        "motorista": "CLAUDIOMIRO TAVARES DA SILVA",
-        "peso_real_kg": 15170.87,
-        "frete_rs": 12686.91,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "07/12/2026 09:14:33",
-          "lat": -27.8237888,
-          "lon": -50.3627968
-        },
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "RSL044828-1",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "LGS",
-        "dest_city": "LAGES/SC",
-        "placa": "SXQ8C23",
-        "motorista": "CLAUDIOMIRO TAVARES DA SILVA",
-        "peso_real_kg": 433.6,
-        "frete_rs": 1038.7,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "07/12/2026 09:14:33",
-          "lat": -27.8237888,
-          "lon": -50.3627968
-        },
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Rio do Sul": {
-        "peso_kg": 15604.470000000001,
-        "frete_rs": 13725.61,
         "qtde": 2
       }
     }
@@ -263,10 +172,10 @@
         "frete_rs": 5398.54,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.26 km de METAIS FEBRAL EIRELI - JARAGUA DO SUL/SC",
-          "data_hora_posicao": "07/12/2026 09:12:18",
-          "lat": -26.4641088,
-          "lon": -49.1293783
+          "referencia": "1.39 km de DP - CORUPÁ / SC - CORUPA/SC",
+          "data_hora_posicao": "07/12/2026 09:29:15",
+          "lat": -26.4145175,
+          "lon": -49.262189
         },
         "distancia_km": null,
         "proximo": false
@@ -295,7 +204,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "1.06 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
-          "data_hora_posicao": "07/12/2026 09:12:31",
+          "data_hora_posicao": "07/12/2026 09:28:31",
           "lat": -22.8469472,
           "lon": -47.124688
         },
@@ -315,7 +224,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "1.06 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
-          "data_hora_posicao": "07/12/2026 09:12:31",
+          "data_hora_posicao": "07/12/2026 09:28:31",
           "lat": -22.8469472,
           "lon": -47.124688
         },
@@ -335,7 +244,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "1.06 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
-          "data_hora_posicao": "07/12/2026 09:12:31",
+          "data_hora_posicao": "07/12/2026 09:28:31",
           "lat": -22.8469472,
           "lon": -47.124688
         },
@@ -351,5 +260,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-07T09:17:26"
+  "_gerado_em": "2026-12-07T09:32:32"
 }
