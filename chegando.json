@@ -1,100 +1,4 @@
 {
-  "GRU": {
-    "veiculos": [
-      {
-        "manif": "CMP010521-0",
-        "origin_unit": "CMP",
-        "origin_city": "CAMPINAS/SP",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "RXW1A77",
-        "motorista": "FERNANDO DE OLIVEIRA",
-        "peso_real_kg": 1155.65,
-        "frete_rs": 2011.6,
-        "grupo_origem": "Campinas",
-        "posicao_raster": {
-          "referencia": "0.06 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "07/12/2026 13:14:27",
-          "lat": -23.470424,
-          "lon": -46.462688
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "RSL044832-0",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "RXW1A77",
-        "motorista": "FERNANDO DE OLIVEIRA",
-        "peso_real_kg": 7955.18,
-        "frete_rs": 9580.4,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.06 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "07/12/2026 13:14:27",
-          "lat": -23.470424,
-          "lon": -46.462688
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "RSL044834-6",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "RXW1A77",
-        "motorista": "FERNANDO DE OLIVEIRA",
-        "peso_real_kg": 800.0,
-        "frete_rs": 1041.62,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.06 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "07/12/2026 13:14:27",
-          "lat": -23.470424,
-          "lon": -46.462688
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "RSL044835-4",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "RXW1A77",
-        "motorista": "FERNANDO DE OLIVEIRA",
-        "peso_real_kg": 9040.02,
-        "frete_rs": 10948.08,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.06 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "07/12/2026 13:14:27",
-          "lat": -23.470424,
-          "lon": -46.462688
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      }
-    ],
-    "por_origem": {
-      "Campinas": {
-        "peso_kg": 1155.65,
-        "frete_rs": 2011.6,
-        "qtde": 1
-      },
-      "Rio do Sul": {
-        "peso_kg": 17795.2,
-        "frete_rs": 21570.1,
-        "qtde": 3
-      }
-    }
-  },
   "TBO": {
     "veiculos": [
       {
@@ -156,9 +60,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.02 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "07/12/2026 13:14:24",
-          "lat": -29.1464224,
-          "lon": -51.1648096
+          "data_hora_posicao": "07/12/2026 13:28:24",
+          "lat": -29.1464544,
+          "lon": -51.1648224
         },
         "distancia_km": null,
         "proximo": false
@@ -187,9 +91,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.02 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "07/12/2026 13:14:24",
-          "lat": -29.1464224,
-          "lon": -51.1648096
+          "data_hora_posicao": "07/12/2026 13:28:24",
+          "lat": -29.1464544,
+          "lon": -51.1648224
         },
         "distancia_km": 93.1,
         "proximo": false
@@ -207,9 +111,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.02 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "07/12/2026 13:14:24",
-          "lat": -29.1464224,
-          "lon": -51.1648096
+          "data_hora_posicao": "07/12/2026 13:28:24",
+          "lat": -29.1464544,
+          "lon": -51.1648224
         },
         "distancia_km": 93.1,
         "proximo": false
@@ -238,9 +142,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "1.95 km de DELEGACIA DE POLÍCIA CIVIL - RIO NEGRINHO/SC",
-          "data_hora_posicao": "07/12/2026 13:10:29",
-          "lat": -26.2728165,
-          "lon": -49.530744
+          "data_hora_posicao": "07/12/2026 13:30:03",
+          "lat": -26.2728005,
+          "lon": -49.5307721
         },
         "distancia_km": null,
         "proximo": false
@@ -254,5 +158,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-07T13:17:24"
+  "_gerado_em": "2026-12-07T13:32:23"
 }
