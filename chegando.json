@@ -1,70 +1,4 @@
 {
-  "RSL": {
-    "veiculos": [
-      {
-        "manif": "GRU075580-0",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "UMG2C94",
-        "motorista": "FELIPE ALVES DOS SANTOS",
-        "peso_real_kg": 10857.5,
-        "frete_rs": 8921.66,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "07/12/2026 07:45:07",
-          "lat": -27.2060736,
-          "lon": -49.6493152
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "GRU075583-4",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "FWF0J53",
-        "motorista": "MARINO JOSE ODORIZZI",
-        "peso_real_kg": 6218.81,
-        "frete_rs": 12299.32,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "GRU075586-9",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "TPV8F30",
-        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
-        "peso_real_kg": 11051.16,
-        "frete_rs": 12609.05,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "07/12/2026 07:44:10",
-          "lat": -27.2059488,
-          "lon": -49.648896
-        },
-        "distancia_km": 0.1,
-        "proximo": true
-      }
-    ],
-    "por_origem": {
-      "Guarulhos": {
-        "peso_kg": 28127.47,
-        "frete_rs": 33830.03,
-        "qtde": 3
-      }
-    }
-  },
   "ITJ": {
     "veiculos": [
       {
@@ -79,10 +13,10 @@
         "frete_rs": 18553.48,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "07/12/2026 07:44:32",
-          "lat": -26.8873568,
-          "lon": -48.7212384
+          "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "07/12/2026 07:58:57",
+          "lat": -26.8876704,
+          "lon": -48.7206528
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -108,6 +42,32 @@
         "peso_kg": 8972.77,
         "frete_rs": 20054.25,
         "qtde": 2
+      }
+    }
+  },
+  "RSL": {
+    "veiculos": [
+      {
+        "manif": "GRU075583-4",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "FWF0J53",
+        "motorista": "MARINO JOSE ODORIZZI",
+        "peso_real_kg": 6218.81,
+        "frete_rs": 12299.32,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Guarulhos": {
+        "peso_kg": 6218.81,
+        "frete_rs": 12299.32,
+        "qtde": 1
       }
     }
   },
@@ -171,10 +131,10 @@
         "frete_rs": 19103.26,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.03 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "07/12/2026 07:42:14",
-          "lat": -29.9837655,
-          "lon": -51.1871483
+          "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
+          "data_hora_posicao": "07/12/2026 07:57:22",
+          "lat": -29.9836138,
+          "lon": -51.1871505
         },
         "distancia_km": 0.1,
         "proximo": true
@@ -278,10 +238,10 @@
         "frete_rs": 12686.91,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "2.47 km de VOSSKO DO BRASIL ALIMENTOS CONGELADOS LTDA - LAGES/SC",
-          "data_hora_posicao": "07/12/2026 07:44:33",
-          "lat": -27.7299488,
-          "lon": -50.336032
+          "referencia": "0.52 km de COMERCIAL GERDAU LTDA - LAGES/SC",
+          "data_hora_posicao": "07/12/2026 07:59:39",
+          "lat": -27.8238144,
+          "lon": -50.3623808
         },
         "distancia_km": null,
         "proximo": false
@@ -298,10 +258,10 @@
         "frete_rs": 1038.7,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "2.47 km de VOSSKO DO BRASIL ALIMENTOS CONGELADOS LTDA - LAGES/SC",
-          "data_hora_posicao": "07/12/2026 07:44:33",
-          "lat": -27.7299488,
-          "lon": -50.336032
+          "referencia": "0.52 km de COMERCIAL GERDAU LTDA - LAGES/SC",
+          "data_hora_posicao": "07/12/2026 07:59:39",
+          "lat": -27.8238144,
+          "lon": -50.3623808
         },
         "distancia_km": null,
         "proximo": false
@@ -329,10 +289,10 @@
         "frete_rs": 5398.54,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "4.08 km de 7ªRPM/GEIN/2ªCIA 2ª COMPANHIA - TIMBO/SC",
-          "data_hora_posicao": "07/12/2026 07:39:47",
-          "lat": -26.8052995,
-          "lon": -49.2494696
+          "referencia": "0.84 km de BOSCH REXROTH LTDA - POMERODE/SC",
+          "data_hora_posicao": "07/12/2026 07:56:06",
+          "lat": -26.7227891,
+          "lon": -49.1806351
         },
         "distancia_km": null,
         "proximo": false
@@ -361,7 +321,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "1.06 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
-          "data_hora_posicao": "07/12/2026 07:41:52",
+          "data_hora_posicao": "07/12/2026 07:58:55",
           "lat": -22.84684,
           "lon": -47.1246944
         },
@@ -381,7 +341,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "1.06 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
-          "data_hora_posicao": "07/12/2026 07:41:52",
+          "data_hora_posicao": "07/12/2026 07:58:55",
           "lat": -22.84684,
           "lon": -47.1246944
         },
@@ -401,7 +361,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "1.06 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
-          "data_hora_posicao": "07/12/2026 07:41:52",
+          "data_hora_posicao": "07/12/2026 07:58:55",
           "lat": -22.84684,
           "lon": -47.1246944
         },
@@ -417,5 +377,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-07T07:47:23"
+  "_gerado_em": "2026-12-07T08:02:29"
 }
