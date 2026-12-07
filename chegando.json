@@ -1,4 +1,80 @@
 {
+  "POA": {
+    "veiculos": [
+      {
+        "manif": "CXS002267-5",
+        "origin_unit": "CXS",
+        "origin_city": "CAXIAS DO SUL/RS",
+        "dest_unit": "POA",
+        "dest_city": "PORTO ALEGRE/RS",
+        "placa": "RYD5B26",
+        "motorista": "CELIO PEREIRA",
+        "peso_real_kg": 130.0,
+        "frete_rs": 119.71,
+        "grupo_origem": "Caxias do Sul / Lages",
+        "posicao_raster": {
+          "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "07/12/2026 14:28:24",
+          "lat": -29.1463456,
+          "lon": -51.16488
+        },
+        "distancia_km": 93.1,
+        "proximo": false
+      },
+      {
+        "manif": "RSL044820-6",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "POA",
+        "dest_city": "PORTO ALEGRE/RS",
+        "placa": "RYD5B26",
+        "motorista": "CELIO PEREIRA",
+        "peso_real_kg": 10057.01,
+        "frete_rs": 13507.32,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "07/12/2026 14:28:24",
+          "lat": -29.1463456,
+          "lon": -51.16488
+        },
+        "distancia_km": 93.1,
+        "proximo": false
+      },
+      {
+        "manif": "RSL044821-4",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "POA",
+        "dest_city": "PORTO ALEGRE/RS",
+        "placa": "RYD5B26",
+        "motorista": "CELIO PEREIRA",
+        "peso_real_kg": 350.68,
+        "frete_rs": 412.53,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "07/12/2026 14:28:24",
+          "lat": -29.1463456,
+          "lon": -51.16488
+        },
+        "distancia_km": 93.1,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Caxias do Sul / Lages": {
+        "peso_kg": 130.0,
+        "frete_rs": 119.71,
+        "qtde": 1
+      },
+      "Rio do Sul": {
+        "peso_kg": 10407.69,
+        "frete_rs": 13919.85,
+        "qtde": 2
+      }
+    }
+  },
   "TBO": {
     "veiculos": [
       {
@@ -45,85 +121,34 @@
       }
     }
   },
-  "CXS": {
+  "ITJ": {
     "veiculos": [
       {
-        "manif": "RSL044819-2",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "CXS",
-        "dest_city": "CAXIAS DO SUL/RS",
-        "placa": "RYD5B26",
-        "motorista": "CELIO PEREIRA",
-        "peso_real_kg": 11267.34,
-        "frete_rs": 7714.39,
-        "grupo_origem": "Rio do Sul",
+        "manif": "GRU075645-8",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "RDW1H87",
+        "motorista": "NILSON PORTO",
+        "peso_real_kg": 1120.0,
+        "frete_rs": 1700.01,
+        "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "07/12/2026 14:14:24",
-          "lat": -29.1463744,
-          "lon": -51.164848
+          "referencia": "0.01 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "07/12/2026 14:27:50",
+          "lat": -26.8874593,
+          "lon": -48.7209691
         },
-        "distancia_km": null,
-        "proximo": false
+        "distancia_km": 0.0,
+        "proximo": true
       }
     ],
     "por_origem": {
-      "Rio do Sul": {
-        "peso_kg": 11267.34,
-        "frete_rs": 7714.39,
+      "Guarulhos": {
+        "peso_kg": 1120.0,
+        "frete_rs": 1700.01,
         "qtde": 1
-      }
-    }
-  },
-  "POA": {
-    "veiculos": [
-      {
-        "manif": "RSL044820-6",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "POA",
-        "dest_city": "PORTO ALEGRE/RS",
-        "placa": "RYD5B26",
-        "motorista": "CELIO PEREIRA",
-        "peso_real_kg": 10057.01,
-        "frete_rs": 13507.32,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "07/12/2026 14:14:24",
-          "lat": -29.1463744,
-          "lon": -51.164848
-        },
-        "distancia_km": 93.1,
-        "proximo": false
-      },
-      {
-        "manif": "RSL044821-4",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "POA",
-        "dest_city": "PORTO ALEGRE/RS",
-        "placa": "RYD5B26",
-        "motorista": "CELIO PEREIRA",
-        "peso_real_kg": 350.68,
-        "frete_rs": 412.53,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "07/12/2026 14:14:24",
-          "lat": -29.1463744,
-          "lon": -51.164848
-        },
-        "distancia_km": 93.1,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Rio do Sul": {
-        "peso_kg": 10407.69,
-        "frete_rs": 13919.85,
-        "qtde": 2
       }
     }
   },
@@ -141,10 +166,10 @@
         "frete_rs": 5398.54,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.59 km de 23ºBPM/3ªCIA - 3ª COMPANHIA - RIO NEGRINHO/SC",
-          "data_hora_posicao": "07/12/2026 14:13:06",
-          "lat": -26.2533063,
-          "lon": -49.5306463
+          "referencia": "1.24 km de PÁTIO GILSON HANTSCHEL - RIO NEGRINHO/SC",
+          "data_hora_posicao": "07/12/2026 14:18:41",
+          "lat": -26.2743751,
+          "lon": -49.5674978
         },
         "distancia_km": null,
         "proximo": false
@@ -158,5 +183,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-07T14:17:37"
+  "_gerado_em": "2026-12-07T14:32:28"
 }
