@@ -13,12 +13,12 @@
         "frete_rs": 4714.18,
         "grupo_origem": "Brusque",
         "posicao_raster": {
-          "referencia": "0.59 km de TSG- TRANSPORTES SILVEIRA GOMES LTDA - ITAPECERICA DA SERRA/SP",
-          "data_hora_posicao": "08/12/2026 15:29:57",
-          "lat": -23.740696,
-          "lon": -46.8979424
+          "referencia": "1.82 km de TSG- TRANSPORTES SILVEIRA GOMES LTDA - ITAPECERICA DA SERRA/SP",
+          "data_hora_posicao": "08/12/2026 15:43:57",
+          "lat": -23.7301088,
+          "lon": -46.8942496
         },
-        "distancia_km": 53.6,
+        "distancia_km": 52.6,
         "proximo": false
       },
       {
@@ -33,12 +33,12 @@
         "frete_rs": 19644.76,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.59 km de TSG- TRANSPORTES SILVEIRA GOMES LTDA - ITAPECERICA DA SERRA/SP",
-          "data_hora_posicao": "08/12/2026 15:29:57",
-          "lat": -23.740696,
-          "lon": -46.8979424
+          "referencia": "1.82 km de TSG- TRANSPORTES SILVEIRA GOMES LTDA - ITAPECERICA DA SERRA/SP",
+          "data_hora_posicao": "08/12/2026 15:43:57",
+          "lat": -23.7301088,
+          "lon": -46.8942496
         },
-        "distancia_km": 53.6,
+        "distancia_km": 52.6,
         "proximo": false
       }
     ],
@@ -116,11 +116,31 @@
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
           "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "08/12/2026 15:29:31",
+          "data_hora_posicao": "08/12/2026 15:45:31",
           "lat": -27.8238043,
           "lon": -50.362977
         },
         "distancia_km": 98.3,
+        "proximo": false
+      },
+      {
+        "manif": "JCB000022-1",
+        "origin_unit": "JCB",
+        "origin_city": "JOACABA/SC",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "RXU6I96",
+        "motorista": "RENATO REIS RIBEIRO",
+        "peso_real_kg": 299.7,
+        "frete_rs": 519.6,
+        "grupo_origem": "JCB",
+        "posicao_raster": {
+          "referencia": "0.05 km de REUNIDAS TURISMO S/A - JB1 - JOACABA/SC",
+          "data_hora_posicao": "08/12/2026 15:43:35",
+          "lat": -27.1844708,
+          "lon": -51.5197461
+        },
+        "distancia_km": 185.0,
         "proximo": false
       },
       {
@@ -136,7 +156,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "08/12/2026 15:29:31",
+          "data_hora_posicao": "08/12/2026 15:45:31",
           "lat": -27.8238043,
           "lon": -50.362977
         },
@@ -150,121 +170,14 @@
         "frete_rs": 4785.81,
         "qtde": 1
       },
+      "JCB": {
+        "peso_kg": 299.7,
+        "frete_rs": 519.6,
+        "qtde": 1
+      },
       "Porto Alegre": {
         "peso_kg": 3211.75,
         "frete_rs": 3180.3,
-        "qtde": 1
-      }
-    }
-  },
-  "TBO": {
-    "veiculos": [
-      {
-        "manif": "GRU075651-2",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "TBO",
-        "dest_city": "TIMBO/SC",
-        "placa": "RXT2B48",
-        "motorista": "ANDRE FILIPI HOLLER",
-        "peso_real_kg": 686.37,
-        "frete_rs": 542.27,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "08/12/2026 15:28:28",
-          "lat": -27.20608,
-          "lon": -49.6492933333333
-        },
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "ITJ024362-1",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "TBO",
-        "dest_city": "TIMBO/SC",
-        "placa": "RKX5I33",
-        "motorista": "REGINALDO ALAN ROHWEDER",
-        "peso_real_kg": 523.04,
-        "frete_rs": 768.61,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "ITJ024363-9",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "TBO",
-        "dest_city": "TIMBO/SC",
-        "placa": "RKX5I33",
-        "motorista": "REGINALDO ALAN ROHWEDER",
-        "peso_real_kg": 544.16,
-        "frete_rs": 400.08,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "RSL044872-9",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "TBO",
-        "dest_city": "TIMBO/SC",
-        "placa": "MBR6B68",
-        "motorista": "VALDINEI PINHEIRO",
-        "peso_real_kg": 119.18,
-        "frete_rs": 220.85,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Guarulhos": {
-        "peso_kg": 686.37,
-        "frete_rs": 542.27,
-        "qtde": 1
-      },
-      "Itajaí": {
-        "peso_kg": 1067.1999999999998,
-        "frete_rs": 1168.69,
-        "qtde": 2
-      },
-      "Rio do Sul": {
-        "peso_kg": 119.18,
-        "frete_rs": 220.85,
-        "qtde": 1
-      }
-    }
-  },
-  "ARR": {
-    "veiculos": [
-      {
-        "manif": "ITJ024356-6",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "ARR",
-        "dest_city": "ARARANGUA/SC",
-        "placa": "OKD7820",
-        "motorista": "RHUAN RODRIGO ROMAN",
-        "peso_real_kg": 931.08,
-        "frete_rs": 2244.21,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Itajaí": {
-        "peso_kg": 931.08,
-        "frete_rs": 2244.21,
         "qtde": 1
       }
     }
@@ -284,7 +197,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.73 km de HIPERMERCADO KOCH - BRUSQUE/SC",
-          "data_hora_posicao": "08/12/2026 15:29:40",
+          "data_hora_posicao": "08/12/2026 15:43:40",
           "lat": -27.0965344,
           "lon": -48.9307392
         },
@@ -314,12 +227,12 @@
         "frete_rs": 3447.93,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.54 km de TFL DO BRASIL - SAO LEOPOLDO/RS",
-          "data_hora_posicao": "08/12/2026 15:28:31",
-          "lat": -29.7724736,
-          "lon": -51.1541792
+          "referencia": "3.43 km de MATRIZ HB TRANSPORTES - NOVA SANTA RITA/RS",
+          "data_hora_posicao": "08/12/2026 15:44:31",
+          "lat": -29.9071584,
+          "lon": -51.2440608
         },
-        "distancia_km": 23.7,
+        "distancia_km": 10.1,
         "proximo": true
       }
     ],
@@ -331,5 +244,31 @@
       }
     }
   },
-  "_gerado_em": "2026-12-08T15:32:30"
+  "TBO": {
+    "veiculos": [
+      {
+        "manif": "RSL044872-9",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "TBO",
+        "dest_city": "TIMBO/SC",
+        "placa": "MBR6B68",
+        "motorista": "VALDINEI PINHEIRO",
+        "peso_real_kg": 119.18,
+        "frete_rs": 220.85,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Rio do Sul": {
+        "peso_kg": 119.18,
+        "frete_rs": 220.85,
+        "qtde": 1
+      }
+    }
+  },
+  "_gerado_em": "2026-12-08T15:47:33"
 }
