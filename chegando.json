@@ -13,12 +13,12 @@
         "frete_rs": 4714.18,
         "grupo_origem": "Brusque",
         "posicao_raster": {
-          "referencia": "0.25 km de JN - PNEUS E RODAS - SAO PAULO/SP",
-          "data_hora_posicao": "08/12/2026 18:59:57",
-          "lat": -23.5459344,
-          "lon": -46.4467776
+          "referencia": "0.1 km de TREND PARK ESTACIONAMENTO CAMINHÕES - GUARULHOS/SP",
+          "data_hora_posicao": "08/12/2026 19:15:10",
+          "lat": -23.4792272,
+          "lon": -46.4685792
         },
-        "distancia_km": 8.5,
+        "distancia_km": 1.2,
         "proximo": true
       },
       {
@@ -33,12 +33,12 @@
         "frete_rs": 11880.82,
         "grupo_origem": "Campinas",
         "posicao_raster": {
-          "referencia": "1.06 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
-          "data_hora_posicao": "08/12/2026 18:54:47",
-          "lat": -22.84696,
-          "lon": -47.1247466666667
+          "referencia": "0.19 km de POLICIA MILITAR - CAMPINAS/SP",
+          "data_hora_posicao": "08/12/2026 19:14:43",
+          "lat": -22.8439466666667,
+          "lon": -47.068
         },
-        "distancia_km": 96.9,
+        "distancia_km": 93.2,
         "proximo": false
       },
       {
@@ -53,12 +53,12 @@
         "frete_rs": 8246.76,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.02 km de FILIAL MIRIN - CURITIBA/PR",
-          "data_hora_posicao": "08/12/2026 18:58:28",
-          "lat": -25.5278784,
-          "lon": -49.2956
+          "referencia": "0.15 km de POSTO PINHEIROS SHELL - CURITIBA/PR",
+          "data_hora_posicao": "08/12/2026 19:14:28",
+          "lat": -25.5246144,
+          "lon": -49.2961152
         },
-        "distancia_km": 366.8,
+        "distancia_km": 366.6,
         "proximo": false
       },
       {
@@ -73,12 +73,12 @@
         "frete_rs": 435.0,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.02 km de FILIAL MIRIN - CURITIBA/PR",
-          "data_hora_posicao": "08/12/2026 18:58:28",
-          "lat": -25.5278784,
-          "lon": -49.2956
+          "referencia": "0.15 km de POSTO PINHEIROS SHELL - CURITIBA/PR",
+          "data_hora_posicao": "08/12/2026 19:14:28",
+          "lat": -25.5246144,
+          "lon": -49.2961152
         },
-        "distancia_km": 366.8,
+        "distancia_km": 366.6,
         "proximo": false
       },
       {
@@ -93,12 +93,12 @@
         "frete_rs": 19644.76,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.25 km de JN - PNEUS E RODAS - SAO PAULO/SP",
-          "data_hora_posicao": "08/12/2026 18:59:57",
-          "lat": -23.5459344,
-          "lon": -46.4467776
+          "referencia": "0.1 km de TREND PARK ESTACIONAMENTO CAMINHÕES - GUARULHOS/SP",
+          "data_hora_posicao": "08/12/2026 19:15:10",
+          "lat": -23.4792272,
+          "lon": -46.4685792
         },
-        "distancia_km": 8.5,
+        "distancia_km": 1.2,
         "proximo": true
       },
       {
@@ -113,12 +113,12 @@
         "frete_rs": 17849.6,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "3.4 km de POSTO SCUSSEL - IBIRAMA/SC",
-          "data_hora_posicao": "08/12/2026 19:00:25",
-          "lat": -27.0904416,
-          "lon": -49.5205536
+          "referencia": "4.44 km de POSTO PILÃO - IBIRAMA - IBIRAMA/SC",
+          "data_hora_posicao": "08/12/2026 19:13:33",
+          "lat": -27.0794656,
+          "lon": -49.4387104
         },
-        "distancia_km": 506.5,
+        "distancia_km": 500.6,
         "proximo": false
       },
       {
@@ -184,13 +184,13 @@
         "frete_rs": 8388.11,
         "grupo_origem": "Brusque",
         "posicao_raster": {
-          "referencia": "0.73 km de HIPERMERCADO KOCH - BRUSQUE/SC",
-          "data_hora_posicao": "08/12/2026 18:59:40",
-          "lat": -27.0965344,
-          "lon": -48.9307392
+          "referencia": "0.83 km de REUNIDAS TRANSP. ROD. DE CARGAS S/A - BRUSQUE/SC",
+          "data_hora_posicao": "08/12/2026 19:14:46",
+          "lat": -27.087024,
+          "lon": -48.9098016
         },
-        "distancia_km": 31.2,
-        "proximo": false
+        "distancia_km": 29.0,
+        "proximo": true
       },
       {
         "manif": "CRC000405-7",
@@ -205,6 +205,26 @@
         "grupo_origem": "CRC",
         "posicao_raster": null,
         "distancia_km": null,
+        "proximo": false
+      },
+      {
+        "manif": "CTB013760-0",
+        "origin_unit": "CTB",
+        "origin_city": "CURITIBA/PR",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "SXM8A25",
+        "motorista": "CLAUDIOMIRO CORREA",
+        "peso_real_kg": 3399.48,
+        "frete_rs": 3195.45,
+        "grupo_origem": "Curitiba",
+        "posicao_raster": {
+          "referencia": "0.1 km de A.J. FUCHS TRANSPORTES LTDA (MATRIZ) - JF TRANSPORTES - CURITIBA/PR",
+          "data_hora_posicao": "08/12/2026 19:14:09",
+          "lat": -25.5264128,
+          "lon": -49.2958976
+        },
+        "distancia_km": 161.8,
         "proximo": false
       },
       {
@@ -234,6 +254,11 @@
         "frete_rs": 578.23,
         "qtde": 1
       },
+      "Curitiba": {
+        "peso_kg": 3399.48,
+        "frete_rs": 3195.45,
+        "qtde": 1
+      },
       "TUB": {
         "peso_kg": 2214.87,
         "frete_rs": 3218.51,
@@ -243,6 +268,26 @@
   },
   "RSL": {
     "veiculos": [
+      {
+        "manif": "CTB013761-8",
+        "origin_unit": "CTB",
+        "origin_city": "CURITIBA/PR",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "SXM8A25",
+        "motorista": "CLAUDIOMIRO CORREA",
+        "peso_real_kg": 3432.94,
+        "frete_rs": 2483.05,
+        "grupo_origem": "Curitiba",
+        "posicao_raster": {
+          "referencia": "0.1 km de A.J. FUCHS TRANSPORTES LTDA (MATRIZ) - JF TRANSPORTES - CURITIBA/PR",
+          "data_hora_posicao": "08/12/2026 19:14:09",
+          "lat": -25.5264128,
+          "lon": -49.2958976
+        },
+        "distancia_km": 190.1,
+        "proximo": false
+      },
       {
         "manif": "CXS002269-1",
         "origin_unit": "CXS",
@@ -255,12 +300,12 @@
         "frete_rs": 4785.81,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "1.55 km de POSTO 300 - PONTE ALTA/SC",
-          "data_hora_posicao": "08/12/2026 19:00:22",
-          "lat": -27.4845696,
-          "lon": -50.3777156
+          "referencia": "0.45 km de POSTO SERRANO 04 - PONTE ALTA/SC",
+          "data_hora_posicao": "08/12/2026 19:12:48",
+          "lat": -27.398272,
+          "lon": -50.4242944
         },
-        "distancia_km": 78.3,
+        "distancia_km": 79.5,
         "proximo": false
       },
       {
@@ -275,12 +320,12 @@
         "frete_rs": 6041.78,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.63 km de 36° BATALHÃO DE POLÍCIA MILITAR - EMBU DAS ARTES/SP",
-          "data_hora_posicao": "08/12/2026 19:00:08",
-          "lat": -23.64611,
-          "lon": -46.8305916666667
+          "referencia": "0.42 km de COLETA MAIS AMIGAS - EMBU DAS ARTES/SP",
+          "data_hora_posicao": "08/12/2026 19:14:08",
+          "lat": -23.6325816666667,
+          "lon": -46.8312183333333
         },
-        "distancia_km": 486.6,
+        "distancia_km": 487.8,
         "proximo": false
       },
       {
@@ -315,12 +360,12 @@
         "frete_rs": 2309.19,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "1.55 km de POSTO 300 - PONTE ALTA/SC",
-          "data_hora_posicao": "08/12/2026 19:00:22",
-          "lat": -27.4845696,
-          "lon": -50.3777156
+          "referencia": "0.45 km de POSTO SERRANO 04 - PONTE ALTA/SC",
+          "data_hora_posicao": "08/12/2026 19:12:48",
+          "lat": -27.398272,
+          "lon": -50.4242944
         },
-        "distancia_km": 78.3,
+        "distancia_km": 79.5,
         "proximo": false
       },
       {
@@ -335,12 +380,12 @@
         "frete_rs": 3180.3,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "1.55 km de POSTO 300 - PONTE ALTA/SC",
-          "data_hora_posicao": "08/12/2026 19:00:22",
-          "lat": -27.4845696,
-          "lon": -50.3777156
+          "referencia": "0.45 km de POSTO SERRANO 04 - PONTE ALTA/SC",
+          "data_hora_posicao": "08/12/2026 19:12:48",
+          "lat": -27.398272,
+          "lon": -50.4242944
         },
-        "distancia_km": 78.3,
+        "distancia_km": 79.5,
         "proximo": false
       },
       {
@@ -355,12 +400,12 @@
         "frete_rs": 4118.81,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "08/12/2026 19:00:05",
-          "lat": -29.9834016,
-          "lon": -51.1868928
+          "referencia": "1.41 km de COMERCIAL ZAFFARI - LOJA 54 - CANOAS/RS",
+          "data_hora_posicao": "08/12/2026 19:14:05",
+          "lat": -29.938112,
+          "lon": -51.2068
         },
-        "distancia_km": 343.3,
+        "distancia_km": 339.7,
         "proximo": false
       },
       {
@@ -380,6 +425,11 @@
       }
     ],
     "por_origem": {
+      "Curitiba": {
+        "peso_kg": 3432.94,
+        "frete_rs": 2483.05,
+        "qtde": 1
+      },
       "Caxias do Sul / Lages": {
         "peso_kg": 4483.27,
         "frete_rs": 7095.0,
@@ -421,10 +471,10 @@
         "frete_rs": 116.93,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "08/12/2026 19:00:05",
-          "lat": -29.9834016,
-          "lon": -51.1868928
+          "referencia": "1.41 km de COMERCIAL ZAFFARI - LOJA 54 - CANOAS/RS",
+          "data_hora_posicao": "08/12/2026 19:14:05",
+          "lat": -29.938112,
+          "lon": -51.2068
         },
         "distancia_km": null,
         "proximo": false
@@ -452,10 +502,10 @@
         "frete_rs": 405.61,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "08/12/2026 19:00:05",
-          "lat": -29.9834016,
-          "lon": -51.1868928
+          "referencia": "1.41 km de COMERCIAL ZAFFARI - LOJA 54 - CANOAS/RS",
+          "data_hora_posicao": "08/12/2026 19:14:05",
+          "lat": -29.938112,
+          "lon": -51.2068
         },
         "distancia_km": null,
         "proximo": false
@@ -484,7 +534,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "08/12/2026 18:58:31",
+          "data_hora_posicao": "08/12/2026 19:14:31",
           "lat": -29.9833632,
           "lon": -51.186576
         },
@@ -500,5 +550,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-08T19:02:28"
+  "_gerado_em": "2026-12-08T19:17:27"
 }
