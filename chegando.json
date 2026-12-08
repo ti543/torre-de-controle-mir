@@ -13,12 +13,12 @@
         "frete_rs": 4714.18,
         "grupo_origem": "Brusque",
         "posicao_raster": {
-          "referencia": "0.15 km de 2 CIA 28BPM - SAO PAULO/SP",
-          "data_hora_posicao": "08/12/2026 18:43:57",
-          "lat": -23.5787424,
-          "lon": -46.4429184
+          "referencia": "0.25 km de JN - PNEUS E RODAS - SAO PAULO/SP",
+          "data_hora_posicao": "08/12/2026 18:59:57",
+          "lat": -23.5459344,
+          "lon": -46.4467776
         },
-        "distancia_km": 12.2,
+        "distancia_km": 8.5,
         "proximo": true
       },
       {
@@ -33,10 +33,10 @@
         "frete_rs": 11880.82,
         "grupo_origem": "Campinas",
         "posicao_raster": {
-          "referencia": "1.07 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
-          "data_hora_posicao": "08/12/2026 18:44:47",
-          "lat": -22.8469333333333,
-          "lon": -47.1248
+          "referencia": "1.06 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
+          "data_hora_posicao": "08/12/2026 18:54:47",
+          "lat": -22.84696,
+          "lon": -47.1247466666667
         },
         "distancia_km": 96.9,
         "proximo": false
@@ -53,10 +53,10 @@
         "frete_rs": 8246.76,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.01 km de FILIAL MIRIN - CURITIBA/PR",
-          "data_hora_posicao": "08/12/2026 18:44:28",
-          "lat": -25.527912,
-          "lon": -49.2956096
+          "referencia": "0.02 km de FILIAL MIRIN - CURITIBA/PR",
+          "data_hora_posicao": "08/12/2026 18:58:28",
+          "lat": -25.5278784,
+          "lon": -49.2956
         },
         "distancia_km": 366.8,
         "proximo": false
@@ -73,10 +73,10 @@
         "frete_rs": 435.0,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.01 km de FILIAL MIRIN - CURITIBA/PR",
-          "data_hora_posicao": "08/12/2026 18:44:28",
-          "lat": -25.527912,
-          "lon": -49.2956096
+          "referencia": "0.02 km de FILIAL MIRIN - CURITIBA/PR",
+          "data_hora_posicao": "08/12/2026 18:58:28",
+          "lat": -25.5278784,
+          "lon": -49.2956
         },
         "distancia_km": 366.8,
         "proximo": false
@@ -93,12 +93,12 @@
         "frete_rs": 19644.76,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.15 km de 2 CIA 28BPM - SAO PAULO/SP",
-          "data_hora_posicao": "08/12/2026 18:43:57",
-          "lat": -23.5787424,
-          "lon": -46.4429184
+          "referencia": "0.25 km de JN - PNEUS E RODAS - SAO PAULO/SP",
+          "data_hora_posicao": "08/12/2026 18:59:57",
+          "lat": -23.5459344,
+          "lon": -46.4467776
         },
-        "distancia_km": 12.2,
+        "distancia_km": 8.5,
         "proximo": true
       },
       {
@@ -113,12 +113,12 @@
         "frete_rs": 17849.6,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.19 km de CONCESSIONARIA VOLVO - RIO DO SUL/SC",
-          "data_hora_posicao": "08/12/2026 18:43:33",
-          "lat": -27.177152,
-          "lon": -49.5930528
+          "referencia": "3.4 km de POSTO SCUSSEL - IBIRAMA/SC",
+          "data_hora_posicao": "08/12/2026 19:00:25",
+          "lat": -27.0904416,
+          "lon": -49.5205536
         },
-        "distancia_km": 518.5,
+        "distancia_km": 506.5,
         "proximo": false
       },
       {
@@ -173,6 +173,26 @@
   "ITJ": {
     "veiculos": [
       {
+        "manif": "BRQ000784-6",
+        "origin_unit": "BRQ",
+        "origin_city": "BRUSQUE/SC",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "UMG2C94",
+        "motorista": "FELIPE ALVES DOS SANTOS",
+        "peso_real_kg": 7850.9,
+        "frete_rs": 8388.11,
+        "grupo_origem": "Brusque",
+        "posicao_raster": {
+          "referencia": "0.73 km de HIPERMERCADO KOCH - BRUSQUE/SC",
+          "data_hora_posicao": "08/12/2026 18:59:40",
+          "lat": -27.0965344,
+          "lon": -48.9307392
+        },
+        "distancia_km": 31.2,
+        "proximo": false
+      },
+      {
         "manif": "CRC000405-7",
         "origin_unit": "CRC",
         "origin_city": "ICARA/SC",
@@ -204,6 +224,11 @@
       }
     ],
     "por_origem": {
+      "Brusque": {
+        "peso_kg": 7850.9,
+        "frete_rs": 8388.11,
+        "qtde": 1
+      },
       "CRC": {
         "peso_kg": 387.96,
         "frete_rs": 578.23,
@@ -230,12 +255,12 @@
         "frete_rs": 4785.81,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "1.52 km de POLÍCIA MILITAR DO ESTADO DE SANTA CATARINA - CORREIA PINTO/SC",
-          "data_hora_posicao": "08/12/2026 18:43:43",
-          "lat": -27.6203451,
-          "lon": -50.3445956
+          "referencia": "1.55 km de POSTO 300 - PONTE ALTA/SC",
+          "data_hora_posicao": "08/12/2026 19:00:22",
+          "lat": -27.4845696,
+          "lon": -50.3777156
         },
-        "distancia_km": 82.6,
+        "distancia_km": 78.3,
         "proximo": false
       },
       {
@@ -250,12 +275,12 @@
         "frete_rs": 6041.78,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "1.59 km de ATACADÃO - ITAPECERICA DA SERRA - ITAPECERICA DA SERRA/SP",
-          "data_hora_posicao": "08/12/2026 18:45:03",
-          "lat": -23.6805683333333,
-          "lon": -46.8203466666667
+          "referencia": "0.63 km de 36° BATALHÃO DE POLÍCIA MILITAR - EMBU DAS ARTES/SP",
+          "data_hora_posicao": "08/12/2026 19:00:08",
+          "lat": -23.64611,
+          "lon": -46.8305916666667
         },
-        "distancia_km": 484.1,
+        "distancia_km": 486.6,
         "proximo": false
       },
       {
@@ -271,7 +296,7 @@
         "grupo_origem": "JCB",
         "posicao_raster": {
           "referencia": "1.15 km de BRAGAGNOLO - PAPEL E EMBALAGENS - FAXINAL DOS GUEDES/SC",
-          "data_hora_posicao": "08/12/2026 17:57:11",
+          "data_hora_posicao": "08/12/2026 18:57:11",
           "lat": -26.7810048,
           "lon": -52.195072
         },
@@ -290,12 +315,12 @@
         "frete_rs": 2309.19,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "1.52 km de POLÍCIA MILITAR DO ESTADO DE SANTA CATARINA - CORREIA PINTO/SC",
-          "data_hora_posicao": "08/12/2026 18:43:43",
-          "lat": -27.6203451,
-          "lon": -50.3445956
+          "referencia": "1.55 km de POSTO 300 - PONTE ALTA/SC",
+          "data_hora_posicao": "08/12/2026 19:00:22",
+          "lat": -27.4845696,
+          "lon": -50.3777156
         },
-        "distancia_km": 82.6,
+        "distancia_km": 78.3,
         "proximo": false
       },
       {
@@ -310,12 +335,12 @@
         "frete_rs": 3180.3,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "1.52 km de POLÍCIA MILITAR DO ESTADO DE SANTA CATARINA - CORREIA PINTO/SC",
-          "data_hora_posicao": "08/12/2026 18:43:43",
-          "lat": -27.6203451,
-          "lon": -50.3445956
+          "referencia": "1.55 km de POSTO 300 - PONTE ALTA/SC",
+          "data_hora_posicao": "08/12/2026 19:00:22",
+          "lat": -27.4845696,
+          "lon": -50.3777156
         },
-        "distancia_km": 82.6,
+        "distancia_km": 78.3,
         "proximo": false
       },
       {
@@ -331,11 +356,11 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "08/12/2026 18:44:05",
-          "lat": -29.9834496,
-          "lon": -51.1868896
+          "data_hora_posicao": "08/12/2026 19:00:05",
+          "lat": -29.9834016,
+          "lon": -51.1868928
         },
-        "distancia_km": 343.4,
+        "distancia_km": 343.3,
         "proximo": false
       },
       {
@@ -397,9 +422,9 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "08/12/2026 18:44:05",
-          "lat": -29.9834496,
-          "lon": -51.1868896
+          "data_hora_posicao": "08/12/2026 19:00:05",
+          "lat": -29.9834016,
+          "lon": -51.1868928
         },
         "distancia_km": null,
         "proximo": false
@@ -428,9 +453,9 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "08/12/2026 18:44:05",
-          "lat": -29.9834496,
-          "lon": -51.1868896
+          "data_hora_posicao": "08/12/2026 19:00:05",
+          "lat": -29.9834016,
+          "lon": -51.1868928
         },
         "distancia_km": null,
         "proximo": false
@@ -459,7 +484,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "08/12/2026 18:44:31",
+          "data_hora_posicao": "08/12/2026 18:58:31",
           "lat": -29.9833632,
           "lon": -51.186576
         },
@@ -475,5 +500,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-08T18:47:30"
+  "_gerado_em": "2026-12-08T19:02:28"
 }
