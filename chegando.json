@@ -13,12 +13,12 @@
         "frete_rs": 4714.18,
         "grupo_origem": "Brusque",
         "posicao_raster": {
-          "referencia": "0.58 km de 25º  BATALHAO DA POLICIA MILITAR - SAO LOURENCO DA SERRA/SP",
-          "data_hora_posicao": "08/12/2026 13:27:57",
-          "lat": -23.861232,
-          "lon": -46.9466272
+          "referencia": "2.77 km de PEDAGIO - SAO LOURENCO DA SERRA - SAO LOURENCO DA SERRA/SP",
+          "data_hora_posicao": "08/12/2026 13:43:57",
+          "lat": -23.8111488,
+          "lon": -46.9230624
         },
-        "distancia_km": 65.7,
+        "distancia_km": 60.3,
         "proximo": false
       },
       {
@@ -33,12 +33,12 @@
         "frete_rs": 11882.05,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.19 km de CONCESSIONARIA VOLVO - SAO PAULO/SP",
-          "data_hora_posicao": "08/12/2026 13:30:05",
-          "lat": -23.5089104,
-          "lon": -46.7015008
+          "referencia": "0.25 km de POSTO DE GASOLINA - SHELL - PAPA 8 - SAO PAULO/SP",
+          "data_hora_posicao": "08/12/2026 13:44:32",
+          "lat": -23.5149296,
+          "lon": -46.6738656
         },
-        "distancia_km": 24.8,
+        "distancia_km": 22.1,
         "proximo": true
       },
       {
@@ -53,12 +53,12 @@
         "frete_rs": 8331.74,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.19 km de CONCESSIONARIA VOLVO - SAO PAULO/SP",
-          "data_hora_posicao": "08/12/2026 13:30:05",
-          "lat": -23.5089104,
-          "lon": -46.7015008
+          "referencia": "0.25 km de POSTO DE GASOLINA - SHELL - PAPA 8 - SAO PAULO/SP",
+          "data_hora_posicao": "08/12/2026 13:44:32",
+          "lat": -23.5149296,
+          "lon": -46.6738656
         },
-        "distancia_km": 24.8,
+        "distancia_km": 22.1,
         "proximo": true
       },
       {
@@ -73,12 +73,12 @@
         "frete_rs": 19644.76,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.58 km de 25º  BATALHAO DA POLICIA MILITAR - SAO LOURENCO DA SERRA/SP",
-          "data_hora_posicao": "08/12/2026 13:27:57",
-          "lat": -23.861232,
-          "lon": -46.9466272
+          "referencia": "2.77 km de PEDAGIO - SAO LOURENCO DA SERRA - SAO LOURENCO DA SERRA/SP",
+          "data_hora_posicao": "08/12/2026 13:43:57",
+          "lat": -23.8111488,
+          "lon": -46.9230624
         },
-        "distancia_km": 65.7,
+        "distancia_km": 60.3,
         "proximo": false
       },
       {
@@ -146,37 +146,12 @@
         "posicao_raster": null,
         "distancia_km": null,
         "proximo": false
-      },
-      {
-        "manif": "GRU075647-4",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "TPJ0A49",
-        "motorista": "EDMILSON MAGERANT DA SILVA",
-        "peso_real_kg": 5947.15,
-        "frete_rs": 10012.32,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.01 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "08/12/2026 13:29:46",
-          "lat": -26.8873952,
-          "lon": -48.7211328
-        },
-        "distancia_km": 0.0,
-        "proximo": true
       }
     ],
     "por_origem": {
       "CRC": {
         "peso_kg": 387.96,
         "frete_rs": 578.23,
-        "qtde": 1
-      },
-      "Guarulhos": {
-        "peso_kg": 5947.15,
-        "frete_rs": 10012.32,
         "qtde": 1
       }
     }
@@ -196,7 +171,7 @@
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
           "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "08/12/2026 13:28:21",
+          "data_hora_posicao": "08/12/2026 13:44:21",
           "lat": -27.8238043,
           "lon": -50.362977
         },
@@ -216,7 +191,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "08/12/2026 13:28:21",
+          "data_hora_posicao": "08/12/2026 13:44:21",
           "lat": -27.8238043,
           "lon": -50.362977
         },
@@ -252,52 +227,12 @@
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
           "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "08/12/2026 13:28:21",
+          "data_hora_posicao": "08/12/2026 13:44:21",
           "lat": -27.8238043,
           "lon": -50.362977
         },
         "distancia_km": 98.3,
         "proximo": false
-      },
-      {
-        "manif": "GRU075650-4",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "RXT2B48",
-        "motorista": "ANDRE FILIPI HOLLER",
-        "peso_real_kg": 5320.35,
-        "frete_rs": 5485.42,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.05 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "08/12/2026 13:28:57",
-          "lat": -27.2060033333333,
-          "lon": -49.6488666666667
-        },
-        "distancia_km": 0.1,
-        "proximo": true
-      },
-      {
-        "manif": "GRU075652-1",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "RXT2B48",
-        "motorista": "ANDRE FILIPI HOLLER",
-        "peso_real_kg": 442.09,
-        "frete_rs": 335.49,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.05 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "08/12/2026 13:28:57",
-          "lat": -27.2060033333333,
-          "lon": -49.6488666666667
-        },
-        "distancia_km": 0.1,
-        "proximo": true
       },
       {
         "manif": "GRU075655-5",
@@ -342,7 +277,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "08/12/2026 13:28:21",
+          "data_hora_posicao": "08/12/2026 13:44:21",
           "lat": -27.8238043,
           "lon": -50.362977
         },
@@ -357,9 +292,9 @@
         "qtde": 1
       },
       "Guarulhos": {
-        "peso_kg": 11658.26,
-        "frete_rs": 14847.05,
-        "qtde": 4
+        "peso_kg": 5895.82,
+        "frete_rs": 9026.14,
+        "qtde": 2
       },
       "Porto Alegre": {
         "peso_kg": 3211.75,
@@ -382,10 +317,10 @@
         "frete_rs": 542.27,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.05 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "08/12/2026 13:28:57",
-          "lat": -27.2060033333333,
-          "lon": -49.6488666666667
+          "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
+          "data_hora_posicao": "08/12/2026 13:44:32",
+          "lat": -27.20595,
+          "lon": -49.6490583333333
         },
         "distancia_km": null,
         "proximo": false
@@ -510,7 +445,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.73 km de HIPERMERCADO KOCH - BRUSQUE/SC",
-          "data_hora_posicao": "08/12/2026 13:29:40",
+          "data_hora_posicao": "08/12/2026 13:43:40",
           "lat": -27.0965344,
           "lon": -48.9307392
         },
@@ -540,10 +475,10 @@
         "frete_rs": 5398.54,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.64 km de BRF UNIDADE DE HERVAL DO OESTE - HERVAL D OESTE/SC",
-          "data_hora_posicao": "08/12/2026 13:28:47",
-          "lat": -27.1754355,
-          "lon": -51.5071403
+          "referencia": "0.45 km de ALCEU SPULDARO TRANSPORTES - JOACABA/SC",
+          "data_hora_posicao": "08/12/2026 13:43:38",
+          "lat": -27.1805683,
+          "lon": -51.5226098
         },
         "distancia_km": null,
         "proximo": false
@@ -571,12 +506,12 @@
         "frete_rs": 3447.93,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "08/12/2026 13:30:08",
-          "lat": -29.1463456,
-          "lon": -51.164848
+          "referencia": "0.3 km de POSTO DE COMBUSTÍVEIS SÃO LUIZ - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "08/12/2026 13:44:40",
+          "lat": -29.1290176,
+          "lon": -51.1847264
         },
-        "distancia_km": 93.1,
+        "distancia_km": 95.0,
         "proximo": false
       }
     ],
@@ -588,5 +523,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-08T13:32:26"
+  "_gerado_em": "2026-12-08T13:47:23"
 }
