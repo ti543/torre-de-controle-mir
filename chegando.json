@@ -13,12 +13,12 @@
         "frete_rs": 4714.18,
         "grupo_origem": "Brusque",
         "posicao_raster": {
-          "referencia": "0.71 km de 25º  BATALHAO DA POLICIA MILITAR - SAO LOURENCO DA SERRA/SP",
-          "data_hora_posicao": "08/12/2026 13:13:57",
-          "lat": -23.8625792,
-          "lon": -46.9474784
+          "referencia": "0.58 km de 25º  BATALHAO DA POLICIA MILITAR - SAO LOURENCO DA SERRA/SP",
+          "data_hora_posicao": "08/12/2026 13:27:57",
+          "lat": -23.861232,
+          "lon": -46.9466272
         },
-        "distancia_km": 65.9,
+        "distancia_km": 65.7,
         "proximo": false
       },
       {
@@ -33,12 +33,12 @@
         "frete_rs": 11882.05,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.43 km de LATICÍNIOS TIROLEZ LTDA - SAO PAULO/SP",
-          "data_hora_posicao": "08/12/2026 13:14:32",
-          "lat": -23.5217744,
-          "lon": -46.7469248
+          "referencia": "0.19 km de CONCESSIONARIA VOLVO - SAO PAULO/SP",
+          "data_hora_posicao": "08/12/2026 13:30:05",
+          "lat": -23.5089104,
+          "lon": -46.7015008
         },
-        "distancia_km": 29.6,
+        "distancia_km": 24.8,
         "proximo": true
       },
       {
@@ -53,12 +53,12 @@
         "frete_rs": 8331.74,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.43 km de LATICÍNIOS TIROLEZ LTDA - SAO PAULO/SP",
-          "data_hora_posicao": "08/12/2026 13:14:32",
-          "lat": -23.5217744,
-          "lon": -46.7469248
+          "referencia": "0.19 km de CONCESSIONARIA VOLVO - SAO PAULO/SP",
+          "data_hora_posicao": "08/12/2026 13:30:05",
+          "lat": -23.5089104,
+          "lon": -46.7015008
         },
-        "distancia_km": 29.6,
+        "distancia_km": 24.8,
         "proximo": true
       },
       {
@@ -73,12 +73,12 @@
         "frete_rs": 19644.76,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.71 km de 25º  BATALHAO DA POLICIA MILITAR - SAO LOURENCO DA SERRA/SP",
-          "data_hora_posicao": "08/12/2026 13:13:57",
-          "lat": -23.8625792,
-          "lon": -46.9474784
+          "referencia": "0.58 km de 25º  BATALHAO DA POLICIA MILITAR - SAO LOURENCO DA SERRA/SP",
+          "data_hora_posicao": "08/12/2026 13:27:57",
+          "lat": -23.861232,
+          "lon": -46.9466272
         },
-        "distancia_km": 65.9,
+        "distancia_km": 65.7,
         "proximo": false
       },
       {
@@ -130,6 +130,57 @@
       }
     }
   },
+  "ITJ": {
+    "veiculos": [
+      {
+        "manif": "CRC000405-7",
+        "origin_unit": "CRC",
+        "origin_city": "ICARA/SC",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "OKD7820",
+        "motorista": "RHUAN RODRIGO ROMAN",
+        "peso_real_kg": 387.96,
+        "frete_rs": 578.23,
+        "grupo_origem": "CRC",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
+      },
+      {
+        "manif": "GRU075647-4",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "TPJ0A49",
+        "motorista": "EDMILSON MAGERANT DA SILVA",
+        "peso_real_kg": 5947.15,
+        "frete_rs": 10012.32,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "0.01 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "08/12/2026 13:29:46",
+          "lat": -26.8873952,
+          "lon": -48.7211328
+        },
+        "distancia_km": 0.0,
+        "proximo": true
+      }
+    ],
+    "por_origem": {
+      "CRC": {
+        "peso_kg": 387.96,
+        "frete_rs": 578.23,
+        "qtde": 1
+      },
+      "Guarulhos": {
+        "peso_kg": 5947.15,
+        "frete_rs": 10012.32,
+        "qtde": 1
+      }
+    }
+  },
   "LGS": {
     "veiculos": [
       {
@@ -145,7 +196,7 @@
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
           "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "08/12/2026 13:12:21",
+          "data_hora_posicao": "08/12/2026 13:28:21",
           "lat": -27.8238043,
           "lon": -50.362977
         },
@@ -165,7 +216,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "08/12/2026 13:12:21",
+          "data_hora_posicao": "08/12/2026 13:28:21",
           "lat": -27.8238043,
           "lon": -50.362977
         },
@@ -201,7 +252,7 @@
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
           "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "08/12/2026 13:12:21",
+          "data_hora_posicao": "08/12/2026 13:28:21",
           "lat": -27.8238043,
           "lon": -50.362977
         },
@@ -221,7 +272,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.05 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "08/12/2026 13:14:57",
+          "data_hora_posicao": "08/12/2026 13:28:57",
           "lat": -27.2060033333333,
           "lon": -49.6488666666667
         },
@@ -241,7 +292,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.05 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "08/12/2026 13:14:57",
+          "data_hora_posicao": "08/12/2026 13:28:57",
           "lat": -27.2060033333333,
           "lon": -49.6488666666667
         },
@@ -291,7 +342,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "08/12/2026 13:12:21",
+          "data_hora_posicao": "08/12/2026 13:28:21",
           "lat": -27.8238043,
           "lon": -50.362977
         },
@@ -317,37 +368,6 @@
       }
     }
   },
-  "ITJ": {
-    "veiculos": [
-      {
-        "manif": "GRU075647-4",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "TPJ0A49",
-        "motorista": "EDMILSON MAGERANT DA SILVA",
-        "peso_real_kg": 5947.15,
-        "frete_rs": 10012.32,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.01 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "08/12/2026 13:13:46",
-          "lat": -26.8873952,
-          "lon": -48.7211328
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      }
-    ],
-    "por_origem": {
-      "Guarulhos": {
-        "peso_kg": 5947.15,
-        "frete_rs": 10012.32,
-        "qtde": 1
-      }
-    }
-  },
   "TBO": {
     "veiculos": [
       {
@@ -363,7 +383,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.05 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "08/12/2026 13:14:57",
+          "data_hora_posicao": "08/12/2026 13:28:57",
           "lat": -27.2060033333333,
           "lon": -49.6488666666667
         },
@@ -475,32 +495,6 @@
       }
     }
   },
-  "CRC": {
-    "veiculos": [
-      {
-        "manif": "ITJ024357-4",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "CRC",
-        "dest_city": "ICARA/SC",
-        "placa": "OKD7820",
-        "motorista": "RHUAN RODRIGO ROMAN",
-        "peso_real_kg": 1132.76,
-        "frete_rs": 1721.96,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Itajaí": {
-        "peso_kg": 1132.76,
-        "frete_rs": 1721.96,
-        "qtde": 1
-      }
-    }
-  },
   "BRQ": {
     "veiculos": [
       {
@@ -516,7 +510,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.73 km de HIPERMERCADO KOCH - BRUSQUE/SC",
-          "data_hora_posicao": "08/12/2026 13:13:40",
+          "data_hora_posicao": "08/12/2026 13:29:40",
           "lat": -27.0965344,
           "lon": -48.9307392
         },
@@ -546,10 +540,10 @@
         "frete_rs": 5398.54,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "2.25 km de BPM - VILA MILITAR - HERVAL D OESTE/SC",
-          "data_hora_posicao": "08/12/2026 13:14:09",
-          "lat": -27.1505156,
-          "lon": -51.4831603
+          "referencia": "0.64 km de BRF UNIDADE DE HERVAL DO OESTE - HERVAL D OESTE/SC",
+          "data_hora_posicao": "08/12/2026 13:28:47",
+          "lat": -27.1754355,
+          "lon": -51.5071403
         },
         "distancia_km": null,
         "proximo": false
@@ -577,12 +571,12 @@
         "frete_rs": 3447.93,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.07 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "08/12/2026 13:14:08",
-          "lat": -29.1469024,
-          "lon": -51.1647648
+          "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "08/12/2026 13:30:08",
+          "lat": -29.1463456,
+          "lon": -51.164848
         },
-        "distancia_km": 93.0,
+        "distancia_km": 93.1,
         "proximo": false
       }
     ],
@@ -594,5 +588,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-08T13:17:25"
+  "_gerado_em": "2026-12-08T13:32:26"
 }
