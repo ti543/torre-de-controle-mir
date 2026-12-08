@@ -1,175 +1,4 @@
 {
-  "GRU": {
-    "veiculos": [
-      {
-        "manif": "BRQ000782-0",
-        "origin_unit": "BRQ",
-        "origin_city": "BRUSQUE/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "TQB5B04",
-        "motorista": "FABIANO FISCHER",
-        "peso_real_kg": 3213.74,
-        "frete_rs": 4714.18,
-        "grupo_origem": "Brusque",
-        "posicao_raster": {
-          "referencia": "0.01 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "08/12/2026 19:29:06",
-          "lat": -23.4706976,
-          "lon": -46.4622016
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "CMP010534-1",
-        "origin_unit": "CMP",
-        "origin_city": "CAMPINAS/SP",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "RKW3J80",
-        "motorista": "MATEUS CARDOSO CHAVES",
-        "peso_real_kg": 9525.1,
-        "frete_rs": 11880.82,
-        "grupo_origem": "Campinas",
-        "posicao_raster": {
-          "referencia": "1.88 km de POSTO PETROBRAS - VALINHOS - VALINHOS/SP",
-          "data_hora_posicao": "08/12/2026 19:28:31",
-          "lat": -22.9161433333333,
-          "lon": -46.9477533333333
-        },
-        "distancia_km": 79.1,
-        "proximo": false
-      },
-      {
-        "manif": "CTB013758-8",
-        "origin_unit": "CTB",
-        "origin_city": "CURITIBA/PR",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "TQM0A99",
-        "motorista": "SAMUEL RAMOS DO NASCIMENTO",
-        "peso_real_kg": 9424.22,
-        "frete_rs": 8246.76,
-        "grupo_origem": "Curitiba",
-        "posicao_raster": {
-          "referencia": "0.27 km de POSTO MEDITERRANEO CTBA 26 - CURITIBA/PR",
-          "data_hora_posicao": "08/12/2026 19:28:28",
-          "lat": -25.472416,
-          "lon": -49.256096
-        },
-        "distancia_km": 359.8,
-        "proximo": false
-      },
-      {
-        "manif": "CTB013759-6",
-        "origin_unit": "CTB",
-        "origin_city": "CURITIBA/PR",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "TQM0A99",
-        "motorista": "SAMUEL RAMOS DO NASCIMENTO",
-        "peso_real_kg": 336.4,
-        "frete_rs": 435.0,
-        "grupo_origem": "Curitiba",
-        "posicao_raster": {
-          "referencia": "0.27 km de POSTO MEDITERRANEO CTBA 26 - CURITIBA/PR",
-          "data_hora_posicao": "08/12/2026 19:28:28",
-          "lat": -25.472416,
-          "lon": -49.256096
-        },
-        "distancia_km": 359.8,
-        "proximo": false
-      },
-      {
-        "manif": "ITJ024355-8",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "TQB5B04",
-        "motorista": "FABIANO FISCHER",
-        "peso_real_kg": 14919.28,
-        "frete_rs": 19644.76,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.01 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "08/12/2026 19:29:06",
-          "lat": -23.4706976,
-          "lon": -46.4622016
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "RSL044882-6",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "TPV8F30",
-        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
-        "peso_real_kg": 33033.2,
-        "frete_rs": 17849.6,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.7 km de DYSTAR INDÚSTRA E COMÉRCIO DE PRODUTOS QUÍMICOS LTDA - APIUNA/SC",
-          "data_hora_posicao": "08/12/2026 19:28:48",
-          "lat": -27.0182656,
-          "lon": -49.37088
-        },
-        "distancia_km": 491.1,
-        "proximo": false
-      },
-      {
-        "manif": "TBO016661-8",
-        "origin_unit": "TBO",
-        "origin_city": "TIMBO/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "RKX5I33",
-        "motorista": "REGINALDO ALAN ROHWEDER",
-        "peso_real_kg": 9219.55,
-        "frete_rs": 15236.67,
-        "grupo_origem": "Timbó",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Brusque": {
-        "peso_kg": 3213.74,
-        "frete_rs": 4714.18,
-        "qtde": 1
-      },
-      "Campinas": {
-        "peso_kg": 9525.1,
-        "frete_rs": 11880.82,
-        "qtde": 1
-      },
-      "Curitiba": {
-        "peso_kg": 9760.619999999999,
-        "frete_rs": 8681.76,
-        "qtde": 2
-      },
-      "Itajaí": {
-        "peso_kg": 14919.28,
-        "frete_rs": 19644.76,
-        "qtde": 1
-      },
-      "Rio do Sul": {
-        "peso_kg": 33033.2,
-        "frete_rs": 17849.6,
-        "qtde": 1
-      },
-      "Timbó": {
-        "peso_kg": 9219.55,
-        "frete_rs": 15236.67,
-        "qtde": 1
-      }
-    }
-  },
   "ITJ": {
     "veiculos": [
       {
@@ -184,12 +13,12 @@
         "frete_rs": 8388.11,
         "grupo_origem": "Brusque",
         "posicao_raster": {
-          "referencia": "0.75 km de QFAZ SERVIÇOS LOGISTICOS (EMBRAST INDSUTRIA E COM) - BRUSQUE/SC",
-          "data_hora_posicao": "08/12/2026 19:29:40",
-          "lat": -27.0322176,
-          "lon": -48.854416
+          "referencia": "0.79 km de FINNI ITAJAÍ - ITAJAI/SC",
+          "data_hora_posicao": "08/12/2026 19:43:40",
+          "lat": -26.9472576,
+          "lon": -48.7428928
         },
-        "distancia_km": 20.8,
+        "distancia_km": 7.0,
         "proximo": true
       },
       {
@@ -219,12 +48,12 @@
         "frete_rs": 3195.45,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.15 km de POSTO 2 IRMAOS II (PETROTRUCK) - CURITIBA/PR",
-          "data_hora_posicao": "08/12/2026 19:28:09",
-          "lat": -25.5587552,
-          "lon": -49.2673408
+          "referencia": "0.36 km de POSTO TIO ZICO VI - SAO JOSE DOS PINHAIS/PR",
+          "data_hora_posicao": "08/12/2026 19:44:09",
+          "lat": -25.6614832,
+          "lon": -49.154832
         },
-        "distancia_km": 157.5,
+        "distancia_km": 143.0,
         "proximo": false
       },
       {
@@ -266,6 +95,127 @@
       }
     }
   },
+  "GRU": {
+    "veiculos": [
+      {
+        "manif": "CMP010534-1",
+        "origin_unit": "CMP",
+        "origin_city": "CAMPINAS/SP",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "RKW3J80",
+        "motorista": "MATEUS CARDOSO CHAVES",
+        "peso_real_kg": 9525.1,
+        "frete_rs": 11880.82,
+        "grupo_origem": "Campinas",
+        "posicao_raster": {
+          "referencia": "2.53 km de ÁREA DE DESCANSO PARA CAMINHONEIROS - ITATIBA/SP",
+          "data_hora_posicao": "08/12/2026 19:34:31",
+          "lat": -22.935215,
+          "lon": -46.8880366666667
+        },
+        "distancia_km": 73.7,
+        "proximo": false
+      },
+      {
+        "manif": "CTB013758-8",
+        "origin_unit": "CTB",
+        "origin_city": "CURITIBA/PR",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "TQM0A99",
+        "motorista": "SAMUEL RAMOS DO NASCIMENTO",
+        "peso_real_kg": 9424.22,
+        "frete_rs": 8246.76,
+        "grupo_origem": "Curitiba",
+        "posicao_raster": {
+          "referencia": "0.2 km de POSTO CAPELA - COLOMBO/PR",
+          "data_hora_posicao": "08/12/2026 19:44:28",
+          "lat": -25.3892368,
+          "lon": -49.1914112
+        },
+        "distancia_km": 349.1,
+        "proximo": false
+      },
+      {
+        "manif": "CTB013759-6",
+        "origin_unit": "CTB",
+        "origin_city": "CURITIBA/PR",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "TQM0A99",
+        "motorista": "SAMUEL RAMOS DO NASCIMENTO",
+        "peso_real_kg": 336.4,
+        "frete_rs": 435.0,
+        "grupo_origem": "Curitiba",
+        "posicao_raster": {
+          "referencia": "0.2 km de POSTO CAPELA - COLOMBO/PR",
+          "data_hora_posicao": "08/12/2026 19:44:28",
+          "lat": -25.3892368,
+          "lon": -49.1914112
+        },
+        "distancia_km": 349.1,
+        "proximo": false
+      },
+      {
+        "manif": "RSL044882-6",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "TPV8F30",
+        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
+        "peso_real_kg": 33033.2,
+        "frete_rs": 17849.6,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.44 km de BORRACHARIA SOCORRO 24 H - RODEIO/SC",
+          "data_hora_posicao": "08/12/2026 19:43:33",
+          "lat": -26.9489984,
+          "lon": -49.315472
+        },
+        "distancia_km": 481.6,
+        "proximo": false
+      },
+      {
+        "manif": "TBO016661-8",
+        "origin_unit": "TBO",
+        "origin_city": "TIMBO/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "RKX5I33",
+        "motorista": "REGINALDO ALAN ROHWEDER",
+        "peso_real_kg": 9219.55,
+        "frete_rs": 15236.67,
+        "grupo_origem": "Timbó",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Campinas": {
+        "peso_kg": 9525.1,
+        "frete_rs": 11880.82,
+        "qtde": 1
+      },
+      "Curitiba": {
+        "peso_kg": 9760.619999999999,
+        "frete_rs": 8681.76,
+        "qtde": 2
+      },
+      "Rio do Sul": {
+        "peso_kg": 33033.2,
+        "frete_rs": 17849.6,
+        "qtde": 1
+      },
+      "Timbó": {
+        "peso_kg": 9219.55,
+        "frete_rs": 15236.67,
+        "qtde": 1
+      }
+    }
+  },
   "RSL": {
     "veiculos": [
       {
@@ -280,12 +230,12 @@
         "frete_rs": 2483.05,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.15 km de POSTO 2 IRMAOS II (PETROTRUCK) - CURITIBA/PR",
-          "data_hora_posicao": "08/12/2026 19:28:09",
-          "lat": -25.5587552,
-          "lon": -49.2673408
+          "referencia": "0.36 km de POSTO TIO ZICO VI - SAO JOSE DOS PINHAIS/PR",
+          "data_hora_posicao": "08/12/2026 19:44:09",
+          "lat": -25.6614832,
+          "lon": -49.154832
         },
-        "distancia_km": 187.1,
+        "distancia_km": 178.7,
         "proximo": false
       },
       {
@@ -300,12 +250,12 @@
         "frete_rs": 4785.81,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "1.7 km de ESTACIONAMENTO DO POSTO SERRANO (R70) - SAO CRISTOVAO DO SUL/SC",
-          "data_hora_posicao": "08/12/2026 19:27:45",
-          "lat": -27.3034496,
-          "lon": -50.4048384
+          "referencia": "0.9 km de MINERADORA VARGEÃO LTDA - SAO CRISTOVAO DO SUL/SC",
+          "data_hora_posicao": "08/12/2026 19:42:45",
+          "lat": -27.3019904,
+          "lon": -50.2833664
         },
-        "distancia_km": 75.4,
+        "distancia_km": 63.5,
         "proximo": false
       },
       {
@@ -320,12 +270,12 @@
         "frete_rs": 6041.78,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.14 km de POSTO RODOANEL SUL - EMBU DAS ARTES/SP",
-          "data_hora_posicao": "08/12/2026 19:28:08",
-          "lat": -23.6468366666667,
-          "lon": -46.8423366666667
+          "referencia": "1.21 km de POSTO BATALHA - ITAPECERICA DA SERRA/SP",
+          "data_hora_posicao": "08/12/2026 19:43:21",
+          "lat": -23.7224933333333,
+          "lon": -46.8895716666667
         },
-        "distancia_km": 485.9,
+        "distancia_km": 476.2,
         "proximo": false
       },
       {
@@ -360,12 +310,12 @@
         "frete_rs": 2309.19,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "1.7 km de ESTACIONAMENTO DO POSTO SERRANO (R70) - SAO CRISTOVAO DO SUL/SC",
-          "data_hora_posicao": "08/12/2026 19:27:45",
-          "lat": -27.3034496,
-          "lon": -50.4048384
+          "referencia": "0.9 km de MINERADORA VARGEÃO LTDA - SAO CRISTOVAO DO SUL/SC",
+          "data_hora_posicao": "08/12/2026 19:42:45",
+          "lat": -27.3019904,
+          "lon": -50.2833664
         },
-        "distancia_km": 75.4,
+        "distancia_km": 63.5,
         "proximo": false
       },
       {
@@ -380,12 +330,12 @@
         "frete_rs": 3180.3,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "1.7 km de ESTACIONAMENTO DO POSTO SERRANO (R70) - SAO CRISTOVAO DO SUL/SC",
-          "data_hora_posicao": "08/12/2026 19:27:45",
-          "lat": -27.3034496,
-          "lon": -50.4048384
+          "referencia": "0.9 km de MINERADORA VARGEÃO LTDA - SAO CRISTOVAO DO SUL/SC",
+          "data_hora_posicao": "08/12/2026 19:42:45",
+          "lat": -27.3019904,
+          "lon": -50.2833664
         },
-        "distancia_km": 75.4,
+        "distancia_km": 63.5,
         "proximo": false
       },
       {
@@ -400,12 +350,12 @@
         "frete_rs": 4118.81,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.28 km de AVANTI LOGISTICA E TRANSPORTE EIRELI - SAPUCAIA DO SUL/RS",
-          "data_hora_posicao": "08/12/2026 19:28:56",
-          "lat": -29.8269856,
-          "lon": -51.1724672
+          "referencia": "0.21 km de SUVESA CONCESSIONARIA SCANIA - PORTAO/RS",
+          "data_hora_posicao": "08/12/2026 19:44:05",
+          "lat": -29.7035392,
+          "lon": -51.2003936
         },
-        "distancia_km": 327.2,
+        "distancia_km": 316.4,
         "proximo": false
       },
       {
@@ -471,10 +421,10 @@
         "frete_rs": 116.93,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.28 km de AVANTI LOGISTICA E TRANSPORTE EIRELI - SAPUCAIA DO SUL/RS",
-          "data_hora_posicao": "08/12/2026 19:28:56",
-          "lat": -29.8269856,
-          "lon": -51.1724672
+          "referencia": "0.21 km de SUVESA CONCESSIONARIA SCANIA - PORTAO/RS",
+          "data_hora_posicao": "08/12/2026 19:44:05",
+          "lat": -29.7035392,
+          "lon": -51.2003936
         },
         "distancia_km": null,
         "proximo": false
@@ -502,10 +452,10 @@
         "frete_rs": 405.61,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.28 km de AVANTI LOGISTICA E TRANSPORTE EIRELI - SAPUCAIA DO SUL/RS",
-          "data_hora_posicao": "08/12/2026 19:28:56",
-          "lat": -29.8269856,
-          "lon": -51.1724672
+          "referencia": "0.21 km de SUVESA CONCESSIONARIA SCANIA - PORTAO/RS",
+          "data_hora_posicao": "08/12/2026 19:44:05",
+          "lat": -29.7035392,
+          "lon": -51.2003936
         },
         "distancia_km": null,
         "proximo": false
@@ -533,10 +483,10 @@
         "frete_rs": 3447.93,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "08/12/2026 19:28:31",
-          "lat": -29.9833632,
-          "lon": -51.186576
+          "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
+          "data_hora_posicao": "08/12/2026 19:44:31",
+          "lat": -29.9834304,
+          "lon": -51.1866496
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -550,5 +500,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-08T19:32:24"
+  "_gerado_em": "2026-12-08T19:47:28"
 }
