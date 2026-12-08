@@ -13,12 +13,12 @@
         "frete_rs": 4714.18,
         "grupo_origem": "Brusque",
         "posicao_raster": {
-          "referencia": "0.75 km de BALANÇA - ITAPECERICA DA SERRA/SP",
-          "data_hora_posicao": "08/12/2026 14:57:57",
-          "lat": -23.7736736,
-          "lon": -46.913392
+          "referencia": "0.14 km de POSTO 40 (SÃO LEOPOLDO) - ITAPECERICA DA SERRA/SP",
+          "data_hora_posicao": "08/12/2026 15:13:57",
+          "lat": -23.7499472,
+          "lon": -46.9009024
         },
-        "distancia_km": 57.0,
+        "distancia_km": 54.4,
         "proximo": false
       },
       {
@@ -33,12 +33,12 @@
         "frete_rs": 19644.76,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.75 km de BALANÇA - ITAPECERICA DA SERRA/SP",
-          "data_hora_posicao": "08/12/2026 14:57:57",
-          "lat": -23.7736736,
-          "lon": -46.913392
+          "referencia": "0.14 km de POSTO 40 (SÃO LEOPOLDO) - ITAPECERICA DA SERRA/SP",
+          "data_hora_posicao": "08/12/2026 15:13:57",
+          "lat": -23.7499472,
+          "lon": -46.9009024
         },
-        "distancia_km": 57.0,
+        "distancia_km": 54.4,
         "proximo": false
       }
     ],
@@ -116,7 +116,7 @@
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
           "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "08/12/2026 14:57:31",
+          "data_hora_posicao": "08/12/2026 15:13:31",
           "lat": -27.8238043,
           "lon": -50.362977
         },
@@ -136,7 +136,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "08/12/2026 14:57:31",
+          "data_hora_posicao": "08/12/2026 15:13:31",
           "lat": -27.8238043,
           "lon": -50.362977
         },
@@ -172,25 +172,10 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "08/12/2026 14:58:28",
+          "data_hora_posicao": "08/12/2026 15:14:28",
           "lat": -27.20608,
           "lon": -49.6492933333333
         },
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "GRU075654-7",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "TBO",
-        "dest_city": "TIMBO/SC",
-        "placa": "RKX5I33",
-        "motorista": "REGINALDO ALAN ROHWEDER",
-        "peso_real_kg": 9303.21,
-        "frete_rs": 11804.31,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": null,
         "distancia_km": null,
         "proximo": false
       },
@@ -242,9 +227,9 @@
     ],
     "por_origem": {
       "Guarulhos": {
-        "peso_kg": 9989.58,
-        "frete_rs": 12346.58,
-        "qtde": 2
+        "peso_kg": 686.37,
+        "frete_rs": 542.27,
+        "qtde": 1
       },
       "Itajaí": {
         "peso_kg": 1067.1999999999998,
@@ -299,7 +284,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.73 km de HIPERMERCADO KOCH - BRUSQUE/SC",
-          "data_hora_posicao": "08/12/2026 14:59:40",
+          "data_hora_posicao": "08/12/2026 15:13:40",
           "lat": -27.0965344,
           "lon": -48.9307392
         },
@@ -329,12 +314,12 @@
         "frete_rs": 3447.93,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.77 km de POSTO RODOIL - SAO SEBASTIAO DO CAI/RS",
-          "data_hora_posicao": "08/12/2026 14:58:53",
-          "lat": -29.5773664,
-          "lon": -51.3568032
+          "referencia": "0.05 km de POSTO SIM PORTÃO - PORTAO/RS",
+          "data_hora_posicao": "08/12/2026 15:14:31",
+          "lat": -29.6912032,
+          "lon": -51.2328256
         },
-        "distancia_km": 48.0,
+        "distancia_km": 32.8,
         "proximo": false
       }
     ],
@@ -346,5 +331,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-08T15:02:32"
+  "_gerado_em": "2026-12-08T15:17:23"
 }
