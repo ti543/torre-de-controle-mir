@@ -13,12 +13,12 @@
         "frete_rs": 4714.18,
         "grupo_origem": "Brusque",
         "posicao_raster": {
-          "referencia": "0.56 km de STRINGAL EQUIPAMENTOS INDUSTRIAIS - SAO BERNARDO DO CAMPO/SP",
-          "data_hora_posicao": "08/12/2026 17:43:57",
-          "lat": -23.7602592,
-          "lon": -46.5722464
+          "referencia": "0.83 km de PARADA DE CARGAS EXCEDENTES - SAO BERNARDO DO CAMPO/SP",
+          "data_hora_posicao": "08/12/2026 17:59:57",
+          "lat": -23.7631152,
+          "lon": -46.5503936
         },
-        "distancia_km": 34.1,
+        "distancia_km": 33.8,
         "proximo": false
       },
       {
@@ -33,12 +33,12 @@
         "frete_rs": 19644.76,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.56 km de STRINGAL EQUIPAMENTOS INDUSTRIAIS - SAO BERNARDO DO CAMPO/SP",
-          "data_hora_posicao": "08/12/2026 17:43:57",
-          "lat": -23.7602592,
-          "lon": -46.5722464
+          "referencia": "0.83 km de PARADA DE CARGAS EXCEDENTES - SAO BERNARDO DO CAMPO/SP",
+          "data_hora_posicao": "08/12/2026 17:59:57",
+          "lat": -23.7631152,
+          "lon": -46.5503936
         },
-        "distancia_km": 34.1,
+        "distancia_km": 33.8,
         "proximo": false
       }
     ],
@@ -116,7 +116,7 @@
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
           "referencia": "0.53 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "08/12/2026 17:41:45",
+          "data_hora_posicao": "08/12/2026 17:57:45",
           "lat": -27.8238133,
           "lon": -50.3626826
         },
@@ -135,12 +135,12 @@
         "frete_rs": 6041.78,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.31 km de ESTACIONAMENTO PARA CAMINHÕES E CARRETAS ESPLENDOR - SAO PAULO/SP",
-          "data_hora_posicao": "08/12/2026 17:44:16",
-          "lat": -23.573725,
-          "lon": -46.4456933333333
+          "referencia": "0.68 km de AUTO POSTO ROBERTO PETROBRAS - MAUA/SP",
+          "data_hora_posicao": "08/12/2026 17:58:51",
+          "lat": -23.6762316666667,
+          "lon": -46.4698983333333
         },
-        "distancia_km": 516.4,
+        "distancia_km": 505.9,
         "proximo": false
       },
       {
@@ -155,12 +155,12 @@
         "frete_rs": 519.6,
         "grupo_origem": "JCB",
         "posicao_raster": {
-          "referencia": "2.54 km de BRAGAGNOLO - PAPEL E EMBALAGENS - FAXINAL DOS GUEDES/SC",
-          "data_hora_posicao": "08/12/2026 17:35:30",
-          "lat": -26.7911821,
-          "lon": -52.1786733
+          "referencia": "1.15 km de BRAGAGNOLO - PAPEL E EMBALAGENS - FAXINAL DOS GUEDES/SC",
+          "data_hora_posicao": "08/12/2026 17:57:11",
+          "lat": -26.7810048,
+          "lon": -52.195072
         },
-        "distancia_km": 254.8,
+        "distancia_km": 256.6,
         "proximo": false
       },
       {
@@ -176,11 +176,31 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.53 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "08/12/2026 17:41:45",
+          "data_hora_posicao": "08/12/2026 17:57:45",
           "lat": -27.8238133,
           "lon": -50.3626826
         },
         "distancia_km": 98.3,
+        "proximo": false
+      },
+      {
+        "manif": "POA016371-6",
+        "origin_unit": "POA",
+        "origin_city": "PORTO ALEGRE/RS",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "RYD5B26",
+        "motorista": "CELIO PEREIRA",
+        "peso_real_kg": 2868.19,
+        "frete_rs": 4118.81,
+        "grupo_origem": "Porto Alegre",
+        "posicao_raster": {
+          "referencia": "0.03 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
+          "data_hora_posicao": "08/12/2026 18:00:05",
+          "lat": -29.9835488,
+          "lon": -51.1867456
+        },
+        "distancia_km": 343.4,
         "proximo": false
       }
     ],
@@ -201,8 +221,70 @@
         "qtde": 1
       },
       "Porto Alegre": {
-        "peso_kg": 3211.75,
-        "frete_rs": 3180.3,
+        "peso_kg": 6079.9400000000005,
+        "frete_rs": 7299.110000000001,
+        "qtde": 2
+      }
+    }
+  },
+  "CXS": {
+    "veiculos": [
+      {
+        "manif": "POA016369-4",
+        "origin_unit": "POA",
+        "origin_city": "PORTO ALEGRE/RS",
+        "dest_unit": "CXS",
+        "dest_city": "CAXIAS DO SUL/RS",
+        "placa": "RYD5B26",
+        "motorista": "CELIO PEREIRA",
+        "peso_real_kg": 30.59,
+        "frete_rs": 116.93,
+        "grupo_origem": "Porto Alegre",
+        "posicao_raster": {
+          "referencia": "0.03 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
+          "data_hora_posicao": "08/12/2026 18:00:05",
+          "lat": -29.9835488,
+          "lon": -51.1867456
+        },
+        "distancia_km": null,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Porto Alegre": {
+        "peso_kg": 30.59,
+        "frete_rs": 116.93,
+        "qtde": 1
+      }
+    }
+  },
+  "LGS": {
+    "veiculos": [
+      {
+        "manif": "POA016370-8",
+        "origin_unit": "POA",
+        "origin_city": "PORTO ALEGRE/RS",
+        "dest_unit": "LGS",
+        "dest_city": "LAGES/SC",
+        "placa": "RYD5B26",
+        "motorista": "CELIO PEREIRA",
+        "peso_real_kg": 400.0,
+        "frete_rs": 405.61,
+        "grupo_origem": "Porto Alegre",
+        "posicao_raster": {
+          "referencia": "0.03 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
+          "data_hora_posicao": "08/12/2026 18:00:05",
+          "lat": -29.9835488,
+          "lon": -51.1867456
+        },
+        "distancia_km": null,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Porto Alegre": {
+        "peso_kg": 400.0,
+        "frete_rs": 405.61,
         "qtde": 1
       }
     }
@@ -222,7 +304,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "08/12/2026 17:44:31",
+          "data_hora_posicao": "08/12/2026 17:58:31",
           "lat": -29.9833632,
           "lon": -51.186576
         },
@@ -238,5 +320,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-08T17:47:32"
+  "_gerado_em": "2026-12-08T18:02:29"
 }
