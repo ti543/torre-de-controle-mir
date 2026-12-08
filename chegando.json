@@ -13,13 +13,73 @@
         "frete_rs": 4714.18,
         "grupo_origem": "Brusque",
         "posicao_raster": {
-          "referencia": "1.13 km de POLICLEAN SISTEMAS AMBIENTAIS - MAUA/SP",
-          "data_hora_posicao": "08/12/2026 18:29:57",
-          "lat": -23.6514912,
-          "lon": -46.4631968
+          "referencia": "0.15 km de 2 CIA 28BPM - SAO PAULO/SP",
+          "data_hora_posicao": "08/12/2026 18:43:57",
+          "lat": -23.5787424,
+          "lon": -46.4429184
         },
-        "distancia_km": 20.1,
+        "distancia_km": 12.2,
         "proximo": true
+      },
+      {
+        "manif": "CMP010534-1",
+        "origin_unit": "CMP",
+        "origin_city": "CAMPINAS/SP",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "RKW3J80",
+        "motorista": "MATEUS CARDOSO CHAVES",
+        "peso_real_kg": 9525.1,
+        "frete_rs": 11880.82,
+        "grupo_origem": "Campinas",
+        "posicao_raster": {
+          "referencia": "1.07 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
+          "data_hora_posicao": "08/12/2026 18:44:47",
+          "lat": -22.8469333333333,
+          "lon": -47.1248
+        },
+        "distancia_km": 96.9,
+        "proximo": false
+      },
+      {
+        "manif": "CTB013758-8",
+        "origin_unit": "CTB",
+        "origin_city": "CURITIBA/PR",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "TQM0A99",
+        "motorista": "SAMUEL RAMOS DO NASCIMENTO",
+        "peso_real_kg": 9424.22,
+        "frete_rs": 8246.76,
+        "grupo_origem": "Curitiba",
+        "posicao_raster": {
+          "referencia": "0.01 km de FILIAL MIRIN - CURITIBA/PR",
+          "data_hora_posicao": "08/12/2026 18:44:28",
+          "lat": -25.527912,
+          "lon": -49.2956096
+        },
+        "distancia_km": 366.8,
+        "proximo": false
+      },
+      {
+        "manif": "CTB013759-6",
+        "origin_unit": "CTB",
+        "origin_city": "CURITIBA/PR",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "TQM0A99",
+        "motorista": "SAMUEL RAMOS DO NASCIMENTO",
+        "peso_real_kg": 336.4,
+        "frete_rs": 435.0,
+        "grupo_origem": "Curitiba",
+        "posicao_raster": {
+          "referencia": "0.01 km de FILIAL MIRIN - CURITIBA/PR",
+          "data_hora_posicao": "08/12/2026 18:44:28",
+          "lat": -25.527912,
+          "lon": -49.2956096
+        },
+        "distancia_km": 366.8,
+        "proximo": false
       },
       {
         "manif": "ITJ024355-8",
@@ -33,12 +93,12 @@
         "frete_rs": 19644.76,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "1.13 km de POLICLEAN SISTEMAS AMBIENTAIS - MAUA/SP",
-          "data_hora_posicao": "08/12/2026 18:29:57",
-          "lat": -23.6514912,
-          "lon": -46.4631968
+          "referencia": "0.15 km de 2 CIA 28BPM - SAO PAULO/SP",
+          "data_hora_posicao": "08/12/2026 18:43:57",
+          "lat": -23.5787424,
+          "lon": -46.4429184
         },
-        "distancia_km": 20.1,
+        "distancia_km": 12.2,
         "proximo": true
       },
       {
@@ -53,12 +113,27 @@
         "frete_rs": 17849.6,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "08/12/2026 18:29:33",
-          "lat": -27.2059488,
-          "lon": -49.648944
+          "referencia": "0.19 km de CONCESSIONARIA VOLVO - RIO DO SUL/SC",
+          "data_hora_posicao": "08/12/2026 18:43:33",
+          "lat": -27.177152,
+          "lon": -49.5930528
         },
-        "distancia_km": 524.4,
+        "distancia_km": 518.5,
+        "proximo": false
+      },
+      {
+        "manif": "TBO016661-8",
+        "origin_unit": "TBO",
+        "origin_city": "TIMBO/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "RKX5I33",
+        "motorista": "REGINALDO ALAN ROHWEDER",
+        "peso_real_kg": 9219.55,
+        "frete_rs": 15236.67,
+        "grupo_origem": "Timbó",
+        "posicao_raster": null,
+        "distancia_km": null,
         "proximo": false
       }
     ],
@@ -68,6 +143,16 @@
         "frete_rs": 4714.18,
         "qtde": 1
       },
+      "Campinas": {
+        "peso_kg": 9525.1,
+        "frete_rs": 11880.82,
+        "qtde": 1
+      },
+      "Curitiba": {
+        "peso_kg": 9760.619999999999,
+        "frete_rs": 8681.76,
+        "qtde": 2
+      },
       "Itajaí": {
         "peso_kg": 14919.28,
         "frete_rs": 19644.76,
@@ -76,6 +161,11 @@
       "Rio do Sul": {
         "peso_kg": 33033.2,
         "frete_rs": 17849.6,
+        "qtde": 1
+      },
+      "Timbó": {
+        "peso_kg": 9219.55,
+        "frete_rs": 15236.67,
         "qtde": 1
       }
     }
@@ -140,12 +230,12 @@
         "frete_rs": 4785.81,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "1.12 km de VOSSKO DO BRASIL ALIMENTOS CONGELADOS LTDA - LAGES/SC",
-          "data_hora_posicao": "08/12/2026 18:29:43",
-          "lat": -27.7619606,
-          "lon": -50.335394
+          "referencia": "1.52 km de POLÍCIA MILITAR DO ESTADO DE SANTA CATARINA - CORREIA PINTO/SC",
+          "data_hora_posicao": "08/12/2026 18:43:43",
+          "lat": -27.6203451,
+          "lon": -50.3445956
         },
-        "distancia_km": 91.6,
+        "distancia_km": 82.6,
         "proximo": false
       },
       {
@@ -160,12 +250,12 @@
         "frete_rs": 6041.78,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.95 km de PEDAGIO - P1 PARELHEIROS (SENTIDO EMBU) - SAO PAULO/SP",
-          "data_hora_posicao": "08/12/2026 18:30:04",
-          "lat": -23.7894583333333,
-          "lon": -46.7608783333333
+          "referencia": "1.59 km de ATACADÃO - ITAPECERICA DA SERRA - ITAPECERICA DA SERRA/SP",
+          "data_hora_posicao": "08/12/2026 18:45:03",
+          "lat": -23.6805683333333,
+          "lon": -46.8203466666667
         },
-        "distancia_km": 477.9,
+        "distancia_km": 484.1,
         "proximo": false
       },
       {
@@ -200,12 +290,12 @@
         "frete_rs": 2309.19,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "1.12 km de VOSSKO DO BRASIL ALIMENTOS CONGELADOS LTDA - LAGES/SC",
-          "data_hora_posicao": "08/12/2026 18:29:43",
-          "lat": -27.7619606,
-          "lon": -50.335394
+          "referencia": "1.52 km de POLÍCIA MILITAR DO ESTADO DE SANTA CATARINA - CORREIA PINTO/SC",
+          "data_hora_posicao": "08/12/2026 18:43:43",
+          "lat": -27.6203451,
+          "lon": -50.3445956
         },
-        "distancia_km": 91.6,
+        "distancia_km": 82.6,
         "proximo": false
       },
       {
@@ -220,12 +310,12 @@
         "frete_rs": 3180.3,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "1.12 km de VOSSKO DO BRASIL ALIMENTOS CONGELADOS LTDA - LAGES/SC",
-          "data_hora_posicao": "08/12/2026 18:29:43",
-          "lat": -27.7619606,
-          "lon": -50.335394
+          "referencia": "1.52 km de POLÍCIA MILITAR DO ESTADO DE SANTA CATARINA - CORREIA PINTO/SC",
+          "data_hora_posicao": "08/12/2026 18:43:43",
+          "lat": -27.6203451,
+          "lon": -50.3445956
         },
-        "distancia_km": 91.6,
+        "distancia_km": 82.6,
         "proximo": false
       },
       {
@@ -241,9 +331,9 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "08/12/2026 18:30:05",
-          "lat": -29.9834528,
-          "lon": -51.1868928
+          "data_hora_posicao": "08/12/2026 18:44:05",
+          "lat": -29.9834496,
+          "lon": -51.1868896
         },
         "distancia_km": 343.4,
         "proximo": false
@@ -307,9 +397,9 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "08/12/2026 18:30:05",
-          "lat": -29.9834528,
-          "lon": -51.1868928
+          "data_hora_posicao": "08/12/2026 18:44:05",
+          "lat": -29.9834496,
+          "lon": -51.1868896
         },
         "distancia_km": null,
         "proximo": false
@@ -338,9 +428,9 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "08/12/2026 18:30:05",
-          "lat": -29.9834528,
-          "lon": -51.1868928
+          "data_hora_posicao": "08/12/2026 18:44:05",
+          "lat": -29.9834496,
+          "lon": -51.1868896
         },
         "distancia_km": null,
         "proximo": false
@@ -369,7 +459,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "08/12/2026 18:28:31",
+          "data_hora_posicao": "08/12/2026 18:44:31",
           "lat": -29.9833632,
           "lon": -51.186576
         },
@@ -385,5 +475,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-08T18:32:26"
+  "_gerado_em": "2026-12-08T18:47:30"
 }
