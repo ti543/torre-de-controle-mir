@@ -12,8 +12,13 @@
         "peso_real_kg": 3213.74,
         "frete_rs": 4714.18,
         "grupo_origem": "Brusque",
-        "posicao_raster": null,
-        "distancia_km": null,
+        "posicao_raster": {
+          "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "07/12/2026 20:58:32",
+          "lat": -26.887648,
+          "lon": -48.7206496
+        },
+        "distancia_km": 442.7,
         "proximo": false
       },
       {
@@ -28,12 +33,12 @@
         "frete_rs": 8330.35,
         "grupo_origem": "Campinas",
         "posicao_raster": {
-          "referencia": "0.02 km de BASE OPERACIONAL DA AUTOPISTA FERNÃO DIAS (BASE APOIO) - SAO PAULO/SP",
-          "data_hora_posicao": "07/12/2026 20:36:33",
-          "lat": -23.3600833333333,
-          "lon": -46.5507733333333
+          "referencia": "0.09 km de HNK BR LOGISTICA E DIST LTDA - GUARULHOS/SP",
+          "data_hora_posicao": "07/12/2026 20:59:05",
+          "lat": -23.4809033333333,
+          "lon": -46.5328866666667
         },
-        "distancia_km": 15.2,
+        "distancia_km": 7.3,
         "proximo": true
       },
       {
@@ -48,12 +53,12 @@
         "frete_rs": 2818.88,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.04 km de POSTO ROTA 4 - QUATRO BARRAS/PR",
-          "data_hora_posicao": "07/12/2026 20:44:19",
-          "lat": -25.3632912,
-          "lon": -49.0806656
+          "referencia": "1.29 km de POSTO TULIO 04 (RIO BONITO) - CAMPINA GRANDE DO SUL/PR",
+          "data_hora_posicao": "07/12/2026 20:59:48",
+          "lat": -25.2614224,
+          "lon": -48.914176
         },
-        "distancia_km": 338.5,
+        "distancia_km": 318.3,
         "proximo": false
       },
       {
@@ -68,12 +73,12 @@
         "frete_rs": 2385.2,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.04 km de POSTO ROTA 4 - QUATRO BARRAS/PR",
-          "data_hora_posicao": "07/12/2026 20:44:19",
-          "lat": -25.3632912,
-          "lon": -49.0806656
+          "referencia": "1.29 km de POSTO TULIO 04 (RIO BONITO) - CAMPINA GRANDE DO SUL/PR",
+          "data_hora_posicao": "07/12/2026 20:59:48",
+          "lat": -25.2614224,
+          "lon": -48.914176
         },
-        "distancia_km": 338.5,
+        "distancia_km": 318.3,
         "proximo": false
       }
     ],
@@ -109,12 +114,12 @@
         "frete_rs": 1440.55,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "1.16 km de AREA DE ESCAPE BR 376 - GUARATUBA/PR",
-          "data_hora_posicao": "07/12/2026 20:44:50",
-          "lat": -25.8737648,
-          "lon": -48.9361472
+          "referencia": "0.08 km de POSTO CONSUL DIVISA - GUARATUBA/PR",
+          "data_hora_posicao": "07/12/2026 20:55:22",
+          "lat": -25.9806448,
+          "lon": -48.8871776
         },
-        "distancia_km": 114.7,
+        "distancia_km": 102.2,
         "proximo": false
       },
       {
@@ -129,12 +134,12 @@
         "frete_rs": 10012.32,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "3.28 km de POLICIA MILITAR - SAO PAULO/SP",
-          "data_hora_posicao": "07/12/2026 20:41:46",
-          "lat": -23.804104,
-          "lon": -46.7111296
+          "referencia": "0.88 km de CD WMS SUPERMERCADOS DO BRASIL S/A - WALMART - EMBU DAS ARTES/SP",
+          "data_hora_posicao": "07/12/2026 20:59:46",
+          "lat": -23.6562368,
+          "lon": -46.8257856
         },
-        "distancia_km": 397.9,
+        "distancia_km": 406.7,
         "proximo": false
       },
       {
@@ -149,13 +154,53 @@
         "frete_rs": 12513.05,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.86 km de RESTAURANTE & CAFÉ COLONIAL JUNCKES - GASPAR/SC",
-          "data_hora_posicao": "07/12/2026 20:43:50",
-          "lat": -26.904576,
-          "lon": -48.9797408
+          "referencia": "2.3 km de POSTO BOUTIQUE - ILHOTA/SC",
+          "data_hora_posicao": "07/12/2026 20:59:50",
+          "lat": -26.870496,
+          "lon": -48.8208288
         },
-        "distancia_km": 25.7,
+        "distancia_km": 10.1,
         "proximo": true
+      },
+      {
+        "manif": "RSL044855-9",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "SXM8A25",
+        "motorista": "CLAUDIOMIRO CORREA",
+        "peso_real_kg": 4403.0,
+        "frete_rs": 1964.34,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
+          "data_hora_posicao": "07/12/2026 20:58:58",
+          "lat": -27.2061504,
+          "lon": -49.649296
+        },
+        "distancia_km": 98.5,
+        "proximo": false
+      },
+      {
+        "manif": "RSL044856-7",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "SXM8A25",
+        "motorista": "CLAUDIOMIRO CORREA",
+        "peso_real_kg": 386.0,
+        "frete_rs": 412.08,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
+          "data_hora_posicao": "07/12/2026 20:58:58",
+          "lat": -27.2061504,
+          "lon": -49.649296
+        },
+        "distancia_km": 98.5,
+        "proximo": false
       }
     ],
     "por_origem": {
@@ -170,9 +215,9 @@
         "qtde": 1
       },
       "Rio do Sul": {
-        "peso_kg": 11339.26,
-        "frete_rs": 12513.05,
-        "qtde": 1
+        "peso_kg": 16128.26,
+        "frete_rs": 14889.47,
+        "qtde": 3
       }
     }
   },
@@ -190,12 +235,12 @@
         "frete_rs": 3537.67,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "1.16 km de AREA DE ESCAPE BR 376 - GUARATUBA/PR",
-          "data_hora_posicao": "07/12/2026 20:44:50",
-          "lat": -25.8737648,
-          "lon": -48.9361472
+          "referencia": "0.08 km de POSTO CONSUL DIVISA - GUARATUBA/PR",
+          "data_hora_posicao": "07/12/2026 20:55:22",
+          "lat": -25.9806448,
+          "lon": -48.8871776
         },
-        "distancia_km": 164.3,
+        "distancia_km": 155.9,
         "proximo": false
       },
       {
@@ -210,12 +255,12 @@
         "frete_rs": 11074.54,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "2.09 km de BARRACA DO NALDINHO - CAJATI/SP",
-          "data_hora_posicao": "07/12/2026 20:44:46",
-          "lat": -24.7754448,
-          "lon": -48.2094464
+          "referencia": "1.39 km de BMW LANCHONETE - CAJATI/SP",
+          "data_hora_posicao": "07/12/2026 20:57:35",
+          "lat": -24.8812288,
+          "lon": -48.2289408
         },
-        "distancia_km": 306.2,
+        "distancia_km": 294.9,
         "proximo": false
       },
       {
@@ -230,12 +275,12 @@
         "frete_rs": 3180.3,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "1.16 km de POSTO SIM VALE REAL - VALE REAL/RS",
-          "data_hora_posicao": "07/12/2026 20:44:05",
-          "lat": -29.4138975,
-          "lon": -51.266839
+          "referencia": "0.34 km de POSTO FAGUNDES - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "07/12/2026 20:59:57",
+          "lat": -29.3147116,
+          "lon": -51.169132
         },
-        "distancia_km": 292.1,
+        "distancia_km": 277.7,
         "proximo": false
       }
     ],
@@ -271,10 +316,10 @@
         "frete_rs": 119.71,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "07/12/2026 20:44:24",
-          "lat": -29.9834304,
-          "lon": -51.1865696
+          "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
+          "data_hora_posicao": "07/12/2026 20:58:24",
+          "lat": -29.9834528,
+          "lon": -51.1865984
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -291,10 +336,10 @@
         "frete_rs": 13507.32,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "07/12/2026 20:44:24",
-          "lat": -29.9834304,
-          "lon": -51.1865696
+          "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
+          "data_hora_posicao": "07/12/2026 20:58:24",
+          "lat": -29.9834528,
+          "lon": -51.1865984
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -311,10 +356,10 @@
         "frete_rs": 412.53,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "07/12/2026 20:44:24",
-          "lat": -29.9834304,
-          "lon": -51.1865696
+          "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
+          "data_hora_posicao": "07/12/2026 20:58:24",
+          "lat": -29.9834528,
+          "lon": -51.1865984
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -347,10 +392,10 @@
         "frete_rs": 430.0,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "1.16 km de POSTO SIM VALE REAL - VALE REAL/RS",
-          "data_hora_posicao": "07/12/2026 20:44:05",
-          "lat": -29.4138975,
-          "lon": -51.266839
+          "referencia": "0.34 km de POSTO FAGUNDES - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "07/12/2026 20:59:57",
+          "lat": -29.3147116,
+          "lon": -51.169132
         },
         "distancia_km": null,
         "proximo": false
@@ -367,10 +412,10 @@
         "frete_rs": 2854.72,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "1.16 km de POSTO SIM VALE REAL - VALE REAL/RS",
-          "data_hora_posicao": "07/12/2026 20:44:05",
-          "lat": -29.4138975,
-          "lon": -51.266839
+          "referencia": "0.34 km de POSTO FAGUNDES - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "07/12/2026 20:59:57",
+          "lat": -29.3147116,
+          "lon": -51.169132
         },
         "distancia_km": null,
         "proximo": false
@@ -398,10 +443,10 @@
         "frete_rs": 122.11,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "1.16 km de POSTO SIM VALE REAL - VALE REAL/RS",
-          "data_hora_posicao": "07/12/2026 20:44:05",
-          "lat": -29.4138975,
-          "lon": -51.266839
+          "referencia": "0.34 km de POSTO FAGUNDES - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "07/12/2026 20:59:57",
+          "lat": -29.3147116,
+          "lon": -51.169132
         },
         "distancia_km": null,
         "proximo": false
@@ -430,7 +475,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "9.16 km de POSTO DELTA - SC - IRINEOPOLIS/SC",
-          "data_hora_posicao": "07/12/2026 20:44:08",
+          "data_hora_posicao": "07/12/2026 21:00:08",
           "lat": -26.2392801,
           "lon": -50.801665
         },
@@ -446,5 +491,36 @@
       }
     }
   },
-  "_gerado_em": "2026-12-07T20:47:26"
+  "CTB": {
+    "veiculos": [
+      {
+        "manif": "RSL044854-1",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "CTB",
+        "dest_city": "CURITIBA/PR",
+        "placa": "SXM8A25",
+        "motorista": "CLAUDIOMIRO CORREA",
+        "peso_real_kg": 12925.18,
+        "frete_rs": 6832.77,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
+          "data_hora_posicao": "07/12/2026 20:58:58",
+          "lat": -27.2061504,
+          "lon": -49.649296
+        },
+        "distancia_km": 189.9,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Rio do Sul": {
+        "peso_kg": 12925.18,
+        "frete_rs": 6832.77,
+        "qtde": 1
+      }
+    }
+  },
+  "_gerado_em": "2026-12-07T21:02:38"
 }
