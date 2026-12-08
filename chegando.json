@@ -13,12 +13,12 @@
         "frete_rs": 4714.18,
         "grupo_origem": "Brusque",
         "posicao_raster": {
-          "referencia": "2.42 km de PEDAGIO - P1 PARELHEIROS (SENTIDO EMBU) - SAO PAULO/SP",
-          "data_hora_posicao": "08/12/2026 17:11:57",
-          "lat": -23.7976336,
-          "lon": -46.7473664
+          "referencia": "4.35 km de POLICIA MILITAR - SAO PAULO/SP",
+          "data_hora_posicao": "08/12/2026 17:27:57",
+          "lat": -23.8052752,
+          "lon": -46.6962112
         },
-        "distancia_km": 46.5,
+        "distancia_km": 44.2,
         "proximo": false
       },
       {
@@ -33,12 +33,12 @@
         "frete_rs": 19644.76,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "2.42 km de PEDAGIO - P1 PARELHEIROS (SENTIDO EMBU) - SAO PAULO/SP",
-          "data_hora_posicao": "08/12/2026 17:11:57",
-          "lat": -23.7976336,
-          "lon": -46.7473664
+          "referencia": "4.35 km de POLICIA MILITAR - SAO PAULO/SP",
+          "data_hora_posicao": "08/12/2026 17:27:57",
+          "lat": -23.8052752,
+          "lon": -46.6962112
         },
-        "distancia_km": 46.5,
+        "distancia_km": 44.2,
         "proximo": false
       }
     ],
@@ -116,7 +116,7 @@
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
           "referencia": "0.56 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "08/12/2026 17:14:17",
+          "data_hora_posicao": "08/12/2026 17:30:17",
           "lat": -27.8239996,
           "lon": -50.362781
         },
@@ -135,12 +135,12 @@
         "frete_rs": 6041.78,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.19 km de ATACADÃO DISTRIBUIÇÃO COMÉRCIO E INDÚSTRIA LTDA (VILA JACUÍ) - SAO PAULO/SP",
-          "data_hora_posicao": "08/12/2026 17:13:48",
-          "lat": -23.4937666666667,
-          "lon": -46.456535
+          "referencia": "0.24 km de POLICIA MILITAR - SAO PAULO/SP",
+          "data_hora_posicao": "08/12/2026 17:28:09",
+          "lat": -23.5337266666667,
+          "lon": -46.454665
         },
-        "distancia_km": 522.8,
+        "distancia_km": 519.4,
         "proximo": false
       },
       {
@@ -155,12 +155,12 @@
         "frete_rs": 519.6,
         "grupo_origem": "JCB",
         "posicao_raster": {
-          "referencia": "2.51 km de POSTO LIGEIRINHO - PONTE SERRADA/SC",
-          "data_hora_posicao": "08/12/2026 17:12:30",
-          "lat": -26.8559121,
-          "lon": -52.0567218
+          "referencia": "4.01 km de COOPERATIVA CENTRAL AURORA ALIMENTOS - INDUSTRIA DE LACTEOS - VARGEAO/SC",
+          "data_hora_posicao": "08/12/2026 17:29:16",
+          "lat": -26.827108,
+          "lon": -52.1617416
         },
-        "distancia_km": 241.6,
+        "distancia_km": 252.4,
         "proximo": false
       },
       {
@@ -176,7 +176,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.56 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "08/12/2026 17:14:17",
+          "data_hora_posicao": "08/12/2026 17:30:17",
           "lat": -27.8239996,
           "lon": -50.362781
         },
@@ -221,10 +221,10 @@
         "frete_rs": 3447.93,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "08/12/2026 17:12:31",
-          "lat": -29.9834144,
-          "lon": -51.1866656
+          "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
+          "data_hora_posicao": "08/12/2026 17:28:31",
+          "lat": -29.9833632,
+          "lon": -51.186576
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -238,31 +238,5 @@
       }
     }
   },
-  "TBO": {
-    "veiculos": [
-      {
-        "manif": "RSL044872-9",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "TBO",
-        "dest_city": "TIMBO/SC",
-        "placa": "MBR6B68",
-        "motorista": "VALDINEI PINHEIRO",
-        "peso_real_kg": 119.18,
-        "frete_rs": 220.85,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Rio do Sul": {
-        "peso_kg": 119.18,
-        "frete_rs": 220.85,
-        "qtde": 1
-      }
-    }
-  },
-  "_gerado_em": "2026-12-08T17:17:29"
+  "_gerado_em": "2026-12-08T17:32:56"
 }
