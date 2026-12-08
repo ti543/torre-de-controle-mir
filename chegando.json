@@ -14,7 +14,7 @@
         "grupo_origem": "Brusque",
         "posicao_raster": {
           "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "07/12/2026 22:28:32",
+          "data_hora_posicao": "07/12/2026 22:44:32",
           "lat": -26.8876352,
           "lon": -48.7206816
         },
@@ -33,12 +33,12 @@
         "frete_rs": 2818.88,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "2.29 km de PRF - UOP BARRA DO TURVO - BARRA DO TURVO/SP",
-          "data_hora_posicao": "07/12/2026 22:21:48",
-          "lat": -24.915952,
-          "lon": -48.2557632
+          "referencia": "0.94 km de LANCHONETE E HOTEL CORTESIA - CAJATI/SP",
+          "data_hora_posicao": "07/12/2026 22:43:48",
+          "lat": -24.749016,
+          "lon": -48.1503328
         },
-        "distancia_km": 242.7,
+        "distancia_km": 222.6,
         "proximo": false
       },
       {
@@ -53,12 +53,12 @@
         "frete_rs": 2385.2,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "2.29 km de PRF - UOP BARRA DO TURVO - BARRA DO TURVO/SP",
-          "data_hora_posicao": "07/12/2026 22:21:48",
-          "lat": -24.915952,
-          "lon": -48.2557632
+          "referencia": "0.94 km de LANCHONETE E HOTEL CORTESIA - CAJATI/SP",
+          "data_hora_posicao": "07/12/2026 22:43:48",
+          "lat": -24.749016,
+          "lon": -48.1503328
         },
-        "distancia_km": 242.7,
+        "distancia_km": 222.6,
         "proximo": false
       },
       {
@@ -95,127 +95,6 @@
       }
     }
   },
-  "ITJ": {
-    "veiculos": [
-      {
-        "manif": "CTB013750-2",
-        "origin_unit": "CTB",
-        "origin_city": "CURITIBA/PR",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "UMG2D54",
-        "motorista": "DANIEL DE LIMA EUFRAZIO",
-        "peso_real_kg": 1030.27,
-        "frete_rs": 1440.55,
-        "grupo_origem": "Curitiba",
-        "posicao_raster": {
-          "referencia": "0.18 km de POSTO PONTE AÇU - NAVEGANTES/SC",
-          "data_hora_posicao": "07/12/2026 22:29:22",
-          "lat": -26.8405472,
-          "lon": -48.7151424
-        },
-        "distancia_km": 5.3,
-        "proximo": true
-      },
-      {
-        "manif": "GRU075647-4",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "TPJ0A49",
-        "motorista": "EDMILSON MAGERANT DA SILVA",
-        "peso_real_kg": 5947.15,
-        "frete_rs": 10012.32,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "1.2 km de POSTO IPIRANGA PELANDA MIRACATU SUL RODO REDE IPIRANGA - MIRACATU/SP",
-          "data_hora_posicao": "07/12/2026 22:29:46",
-          "lat": -24.2944656,
-          "lon": -47.4791936
-        },
-        "distancia_km": 314.1,
-        "proximo": false
-      },
-      {
-        "manif": "RSL044855-9",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "SXM8A25",
-        "motorista": "CLAUDIOMIRO CORREA",
-        "peso_real_kg": 4403.0,
-        "frete_rs": 1964.34,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "3.11 km de BORRACHARIA SOCORRO 24 H - RODEIO/SC",
-          "data_hora_posicao": "07/12/2026 22:29:52",
-          "lat": -26.9383712,
-          "lon": -49.2907552
-        },
-        "distancia_km": 56.8,
-        "proximo": false
-      },
-      {
-        "manif": "RSL044856-7",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "SXM8A25",
-        "motorista": "CLAUDIOMIRO CORREA",
-        "peso_real_kg": 386.0,
-        "frete_rs": 412.08,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "3.11 km de BORRACHARIA SOCORRO 24 H - RODEIO/SC",
-          "data_hora_posicao": "07/12/2026 22:29:52",
-          "lat": -26.9383712,
-          "lon": -49.2907552
-        },
-        "distancia_km": 56.8,
-        "proximo": false
-      },
-      {
-        "manif": "TBO016650-2",
-        "origin_unit": "TBO",
-        "origin_city": "TIMBO/SC",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "FTN2J59",
-        "motorista": "ALISSON JEAN MILCHERT",
-        "peso_real_kg": 434.06,
-        "frete_rs": 841.39,
-        "grupo_origem": "Timbó",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Curitiba": {
-        "peso_kg": 1030.27,
-        "frete_rs": 1440.55,
-        "qtde": 1
-      },
-      "Guarulhos": {
-        "peso_kg": 5947.15,
-        "frete_rs": 10012.32,
-        "qtde": 1
-      },
-      "Rio do Sul": {
-        "peso_kg": 4789.0,
-        "frete_rs": 2376.42,
-        "qtde": 2
-      },
-      "Timbó": {
-        "peso_kg": 434.06,
-        "frete_rs": 841.39,
-        "qtde": 1
-      }
-    }
-  },
   "RSL": {
     "veiculos": [
       {
@@ -230,12 +109,12 @@
         "frete_rs": 3537.67,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.18 km de POSTO PONTE AÇU - NAVEGANTES/SC",
-          "data_hora_posicao": "07/12/2026 22:29:22",
-          "lat": -26.8405472,
-          "lon": -48.7151424
+          "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "07/12/2026 22:43:22",
+          "lat": -26.8874336,
+          "lon": -48.7212032
         },
-        "distancia_km": 101.1,
+        "distancia_km": 98.5,
         "proximo": false
       },
       {
@@ -250,12 +129,12 @@
         "frete_rs": 11074.54,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "1.02 km de POSTO E CHURRASCARIA O CUPIM 1 - QUATRO BARRAS/PR",
-          "data_hora_posicao": "07/12/2026 22:28:46",
-          "lat": -25.3102592,
-          "lon": -49.0104256
+          "referencia": "1.21 km de RESTAURANTE AGRO BOTANICA - PIRAQUARA/PR",
+          "data_hora_posicao": "07/12/2026 22:44:46",
+          "lat": -25.4711888,
+          "lon": -49.0924096
         },
-        "distancia_km": 220.2,
+        "distancia_km": 200.7,
         "proximo": false
       },
       {
@@ -270,10 +149,10 @@
         "frete_rs": 5485.42,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.03 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "07/12/2026 22:28:12",
-          "lat": -23.4704166666667,
-          "lon": -46.4620033333333
+          "referencia": "0.04 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "07/12/2026 22:45:10",
+          "lat": -23.4702933333333,
+          "lon": -46.4619833333333
         },
         "distancia_km": 524.5,
         "proximo": false
@@ -290,10 +169,10 @@
         "frete_rs": 335.49,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.03 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "07/12/2026 22:28:12",
-          "lat": -23.4704166666667,
-          "lon": -46.4620033333333
+          "referencia": "0.04 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "07/12/2026 22:45:10",
+          "lat": -23.4702933333333,
+          "lon": -46.4619833333333
         },
         "distancia_km": 524.5,
         "proximo": false
@@ -311,7 +190,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "07/12/2026 22:29:52",
+          "data_hora_posicao": "07/12/2026 22:41:52",
           "lat": -29.1463206,
           "lon": -51.1647725
         },
@@ -352,9 +231,9 @@
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
           "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "07/12/2026 22:28:24",
-          "lat": -29.9834048,
-          "lon": -51.1865952
+          "data_hora_posicao": "07/12/2026 22:44:24",
+          "lat": -29.983392,
+          "lon": -51.186608
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -372,9 +251,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "07/12/2026 22:28:24",
-          "lat": -29.9834048,
-          "lon": -51.1865952
+          "data_hora_posicao": "07/12/2026 22:44:24",
+          "lat": -29.983392,
+          "lon": -51.186608
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -392,9 +271,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "07/12/2026 22:28:24",
-          "lat": -29.9834048,
-          "lon": -51.1865952
+          "data_hora_posicao": "07/12/2026 22:44:24",
+          "lat": -29.983392,
+          "lon": -51.186608
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -413,6 +292,102 @@
       }
     }
   },
+  "ITJ": {
+    "veiculos": [
+      {
+        "manif": "GRU075647-4",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "TPJ0A49",
+        "motorista": "EDMILSON MAGERANT DA SILVA",
+        "peso_real_kg": 5947.15,
+        "frete_rs": 10012.32,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "1.83 km de POSTO FASE QUATTRO - JUQUIA/SP",
+          "data_hora_posicao": "07/12/2026 22:43:46",
+          "lat": -24.33976,
+          "lon": -47.6449952
+        },
+        "distancia_km": 303.1,
+        "proximo": false
+      },
+      {
+        "manif": "RSL044855-9",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "SXM8A25",
+        "motorista": "CLAUDIOMIRO CORREA",
+        "peso_real_kg": 4403.0,
+        "frete_rs": 1964.34,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.24 km de BAULER & KRONAU IMPLEMENTOS RODOVIÁRIOS (QUINTA RODA) - BLUMENAU/SC",
+          "data_hora_posicao": "07/12/2026 22:43:06",
+          "lat": -26.8801696,
+          "lon": -49.1691296
+        },
+        "distancia_km": 44.4,
+        "proximo": false
+      },
+      {
+        "manif": "RSL044856-7",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "SXM8A25",
+        "motorista": "CLAUDIOMIRO CORREA",
+        "peso_real_kg": 386.0,
+        "frete_rs": 412.08,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.24 km de BAULER & KRONAU IMPLEMENTOS RODOVIÁRIOS (QUINTA RODA) - BLUMENAU/SC",
+          "data_hora_posicao": "07/12/2026 22:43:06",
+          "lat": -26.8801696,
+          "lon": -49.1691296
+        },
+        "distancia_km": 44.4,
+        "proximo": false
+      },
+      {
+        "manif": "TBO016650-2",
+        "origin_unit": "TBO",
+        "origin_city": "TIMBO/SC",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "FTN2J59",
+        "motorista": "ALISSON JEAN MILCHERT",
+        "peso_real_kg": 434.06,
+        "frete_rs": 841.39,
+        "grupo_origem": "Timbó",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Guarulhos": {
+        "peso_kg": 5947.15,
+        "frete_rs": 10012.32,
+        "qtde": 1
+      },
+      "Rio do Sul": {
+        "peso_kg": 4789.0,
+        "frete_rs": 2376.42,
+        "qtde": 2
+      },
+      "Timbó": {
+        "peso_kg": 434.06,
+        "frete_rs": 841.39,
+        "qtde": 1
+      }
+    }
+  },
   "CTB": {
     "veiculos": [
       {
@@ -427,12 +402,12 @@
         "frete_rs": 5722.78,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.09 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "07/12/2026 22:29:42",
-          "lat": -23.4710432,
-          "lon": -46.4612992
+          "referencia": "0.22 km de FILIAL TRANS PIZZATTO - GUARULHOS/SP",
+          "data_hora_posicao": "07/12/2026 22:43:42",
+          "lat": -23.4493808,
+          "lon": -46.4597408
         },
-        "distancia_km": 366.8,
+        "distancia_km": 368.4,
         "proximo": false
       },
       {
@@ -447,12 +422,12 @@
         "frete_rs": 6832.77,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "3.11 km de BORRACHARIA SOCORRO 24 H - RODEIO/SC",
-          "data_hora_posicao": "07/12/2026 22:29:52",
-          "lat": -26.9383712,
-          "lon": -49.2907552
+          "referencia": "0.24 km de BAULER & KRONAU IMPLEMENTOS RODOVIÁRIOS (QUINTA RODA) - BLUMENAU/SC",
+          "data_hora_posicao": "07/12/2026 22:43:06",
+          "lat": -26.8801696,
+          "lon": -49.1691296
         },
-        "distancia_km": 156.9,
+        "distancia_km": 150.9,
         "proximo": false
       }
     ],
@@ -483,10 +458,10 @@
         "frete_rs": 542.27,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.03 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "07/12/2026 22:28:12",
-          "lat": -23.4704166666667,
-          "lon": -46.4620033333333
+          "referencia": "0.04 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "07/12/2026 22:45:10",
+          "lat": -23.4702933333333,
+          "lon": -46.4619833333333
         },
         "distancia_km": null,
         "proximo": false
@@ -515,7 +490,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "07/12/2026 22:29:52",
+          "data_hora_posicao": "07/12/2026 22:41:52",
           "lat": -29.1463206,
           "lon": -51.1647725
         },
@@ -535,7 +510,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "07/12/2026 22:29:52",
+          "data_hora_posicao": "07/12/2026 22:41:52",
           "lat": -29.1463206,
           "lon": -51.1647725
         },
@@ -566,7 +541,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "07/12/2026 22:29:52",
+          "data_hora_posicao": "07/12/2026 22:41:52",
           "lat": -29.1463206,
           "lon": -51.1647725
         },
@@ -597,7 +572,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "9.16 km de POSTO DELTA - SC - IRINEOPOLIS/SC",
-          "data_hora_posicao": "07/12/2026 22:28:08",
+          "data_hora_posicao": "07/12/2026 22:44:08",
           "lat": -26.2392801,
           "lon": -50.801665
         },
@@ -613,5 +588,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-07T22:32:37"
+  "_gerado_em": "2026-12-07T22:47:27"
 }
