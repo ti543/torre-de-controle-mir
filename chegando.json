@@ -13,53 +13,13 @@
         "frete_rs": 4714.18,
         "grupo_origem": "Brusque",
         "posicao_raster": {
-          "referencia": "0.5 km de BASE OPERACIONAL DA AUTOPISTA RÉGIS BITTENCOURT (BASE 02) - SAO LOURENCO DA SERRA/SP",
-          "data_hora_posicao": "08/12/2026 14:43:57",
-          "lat": -23.7822304,
-          "lon": -46.9148992
+          "referencia": "0.75 km de BALANÇA - ITAPECERICA DA SERRA/SP",
+          "data_hora_posicao": "08/12/2026 14:57:57",
+          "lat": -23.7736736,
+          "lon": -46.913392
         },
-        "distancia_km": 57.7,
+        "distancia_km": 57.0,
         "proximo": false
-      },
-      {
-        "manif": "ITJ024349-3",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "SXS3A23",
-        "motorista": "NILSON PORTO",
-        "peso_real_kg": 9902.31,
-        "frete_rs": 11882.05,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.15 km de AUTO POSTO NOSSA GENTE - GUARULHOS/SP",
-          "data_hora_posicao": "08/12/2026 14:44:32",
-          "lat": -23.4588656,
-          "lon": -46.471856
-        },
-        "distancia_km": 1.6,
-        "proximo": true
-      },
-      {
-        "manif": "ITJ024350-7",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "SXS3A23",
-        "motorista": "NILSON PORTO",
-        "peso_real_kg": 4761.16,
-        "frete_rs": 8331.74,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.15 km de AUTO POSTO NOSSA GENTE - GUARULHOS/SP",
-          "data_hora_posicao": "08/12/2026 14:44:32",
-          "lat": -23.4588656,
-          "lon": -46.471856
-        },
-        "distancia_km": 1.6,
-        "proximo": true
       },
       {
         "manif": "ITJ024355-8",
@@ -73,12 +33,12 @@
         "frete_rs": 19644.76,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.5 km de BASE OPERACIONAL DA AUTOPISTA RÉGIS BITTENCOURT (BASE 02) - SAO LOURENCO DA SERRA/SP",
-          "data_hora_posicao": "08/12/2026 14:43:57",
-          "lat": -23.7822304,
-          "lon": -46.9148992
+          "referencia": "0.75 km de BALANÇA - ITAPECERICA DA SERRA/SP",
+          "data_hora_posicao": "08/12/2026 14:57:57",
+          "lat": -23.7736736,
+          "lon": -46.913392
         },
-        "distancia_km": 57.7,
+        "distancia_km": 57.0,
         "proximo": false
       }
     ],
@@ -89,9 +49,9 @@
         "qtde": 1
       },
       "Itajaí": {
-        "peso_kg": 29582.75,
-        "frete_rs": 39858.55,
-        "qtde": 3
+        "peso_kg": 14919.28,
+        "frete_rs": 19644.76,
+        "qtde": 1
       }
     }
   },
@@ -111,12 +71,32 @@
         "posicao_raster": null,
         "distancia_km": null,
         "proximo": false
+      },
+      {
+        "manif": "TUB000427-8",
+        "origin_unit": "TUB",
+        "origin_city": "TUBARAO/SC",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "OKD7820",
+        "motorista": "RHUAN RODRIGO ROMAN",
+        "peso_real_kg": 2214.87,
+        "frete_rs": 3218.51,
+        "grupo_origem": "TUB",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
       }
     ],
     "por_origem": {
       "CRC": {
         "peso_kg": 387.96,
         "frete_rs": 578.23,
+        "qtde": 1
+      },
+      "TUB": {
+        "peso_kg": 2214.87,
+        "frete_rs": 3218.51,
         "qtde": 1
       }
     }
@@ -136,41 +116,11 @@
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
           "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "08/12/2026 14:41:31",
+          "data_hora_posicao": "08/12/2026 14:57:31",
           "lat": -27.8238043,
           "lon": -50.362977
         },
         "distancia_km": 98.3,
-        "proximo": false
-      },
-      {
-        "manif": "GRU075655-5",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "DCU9H14",
-        "motorista": "ADALBERTO KICH",
-        "peso_real_kg": 5885.91,
-        "frete_rs": 8917.91,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "GRU075657-1",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "DCU9H14",
-        "motorista": "ADALBERTO KICH",
-        "peso_real_kg": 9.91,
-        "frete_rs": 108.23,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": null,
-        "distancia_km": null,
         "proximo": false
       },
       {
@@ -186,7 +136,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "08/12/2026 14:41:31",
+          "data_hora_posicao": "08/12/2026 14:57:31",
           "lat": -27.8238043,
           "lon": -50.362977
         },
@@ -199,11 +149,6 @@
         "peso_kg": 2846.87,
         "frete_rs": 4785.81,
         "qtde": 1
-      },
-      "Guarulhos": {
-        "peso_kg": 5895.82,
-        "frete_rs": 9026.14,
-        "qtde": 2
       },
       "Porto Alegre": {
         "peso_kg": 3211.75,
@@ -227,7 +172,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "08/12/2026 14:44:28",
+          "data_hora_posicao": "08/12/2026 14:58:28",
           "lat": -27.20608,
           "lon": -49.6492933333333
         },
@@ -354,7 +299,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.73 km de HIPERMERCADO KOCH - BRUSQUE/SC",
-          "data_hora_posicao": "08/12/2026 14:43:40",
+          "data_hora_posicao": "08/12/2026 14:59:40",
           "lat": -27.0965344,
           "lon": -48.9307392
         },
@@ -384,12 +329,12 @@
         "frete_rs": 3447.93,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "2.39 km de POSTO REGIS CHARRUA - BOM PRINCIPIO/RS",
-          "data_hora_posicao": "08/12/2026 14:44:31",
-          "lat": -29.4201504,
-          "lon": -51.35168
+          "referencia": "0.77 km de POSTO RODOIL - SAO SEBASTIAO DO CAI/RS",
+          "data_hora_posicao": "08/12/2026 14:58:53",
+          "lat": -29.5773664,
+          "lon": -51.3568032
         },
-        "distancia_km": 64.6,
+        "distancia_km": 48.0,
         "proximo": false
       }
     ],
@@ -401,5 +346,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-08T14:47:25"
+  "_gerado_em": "2026-12-08T15:02:32"
 }
