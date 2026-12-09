@@ -13,13 +13,13 @@
         "frete_rs": 4247.99,
         "grupo_origem": "Campinas",
         "posicao_raster": {
-          "referencia": "0.57 km de POSTO FRANGO ASSADO (ATIBAIA 44) - ATIBAIA/SP",
-          "data_hora_posicao": "09/12/2026 20:13:19",
-          "lat": -23.1672416666667,
-          "lon": -46.5751933333333
+          "referencia": "1.6 km de POSTO GRAAL MAIRIPORA - MAIRIPORA/SP",
+          "data_hora_posicao": "09/12/2026 20:28:32",
+          "lat": -23.2888133333333,
+          "lon": -46.5881766666667
         },
-        "distancia_km": 35.6,
-        "proximo": false
+        "distancia_km": 23.9,
+        "proximo": true
       },
       {
         "manif": "CTB013768-5",
@@ -33,12 +33,12 @@
         "frete_rs": 7257.95,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "1.11 km de POSTO JUNINHO BR 116 SUL - CAMPINA GRANDE DO SUL/PR",
-          "data_hora_posicao": "09/12/2026 20:15:12",
-          "lat": -25.1150448,
-          "lon": -48.8470528
+          "referencia": "0.2 km de POSTO ESTRELA DA SERRA - CAMPINA GRANDE DO SUL/PR",
+          "data_hora_posicao": "09/12/2026 20:28:39",
+          "lat": -25.1036624,
+          "lon": -48.707296
         },
-        "distancia_km": 303.1,
+        "distancia_km": 291.1,
         "proximo": false
       },
       {
@@ -53,12 +53,12 @@
         "frete_rs": 7960.94,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.06 km de POSTO DELTA - APIUNA - APIUNA/SC",
-          "data_hora_posicao": "09/12/2026 20:14:10",
-          "lat": -27.031824,
-          "lon": -49.3844032
+          "referencia": "2.44 km de 7ªRPM/GEIN/1ªCIA/3ºPEL/2ºGP – 2º GRUPO - ASCURRA/SC",
+          "data_hora_posicao": "09/12/2026 20:28:10",
+          "lat": -26.9613856,
+          "lon": -49.342448
         },
-        "distancia_km": 493.1,
+        "distancia_km": 484.3,
         "proximo": false
       }
     ],
@@ -94,12 +94,32 @@
         "frete_rs": 2733.1,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.2 km de BRITÂNIA LOGÍSTICA - JOINVILLE/SC",
-          "data_hora_posicao": "09/12/2026 20:13:39",
-          "lat": -26.16188,
-          "lon": -48.9075328
+          "referencia": "0.51 km de POSTO ZANDONÁ 07 - JOINVILLE/SC",
+          "data_hora_posicao": "09/12/2026 20:29:39",
+          "lat": -26.3237184,
+          "lon": -48.8676416
         },
-        "distancia_km": 82.8,
+        "distancia_km": 64.4,
+        "proximo": false
+      },
+      {
+        "manif": "GRU075779-9",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "SXQ3J83",
+        "motorista": "VOLMIR ANTONIO SANDER",
+        "peso_real_kg": 14519.77,
+        "frete_rs": 11746.84,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "0.02 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "09/12/2026 20:28:44",
+          "lat": -23.4706496,
+          "lon": -46.4623008
+        },
+        "distancia_km": 442.7,
         "proximo": false
       },
       {
@@ -114,12 +134,12 @@
         "frete_rs": 851.19,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.06 km de POSTO DELTA - APIUNA - APIUNA/SC",
-          "data_hora_posicao": "09/12/2026 20:14:10",
-          "lat": -27.031824,
-          "lon": -49.3844032
+          "referencia": "2.44 km de 7ªRPM/GEIN/1ªCIA/3ºPEL/2ºGP – 2º GRUPO - ASCURRA/SC",
+          "data_hora_posicao": "09/12/2026 20:28:10",
+          "lat": -26.9613856,
+          "lon": -49.342448
         },
-        "distancia_km": 67.7,
+        "distancia_km": 62.1,
         "proximo": false
       }
     ],
@@ -127,6 +147,11 @@
       "Curitiba": {
         "peso_kg": 1915.34,
         "frete_rs": 2733.1,
+        "qtde": 1
+      },
+      "Guarulhos": {
+        "peso_kg": 14519.77,
+        "frete_rs": 11746.84,
         "qtde": 1
       },
       "Rio do Sul": {
@@ -150,12 +175,12 @@
         "frete_rs": 2654.91,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.2 km de BRITÂNIA LOGÍSTICA - JOINVILLE/SC",
-          "data_hora_posicao": "09/12/2026 20:13:39",
-          "lat": -26.16188,
-          "lon": -48.9075328
+          "referencia": "0.51 km de POSTO ZANDONÁ 07 - JOINVILLE/SC",
+          "data_hora_posicao": "09/12/2026 20:29:39",
+          "lat": -26.3237184,
+          "lon": -48.8676416
         },
-        "distancia_km": 137.5,
+        "distancia_km": 125.1,
         "proximo": false
       },
       {
@@ -170,12 +195,12 @@
         "frete_rs": 2962.52,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "2.33 km de RESTAURANTE BRASILEIRISSIMO - POUSO REDONDO/SC",
-          "data_hora_posicao": "09/12/2026 20:12:05",
-          "lat": -27.2660256,
-          "lon": -49.8917824
+          "referencia": "1.5 km de 1ºPEL/1ºGP - 1º GRUPO - AGRONOMICA/SC",
+          "data_hora_posicao": "09/12/2026 20:30:05",
+          "lat": -27.25376,
+          "lon": -49.7042656
         },
-        "distancia_km": 24.8,
+        "distancia_km": 7.6,
         "proximo": true
       },
       {
@@ -190,12 +215,12 @@
         "frete_rs": 12388.64,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "2.01 km de POSTO COLIBRIS - LONTRAS/SC",
-          "data_hora_posicao": "09/12/2026 20:13:44",
-          "lat": -27.1498368,
-          "lon": -49.5564224
+          "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
+          "data_hora_posicao": "09/12/2026 20:29:44",
+          "lat": -27.2057728,
+          "lon": -49.6490112
         },
-        "distancia_km": 11.1,
+        "distancia_km": 0.1,
         "proximo": true
       },
       {
@@ -211,7 +236,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.11 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "09/12/2026 20:13:13",
+          "data_hora_posicao": "09/12/2026 20:29:24",
           "lat": -23.4715088,
           "lon": -46.4616256
         },
@@ -230,12 +255,12 @@
         "frete_rs": 1001.04,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "2.33 km de RESTAURANTE BRASILEIRISSIMO - POUSO REDONDO/SC",
-          "data_hora_posicao": "09/12/2026 20:12:05",
-          "lat": -27.2660256,
-          "lon": -49.8917824
+          "referencia": "1.5 km de 1ºPEL/1ºGP - 1º GRUPO - AGRONOMICA/SC",
+          "data_hora_posicao": "09/12/2026 20:30:05",
+          "lat": -27.25376,
+          "lon": -49.7042656
         },
-        "distancia_km": 24.8,
+        "distancia_km": 7.6,
         "proximo": true
       },
       {
@@ -250,12 +275,12 @@
         "frete_rs": 4118.81,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "2.33 km de RESTAURANTE BRASILEIRISSIMO - POUSO REDONDO/SC",
-          "data_hora_posicao": "09/12/2026 20:12:05",
-          "lat": -27.2660256,
-          "lon": -49.8917824
+          "referencia": "1.5 km de 1ºPEL/1ºGP - 1º GRUPO - AGRONOMICA/SC",
+          "data_hora_posicao": "09/12/2026 20:30:05",
+          "lat": -27.25376,
+          "lon": -49.7042656
         },
-        "distancia_km": 24.8,
+        "distancia_km": 7.6,
         "proximo": true
       },
       {
@@ -270,12 +295,12 @@
         "frete_rs": 2827.04,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "1.16 km de 36º BATALHÃO DE POLÍCIA - BRIGADA MILITAR - FARROUPILHA/RS",
-          "data_hora_posicao": "09/12/2026 20:14:31",
-          "lat": -29.239888,
-          "lon": -51.3355232
+          "referencia": "1.67 km de MAGAZINE LUIZA - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "09/12/2026 20:29:56",
+          "lat": -29.1569984,
+          "lon": -51.2434784
         },
-        "distancia_km": 280.0,
+        "distancia_km": 267.3,
         "proximo": false
       }
     ],
@@ -362,10 +387,10 @@
         "frete_rs": 3288.48,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "2.12 km de POSTO JUNINHO - CAMPINA GRANDE DO SUL - CAMPINA GRANDE DO SUL/PR",
-          "data_hora_posicao": "09/12/2026 20:13:20",
-          "lat": -25.0717568,
-          "lon": -48.585392
+          "referencia": "3.04 km de B&B AUTO SOCORRO E MECANICA - CAMPINA GRANDE DO SUL/PR",
+          "data_hora_posicao": "09/12/2026 20:19:20",
+          "lat": -25.0418592,
+          "lon": -48.5390784
         },
         "distancia_km": null,
         "proximo": false
@@ -382,10 +407,10 @@
         "frete_rs": 8210.99,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "2.12 km de POSTO JUNINHO - CAMPINA GRANDE DO SUL - CAMPINA GRANDE DO SUL/PR",
-          "data_hora_posicao": "09/12/2026 20:13:20",
-          "lat": -25.0717568,
-          "lon": -48.585392
+          "referencia": "3.04 km de B&B AUTO SOCORRO E MECANICA - CAMPINA GRANDE DO SUL/PR",
+          "data_hora_posicao": "09/12/2026 20:19:20",
+          "lat": -25.0418592,
+          "lon": -48.5390784
         },
         "distancia_km": null,
         "proximo": false
@@ -402,10 +427,10 @@
         "frete_rs": 370.84,
         "grupo_origem": "Timbó",
         "posicao_raster": {
-          "referencia": "2.12 km de POSTO JUNINHO - CAMPINA GRANDE DO SUL - CAMPINA GRANDE DO SUL/PR",
-          "data_hora_posicao": "09/12/2026 20:13:20",
-          "lat": -25.0717568,
-          "lon": -48.585392
+          "referencia": "3.04 km de B&B AUTO SOCORRO E MECANICA - CAMPINA GRANDE DO SUL/PR",
+          "data_hora_posicao": "09/12/2026 20:19:20",
+          "lat": -25.0418592,
+          "lon": -48.5390784
         },
         "distancia_km": null,
         "proximo": false
@@ -444,7 +469,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.03 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "09/12/2026 20:14:03",
+          "data_hora_posicao": "09/12/2026 20:30:03",
           "lat": -29.9835566666667,
           "lon": -51.18661
         },
@@ -460,5 +485,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-09T20:17:32"
+  "_gerado_em": "2026-12-09T20:32:26"
 }
