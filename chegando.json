@@ -13,10 +13,10 @@
         "frete_rs": 2962.52,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "09/12/2026 13:30:05",
-          "lat": -27.8238656,
-          "lon": -50.3629728
+          "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
+          "data_hora_posicao": "09/12/2026 14:14:05",
+          "lat": -27.8238144,
+          "lon": -50.3628192
         },
         "distancia_km": 98.3,
         "proximo": false
@@ -49,7 +49,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.47 km de POSTO PEDRO PELANDA TIJUCAS DO SUL - TIJUCAS DO SUL/PR",
-          "data_hora_posicao": "09/12/2026 13:29:44",
+          "data_hora_posicao": "09/12/2026 14:15:31",
           "lat": -25.7821136,
           "lon": -49.120944
         },
@@ -68,12 +68,12 @@
         "frete_rs": 519.6,
         "grupo_origem": "JCB",
         "posicao_raster": {
-          "referencia": "3.91 km de POSTO SERRANO - SAO CRISTOVAO DO SUL/SC",
-          "data_hora_posicao": "09/12/2026 13:29:10",
-          "lat": -27.3041003,
-          "lon": -50.4636033
+          "referencia": "10.12 km de POSTO AGRICOPEL (MIME 14) - POUSO REDONDO/SC",
+          "data_hora_posicao": "09/12/2026 14:10:26",
+          "lat": -27.2979712,
+          "lon": -50.0755456
         },
-        "distancia_km": 81.2,
+        "distancia_km": 43.3,
         "proximo": false
       },
       {
@@ -88,10 +88,10 @@
         "frete_rs": 4118.81,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "09/12/2026 13:30:05",
-          "lat": -27.8238656,
-          "lon": -50.3629728
+          "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
+          "data_hora_posicao": "09/12/2026 14:14:05",
+          "lat": -27.8238144,
+          "lon": -50.3628192
         },
         "distancia_km": 98.3,
         "proximo": false
@@ -123,26 +123,6 @@
   "ITJ": {
     "veiculos": [
       {
-        "manif": "FLN000146-5",
-        "origin_unit": "FLN",
-        "origin_city": "PALHOCA/SC",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "UMG2C94",
-        "motorista": "FELIPE ALVES DOS SANTOS",
-        "peso_real_kg": 1033.05,
-        "frete_rs": 1964.97,
-        "grupo_origem": "FLN",
-        "posicao_raster": {
-          "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "09/12/2026 13:30:26",
-          "lat": -26.8875456,
-          "lon": -48.7207456
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
         "manif": "GRU075713-6",
         "origin_unit": "GRU",
         "origin_city": "GUARULHOS/SP",
@@ -154,10 +134,10 @@
         "frete_rs": 22974.29,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "09/12/2026 13:27:17",
-          "lat": -26.887648,
-          "lon": -48.7206272
+          "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "09/12/2026 13:56:41",
+          "lat": -26.8874464,
+          "lon": -48.7211488
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -194,11 +174,6 @@
       }
     ],
     "por_origem": {
-      "FLN": {
-        "peso_kg": 1033.05,
-        "frete_rs": 1964.97,
-        "qtde": 1
-      },
       "Guarulhos": {
         "peso_kg": 20019.06,
         "frete_rs": 33846.74,
@@ -252,80 +227,28 @@
       }
     }
   },
-  "LGS": {
+  "CMP": {
     "veiculos": [
       {
-        "manif": "POA016370-8",
-        "origin_unit": "POA",
-        "origin_city": "PORTO ALEGRE/RS",
-        "dest_unit": "LGS",
-        "dest_city": "LAGES/SC",
-        "placa": "RYD5B26",
-        "motorista": "CELIO PEREIRA",
-        "peso_real_kg": 400.0,
-        "frete_rs": 405.61,
-        "grupo_origem": "Porto Alegre",
+        "manif": "ITJ024379-5",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "CMP",
+        "dest_city": "CAMPINAS/SP",
+        "placa": "UMG2D54",
+        "motorista": "DANIEL DE LIMA EUFRAZIO",
+        "peso_real_kg": 1002.47,
+        "frete_rs": 3288.48,
+        "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "09/12/2026 13:30:05",
-          "lat": -27.8238656,
-          "lon": -50.3629728
+          "referencia": "0.02 km de POSTO IRMAOS DALÇÓQUIO REDESIM - ITAJAI/SC",
+          "data_hora_posicao": "09/12/2026 14:09:20",
+          "lat": -26.8905664,
+          "lon": -48.7244224
         },
         "distancia_km": null,
         "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Porto Alegre": {
-        "peso_kg": 400.0,
-        "frete_rs": 405.61,
-        "qtde": 1
-      }
-    }
-  },
-  "GRU": {
-    "veiculos": [
-      {
-        "manif": "RSL044886-9",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "DCU9H14",
-        "motorista": "ADALBERTO KICH",
-        "peso_real_kg": 13148.93,
-        "frete_rs": 15233.81,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
       },
-      {
-        "manif": "RSL044887-7",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "DCU9H14",
-        "motorista": "ADALBERTO KICH",
-        "peso_real_kg": 13669.4,
-        "frete_rs": 9904.91,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Rio do Sul": {
-        "peso_kg": 26818.33,
-        "frete_rs": 25138.72,
-        "qtde": 2
-      }
-    }
-  },
-  "CMP": {
-    "veiculos": [
       {
         "manif": "RSL044888-5",
         "origin_unit": "RSL",
@@ -338,10 +261,10 @@
         "frete_rs": 8210.99,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "09/12/2026 13:27:20",
-          "lat": -26.8876,
-          "lon": -48.720768
+          "referencia": "0.02 km de POSTO IRMAOS DALÇÓQUIO REDESIM - ITAJAI/SC",
+          "data_hora_posicao": "09/12/2026 14:09:20",
+          "lat": -26.8905664,
+          "lon": -48.7244224
         },
         "distancia_km": null,
         "proximo": false
@@ -358,16 +281,21 @@
         "frete_rs": 370.84,
         "grupo_origem": "Timbó",
         "posicao_raster": {
-          "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "09/12/2026 13:27:20",
-          "lat": -26.8876,
-          "lon": -48.720768
+          "referencia": "0.02 km de POSTO IRMAOS DALÇÓQUIO REDESIM - ITAJAI/SC",
+          "data_hora_posicao": "09/12/2026 14:09:20",
+          "lat": -26.8905664,
+          "lon": -48.7244224
         },
         "distancia_km": null,
         "proximo": false
       }
     ],
     "por_origem": {
+      "Itajaí": {
+        "peso_kg": 1002.47,
+        "frete_rs": 3288.48,
+        "qtde": 1
+      },
       "Rio do Sul": {
         "peso_kg": 7410.7,
         "frete_rs": 8210.99,
@@ -376,6 +304,37 @@
       "Timbó": {
         "peso_kg": 96.0,
         "frete_rs": 370.84,
+        "qtde": 1
+      }
+    }
+  },
+  "LGS": {
+    "veiculos": [
+      {
+        "manif": "POA016370-8",
+        "origin_unit": "POA",
+        "origin_city": "PORTO ALEGRE/RS",
+        "dest_unit": "LGS",
+        "dest_city": "LAGES/SC",
+        "placa": "RYD5B26",
+        "motorista": "CELIO PEREIRA",
+        "peso_real_kg": 400.0,
+        "frete_rs": 405.61,
+        "grupo_origem": "Porto Alegre",
+        "posicao_raster": {
+          "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
+          "data_hora_posicao": "09/12/2026 14:14:05",
+          "lat": -27.8238144,
+          "lon": -50.3628192
+        },
+        "distancia_km": null,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Porto Alegre": {
+        "peso_kg": 400.0,
+        "frete_rs": 405.61,
         "qtde": 1
       }
     }
@@ -394,12 +353,12 @@
         "frete_rs": 6214.02,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "09/12/2026 13:30:09",
-          "lat": -29.1464266666667,
-          "lon": -51.164885
+          "referencia": "0.42 km de PCP SERVIÇOS DE CORTE AÇO LTDA - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "09/12/2026 14:14:08",
+          "lat": -29.1488716666667,
+          "lon": -51.1862266666667
         },
-        "distancia_km": 93.1,
+        "distancia_km": 92.8,
         "proximo": false
       }
     ],
@@ -411,5 +370,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-09T13:32:29"
+  "_gerado_em": "2026-12-09T14:18:11"
 }
