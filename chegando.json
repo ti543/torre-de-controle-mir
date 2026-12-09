@@ -1,85 +1,4 @@
 {
-  "ITJ": {
-    "veiculos": [
-      {
-        "manif": "BRQ000785-4",
-        "origin_unit": "BRQ",
-        "origin_city": "BRUSQUE/SC",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "RDW1H87",
-        "motorista": "RHUAN RODRIGO ROMAN",
-        "peso_real_kg": 5288.14,
-        "frete_rs": 6080.63,
-        "grupo_origem": "Brusque",
-        "posicao_raster": {
-          "referencia": "0.55 km de LOCALFRIO S/A CLIA - ITAJAI/SC",
-          "data_hora_posicao": "09/12/2026 19:58:50",
-          "lat": -26.90333,
-          "lon": -48.7054216
-        },
-        "distancia_km": 2.3,
-        "proximo": true
-      },
-      {
-        "manif": "CTB013769-3",
-        "origin_unit": "CTB",
-        "origin_city": "CURITIBA/PR",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "TQB5A94",
-        "motorista": "NILTON ABEL DA SILVA",
-        "peso_real_kg": 1915.34,
-        "frete_rs": 2733.1,
-        "grupo_origem": "Curitiba",
-        "posicao_raster": {
-          "referencia": "0.27 km de BR COLD - GARUVA/SC",
-          "data_hora_posicao": "09/12/2026 19:59:39",
-          "lat": -26.069016,
-          "lon": -48.8607072
-        },
-        "distancia_km": 92.1,
-        "proximo": false
-      },
-      {
-        "manif": "RSL044911-3",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "SXM8A25",
-        "motorista": "CLAUDIOMIRO CORREA",
-        "peso_real_kg": 1079.37,
-        "frete_rs": 851.19,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "3.03 km de POSTO PILÃO - IBIRAMA - IBIRAMA/SC",
-          "data_hora_posicao": "09/12/2026 19:58:12",
-          "lat": -27.0997056,
-          "lon": -49.4609728
-        },
-        "distancia_km": 77.0,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Brusque": {
-        "peso_kg": 5288.14,
-        "frete_rs": 6080.63,
-        "qtde": 1
-      },
-      "Curitiba": {
-        "peso_kg": 1915.34,
-        "frete_rs": 2733.1,
-        "qtde": 1
-      },
-      "Rio do Sul": {
-        "peso_kg": 1079.37,
-        "frete_rs": 851.19,
-        "qtde": 1
-      }
-    }
-  },
   "GRU": {
     "veiculos": [
       {
@@ -94,12 +13,12 @@
         "frete_rs": 4247.99,
         "grupo_origem": "Campinas",
         "posicao_raster": {
-          "referencia": "1.17 km de PEDAGIO - ATIBAIA - ATIBAIA/SP",
-          "data_hora_posicao": "09/12/2026 19:59:20",
-          "lat": -23.0856133333333,
-          "lon": -46.6324233333333
+          "referencia": "0.57 km de POSTO FRANGO ASSADO (ATIBAIA 44) - ATIBAIA/SP",
+          "data_hora_posicao": "09/12/2026 20:13:19",
+          "lat": -23.1672416666667,
+          "lon": -46.5751933333333
         },
-        "distancia_km": 46.2,
+        "distancia_km": 35.6,
         "proximo": false
       },
       {
@@ -114,12 +33,12 @@
         "frete_rs": 7257.95,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.98 km de PRF - UOP CAMPINA GRANDE DO SUL - CAMPINA GRANDE DO SUL/PR",
-          "data_hora_posicao": "09/12/2026 19:58:39",
-          "lat": -25.2728272,
-          "lon": -48.9210208
+          "referencia": "1.11 km de POSTO JUNINHO BR 116 SUL - CAMPINA GRANDE DO SUL/PR",
+          "data_hora_posicao": "09/12/2026 20:15:12",
+          "lat": -25.1150448,
+          "lon": -48.8470528
         },
-        "distancia_km": 319.6,
+        "distancia_km": 303.1,
         "proximo": false
       },
       {
@@ -134,12 +53,12 @@
         "frete_rs": 7960.94,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "3.03 km de POSTO PILÃO - IBIRAMA - IBIRAMA/SC",
-          "data_hora_posicao": "09/12/2026 19:58:12",
-          "lat": -27.0997056,
-          "lon": -49.4609728
+          "referencia": "0.06 km de POSTO DELTA - APIUNA - APIUNA/SC",
+          "data_hora_posicao": "09/12/2026 20:14:10",
+          "lat": -27.031824,
+          "lon": -49.3844032
         },
-        "distancia_km": 503.7,
+        "distancia_km": 493.1,
         "proximo": false
       }
     ],
@@ -161,6 +80,62 @@
       }
     }
   },
+  "ITJ": {
+    "veiculos": [
+      {
+        "manif": "CTB013769-3",
+        "origin_unit": "CTB",
+        "origin_city": "CURITIBA/PR",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "TQB5A94",
+        "motorista": "NILTON ABEL DA SILVA",
+        "peso_real_kg": 1915.34,
+        "frete_rs": 2733.1,
+        "grupo_origem": "Curitiba",
+        "posicao_raster": {
+          "referencia": "0.2 km de BRITÂNIA LOGÍSTICA - JOINVILLE/SC",
+          "data_hora_posicao": "09/12/2026 20:13:39",
+          "lat": -26.16188,
+          "lon": -48.9075328
+        },
+        "distancia_km": 82.8,
+        "proximo": false
+      },
+      {
+        "manif": "RSL044911-3",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "SXM8A25",
+        "motorista": "CLAUDIOMIRO CORREA",
+        "peso_real_kg": 1079.37,
+        "frete_rs": 851.19,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.06 km de POSTO DELTA - APIUNA - APIUNA/SC",
+          "data_hora_posicao": "09/12/2026 20:14:10",
+          "lat": -27.031824,
+          "lon": -49.3844032
+        },
+        "distancia_km": 67.7,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Curitiba": {
+        "peso_kg": 1915.34,
+        "frete_rs": 2733.1,
+        "qtde": 1
+      },
+      "Rio do Sul": {
+        "peso_kg": 1079.37,
+        "frete_rs": 851.19,
+        "qtde": 1
+      }
+    }
+  },
   "RSL": {
     "veiculos": [
       {
@@ -175,12 +150,12 @@
         "frete_rs": 2654.91,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.27 km de BR COLD - GARUVA/SC",
-          "data_hora_posicao": "09/12/2026 19:59:39",
-          "lat": -26.069016,
-          "lon": -48.8607072
+          "referencia": "0.2 km de BRITÂNIA LOGÍSTICA - JOINVILLE/SC",
+          "data_hora_posicao": "09/12/2026 20:13:39",
+          "lat": -26.16188,
+          "lon": -48.9075328
         },
-        "distancia_km": 148.8,
+        "distancia_km": 137.5,
         "proximo": false
       },
       {
@@ -195,13 +170,13 @@
         "frete_rs": 2962.52,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "2.72 km de POSTO AGRICOPEL (MIME 14) - POUSO REDONDO/SC",
-          "data_hora_posicao": "09/12/2026 19:56:14",
-          "lat": -27.2516032,
-          "lon": -50.0164576
+          "referencia": "2.33 km de RESTAURANTE BRASILEIRISSIMO - POUSO REDONDO/SC",
+          "data_hora_posicao": "09/12/2026 20:12:05",
+          "lat": -27.2660256,
+          "lon": -49.8917824
         },
-        "distancia_km": 36.6,
-        "proximo": false
+        "distancia_km": 24.8,
+        "proximo": true
       },
       {
         "manif": "GRU075720-9",
@@ -215,12 +190,12 @@
         "frete_rs": 12388.64,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.02 km de POSTO RUSSI - LONTRAS/SC",
-          "data_hora_posicao": "09/12/2026 19:59:44",
-          "lat": -27.1357952,
-          "lon": -49.5435776
+          "referencia": "2.01 km de POSTO COLIBRIS - LONTRAS/SC",
+          "data_hora_posicao": "09/12/2026 20:13:44",
+          "lat": -27.1498368,
+          "lon": -49.5564224
         },
-        "distancia_km": 13.1,
+        "distancia_km": 11.1,
         "proximo": true
       },
       {
@@ -236,7 +211,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.11 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "09/12/2026 19:59:13",
+          "data_hora_posicao": "09/12/2026 20:13:13",
           "lat": -23.4715088,
           "lon": -46.4616256
         },
@@ -255,13 +230,13 @@
         "frete_rs": 1001.04,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "2.72 km de POSTO AGRICOPEL (MIME 14) - POUSO REDONDO/SC",
-          "data_hora_posicao": "09/12/2026 19:56:14",
-          "lat": -27.2516032,
-          "lon": -50.0164576
+          "referencia": "2.33 km de RESTAURANTE BRASILEIRISSIMO - POUSO REDONDO/SC",
+          "data_hora_posicao": "09/12/2026 20:12:05",
+          "lat": -27.2660256,
+          "lon": -49.8917824
         },
-        "distancia_km": 36.6,
-        "proximo": false
+        "distancia_km": 24.8,
+        "proximo": true
       },
       {
         "manif": "POA016371-6",
@@ -275,13 +250,13 @@
         "frete_rs": 4118.81,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "2.72 km de POSTO AGRICOPEL (MIME 14) - POUSO REDONDO/SC",
-          "data_hora_posicao": "09/12/2026 19:56:14",
-          "lat": -27.2516032,
-          "lon": -50.0164576
+          "referencia": "2.33 km de RESTAURANTE BRASILEIRISSIMO - POUSO REDONDO/SC",
+          "data_hora_posicao": "09/12/2026 20:12:05",
+          "lat": -27.2660256,
+          "lon": -49.8917824
         },
-        "distancia_km": 36.6,
-        "proximo": false
+        "distancia_km": 24.8,
+        "proximo": true
       },
       {
         "manif": "POA016377-5",
@@ -295,12 +270,12 @@
         "frete_rs": 2827.04,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "4.59 km de COCA COLA FEMSA - FARROUPILHA/RS",
-          "data_hora_posicao": "09/12/2026 19:59:31",
-          "lat": -29.3074976,
-          "lon": -51.340736
+          "referencia": "1.16 km de 36º BATALHÃO DE POLÍCIA - BRIGADA MILITAR - FARROUPILHA/RS",
+          "data_hora_posicao": "09/12/2026 20:14:31",
+          "lat": -29.239888,
+          "lon": -51.3355232
         },
-        "distancia_km": 286.4,
+        "distancia_km": 280.0,
         "proximo": false
       }
     ],
@@ -343,12 +318,32 @@
         "posicao_raster": null,
         "distancia_km": null,
         "proximo": false
+      },
+      {
+        "manif": "ITJ024380-9",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "TBO",
+        "dest_city": "TIMBO/SC",
+        "placa": "FTN2J59",
+        "motorista": "ALISSON JEAN MILCHERT",
+        "peso_real_kg": 5000.5,
+        "frete_rs": 4373.89,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
       }
     ],
     "por_origem": {
       "Guarulhos": {
         "peso_kg": 6449.66,
         "frete_rs": 8716.58,
+        "qtde": 1
+      },
+      "Itajaí": {
+        "peso_kg": 5000.5,
+        "frete_rs": 4373.89,
         "qtde": 1
       }
     }
@@ -367,10 +362,10 @@
         "frete_rs": 3288.48,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.3 km de POSTO ALPINO 04 (REDE PELANDA) - ANTONINA/PR",
-          "data_hora_posicao": "09/12/2026 19:59:20",
-          "lat": -25.1014208,
-          "lon": -48.7273344
+          "referencia": "2.12 km de POSTO JUNINHO - CAMPINA GRANDE DO SUL - CAMPINA GRANDE DO SUL/PR",
+          "data_hora_posicao": "09/12/2026 20:13:20",
+          "lat": -25.0717568,
+          "lon": -48.585392
         },
         "distancia_km": null,
         "proximo": false
@@ -387,10 +382,10 @@
         "frete_rs": 8210.99,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.3 km de POSTO ALPINO 04 (REDE PELANDA) - ANTONINA/PR",
-          "data_hora_posicao": "09/12/2026 19:59:20",
-          "lat": -25.1014208,
-          "lon": -48.7273344
+          "referencia": "2.12 km de POSTO JUNINHO - CAMPINA GRANDE DO SUL - CAMPINA GRANDE DO SUL/PR",
+          "data_hora_posicao": "09/12/2026 20:13:20",
+          "lat": -25.0717568,
+          "lon": -48.585392
         },
         "distancia_km": null,
         "proximo": false
@@ -407,10 +402,10 @@
         "frete_rs": 370.84,
         "grupo_origem": "Timbó",
         "posicao_raster": {
-          "referencia": "0.3 km de POSTO ALPINO 04 (REDE PELANDA) - ANTONINA/PR",
-          "data_hora_posicao": "09/12/2026 19:59:20",
-          "lat": -25.1014208,
-          "lon": -48.7273344
+          "referencia": "2.12 km de POSTO JUNINHO - CAMPINA GRANDE DO SUL - CAMPINA GRANDE DO SUL/PR",
+          "data_hora_posicao": "09/12/2026 20:13:20",
+          "lat": -25.0717568,
+          "lon": -48.585392
         },
         "distancia_km": null,
         "proximo": false
@@ -449,7 +444,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.03 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "09/12/2026 19:58:03",
+          "data_hora_posicao": "09/12/2026 20:14:03",
           "lat": -29.9835566666667,
           "lon": -51.18661
         },
@@ -465,5 +460,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-09T20:02:30"
+  "_gerado_em": "2026-12-09T20:17:32"
 }
