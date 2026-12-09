@@ -13,12 +13,12 @@
         "frete_rs": 2962.52,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "1.73 km de JBS FOODS - SEARA ALIMENTOS LTDA - LAGES/SC",
-          "data_hora_posicao": "09/12/2026 13:00:05",
-          "lat": -27.8834976,
-          "lon": -50.4144704
+          "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
+          "data_hora_posicao": "09/12/2026 13:15:11",
+          "lat": -27.8238784,
+          "lon": -50.3629952
         },
-        "distancia_km": 106.6,
+        "distancia_km": 98.3,
         "proximo": false
       },
       {
@@ -49,7 +49,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.47 km de POSTO PEDRO PELANDA TIJUCAS DO SUL - TIJUCAS DO SUL/PR",
-          "data_hora_posicao": "09/12/2026 12:59:44",
+          "data_hora_posicao": "09/12/2026 13:13:44",
           "lat": -25.7821136,
           "lon": -49.120944
         },
@@ -69,7 +69,7 @@
         "grupo_origem": "JCB",
         "posicao_raster": {
           "referencia": "0.1 km de POSTO SERRANO X - CURITIBANOS/SC",
-          "data_hora_posicao": "09/12/2026 12:59:01",
+          "data_hora_posicao": "09/12/2026 13:14:47",
           "lat": -27.3131195,
           "lon": -50.5590326
         },
@@ -88,12 +88,12 @@
         "frete_rs": 4118.81,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "1.73 km de JBS FOODS - SEARA ALIMENTOS LTDA - LAGES/SC",
-          "data_hora_posicao": "09/12/2026 13:00:05",
-          "lat": -27.8834976,
-          "lon": -50.4144704
+          "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
+          "data_hora_posicao": "09/12/2026 13:15:11",
+          "lat": -27.8238784,
+          "lon": -50.3629952
         },
-        "distancia_km": 106.6,
+        "distancia_km": 98.3,
         "proximo": false
       }
     ],
@@ -134,10 +134,10 @@
         "frete_rs": 1964.97,
         "grupo_origem": "FLN",
         "posicao_raster": {
-          "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "09/12/2026 12:59:40",
-          "lat": -26.8876448,
-          "lon": -48.7207456
+          "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "09/12/2026 13:13:40",
+          "lat": -26.8875552,
+          "lon": -48.7207232
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -155,7 +155,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "09/12/2026 12:59:17",
+          "data_hora_posicao": "09/12/2026 13:15:17",
           "lat": -26.887648,
           "lon": -48.7206272
         },
@@ -252,103 +252,39 @@
       }
     }
   },
-  "GRU": {
+  "LGS": {
     "veiculos": [
       {
-        "manif": "ITJ024365-5",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "SXQ3J83",
-        "motorista": "VOLMIR ANTONIO SANDER",
-        "peso_real_kg": 4857.22,
-        "frete_rs": 7477.7,
-        "grupo_origem": "Itajaí",
+        "manif": "POA016370-8",
+        "origin_unit": "POA",
+        "origin_city": "PORTO ALEGRE/RS",
+        "dest_unit": "LGS",
+        "dest_city": "LAGES/SC",
+        "placa": "RYD5B26",
+        "motorista": "CELIO PEREIRA",
+        "peso_real_kg": 400.0,
+        "frete_rs": 405.61,
+        "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.02 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "09/12/2026 12:58:44",
-          "lat": -23.47068,
-          "lon": -46.462256
+          "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
+          "data_hora_posicao": "09/12/2026 13:15:11",
+          "lat": -27.8238784,
+          "lon": -50.3629952
         },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "ITJ024366-3",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "SXQ3J83",
-        "motorista": "VOLMIR ANTONIO SANDER",
-        "peso_real_kg": 5499.27,
-        "frete_rs": 8976.2,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.02 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "09/12/2026 12:58:44",
-          "lat": -23.47068,
-          "lon": -46.462256
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "ITJ024367-1",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "TPJ0A49",
-        "motorista": "EDMILSON MAGERANT DA SILVA",
-        "peso_real_kg": 13661.03,
-        "frete_rs": 20712.93,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.06 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "09/12/2026 12:59:13",
-          "lat": -23.4703408,
-          "lon": -46.4626336
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "ITJ024368-0",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "RKX5I33",
-        "motorista": "REGINALDO ALAN ROHWEDER",
-        "peso_real_kg": 7751.46,
-        "frete_rs": 7966.93,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": null,
         "distancia_km": null,
         "proximo": false
-      },
-      {
-        "manif": "RSL044882-6",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "TPV8F30",
-        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
-        "peso_real_kg": 33033.2,
-        "frete_rs": 17849.6,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.02 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "09/12/2026 12:59:33",
-          "lat": -23.4705136,
-          "lon": -46.4619872
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
+      }
+    ],
+    "por_origem": {
+      "Porto Alegre": {
+        "peso_kg": 400.0,
+        "frete_rs": 405.61,
+        "qtde": 1
+      }
+    }
+  },
+  "GRU": {
+    "veiculos": [
       {
         "manif": "RSL044886-9",
         "origin_unit": "RSL",
@@ -378,69 +314,13 @@
         "posicao_raster": null,
         "distancia_km": null,
         "proximo": false
-      },
-      {
-        "manif": "TBO016661-8",
-        "origin_unit": "TBO",
-        "origin_city": "TIMBO/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "RKX5I33",
-        "motorista": "REGINALDO ALAN ROHWEDER",
-        "peso_real_kg": 9219.55,
-        "frete_rs": 15236.67,
-        "grupo_origem": "Timbó",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
       }
     ],
     "por_origem": {
-      "Itajaí": {
-        "peso_kg": 31768.980000000003,
-        "frete_rs": 45133.76,
-        "qtde": 4
-      },
       "Rio do Sul": {
-        "peso_kg": 59851.53,
-        "frete_rs": 42988.31999999999,
-        "qtde": 3
-      },
-      "Timbó": {
-        "peso_kg": 9219.55,
-        "frete_rs": 15236.67,
-        "qtde": 1
-      }
-    }
-  },
-  "LGS": {
-    "veiculos": [
-      {
-        "manif": "POA016370-8",
-        "origin_unit": "POA",
-        "origin_city": "PORTO ALEGRE/RS",
-        "dest_unit": "LGS",
-        "dest_city": "LAGES/SC",
-        "placa": "RYD5B26",
-        "motorista": "CELIO PEREIRA",
-        "peso_real_kg": 400.0,
-        "frete_rs": 405.61,
-        "grupo_origem": "Porto Alegre",
-        "posicao_raster": {
-          "referencia": "1.73 km de JBS FOODS - SEARA ALIMENTOS LTDA - LAGES/SC",
-          "data_hora_posicao": "09/12/2026 13:00:05",
-          "lat": -27.8834976,
-          "lon": -50.4144704
-        },
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Porto Alegre": {
-        "peso_kg": 400.0,
-        "frete_rs": 405.61,
-        "qtde": 1
+        "peso_kg": 26818.33,
+        "frete_rs": 25138.72,
+        "qtde": 2
       }
     }
   },
@@ -459,7 +339,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "09/12/2026 12:59:20",
+          "data_hora_posicao": "09/12/2026 13:15:20",
           "lat": -26.8876,
           "lon": -48.720768
         },
@@ -479,7 +359,7 @@
         "grupo_origem": "Timbó",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "09/12/2026 12:59:20",
+          "data_hora_posicao": "09/12/2026 13:15:20",
           "lat": -26.8876,
           "lon": -48.720768
         },
@@ -500,37 +380,6 @@
       }
     }
   },
-  "CXS": {
-    "veiculos": [
-      {
-        "manif": "RSL044891-5",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "CXS",
-        "dest_city": "CAXIAS DO SUL/RS",
-        "placa": "RXT2B48",
-        "motorista": "ALEX DO PRADO",
-        "peso_real_kg": 4658.4,
-        "frete_rs": 3898.53,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "09/12/2026 12:58:21",
-          "lat": -29.1464266666667,
-          "lon": -51.164885
-        },
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Rio do Sul": {
-        "peso_kg": 4658.4,
-        "frete_rs": 3898.53,
-        "qtde": 1
-      }
-    }
-  },
   "POA": {
     "veiculos": [
       {
@@ -546,7 +395,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "09/12/2026 12:58:21",
+          "data_hora_posicao": "09/12/2026 13:14:09",
           "lat": -29.1464266666667,
           "lon": -51.164885
         },
@@ -562,5 +411,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-09T13:02:30"
+  "_gerado_em": "2026-12-09T13:17:29"
 }
