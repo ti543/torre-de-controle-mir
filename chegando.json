@@ -14,9 +14,9 @@
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
           "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "09/12/2026 17:42:05",
-          "lat": -27.8238208,
-          "lon": -50.3628096
+          "data_hora_posicao": "09/12/2026 18:00:05",
+          "lat": -27.8238272,
+          "lon": -50.3628032
         },
         "distancia_km": 98.3,
         "proximo": false
@@ -33,12 +33,12 @@
         "frete_rs": 12388.64,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.42 km de FW INDÚSTRIA E COMÉRCIO DE PRODUTOS DE HIGIENE - BLUMENAU/SC",
-          "data_hora_posicao": "09/12/2026 17:43:44",
-          "lat": -26.7909776,
-          "lon": -49.0867168
+          "referencia": "0.62 km de TRANSHENRIQUE TRANSPORTES - BLUMENAU/SC",
+          "data_hora_posicao": "09/12/2026 17:59:44",
+          "lat": -26.8441632,
+          "lon": -49.090496
         },
-        "distancia_km": 72.4,
+        "distancia_km": 68.5,
         "proximo": false
       },
       {
@@ -53,12 +53,32 @@
         "frete_rs": 9415.44,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.01 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "09/12/2026 17:43:13",
-          "lat": -23.4705328,
-          "lon": -46.462096
+          "referencia": "0.04 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "09/12/2026 18:00:18",
+          "lat": -23.4705696,
+          "lon": -46.4624512
         },
         "distancia_km": 524.5,
+        "proximo": false
+      },
+      {
+        "manif": "LGS001627-6",
+        "origin_unit": "LGS",
+        "origin_city": "LAGES/SC",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "RYD5B26",
+        "motorista": "CELIO PEREIRA",
+        "peso_real_kg": 651.99,
+        "frete_rs": 1001.04,
+        "grupo_origem": "Caxias do Sul / Lages",
+        "posicao_raster": {
+          "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
+          "data_hora_posicao": "09/12/2026 18:00:05",
+          "lat": -27.8238272,
+          "lon": -50.3628032
+        },
+        "distancia_km": 98.3,
         "proximo": false
       },
       {
@@ -74,19 +94,54 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "09/12/2026 17:42:05",
-          "lat": -27.8238208,
-          "lon": -50.3628096
+          "data_hora_posicao": "09/12/2026 18:00:05",
+          "lat": -27.8238272,
+          "lon": -50.3628032
         },
         "distancia_km": 98.3,
+        "proximo": false
+      },
+      {
+        "manif": "POA016377-5",
+        "origin_unit": "POA",
+        "origin_city": "PORTO ALEGRE/RS",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "SXQ8C23",
+        "motorista": "CLAUDIOMIRO TAVARES DA SILVA",
+        "peso_real_kg": 2031.45,
+        "frete_rs": 2827.04,
+        "grupo_origem": "Porto Alegre",
+        "posicao_raster": {
+          "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
+          "data_hora_posicao": "09/12/2026 17:58:31",
+          "lat": -29.983392,
+          "lon": -51.1866144
+        },
+        "distancia_km": 343.3,
+        "proximo": false
+      },
+      {
+        "manif": "TBO016673-1",
+        "origin_unit": "TBO",
+        "origin_city": "TIMBO/SC",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "MBR6B68",
+        "motorista": "VALDINEI PINHEIRO",
+        "peso_real_kg": 6425.29,
+        "frete_rs": 6812.32,
+        "grupo_origem": "Timbó",
+        "posicao_raster": null,
+        "distancia_km": null,
         "proximo": false
       }
     ],
     "por_origem": {
       "Caxias do Sul / Lages": {
-        "peso_kg": 1288.8,
-        "frete_rs": 2962.52,
-        "qtde": 1
+        "peso_kg": 1940.79,
+        "frete_rs": 3963.56,
+        "qtde": 2
       },
       "Guarulhos": {
         "peso_kg": 17558.08,
@@ -94,8 +149,13 @@
         "qtde": 2
       },
       "Porto Alegre": {
-        "peso_kg": 2868.19,
-        "frete_rs": 4118.81,
+        "peso_kg": 4899.64,
+        "frete_rs": 6945.85,
+        "qtde": 2
+      },
+      "Timbó": {
+        "peso_kg": 6425.29,
+        "frete_rs": 6812.32,
         "qtde": 1
       }
     }
@@ -140,10 +200,10 @@
         "frete_rs": 3288.48,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.89 km de POSTO MONTE CARLO 02 - TIJUCAS DO SUL/PR",
-          "data_hora_posicao": "09/12/2026 17:43:23",
-          "lat": -25.84216,
-          "lon": -49.102656
+          "referencia": "0.52 km de POSTO TIO ZICO 01 - SAO JOSE DOS PINHAIS/PR",
+          "data_hora_posicao": "09/12/2026 17:59:44",
+          "lat": -25.6923136,
+          "lon": -49.1448608
         },
         "distancia_km": null,
         "proximo": false
@@ -160,10 +220,10 @@
         "frete_rs": 8210.99,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.89 km de POSTO MONTE CARLO 02 - TIJUCAS DO SUL/PR",
-          "data_hora_posicao": "09/12/2026 17:43:23",
-          "lat": -25.84216,
-          "lon": -49.102656
+          "referencia": "0.52 km de POSTO TIO ZICO 01 - SAO JOSE DOS PINHAIS/PR",
+          "data_hora_posicao": "09/12/2026 17:59:44",
+          "lat": -25.6923136,
+          "lon": -49.1448608
         },
         "distancia_km": null,
         "proximo": false
@@ -180,10 +240,10 @@
         "frete_rs": 370.84,
         "grupo_origem": "Timbó",
         "posicao_raster": {
-          "referencia": "0.89 km de POSTO MONTE CARLO 02 - TIJUCAS DO SUL/PR",
-          "data_hora_posicao": "09/12/2026 17:43:23",
-          "lat": -25.84216,
-          "lon": -49.102656
+          "referencia": "0.52 km de POSTO TIO ZICO 01 - SAO JOSE DOS PINHAIS/PR",
+          "data_hora_posicao": "09/12/2026 17:59:44",
+          "lat": -25.6923136,
+          "lon": -49.1448608
         },
         "distancia_km": null,
         "proximo": false
@@ -222,7 +282,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.03 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "09/12/2026 17:43:38",
+          "data_hora_posicao": "09/12/2026 17:59:38",
           "lat": -29.98402,
           "lon": -51.1867683333333
         },
@@ -253,7 +313,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "09/12/2026 17:42:09",
+          "data_hora_posicao": "09/12/2026 18:00:09",
           "lat": -27.2060896,
           "lon": -49.6493632
         },
@@ -284,7 +344,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "09/12/2026 17:42:09",
+          "data_hora_posicao": "09/12/2026 18:00:09",
           "lat": -27.2060896,
           "lon": -49.6493632
         },
@@ -300,5 +360,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-09T17:47:24"
+  "_gerado_em": "2026-12-09T18:02:31"
 }
