@@ -14,9 +14,9 @@
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
           "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "09/12/2026 14:14:05",
-          "lat": -27.8238144,
-          "lon": -50.3628192
+          "data_hora_posicao": "09/12/2026 14:32:05",
+          "lat": -27.8238272,
+          "lon": -50.3627808
         },
         "distancia_km": 98.3,
         "proximo": false
@@ -48,12 +48,12 @@
         "frete_rs": 12388.64,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.47 km de POSTO PEDRO PELANDA TIJUCAS DO SUL - TIJUCAS DO SUL/PR",
-          "data_hora_posicao": "09/12/2026 14:15:31",
-          "lat": -25.7821136,
-          "lon": -49.120944
+          "referencia": "2.36 km de POSTO BOGO 02 - TIJUCAS DO SUL/PR",
+          "data_hora_posicao": "09/12/2026 14:31:44",
+          "lat": -25.8055248,
+          "lon": -49.1352448
         },
-        "distancia_km": 166.8,
+        "distancia_km": 163.9,
         "proximo": false
       },
       {
@@ -68,13 +68,13 @@
         "frete_rs": 519.6,
         "grupo_origem": "JCB",
         "posicao_raster": {
-          "referencia": "10.12 km de POSTO AGRICOPEL (MIME 14) - POUSO REDONDO/SC",
-          "data_hora_posicao": "09/12/2026 14:10:26",
-          "lat": -27.2979712,
-          "lon": -50.0755456
+          "referencia": "0.51 km de RESTAURANTE BRASILEIRISSIMO - POUSO REDONDO/SC",
+          "data_hora_posicao": "09/12/2026 14:33:12",
+          "lat": -27.2575268,
+          "lon": -49.9090598
         },
-        "distancia_km": 43.3,
-        "proximo": false
+        "distancia_km": 26.3,
+        "proximo": true
       },
       {
         "manif": "POA016371-6",
@@ -89,9 +89,9 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "09/12/2026 14:14:05",
-          "lat": -27.8238144,
-          "lon": -50.3628192
+          "data_hora_posicao": "09/12/2026 14:32:05",
+          "lat": -27.8238272,
+          "lon": -50.3627808
         },
         "distancia_km": 98.3,
         "proximo": false
@@ -122,26 +122,6 @@
   },
   "ITJ": {
     "veiculos": [
-      {
-        "manif": "GRU075713-6",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "SXS3A23",
-        "motorista": "NILSON PORTO",
-        "peso_real_kg": 13940.62,
-        "frete_rs": 22974.29,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "09/12/2026 13:56:41",
-          "lat": -26.8874464,
-          "lon": -48.7211488
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
       {
         "manif": "GRU075717-9",
         "origin_unit": "GRU",
@@ -175,9 +155,9 @@
     ],
     "por_origem": {
       "Guarulhos": {
-        "peso_kg": 20019.06,
-        "frete_rs": 33846.74,
-        "qtde": 3
+        "peso_kg": 6078.4400000000005,
+        "frete_rs": 10872.449999999999,
+        "qtde": 2
       }
     }
   },
@@ -241,10 +221,10 @@
         "frete_rs": 3288.48,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.02 km de POSTO IRMAOS DALÇÓQUIO REDESIM - ITAJAI/SC",
-          "data_hora_posicao": "09/12/2026 14:09:20",
-          "lat": -26.8905664,
-          "lon": -48.7244224
+          "referencia": "0.16 km de LR TRANSPORTES DE CARGAS LTDA - ITAJAI/SC",
+          "data_hora_posicao": "09/12/2026 14:33:20",
+          "lat": -26.8904064,
+          "lon": -48.7214016
         },
         "distancia_km": null,
         "proximo": false
@@ -261,10 +241,10 @@
         "frete_rs": 8210.99,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.02 km de POSTO IRMAOS DALÇÓQUIO REDESIM - ITAJAI/SC",
-          "data_hora_posicao": "09/12/2026 14:09:20",
-          "lat": -26.8905664,
-          "lon": -48.7244224
+          "referencia": "0.16 km de LR TRANSPORTES DE CARGAS LTDA - ITAJAI/SC",
+          "data_hora_posicao": "09/12/2026 14:33:20",
+          "lat": -26.8904064,
+          "lon": -48.7214016
         },
         "distancia_km": null,
         "proximo": false
@@ -281,10 +261,10 @@
         "frete_rs": 370.84,
         "grupo_origem": "Timbó",
         "posicao_raster": {
-          "referencia": "0.02 km de POSTO IRMAOS DALÇÓQUIO REDESIM - ITAJAI/SC",
-          "data_hora_posicao": "09/12/2026 14:09:20",
-          "lat": -26.8905664,
-          "lon": -48.7244224
+          "referencia": "0.16 km de LR TRANSPORTES DE CARGAS LTDA - ITAJAI/SC",
+          "data_hora_posicao": "09/12/2026 14:33:20",
+          "lat": -26.8904064,
+          "lon": -48.7214016
         },
         "distancia_km": null,
         "proximo": false
@@ -323,9 +303,9 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "09/12/2026 14:14:05",
-          "lat": -27.8238144,
-          "lon": -50.3628192
+          "data_hora_posicao": "09/12/2026 14:32:05",
+          "lat": -27.8238272,
+          "lon": -50.3627808
         },
         "distancia_km": null,
         "proximo": false
@@ -353,12 +333,12 @@
         "frete_rs": 6214.02,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.42 km de PCP SERVIÇOS DE CORTE AÇO LTDA - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "09/12/2026 14:14:08",
-          "lat": -29.1488716666667,
-          "lon": -51.1862266666667
+          "referencia": "0.34 km de FILIAL EXPRESSO LEOMAR - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "09/12/2026 14:32:08",
+          "lat": -29.137255,
+          "lon": -51.2014383333333
         },
-        "distancia_km": 92.8,
+        "distancia_km": 94.1,
         "proximo": false
       }
     ],
@@ -370,5 +350,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-09T14:18:11"
+  "_gerado_em": "2026-12-09T14:36:23"
 }
