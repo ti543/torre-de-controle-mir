@@ -28,53 +28,13 @@
         "frete_rs": 22974.29,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "2.63 km de RODOBOX TRANSPORTES DE CARGAS LTDA - SUZANO/SP",
-          "data_hora_posicao": "08/12/2026 23:45:17",
-          "lat": -23.6072224,
-          "lon": -46.3553536
+          "referencia": "0.07 km de PEDAGIO - P6 (MAUA) - RIBEIRAO PIRES/SP",
+          "data_hora_posicao": "08/12/2026 23:59:17",
+          "lat": -23.7155648,
+          "lon": -46.4638656
         },
-        "distancia_km": 435.5,
+        "distancia_km": 419.4,
         "proximo": false
-      },
-      {
-        "manif": "RSL044884-2",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "TQB5A94",
-        "motorista": "NILTON ABEL DA SILVA",
-        "peso_real_kg": 636.55,
-        "frete_rs": 604.48,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "08/12/2026 23:45:38",
-          "lat": -26.8876672,
-          "lon": -48.7206272
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "RSL044885-1",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "TQB5A94",
-        "motorista": "NILTON ABEL DA SILVA",
-        "peso_real_kg": 551.0,
-        "frete_rs": 187.01,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "08/12/2026 23:45:38",
-          "lat": -26.8876672,
-          "lon": -48.7206272
-        },
-        "distancia_km": 0.0,
-        "proximo": true
       },
       {
         "manif": "TUB000427-8",
@@ -103,11 +63,6 @@
         "frete_rs": 22974.29,
         "qtde": 1
       },
-      "Rio do Sul": {
-        "peso_kg": 1187.55,
-        "frete_rs": 791.49,
-        "qtde": 2
-      },
       "TUB": {
         "peso_kg": 2214.87,
         "frete_rs": 3218.51,
@@ -129,12 +84,12 @@
         "frete_rs": 8246.76,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.71 km de POSTO O FAZENDEIRO - MIRACATU/SP",
-          "data_hora_posicao": "08/12/2026 23:44:28",
-          "lat": -24.26364,
-          "lon": -47.3815904
+          "referencia": "4.62 km de POSTO DOM PEDRO MIRACATU NORTE REDE PELANDA - MIRACATU/SP",
+          "data_hora_posicao": "09/12/2026 00:00:14",
+          "lat": -24.1409888,
+          "lon": -47.2723232
         },
-        "distancia_km": 128.5,
+        "distancia_km": 111.1,
         "proximo": false
       },
       {
@@ -149,12 +104,52 @@
         "frete_rs": 435.0,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.71 km de POSTO O FAZENDEIRO - MIRACATU/SP",
-          "data_hora_posicao": "08/12/2026 23:44:28",
-          "lat": -24.26364,
-          "lon": -47.3815904
+          "referencia": "4.62 km de POSTO DOM PEDRO MIRACATU NORTE REDE PELANDA - MIRACATU/SP",
+          "data_hora_posicao": "09/12/2026 00:00:14",
+          "lat": -24.1409888,
+          "lon": -47.2723232
         },
-        "distancia_km": 128.5,
+        "distancia_km": 111.1,
+        "proximo": false
+      },
+      {
+        "manif": "ITJ024365-5",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "SXQ3J83",
+        "motorista": "VOLMIR ANTONIO SANDER",
+        "peso_real_kg": 4857.22,
+        "frete_rs": 7477.7,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "08/12/2026 23:58:44",
+          "lat": -26.8873152,
+          "lon": -48.7211712
+        },
+        "distancia_km": 442.7,
+        "proximo": false
+      },
+      {
+        "manif": "ITJ024366-3",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "SXQ3J83",
+        "motorista": "VOLMIR ANTONIO SANDER",
+        "peso_real_kg": 5499.27,
+        "frete_rs": 8976.2,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "08/12/2026 23:58:44",
+          "lat": -26.8873152,
+          "lon": -48.7211712
+        },
+        "distancia_km": 442.7,
         "proximo": false
       },
       {
@@ -169,12 +164,27 @@
         "frete_rs": 20712.93,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.38 km de TAGLOG - ITAJAI/SC. - ITAJAI/SC",
-          "data_hora_posicao": "08/12/2026 23:43:46",
-          "lat": -26.8556,
-          "lon": -48.7268224
+          "referencia": "0.25 km de MEVEPI SCANIA - BALNEARIO PICARRAS/SC",
+          "data_hora_posicao": "08/12/2026 23:59:46",
+          "lat": -26.77212,
+          "lon": -48.6858752
         },
-        "distancia_km": 440.0,
+        "distancia_km": 430.0,
+        "proximo": false
+      },
+      {
+        "manif": "ITJ024368-0",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "RKX5I33",
+        "motorista": "REGINALDO ALAN ROHWEDER",
+        "peso_real_kg": 7751.46,
+        "frete_rs": 7966.93,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": null,
+        "distancia_km": null,
         "proximo": false
       },
       {
@@ -190,7 +200,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.14 km de POSTO TIO ZICO VI - SAO JOSE DOS PINHAIS/PR",
-          "data_hora_posicao": "08/12/2026 23:45:33",
+          "data_hora_posicao": "08/12/2026 23:59:33",
           "lat": -25.6594832,
           "lon": -49.1550784
         },
@@ -250,9 +260,9 @@
         "qtde": 2
       },
       "Itajaí": {
-        "peso_kg": 13661.03,
-        "frete_rs": 20712.93,
-        "qtde": 1
+        "peso_kg": 31768.980000000003,
+        "frete_rs": 45133.76,
+        "qtde": 4
       },
       "Rio do Sul": {
         "peso_kg": 59851.53,
@@ -281,7 +291,7 @@
         "grupo_origem": "Curitiba",
         "posicao_raster": {
           "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "08/12/2026 23:44:09",
+          "data_hora_posicao": "09/12/2026 00:00:09",
           "lat": -26.8874144,
           "lon": -48.7212096
         },
@@ -300,12 +310,47 @@
         "frete_rs": 6041.78,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.44 km de RESTAURANTE E LANCHONETE RIO VERMELHO - BARRA DO TURVO/SP",
-          "data_hora_posicao": "08/12/2026 23:44:13",
-          "lat": -25.0085333333333,
-          "lon": -48.5077333333333
+          "referencia": "2.47 km de RESTAURANTE E LANCHONETE BANDEIRA - CAMPINA GRANDE DO SUL/PR",
+          "data_hora_posicao": "08/12/2026 23:58:44",
+          "lat": -25.0824016666667,
+          "lon": -48.6416533333333
         },
-        "distancia_km": 269.6,
+        "distancia_km": 256.7,
+        "proximo": false
+      },
+      {
+        "manif": "GRU075719-5",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "FWF0J53",
+        "motorista": "MARINO JOSE ODORIZZI",
+        "peso_real_kg": 3735.57,
+        "frete_rs": 6944.02,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
+      },
+      {
+        "manif": "GRU075720-9",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "RXW1A77",
+        "motorista": "FERNANDO DE OLIVEIRA",
+        "peso_real_kg": 11589.81,
+        "frete_rs": 12388.64,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "0.03 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "09/12/2026 00:00:02",
+          "lat": -23.4705088,
+          "lon": -46.4618752
+        },
+        "distancia_km": 524.5,
         "proximo": false
       },
       {
@@ -321,9 +366,9 @@
         "grupo_origem": "JCB",
         "posicao_raster": {
           "referencia": "0.09 km de POSTO FAXINAL - FAXINAL DOS GUEDES/SC",
-          "data_hora_posicao": "08/12/2026 23:43:24",
-          "lat": -26.8561811,
-          "lon": -52.2593561
+          "data_hora_posicao": "08/12/2026 23:59:01",
+          "lat": -26.856111,
+          "lon": -52.2594
         },
         "distancia_km": 261.4,
         "proximo": false
@@ -341,9 +386,9 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.05 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "08/12/2026 23:44:05",
-          "lat": -29.14672,
-          "lon": -51.1647072
+          "data_hora_posicao": "09/12/2026 00:00:05",
+          "lat": -29.1467648,
+          "lon": -51.1647264
         },
         "distancia_km": 261.9,
         "proximo": false
@@ -356,9 +401,9 @@
         "qtde": 1
       },
       "Guarulhos": {
-        "peso_kg": 3191.14,
-        "frete_rs": 6041.78,
-        "qtde": 1
+        "peso_kg": 18516.52,
+        "frete_rs": 25374.44,
+        "qtde": 3
       },
       "JCB": {
         "peso_kg": 299.7,
@@ -386,12 +431,12 @@
         "frete_rs": 2739.25,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.43 km de POLICIA MILITAR - OSASCO/SP",
-          "data_hora_posicao": "08/12/2026 23:44:39",
-          "lat": -23.5189376,
-          "lon": -46.7835872
+          "referencia": "0.51 km de COLETA MAIS AMIGAS - EMBU DAS ARTES/SP",
+          "data_hora_posicao": "08/12/2026 23:58:39",
+          "lat": -23.6325248,
+          "lon": -46.8321312
         },
-        "distancia_km": 338.3,
+        "distancia_km": 326.3,
         "proximo": false
       },
       {
@@ -406,12 +451,12 @@
         "frete_rs": 2000.44,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.43 km de POLICIA MILITAR - OSASCO/SP",
-          "data_hora_posicao": "08/12/2026 23:44:39",
-          "lat": -23.5189376,
-          "lon": -46.7835872
+          "referencia": "0.51 km de COLETA MAIS AMIGAS - EMBU DAS ARTES/SP",
+          "data_hora_posicao": "08/12/2026 23:58:39",
+          "lat": -23.6325248,
+          "lon": -46.8321312
         },
-        "distancia_km": 338.3,
+        "distancia_km": 326.3,
         "proximo": false
       },
       {
@@ -427,9 +472,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "08/12/2026 23:45:38",
-          "lat": -26.8876672,
-          "lon": -48.7206272
+          "data_hora_posicao": "08/12/2026 23:59:38",
+          "lat": -26.8876736,
+          "lon": -48.7206912
         },
         "distancia_km": 161.7,
         "proximo": false
@@ -463,9 +508,9 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.05 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "08/12/2026 23:44:05",
-          "lat": -29.14672,
-          "lon": -51.1647072
+          "data_hora_posicao": "09/12/2026 00:00:05",
+          "lat": -29.1467648,
+          "lon": -51.1647264
         },
         "distancia_km": null,
         "proximo": false
@@ -494,9 +539,9 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.05 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "08/12/2026 23:44:05",
-          "lat": -29.14672,
-          "lon": -51.1647072
+          "data_hora_posicao": "09/12/2026 00:00:05",
+          "lat": -29.1467648,
+          "lon": -51.1647264
         },
         "distancia_km": null,
         "proximo": false
@@ -525,7 +570,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "08/12/2026 23:44:31",
+          "data_hora_posicao": "08/12/2026 23:58:31",
           "lat": -29.9834176,
           "lon": -51.1865792
         },
@@ -541,5 +586,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-08T23:47:35"
+  "_gerado_em": "2026-12-09T00:02:26"
 }
