@@ -2,26 +2,6 @@
   "ITJ": {
     "veiculos": [
       {
-        "manif": "BRQ000784-6",
-        "origin_unit": "BRQ",
-        "origin_city": "BRUSQUE/SC",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "UMG2C94",
-        "motorista": "FELIPE ALVES DOS SANTOS",
-        "peso_real_kg": 7850.9,
-        "frete_rs": 8388.11,
-        "grupo_origem": "Brusque",
-        "posicao_raster": {
-          "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "08/12/2026 21:13:40",
-          "lat": -26.887648,
-          "lon": -48.7207264
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
         "manif": "CRC000405-7",
         "origin_unit": "CRC",
         "origin_city": "ICARA/SC",
@@ -48,12 +28,52 @@
         "frete_rs": 3195.45,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.05 km de CONCESSIONARIA VOLVO - ARAQUARI/SC",
-          "data_hora_posicao": "08/12/2026 21:14:09",
-          "lat": -26.4365584,
-          "lon": -48.8107552
+          "referencia": "0.5 km de BASE OPERACIONAL DA AUTOPISTA LITORAL SUL (BASE 05) - ARAQUARI/SC",
+          "data_hora_posicao": "08/12/2026 21:30:09",
+          "lat": -26.5864784,
+          "lon": -48.7218208
         },
-        "distancia_km": 50.9,
+        "distancia_km": 33.5,
+        "proximo": false
+      },
+      {
+        "manif": "RSL044884-2",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "TQB5A94",
+        "motorista": "NILTON ABEL DA SILVA",
+        "peso_real_kg": 636.55,
+        "frete_rs": 604.48,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.11 km de CONCESSIONARIA MERCEDES BENZ - RIO DO SUL/SC",
+          "data_hora_posicao": "08/12/2026 21:30:12",
+          "lat": -27.2073504,
+          "lon": -49.64864
+        },
+        "distancia_km": 98.5,
+        "proximo": false
+      },
+      {
+        "manif": "RSL044885-1",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "TQB5A94",
+        "motorista": "NILTON ABEL DA SILVA",
+        "peso_real_kg": 551.0,
+        "frete_rs": 187.01,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.11 km de CONCESSIONARIA MERCEDES BENZ - RIO DO SUL/SC",
+          "data_hora_posicao": "08/12/2026 21:30:12",
+          "lat": -27.2073504,
+          "lon": -49.64864
+        },
+        "distancia_km": 98.5,
         "proximo": false
       },
       {
@@ -73,11 +93,6 @@
       }
     ],
     "por_origem": {
-      "Brusque": {
-        "peso_kg": 7850.9,
-        "frete_rs": 8388.11,
-        "qtde": 1
-      },
       "CRC": {
         "peso_kg": 387.96,
         "frete_rs": 578.23,
@@ -88,6 +103,11 @@
         "frete_rs": 3195.45,
         "qtde": 1
       },
+      "Rio do Sul": {
+        "peso_kg": 1187.55,
+        "frete_rs": 791.49,
+        "qtde": 2
+      },
       "TUB": {
         "peso_kg": 2214.87,
         "frete_rs": 3218.51,
@@ -97,26 +117,6 @@
   },
   "GRU": {
     "veiculos": [
-      {
-        "manif": "CMP010534-1",
-        "origin_unit": "CMP",
-        "origin_city": "CAMPINAS/SP",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "RKW3J80",
-        "motorista": "MATEUS CARDOSO CHAVES",
-        "peso_real_kg": 9525.1,
-        "frete_rs": 11880.82,
-        "grupo_origem": "Campinas",
-        "posicao_raster": {
-          "referencia": "0.04 km de 2 COMPANHIA 44° BPM - GUARULHOS/SP",
-          "data_hora_posicao": "08/12/2026 21:13:43",
-          "lat": -23.4704916666667,
-          "lon": -46.4666016666667
-        },
-        "distancia_km": 0.4,
-        "proximo": true
-      },
       {
         "manif": "CTB013758-8",
         "origin_unit": "CTB",
@@ -129,12 +129,12 @@
         "frete_rs": 8246.76,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "2.28 km de PEDAGIO BARRA DO TURVO - BARRA DO TURVO/SP",
-          "data_hora_posicao": "08/12/2026 21:13:47",
-          "lat": -24.967808,
-          "lon": -48.3897088
+          "referencia": "0.79 km de PRF - UOP BARRA DO TURVO - BARRA DO TURVO/SP",
+          "data_hora_posicao": "08/12/2026 21:24:28",
+          "lat": -24.9258448,
+          "lon": -48.2661408
         },
-        "distancia_km": 256.7,
+        "distancia_km": 244.2,
         "proximo": false
       },
       {
@@ -149,12 +149,12 @@
         "frete_rs": 435.0,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "2.28 km de PEDAGIO BARRA DO TURVO - BARRA DO TURVO/SP",
-          "data_hora_posicao": "08/12/2026 21:13:47",
-          "lat": -24.967808,
-          "lon": -48.3897088
+          "referencia": "0.79 km de PRF - UOP BARRA DO TURVO - BARRA DO TURVO/SP",
+          "data_hora_posicao": "08/12/2026 21:24:28",
+          "lat": -24.9258448,
+          "lon": -48.2661408
         },
-        "distancia_km": 256.7,
+        "distancia_km": 244.2,
         "proximo": false
       },
       {
@@ -169,12 +169,42 @@
         "frete_rs": 17849.6,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.22 km de BASE OPERACIONAL DA AUTOPISTA LITORAL SUL (BASE 05) - ARAQUARI/SC",
-          "data_hora_posicao": "08/12/2026 21:15:25",
-          "lat": -26.5892432,
-          "lon": -48.721568
+          "referencia": "0.3 km de BASE OPERACIONAL DA AUTOPISTA LITORAL SUL (BASE 05) - ARAQUARI/SC",
+          "data_hora_posicao": "08/12/2026 21:29:33",
+          "lat": -26.5884912,
+          "lon": -48.7214688
         },
-        "distancia_km": 414.8,
+        "distancia_km": 414.7,
+        "proximo": false
+      },
+      {
+        "manif": "RSL044886-9",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "DCU9H14",
+        "motorista": "ADALBERTO KICH",
+        "peso_real_kg": 13148.93,
+        "frete_rs": 15233.81,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
+      },
+      {
+        "manif": "RSL044887-7",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "DCU9H14",
+        "motorista": "ADALBERTO KICH",
+        "peso_real_kg": 13669.4,
+        "frete_rs": 9904.91,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": null,
+        "distancia_km": null,
         "proximo": false
       },
       {
@@ -194,20 +224,15 @@
       }
     ],
     "por_origem": {
-      "Campinas": {
-        "peso_kg": 9525.1,
-        "frete_rs": 11880.82,
-        "qtde": 1
-      },
       "Curitiba": {
         "peso_kg": 9760.619999999999,
         "frete_rs": 8681.76,
         "qtde": 2
       },
       "Rio do Sul": {
-        "peso_kg": 33033.2,
-        "frete_rs": 17849.6,
-        "qtde": 1
+        "peso_kg": 59851.53,
+        "frete_rs": 42988.31999999999,
+        "qtde": 3
       },
       "Timbó": {
         "peso_kg": 9219.55,
@@ -230,33 +255,13 @@
         "frete_rs": 2483.05,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.05 km de CONCESSIONARIA VOLVO - ARAQUARI/SC",
-          "data_hora_posicao": "08/12/2026 21:14:09",
-          "lat": -26.4365584,
-          "lon": -48.8107552
+          "referencia": "0.5 km de BASE OPERACIONAL DA AUTOPISTA LITORAL SUL (BASE 05) - ARAQUARI/SC",
+          "data_hora_posicao": "08/12/2026 21:30:09",
+          "lat": -26.5864784,
+          "lon": -48.7218208
         },
-        "distancia_km": 119.4,
+        "distancia_km": 114.9,
         "proximo": false
-      },
-      {
-        "manif": "CXS002269-1",
-        "origin_unit": "CXS",
-        "origin_city": "CAXIAS DO SUL/RS",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "RDY9A53",
-        "motorista": "ONESIO MARTINS",
-        "peso_real_kg": 2846.87,
-        "frete_rs": 4785.81,
-        "grupo_origem": "Caxias do Sul / Lages",
-        "posicao_raster": {
-          "referencia": "0.32 km de POSTO PILAO PINHEIRO - RIO DO SUL/SC",
-          "data_hora_posicao": "08/12/2026 21:15:26",
-          "lat": -27.2336351,
-          "lon": -49.6737981
-        },
-        "distancia_km": 3.9,
-        "proximo": true
       },
       {
         "manif": "GRU075710-1",
@@ -270,12 +275,12 @@
         "frete_rs": 6041.78,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "1.54 km de POSTO 150 - MIRACATU/SP",
-          "data_hora_posicao": "08/12/2026 21:11:29",
-          "lat": -24.3287016666667,
-          "lon": -47.5761616666667
+          "referencia": "0.09 km de POSTO ESTRELA AZUL - JUQUIA/SP",
+          "data_hora_posicao": "08/12/2026 21:23:48",
+          "lat": -24.3626133333333,
+          "lon": -47.6910933333333
         },
-        "distancia_km": 381.4,
+        "distancia_km": 372.0,
         "proximo": false
       },
       {
@@ -290,53 +295,13 @@
         "frete_rs": 519.6,
         "grupo_origem": "JCB",
         "posicao_raster": {
-          "referencia": "0.6 km de BRAGAGNOLO - PAPEL E EMBALAGENS - FAXINAL DOS GUEDES/SC",
-          "data_hora_posicao": "08/12/2026 21:12:05",
+          "referencia": "0.59 km de BRAGAGNOLO - PAPEL E EMBALAGENS - FAXINAL DOS GUEDES/SC",
+          "data_hora_posicao": "08/12/2026 21:30:10",
           "lat": -26.7736832,
-          "lon": -52.196608
+          "lon": -52.1965312
         },
         "distancia_km": 256.9,
         "proximo": false
-      },
-      {
-        "manif": "LGS001626-8",
-        "origin_unit": "LGS",
-        "origin_city": "LAGES/SC",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "RDY9A53",
-        "motorista": "ONESIO MARTINS",
-        "peso_real_kg": 1636.4,
-        "frete_rs": 2309.19,
-        "grupo_origem": "Caxias do Sul / Lages",
-        "posicao_raster": {
-          "referencia": "0.32 km de POSTO PILAO PINHEIRO - RIO DO SUL/SC",
-          "data_hora_posicao": "08/12/2026 21:15:26",
-          "lat": -27.2336351,
-          "lon": -49.6737981
-        },
-        "distancia_km": 3.9,
-        "proximo": true
-      },
-      {
-        "manif": "POA016364-3",
-        "origin_unit": "POA",
-        "origin_city": "PORTO ALEGRE/RS",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "RDY9A53",
-        "motorista": "ONESIO MARTINS",
-        "peso_real_kg": 3211.75,
-        "frete_rs": 3180.3,
-        "grupo_origem": "Porto Alegre",
-        "posicao_raster": {
-          "referencia": "0.32 km de POSTO PILAO PINHEIRO - RIO DO SUL/SC",
-          "data_hora_posicao": "08/12/2026 21:15:26",
-          "lat": -27.2336351,
-          "lon": -49.6737981
-        },
-        "distancia_km": 3.9,
-        "proximo": true
       },
       {
         "manif": "POA016371-6",
@@ -350,12 +315,12 @@
         "frete_rs": 4118.81,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "1.16 km de MARTIPLAST INDUSTRIA E COMÉRCIO DE PLÁSTICOS LTDA - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "08/12/2026 21:14:05",
-          "lat": -29.1510688,
-          "lon": -51.2372768
+          "referencia": "0.13 km de ACTIVAS PLASTICOS INDUSTRIAIS LTDA - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "08/12/2026 21:30:17",
+          "lat": -29.15224,
+          "lon": -51.1646112
         },
-        "distancia_km": 266.4,
+        "distancia_km": 262.4,
         "proximo": false
       }
     ],
@@ -364,11 +329,6 @@
         "peso_kg": 3432.94,
         "frete_rs": 2483.05,
         "qtde": 1
-      },
-      "Caxias do Sul / Lages": {
-        "peso_kg": 4483.27,
-        "frete_rs": 7095.0,
-        "qtde": 2
       },
       "Guarulhos": {
         "peso_kg": 3191.14,
@@ -381,9 +341,9 @@
         "qtde": 1
       },
       "Porto Alegre": {
-        "peso_kg": 6079.9400000000005,
-        "frete_rs": 7299.110000000001,
-        "qtde": 2
+        "peso_kg": 2868.19,
+        "frete_rs": 4118.81,
+        "qtde": 1
       }
     }
   },
@@ -401,10 +361,10 @@
         "frete_rs": 116.93,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "1.16 km de MARTIPLAST INDUSTRIA E COMÉRCIO DE PLÁSTICOS LTDA - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "08/12/2026 21:14:05",
-          "lat": -29.1510688,
-          "lon": -51.2372768
+          "referencia": "0.13 km de ACTIVAS PLASTICOS INDUSTRIAIS LTDA - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "08/12/2026 21:30:17",
+          "lat": -29.15224,
+          "lon": -51.1646112
         },
         "distancia_km": null,
         "proximo": false
@@ -432,10 +392,10 @@
         "frete_rs": 405.61,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "1.16 km de MARTIPLAST INDUSTRIA E COMÉRCIO DE PLÁSTICOS LTDA - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "08/12/2026 21:14:05",
-          "lat": -29.1510688,
-          "lon": -51.2372768
+          "referencia": "0.13 km de ACTIVAS PLASTICOS INDUSTRIAIS LTDA - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "08/12/2026 21:30:17",
+          "lat": -29.15224,
+          "lon": -51.1646112
         },
         "distancia_km": null,
         "proximo": false
@@ -464,7 +424,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "08/12/2026 21:14:31",
+          "data_hora_posicao": "08/12/2026 21:28:31",
           "lat": -29.9833728,
           "lon": -51.1865664
         },
@@ -480,5 +440,36 @@
       }
     }
   },
-  "_gerado_em": "2026-12-08T21:17:28"
+  "CTB": {
+    "veiculos": [
+      {
+        "manif": "RSL044883-4",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "CTB",
+        "dest_city": "CURITIBA/PR",
+        "placa": "TQB5A94",
+        "motorista": "NILTON ABEL DA SILVA",
+        "peso_real_kg": 5952.62,
+        "frete_rs": 6521.6,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.11 km de CONCESSIONARIA MERCEDES BENZ - RIO DO SUL/SC",
+          "data_hora_posicao": "08/12/2026 21:30:12",
+          "lat": -27.2073504,
+          "lon": -49.64864
+        },
+        "distancia_km": 190.1,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Rio do Sul": {
+        "peso_kg": 5952.62,
+        "frete_rs": 6521.6,
+        "qtde": 1
+      }
+    }
+  },
+  "_gerado_em": "2026-12-08T21:32:21"
 }
