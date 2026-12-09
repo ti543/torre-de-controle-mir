@@ -1,210 +1,4 @@
 {
-  "GRU": {
-    "veiculos": [
-      {
-        "manif": "CTB013758-8",
-        "origin_unit": "CTB",
-        "origin_city": "CURITIBA/PR",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "TQM0A99",
-        "motorista": "SAMUEL RAMOS DO NASCIMENTO",
-        "peso_real_kg": 9424.22,
-        "frete_rs": 8246.76,
-        "grupo_origem": "Curitiba",
-        "posicao_raster": {
-          "referencia": "0.14 km de UNIÃO QUÍMICA - INOVAT - GUARULHOS/SP",
-          "data_hora_posicao": "09/12/2026 02:16:28",
-          "lat": -23.4665664,
-          "lon": -46.5031904
-        },
-        "distancia_km": 4.2,
-        "proximo": true
-      },
-      {
-        "manif": "CTB013759-6",
-        "origin_unit": "CTB",
-        "origin_city": "CURITIBA/PR",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "TQM0A99",
-        "motorista": "SAMUEL RAMOS DO NASCIMENTO",
-        "peso_real_kg": 336.4,
-        "frete_rs": 435.0,
-        "grupo_origem": "Curitiba",
-        "posicao_raster": {
-          "referencia": "0.14 km de UNIÃO QUÍMICA - INOVAT - GUARULHOS/SP",
-          "data_hora_posicao": "09/12/2026 02:16:28",
-          "lat": -23.4665664,
-          "lon": -46.5031904
-        },
-        "distancia_km": 4.2,
-        "proximo": true
-      },
-      {
-        "manif": "ITJ024365-5",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "SXQ3J83",
-        "motorista": "VOLMIR ANTONIO SANDER",
-        "peso_real_kg": 4857.22,
-        "frete_rs": 7477.7,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.27 km de SUPER JA TRANSPORTES E SERVIÇOS LTDA - JOINVILLE/SC",
-          "data_hora_posicao": "09/12/2026 02:16:44",
-          "lat": -26.315544,
-          "lon": -48.8735008
-        },
-        "distancia_km": 399.0,
-        "proximo": false
-      },
-      {
-        "manif": "ITJ024366-3",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "SXQ3J83",
-        "motorista": "VOLMIR ANTONIO SANDER",
-        "peso_real_kg": 5499.27,
-        "frete_rs": 8976.2,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.27 km de SUPER JA TRANSPORTES E SERVIÇOS LTDA - JOINVILLE/SC",
-          "data_hora_posicao": "09/12/2026 02:16:44",
-          "lat": -26.315544,
-          "lon": -48.8735008
-        },
-        "distancia_km": 399.0,
-        "proximo": false
-      },
-      {
-        "manif": "ITJ024367-1",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "TPJ0A49",
-        "motorista": "EDMILSON MAGERANT DA SILVA",
-        "peso_real_kg": 13661.03,
-        "frete_rs": 20712.93,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.14 km de FREIOSUL COMERCIO DE PEÇAS PARA FREIOS E SERVIÇOS - SAO JOSE DOS PINHAIS/PR",
-          "data_hora_posicao": "09/12/2026 02:17:46",
-          "lat": -25.5645632,
-          "lon": -49.1570816
-        },
-        "distancia_km": 358.5,
-        "proximo": false
-      },
-      {
-        "manif": "ITJ024368-0",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "RKX5I33",
-        "motorista": "REGINALDO ALAN ROHWEDER",
-        "peso_real_kg": 7751.46,
-        "frete_rs": 7966.93,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "RSL044882-6",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "TPV8F30",
-        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
-        "peso_real_kg": 33033.2,
-        "frete_rs": 17849.6,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.12 km de POSTO MAXSUL - SAO JOSE DOS PINHAIS/PR",
-          "data_hora_posicao": "09/12/2026 02:17:33",
-          "lat": -25.5663584,
-          "lon": -49.1674688
-        },
-        "distancia_km": 359.4,
-        "proximo": false
-      },
-      {
-        "manif": "RSL044886-9",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "DCU9H14",
-        "motorista": "ADALBERTO KICH",
-        "peso_real_kg": 13148.93,
-        "frete_rs": 15233.81,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "RSL044887-7",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "DCU9H14",
-        "motorista": "ADALBERTO KICH",
-        "peso_real_kg": 13669.4,
-        "frete_rs": 9904.91,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "TBO016661-8",
-        "origin_unit": "TBO",
-        "origin_city": "TIMBO/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "RKX5I33",
-        "motorista": "REGINALDO ALAN ROHWEDER",
-        "peso_real_kg": 9219.55,
-        "frete_rs": 15236.67,
-        "grupo_origem": "Timbó",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Curitiba": {
-        "peso_kg": 9760.619999999999,
-        "frete_rs": 8681.76,
-        "qtde": 2
-      },
-      "Itajaí": {
-        "peso_kg": 31768.980000000003,
-        "frete_rs": 45133.76,
-        "qtde": 4
-      },
-      "Rio do Sul": {
-        "peso_kg": 59851.53,
-        "frete_rs": 42988.31999999999,
-        "qtde": 3
-      },
-      "Timbó": {
-        "peso_kg": 9219.55,
-        "frete_rs": 15236.67,
-        "qtde": 1
-      }
-    }
-  },
   "RSL": {
     "veiculos": [
       {
@@ -219,12 +13,12 @@
         "frete_rs": 2483.05,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.16 km de BEBIDAS HESS & TRANSPORTES - BLUMENAU/SC",
-          "data_hora_posicao": "09/12/2026 02:18:09",
-          "lat": -26.862048,
-          "lon": -49.0942112
+          "referencia": "0.48 km de POSTO RUSSI INDAIAL - INDAIAL/SC",
+          "data_hora_posicao": "09/12/2026 02:28:09",
+          "lat": -26.8733568,
+          "lon": -49.1907264
         },
-        "distancia_km": 67.0,
+        "distancia_km": 58.6,
         "proximo": false
       },
       {
@@ -239,12 +33,12 @@
         "frete_rs": 6041.78,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "1.57 km de RESTAURANTE RODA DÁGUA - GUARATUBA/PR",
-          "data_hora_posicao": "09/12/2026 02:17:02",
-          "lat": -25.9597566666667,
-          "lon": -48.9006916666667
+          "referencia": "0.06 km de RESTAURANTE MERLO - GARUVA/SC",
+          "data_hora_posicao": "09/12/2026 02:29:11",
+          "lat": -26.0520166666667,
+          "lon": -48.85961
         },
-        "distancia_km": 157.3,
+        "distancia_km": 150.4,
         "proximo": false
       },
       {
@@ -274,12 +68,12 @@
         "frete_rs": 12388.64,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.6 km de BASE SAU 01 - SERVIÇO DE AJUDA AO USUÁRIO SPMAR - ITAPECERICA DA SERRA/SP",
-          "data_hora_posicao": "09/12/2026 02:17:44",
-          "lat": -23.7296848,
-          "lon": -46.8086432
+          "referencia": "0.5 km de FILIAL TIC TRANSPORTES - EMBU DAS ARTES/SP",
+          "data_hora_posicao": "09/12/2026 02:29:44",
+          "lat": -23.650008,
+          "lon": -46.8458496
         },
-        "distancia_km": 480.3,
+        "distancia_km": 485.4,
         "proximo": false
       },
       {
@@ -294,12 +88,12 @@
         "frete_rs": 2293.83,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.16 km de BEBIDAS HESS & TRANSPORTES - BLUMENAU/SC",
-          "data_hora_posicao": "09/12/2026 02:18:09",
-          "lat": -26.862048,
-          "lon": -49.0942112
+          "referencia": "0.48 km de POSTO RUSSI INDAIAL - INDAIAL/SC",
+          "data_hora_posicao": "09/12/2026 02:28:09",
+          "lat": -26.8733568,
+          "lon": -49.1907264
         },
-        "distancia_km": 67.0,
+        "distancia_km": 58.6,
         "proximo": false
       },
       {
@@ -314,12 +108,12 @@
         "frete_rs": 1150.0,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.16 km de BEBIDAS HESS & TRANSPORTES - BLUMENAU/SC",
-          "data_hora_posicao": "09/12/2026 02:18:09",
-          "lat": -26.862048,
-          "lon": -49.0942112
+          "referencia": "0.48 km de POSTO RUSSI INDAIAL - INDAIAL/SC",
+          "data_hora_posicao": "09/12/2026 02:28:09",
+          "lat": -26.8733568,
+          "lon": -49.1907264
         },
-        "distancia_km": 67.0,
+        "distancia_km": 58.6,
         "proximo": false
       },
       {
@@ -335,7 +129,7 @@
         "grupo_origem": "JCB",
         "posicao_raster": {
           "referencia": "0.09 km de POSTO FAXINAL - FAXINAL DOS GUEDES/SC",
-          "data_hora_posicao": "09/12/2026 02:15:01",
+          "data_hora_posicao": "09/12/2026 02:27:01",
           "lat": -26.856111,
           "lon": -52.2594
         },
@@ -354,10 +148,10 @@
         "frete_rs": 4118.81,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.05 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "09/12/2026 02:18:05",
-          "lat": -29.1467616,
-          "lon": -51.1647392
+          "referencia": "0.06 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "09/12/2026 02:29:21",
+          "lat": -29.1467744,
+          "lon": -51.1647296
         },
         "distancia_km": 261.9,
         "proximo": false
@@ -405,12 +199,12 @@
         "frete_rs": 2739.25,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "1.62 km de PEDAGIO - CAJATI - CAJATI/SP",
-          "data_hora_posicao": "09/12/2026 02:16:39",
-          "lat": -24.7219232,
-          "lon": -48.0666272
+          "referencia": "1.86 km de LANCHONETE E HOTEL CORTESIA - CAJATI/SP",
+          "data_hora_posicao": "09/12/2026 02:22:39",
+          "lat": -24.743872,
+          "lon": -48.143136
         },
-        "distancia_km": 152.7,
+        "distancia_km": 145.1,
         "proximo": false
       },
       {
@@ -425,12 +219,12 @@
         "frete_rs": 2000.44,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "1.62 km de PEDAGIO - CAJATI - CAJATI/SP",
-          "data_hora_posicao": "09/12/2026 02:16:39",
-          "lat": -24.7219232,
-          "lon": -48.0666272
+          "referencia": "1.86 km de LANCHONETE E HOTEL CORTESIA - CAJATI/SP",
+          "data_hora_posicao": "09/12/2026 02:22:39",
+          "lat": -24.743872,
+          "lon": -48.143136
         },
-        "distancia_km": 152.7,
+        "distancia_km": 145.1,
         "proximo": false
       },
       {
@@ -446,7 +240,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "09/12/2026 02:17:39",
+          "data_hora_posicao": "09/12/2026 02:29:39",
           "lat": -26.8876736,
           "lon": -48.7206912
         },
@@ -466,7 +260,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "09/12/2026 02:17:39",
+          "data_hora_posicao": "09/12/2026 02:29:39",
           "lat": -26.8876736,
           "lon": -48.7206912
         },
@@ -506,12 +300,12 @@
         "frete_rs": 22974.29,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.55 km de POSTO IPIRANGA PELANDA MIRACATU SUL RODO REDE IPIRANGA - MIRACATU/SP",
-          "data_hora_posicao": "09/12/2026 02:17:17",
-          "lat": -24.2989504,
-          "lon": -47.4833056
+          "referencia": "0.27 km de ESTACIONAMENTO PATIO BR - JUQUIA/SP",
+          "data_hora_posicao": "09/12/2026 02:29:17",
+          "lat": -24.3303936,
+          "lon": -47.6266464
         },
-        "distancia_km": 313.4,
+        "distancia_km": 304.8,
         "proximo": false
       },
       {
@@ -593,10 +387,10 @@
         "frete_rs": 10443.63,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.13 km de PEDAGIO - FRANCO DA ROCHA (SENTIDO JUNDIAI) - FRANCO DA ROCHA/SP",
-          "data_hora_posicao": "09/12/2026 02:06:36",
-          "lat": -23.321765,
-          "lon": -46.8229883333333
+          "referencia": "1.45 km de POSTO CAMPEÃO 68 - JUNDIAI/SP",
+          "data_hora_posicao": "09/12/2026 02:26:48",
+          "lat": -23.12992,
+          "lon": -46.9805416666667
         },
         "distancia_km": null,
         "proximo": false
@@ -613,10 +407,10 @@
         "frete_rs": 3113.1,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.13 km de PEDAGIO - FRANCO DA ROCHA (SENTIDO JUNDIAI) - FRANCO DA ROCHA/SP",
-          "data_hora_posicao": "09/12/2026 02:06:36",
-          "lat": -23.321765,
-          "lon": -46.8229883333333
+          "referencia": "1.45 km de POSTO CAMPEÃO 68 - JUNDIAI/SP",
+          "data_hora_posicao": "09/12/2026 02:26:48",
+          "lat": -23.12992,
+          "lon": -46.9805416666667
         },
         "distancia_km": null,
         "proximo": false
@@ -627,6 +421,167 @@
         "peso_kg": 7390.71,
         "frete_rs": 13556.73,
         "qtde": 2
+      }
+    }
+  },
+  "GRU": {
+    "veiculos": [
+      {
+        "manif": "ITJ024365-5",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "SXQ3J83",
+        "motorista": "VOLMIR ANTONIO SANDER",
+        "peso_real_kg": 4857.22,
+        "frete_rs": 7477.7,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "0.41 km de COLETA PICHAU CADEIRA - JOINVILLE/SC",
+          "data_hora_posicao": "09/12/2026 02:28:44",
+          "lat": -26.1947344,
+          "lon": -48.9121376
+        },
+        "distancia_km": 391.0,
+        "proximo": false
+      },
+      {
+        "manif": "ITJ024366-3",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "SXQ3J83",
+        "motorista": "VOLMIR ANTONIO SANDER",
+        "peso_real_kg": 5499.27,
+        "frete_rs": 8976.2,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "0.41 km de COLETA PICHAU CADEIRA - JOINVILLE/SC",
+          "data_hora_posicao": "09/12/2026 02:28:44",
+          "lat": -26.1947344,
+          "lon": -48.9121376
+        },
+        "distancia_km": 391.0,
+        "proximo": false
+      },
+      {
+        "manif": "ITJ024367-1",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "TPJ0A49",
+        "motorista": "EDMILSON MAGERANT DA SILVA",
+        "peso_real_kg": 13661.03,
+        "frete_rs": 20712.93,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "2.49 km de CONNECT VENDAS ATACADO - PIRAQUARA/PR",
+          "data_hora_posicao": "09/12/2026 02:29:46",
+          "lat": -25.4382064,
+          "lon": -49.0914368
+        },
+        "distancia_km": 344.5,
+        "proximo": false
+      },
+      {
+        "manif": "ITJ024368-0",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "RKX5I33",
+        "motorista": "REGINALDO ALAN ROHWEDER",
+        "peso_real_kg": 7751.46,
+        "frete_rs": 7966.93,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
+      },
+      {
+        "manif": "RSL044882-6",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "TPV8F30",
+        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
+        "peso_real_kg": 33033.2,
+        "frete_rs": 17849.6,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "1.09 km de RESTAURANTE AGRO BOTANICA - PIRAQUARA/PR",
+          "data_hora_posicao": "09/12/2026 02:29:57",
+          "lat": -25.4549088,
+          "lon": -49.0877952
+        },
+        "distancia_km": 345.4,
+        "proximo": false
+      },
+      {
+        "manif": "RSL044886-9",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "DCU9H14",
+        "motorista": "ADALBERTO KICH",
+        "peso_real_kg": 13148.93,
+        "frete_rs": 15233.81,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
+      },
+      {
+        "manif": "RSL044887-7",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "DCU9H14",
+        "motorista": "ADALBERTO KICH",
+        "peso_real_kg": 13669.4,
+        "frete_rs": 9904.91,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
+      },
+      {
+        "manif": "TBO016661-8",
+        "origin_unit": "TBO",
+        "origin_city": "TIMBO/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "RKX5I33",
+        "motorista": "REGINALDO ALAN ROHWEDER",
+        "peso_real_kg": 9219.55,
+        "frete_rs": 15236.67,
+        "grupo_origem": "Timbó",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Itajaí": {
+        "peso_kg": 31768.980000000003,
+        "frete_rs": 45133.76,
+        "qtde": 4
+      },
+      "Rio do Sul": {
+        "peso_kg": 59851.53,
+        "frete_rs": 42988.31999999999,
+        "qtde": 3
+      },
+      "Timbó": {
+        "peso_kg": 9219.55,
+        "frete_rs": 15236.67,
+        "qtde": 1
       }
     }
   },
@@ -644,10 +599,10 @@
         "frete_rs": 116.93,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.05 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "09/12/2026 02:18:05",
-          "lat": -29.1467616,
-          "lon": -51.1647392
+          "referencia": "0.06 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "09/12/2026 02:29:21",
+          "lat": -29.1467744,
+          "lon": -51.1647296
         },
         "distancia_km": null,
         "proximo": false
@@ -675,10 +630,10 @@
         "frete_rs": 405.61,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.05 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "09/12/2026 02:18:05",
-          "lat": -29.1467616,
-          "lon": -51.1647392
+          "referencia": "0.06 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "09/12/2026 02:29:21",
+          "lat": -29.1467744,
+          "lon": -51.1647296
         },
         "distancia_km": null,
         "proximo": false
@@ -707,7 +662,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "09/12/2026 02:16:31",
+          "data_hora_posicao": "09/12/2026 02:26:31",
           "lat": -29.9834048,
           "lon": -51.1866464
         },
@@ -723,5 +678,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-09T02:20:36"
+  "_gerado_em": "2026-12-09T02:32:25"
 }
