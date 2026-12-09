@@ -13,12 +13,12 @@
         "frete_rs": 2962.52,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "09/12/2026 08:00:05",
-          "lat": -29.146352,
-          "lon": -51.16488
+          "referencia": "0.15 km de CENTRAL DE POLÍCIA CIVIL - CAXIAS DO SUL - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "09/12/2026 08:15:24",
+          "lat": -29.1523968,
+          "lon": -51.1651232
         },
-        "distancia_km": 261.9,
+        "distancia_km": 262.5,
         "proximo": false
       },
       {
@@ -34,11 +34,11 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "09/12/2026 08:00:08",
-          "lat": -27.20593,
-          "lon": -49.6490166666667
+          "data_hora_posicao": "09/12/2026 08:15:32",
+          "lat": -27.2060516666667,
+          "lon": -49.6494
         },
-        "distancia_km": 0.1,
+        "distancia_km": 0.0,
         "proximo": true
       },
       {
@@ -69,7 +69,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.02 km de RESTAURANTE E LANCHONETE BANDEIRA - CAMPINA GRANDE DO SUL/PR",
-          "data_hora_posicao": "09/12/2026 07:59:44",
+          "data_hora_posicao": "09/12/2026 08:15:44",
           "lat": -25.0962544,
           "lon": -48.660848
         },
@@ -88,12 +88,12 @@
         "frete_rs": 519.6,
         "grupo_origem": "JCB",
         "posicao_raster": {
-          "referencia": "0.09 km de POSTO FAXINAL - FAXINAL DOS GUEDES/SC",
-          "data_hora_posicao": "09/12/2026 07:59:01",
-          "lat": -26.856111,
-          "lon": -52.2594
+          "referencia": "2.87 km de SS LOG - FAXINAL DOS GUEDES/SC - FAXINAL DOS GUEDES/SC",
+          "data_hora_posicao": "09/12/2026 08:14:44",
+          "lat": -26.8618375,
+          "lon": -52.2296685
         },
-        "distancia_km": 261.4,
+        "distancia_km": 258.4,
         "proximo": false
       },
       {
@@ -108,12 +108,12 @@
         "frete_rs": 4118.81,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "09/12/2026 08:00:05",
-          "lat": -29.146352,
-          "lon": -51.16488
+          "referencia": "0.15 km de CENTRAL DE POLÍCIA CIVIL - CAXIAS DO SUL - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "09/12/2026 08:15:24",
+          "lat": -29.1523968,
+          "lon": -51.1651232
         },
-        "distancia_km": 261.9,
+        "distancia_km": 262.5,
         "proximo": false
       }
     ],
@@ -155,7 +155,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.23 km de RESTAURANTE COSTELÃO DO GAUCHO - GUARATUBA/PR",
-          "data_hora_posicao": "09/12/2026 07:59:17",
+          "data_hora_posicao": "09/12/2026 08:15:17",
           "lat": -25.8942992,
           "lon": -48.9310368
         },
@@ -205,7 +205,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "09/12/2026 07:58:18",
+          "data_hora_posicao": "09/12/2026 08:14:18",
           "lat": -26.8877116,
           "lon": -48.720642
         },
@@ -242,12 +242,37 @@
         "posicao_raster": null,
         "distancia_km": null,
         "proximo": false
+      },
+      {
+        "manif": "RSL044889-3",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "TBO",
+        "dest_city": "TIMBO/SC",
+        "placa": "UMG2D54",
+        "motorista": "DANIEL DE LIMA EUFRAZIO",
+        "peso_real_kg": 7019.5,
+        "frete_rs": 2229.23,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "1.63 km de TRANSPORTES JR27 EIRELI - RIO DO SUL/SC",
+          "data_hora_posicao": "09/12/2026 08:15:20",
+          "lat": -27.1875424,
+          "lon": -49.6087136
+        },
+        "distancia_km": null,
+        "proximo": false
       }
     ],
     "por_origem": {
       "Guarulhos": {
         "peso_kg": 6449.66,
         "frete_rs": 8716.58,
+        "qtde": 1
+      },
+      "Rio do Sul": {
+        "peso_kg": 7019.5,
+        "frete_rs": 2229.23,
         "qtde": 1
       }
     }
@@ -266,12 +291,12 @@
         "frete_rs": 7477.7,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "2.57 km de LAVADOR PIPOCA - JUQUIA/SP",
-          "data_hora_posicao": "09/12/2026 07:58:44",
-          "lat": -24.3532144,
-          "lon": -47.6586752
+          "referencia": "1.55 km de POSTO IPIRANGA PELANDA MIRACATU SUL RODO REDE IPIRANGA - MIRACATU/SP",
+          "data_hora_posicao": "09/12/2026 08:14:44",
+          "lat": -24.293144,
+          "lon": -47.47576
         },
-        "distancia_km": 156.3,
+        "distancia_km": 137.8,
         "proximo": false
       },
       {
@@ -286,12 +311,12 @@
         "frete_rs": 8976.2,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "2.57 km de LAVADOR PIPOCA - JUQUIA/SP",
-          "data_hora_posicao": "09/12/2026 07:58:44",
-          "lat": -24.3532144,
-          "lon": -47.6586752
+          "referencia": "1.55 km de POSTO IPIRANGA PELANDA MIRACATU SUL RODO REDE IPIRANGA - MIRACATU/SP",
+          "data_hora_posicao": "09/12/2026 08:14:44",
+          "lat": -24.293144,
+          "lon": -47.47576
         },
-        "distancia_km": 156.3,
+        "distancia_km": 137.8,
         "proximo": false
       },
       {
@@ -306,12 +331,12 @@
         "frete_rs": 20712.93,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.51 km de POSTO SHELL POSEIDON AUTO POSTO LTDA - MONGAGUA/SP",
-          "data_hora_posicao": "09/12/2026 07:59:46",
-          "lat": -24.114664,
-          "lon": -46.6630752
+          "referencia": "0.28 km de PRE - PRAIA GRANDE/SP",
+          "data_hora_posicao": "09/12/2026 08:13:46",
+          "lat": -24.0314048,
+          "lon": -46.5081184
         },
-        "distancia_km": 74.5,
+        "distancia_km": 62.5,
         "proximo": false
       },
       {
@@ -341,12 +366,12 @@
         "frete_rs": 17849.6,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.73 km de POSTO IPIRANGA PELANDA MIRACATU SUL RODO REDE IPIRANGA - MIRACATU/SP",
-          "data_hora_posicao": "09/12/2026 07:59:33",
-          "lat": -24.2977632,
-          "lon": -47.4821152
+          "referencia": "0.34 km de POSTO DOM PEDRO MIRACATU SUL REDE PELANDA - MIRACATU/SP",
+          "data_hora_posicao": "09/12/2026 08:15:33",
+          "lat": -24.2661088,
+          "lon": -47.3900288
         },
-        "distancia_km": 138.6,
+        "distancia_km": 129.3,
         "proximo": false
       },
       {
@@ -427,10 +452,10 @@
         "frete_rs": 11252.41,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "3.27 km de DEPOSITO DE RESIDUOS - GOVERNADOR CELSO RAMOS/SC",
-          "data_hora_posicao": "09/12/2026 07:59:40",
-          "lat": -27.377664,
-          "lon": -48.670112
+          "referencia": "4.62 km de FRIGORIFICO JBS S/A - SAO JOSE/SC",
+          "data_hora_posicao": "09/12/2026 08:15:40",
+          "lat": -27.5420608,
+          "lon": -48.7044576
         },
         "distancia_km": null,
         "proximo": false
@@ -458,10 +483,10 @@
         "frete_rs": 405.61,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "09/12/2026 08:00:05",
-          "lat": -29.146352,
-          "lon": -51.16488
+          "referencia": "0.15 km de CENTRAL DE POLÍCIA CIVIL - CAXIAS DO SUL - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "09/12/2026 08:15:24",
+          "lat": -29.1523968,
+          "lon": -51.1651232
         },
         "distancia_km": null,
         "proximo": false
@@ -478,10 +503,10 @@
         "frete_rs": 2487.13,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "09/12/2026 07:59:21",
-          "lat": -27.8238466666667,
-          "lon": -50.362945
+          "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
+          "data_hora_posicao": "09/12/2026 08:14:13",
+          "lat": -27.8237983333333,
+          "lon": -50.3627733333333
         },
         "distancia_km": null,
         "proximo": false
@@ -500,6 +525,37 @@
       }
     }
   },
+  "CMP": {
+    "veiculos": [
+      {
+        "manif": "RSL044888-5",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "CMP",
+        "dest_city": "CAMPINAS/SP",
+        "placa": "UMG2D54",
+        "motorista": "DANIEL DE LIMA EUFRAZIO",
+        "peso_real_kg": 7410.7,
+        "frete_rs": 8210.99,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "1.63 km de TRANSPORTES JR27 EIRELI - RIO DO SUL/SC",
+          "data_hora_posicao": "09/12/2026 08:15:20",
+          "lat": -27.1875424,
+          "lon": -49.6087136
+        },
+        "distancia_km": null,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Rio do Sul": {
+        "peso_kg": 7410.7,
+        "frete_rs": 8210.99,
+        "qtde": 1
+      }
+    }
+  },
   "CXS": {
     "veiculos": [
       {
@@ -514,10 +570,10 @@
         "frete_rs": 3898.53,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "09/12/2026 07:59:21",
-          "lat": -27.8238466666667,
-          "lon": -50.362945
+          "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
+          "data_hora_posicao": "09/12/2026 08:14:13",
+          "lat": -27.8237983333333,
+          "lon": -50.3627733333333
         },
         "distancia_km": null,
         "proximo": false
@@ -545,10 +601,10 @@
         "frete_rs": 6214.02,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "09/12/2026 07:59:21",
-          "lat": -27.8238466666667,
-          "lon": -50.362945
+          "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
+          "data_hora_posicao": "09/12/2026 08:14:13",
+          "lat": -27.8237983333333,
+          "lon": -50.3627733333333
         },
         "distancia_km": 253.2,
         "proximo": false
@@ -562,5 +618,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-09T08:02:41"
+  "_gerado_em": "2026-12-09T08:17:38"
 }
