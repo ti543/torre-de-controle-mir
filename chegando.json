@@ -13,13 +13,13 @@
         "frete_rs": 6637.99,
         "grupo_origem": "Brusque",
         "posicao_raster": {
-          "referencia": "0.73 km de HIPERMERCADO KOCH - BRUSQUE/SC",
-          "data_hora_posicao": "10/12/2026 19:43:02",
-          "lat": -27.0963893,
-          "lon": -48.93073
+          "referencia": "0.64 km de AUTO POSTO SANTA TEREZINHA - BRUSQUE/SC",
+          "data_hora_posicao": "10/12/2026 20:00:07",
+          "lat": -27.0754095,
+          "lon": -48.8955768
         },
-        "distancia_km": 31.2,
-        "proximo": false
+        "distancia_km": 27.1,
+        "proximo": true
       },
       {
         "manif": "CTB013779-1",
@@ -33,12 +33,12 @@
         "frete_rs": 2810.41,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.32 km de FILIAL MIRIN - CURITIBA/PR",
-          "data_hora_posicao": "10/12/2026 19:43:13",
-          "lat": -25.5275516666667,
-          "lon": -49.2923666666667
+          "referencia": "0.46 km de PST TRANSPORTES - SAO JOSE DOS PINHAIS/PR",
+          "data_hora_posicao": "10/12/2026 19:58:47",
+          "lat": -25.5699516666667,
+          "lon": -49.1843383333333
         },
-        "distancia_km": 161.6,
+        "distancia_km": 153.6,
         "proximo": false
       },
       {
@@ -54,7 +54,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.01 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "10/12/2026 19:43:40",
+          "data_hora_posicao": "10/12/2026 19:59:40",
           "lat": -29.9837184,
           "lon": -51.186912
         },
@@ -74,7 +74,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.01 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "10/12/2026 19:43:40",
+          "data_hora_posicao": "10/12/2026 19:59:40",
           "lat": -29.9837184,
           "lon": -51.186912
         },
@@ -93,12 +93,32 @@
         "frete_rs": 151.7,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.62 km de BAULER & KRONAU IMPLEMENTOS RODOVIÁRIOS (QUINTA RODA) - BLUMENAU/SC",
-          "data_hora_posicao": "10/12/2026 19:43:40",
-          "lat": -26.8822656,
-          "lon": -49.1613184
+          "referencia": "1.91 km de PROJESAN SANEAMENTO AMBIENTAL - GASPAR/SC",
+          "data_hora_posicao": "10/12/2026 19:59:40",
+          "lat": -26.8745856,
+          "lon": -49.0079904
         },
-        "distancia_km": 43.7,
+        "distancia_km": 28.5,
+        "proximo": true
+      },
+      {
+        "manif": "RSL044940-7",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "TPJ0A49",
+        "motorista": "EDMILSON MAGERANT DA SILVA",
+        "peso_real_kg": 5069.22,
+        "frete_rs": 3539.61,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
+          "data_hora_posicao": "10/12/2026 19:59:13",
+          "lat": -27.2059104,
+          "lon": -49.6489248
+        },
+        "distancia_km": 98.5,
         "proximo": false
       }
     ],
@@ -119,9 +139,9 @@
         "qtde": 2
       },
       "Rio do Sul": {
-        "peso_kg": 7.62,
-        "frete_rs": 151.7,
-        "qtde": 1
+        "peso_kg": 5076.84,
+        "frete_rs": 3691.31,
+        "qtde": 2
       }
     }
   },
@@ -139,12 +159,12 @@
         "frete_rs": 10763.68,
         "grupo_origem": "Campinas",
         "posicao_raster": {
-          "referencia": "0.27 km de DISTRIBUIDORA TENDAS ATACADO - CAMPINAS/SP - CAMPINAS/SP",
-          "data_hora_posicao": "10/12/2026 19:43:52",
-          "lat": -22.8491933333333,
-          "lon": -47.1013433333333
+          "referencia": "1.01 km de POSTO PETROBRAS - VALINHOS - VALINHOS/SP",
+          "data_hora_posicao": "10/12/2026 19:59:53",
+          "lat": -22.912365,
+          "lon": -46.95567
         },
-        "distancia_km": 95.1,
+        "distancia_km": 80.0,
         "proximo": false
       },
       {
@@ -159,12 +179,12 @@
         "frete_rs": 9121.24,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.63 km de IRMAOS MUFFATO E CIA LTDA - CURITIBA/PR",
-          "data_hora_posicao": "10/12/2026 19:45:14",
-          "lat": -25.4074576,
-          "lon": -49.2189248
+          "referencia": "0.39 km de DIESELTRONIC AUTO ELÉTRICA - QUATRO BARRAS/PR",
+          "data_hora_posicao": "10/12/2026 19:59:14",
+          "lat": -25.3581008,
+          "lon": -49.0717824
         },
-        "distancia_km": 352.5,
+        "distancia_km": 337.4,
         "proximo": false
       },
       {
@@ -180,7 +200,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "10/12/2026 19:44:47",
+          "data_hora_posicao": "10/12/2026 19:58:47",
           "lat": -26.8873568,
           "lon": -48.7212448
         },
@@ -199,12 +219,12 @@
         "frete_rs": 20195.12,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.77 km de KLEBER 50 - ESTACIONAMENTO - SAO LOURENCO DA SERRA/SP",
-          "data_hora_posicao": "10/12/2026 19:44:03",
-          "lat": -23.8335216,
-          "lon": -46.9294976
+          "referencia": "0.15 km de BASE OPERACIONAL DA AUTOPISTA RÉGIS BITTENCOURT (BASE 02) - SAO LOURENCO DA SERRA/SP",
+          "data_hora_posicao": "10/12/2026 19:59:44",
+          "lat": -23.7856544,
+          "lon": -46.9134496
         },
-        "distancia_km": 62.4,
+        "distancia_km": 57.8,
         "proximo": false
       },
       {
@@ -219,12 +239,12 @@
         "frete_rs": 115.0,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.77 km de KLEBER 50 - ESTACIONAMENTO - SAO LOURENCO DA SERRA/SP",
-          "data_hora_posicao": "10/12/2026 19:44:03",
-          "lat": -23.8335216,
-          "lon": -46.9294976
+          "referencia": "0.15 km de BASE OPERACIONAL DA AUTOPISTA RÉGIS BITTENCOURT (BASE 02) - SAO LOURENCO DA SERRA/SP",
+          "data_hora_posicao": "10/12/2026 19:59:44",
+          "lat": -23.7856544,
+          "lon": -46.9134496
         },
-        "distancia_km": 62.4,
+        "distancia_km": 57.8,
         "proximo": false
       },
       {
@@ -239,12 +259,12 @@
         "frete_rs": 11996.52,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.62 km de BAULER & KRONAU IMPLEMENTOS RODOVIÁRIOS (QUINTA RODA) - BLUMENAU/SC",
-          "data_hora_posicao": "10/12/2026 19:43:40",
-          "lat": -26.8822656,
-          "lon": -49.1613184
+          "referencia": "1.91 km de PROJESAN SANEAMENTO AMBIENTAL - GASPAR/SC",
+          "data_hora_posicao": "10/12/2026 19:59:40",
+          "lat": -26.8745856,
+          "lon": -49.0079904
         },
-        "distancia_km": 466.5,
+        "distancia_km": 457.0,
         "proximo": false
       },
       {
@@ -259,12 +279,12 @@
         "frete_rs": 255.95,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.62 km de BAULER & KRONAU IMPLEMENTOS RODOVIÁRIOS (QUINTA RODA) - BLUMENAU/SC",
-          "data_hora_posicao": "10/12/2026 19:43:40",
-          "lat": -26.8822656,
-          "lon": -49.1613184
+          "referencia": "1.91 km de PROJESAN SANEAMENTO AMBIENTAL - GASPAR/SC",
+          "data_hora_posicao": "10/12/2026 19:59:40",
+          "lat": -26.8745856,
+          "lon": -49.0079904
         },
-        "distancia_km": 466.5,
+        "distancia_km": 457.0,
         "proximo": false
       }
     ],
@@ -305,12 +325,12 @@
         "frete_rs": 4644.57,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.32 km de FILIAL MIRIN - CURITIBA/PR",
-          "data_hora_posicao": "10/12/2026 19:43:13",
-          "lat": -25.5275516666667,
-          "lon": -49.2923666666667
+          "referencia": "0.46 km de PST TRANSPORTES - SAO JOSE DOS PINHAIS/PR",
+          "data_hora_posicao": "10/12/2026 19:58:47",
+          "lat": -25.5699516666667,
+          "lon": -49.1843383333333
         },
-        "distancia_km": 190.0,
+        "distancia_km": 187.7,
         "proximo": false
       },
       {
@@ -325,13 +345,13 @@
         "frete_rs": 11223.39,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "5.05 km de POSTO AGRICOPEL (MIME 14) - POUSO REDONDO/SC",
-          "data_hora_posicao": "10/12/2026 19:43:53",
-          "lat": -27.2539136,
-          "lon": -50.0398848
+          "referencia": "0.39 km de RESTAURANTE BRASILEIRISSIMO - POUSO REDONDO/SC",
+          "data_hora_posicao": "10/12/2026 19:58:44",
+          "lat": -27.2576192,
+          "lon": -49.9102656
         },
-        "distancia_km": 38.9,
-        "proximo": false
+        "distancia_km": 26.4,
+        "proximo": true
       },
       {
         "manif": "GRU075780-2",
@@ -360,12 +380,12 @@
         "frete_rs": 7111.89,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.55 km de QUALITY LOGISTICA (FILIAL IND ANHEMBI) - EMBU DAS ARTES/SP",
-          "data_hora_posicao": "10/12/2026 19:43:33",
-          "lat": -23.628744,
-          "lon": -46.8305792
+          "referencia": "0.33 km de COLETA MAIS AMIGAS - EMBU DAS ARTES/SP",
+          "data_hora_posicao": "10/12/2026 19:59:33",
+          "lat": -23.6328528,
+          "lon": -46.8303328
         },
-        "distancia_km": 488.2,
+        "distancia_km": 487.8,
         "proximo": false
       },
       {
@@ -380,10 +400,10 @@
         "frete_rs": 346.01,
         "grupo_origem": "JCB",
         "posicao_raster": {
-          "referencia": "1.82 km de ERVATEIRA GIOTTI LTDA - GENERAL CARNEIRO/PR",
-          "data_hora_posicao": "10/12/2026 19:40:39",
-          "lat": -26.4127925,
-          "lon": -51.2851178
+          "referencia": "0.65 km de POSTO JANGADA (DELTA) - PORTO UNIAO/SC",
+          "data_hora_posicao": "10/12/2026 19:55:42",
+          "lat": -26.3231744,
+          "lon": -51.2256768
         },
         "distancia_km": 184.7,
         "proximo": false
@@ -400,13 +420,13 @@
         "frete_rs": 1179.55,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "5.05 km de POSTO AGRICOPEL (MIME 14) - POUSO REDONDO/SC",
-          "data_hora_posicao": "10/12/2026 19:43:53",
-          "lat": -27.2539136,
-          "lon": -50.0398848
+          "referencia": "0.39 km de RESTAURANTE BRASILEIRISSIMO - POUSO REDONDO/SC",
+          "data_hora_posicao": "10/12/2026 19:58:44",
+          "lat": -27.2576192,
+          "lon": -49.9102656
         },
-        "distancia_km": 38.9,
-        "proximo": false
+        "distancia_km": 26.4,
+        "proximo": true
       },
       {
         "manif": "POA016377-5",
@@ -420,13 +440,13 @@
         "frete_rs": 2827.04,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "5.05 km de POSTO AGRICOPEL (MIME 14) - POUSO REDONDO/SC",
-          "data_hora_posicao": "10/12/2026 19:43:53",
-          "lat": -27.2539136,
-          "lon": -50.0398848
+          "referencia": "0.39 km de RESTAURANTE BRASILEIRISSIMO - POUSO REDONDO/SC",
+          "data_hora_posicao": "10/12/2026 19:58:44",
+          "lat": -27.2576192,
+          "lon": -49.9102656
         },
-        "distancia_km": 38.9,
-        "proximo": false
+        "distancia_km": 26.4,
+        "proximo": true
       },
       {
         "manif": "POA016384-8",
@@ -441,7 +461,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "10/12/2026 19:43:43",
+          "data_hora_posicao": "10/12/2026 19:59:43",
           "lat": -29.9838283333333,
           "lon": -51.1872783333333
         },
@@ -512,7 +532,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "10/12/2026 19:43:43",
+          "data_hora_posicao": "10/12/2026 19:59:43",
           "lat": -29.9838283333333,
           "lon": -51.1872783333333
         },
@@ -532,7 +552,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "10/12/2026 19:43:43",
+          "data_hora_posicao": "10/12/2026 19:59:43",
           "lat": -29.9838283333333,
           "lon": -51.1872783333333
         },
@@ -563,7 +583,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "10/12/2026 19:43:43",
+          "data_hora_posicao": "10/12/2026 19:59:43",
           "lat": -29.9838283333333,
           "lon": -51.1872783333333
         },
@@ -593,10 +613,10 @@
         "frete_rs": 4165.96,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.01 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "10/12/2026 19:43:56",
-          "lat": -29.983723,
-          "lon": -51.1868713
+          "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
+          "data_hora_posicao": "10/12/2026 20:00:01",
+          "lat": -29.9833601,
+          "lon": -51.1866488
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -610,5 +630,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-10T19:47:23"
+  "_gerado_em": "2026-12-10T20:02:40"
 }
