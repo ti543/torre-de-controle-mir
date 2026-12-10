@@ -13,12 +13,12 @@
         "frete_rs": 1133.77,
         "grupo_origem": "ARR",
         "posicao_raster": {
-          "referencia": "2.75 km de POSTO SIMON 01 - MARACAJA/SC",
-          "data_hora_posicao": "10/12/2026 09:44:55",
-          "lat": -28.8475573,
-          "lon": -49.4339513
+          "referencia": "0.16 km de CONCESSIONARIA VOLVO - ICARA/SC",
+          "data_hora_posicao": "10/12/2026 10:00:01",
+          "lat": -28.755367,
+          "lon": -49.2780803
         },
-        "distancia_km": 228.9,
+        "distancia_km": 214.8,
         "proximo": false
       },
       {
@@ -33,12 +33,12 @@
         "frete_rs": 11746.84,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.12 km de AUTO POSTO AVIZ - BARRA VELHA/SC",
-          "data_hora_posicao": "10/12/2026 09:44:44",
-          "lat": -26.6495392,
-          "lon": -48.6869024
+          "referencia": "0.52 km de POSTO BUFFON 88 - BALNEARIO PICARRAS/SC",
+          "data_hora_posicao": "10/12/2026 09:59:21",
+          "lat": -26.749432,
+          "lon": -48.6944512
         },
-        "distancia_km": 26.7,
+        "distancia_km": 15.6,
         "proximo": true
       }
     ],
@@ -69,12 +69,12 @@
         "frete_rs": 9415.44,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "1.07 km de POSTO COLIBRIS - LONTRAS/SC",
-          "data_hora_posicao": "10/12/2026 09:45:13",
-          "lat": -27.1606592,
-          "lon": -49.5566336
+          "referencia": "0.02 km de MATRIZ  MIRIN - RIO DO SUL/SC",
+          "data_hora_posicao": "10/12/2026 10:00:15",
+          "lat": -27.2057344,
+          "lon": -49.6490336
         },
-        "distancia_km": 10.5,
+        "distancia_km": 0.1,
         "proximo": true
       },
       {
@@ -89,12 +89,12 @@
         "frete_rs": 20240.15,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.04 km de RESTAURANTE E LANCHONETE BANDEIRA - CAMPINA GRANDE DO SUL/PR",
-          "data_hora_posicao": "10/12/2026 09:39:57",
-          "lat": -25.096544,
-          "lon": -48.6610528
+          "referencia": "0.86 km de POSTO JUNINHO BR 116 SUL - CAMPINA GRANDE DO SUL/PR",
+          "data_hora_posicao": "10/12/2026 10:00:26",
+          "lat": -25.1135504,
+          "lon": -48.8536448
         },
-        "distancia_km": 254.5,
+        "distancia_km": 245.9,
         "proximo": false
       },
       {
@@ -125,7 +125,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.07 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "10/12/2026 09:44:31",
+          "data_hora_posicao": "10/12/2026 09:58:31",
           "lat": -29.1469024,
           "lon": -51.1647648
         },
@@ -192,82 +192,6 @@
       }
     }
   },
-  "POA": {
-    "veiculos": [
-      {
-        "manif": "ITJ024381-7",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "POA",
-        "dest_city": "PORTO ALEGRE/RS",
-        "placa": "UMG2C94",
-        "motorista": "FELIPE ALVES DOS SANTOS",
-        "peso_real_kg": 11172.34,
-        "frete_rs": 20915.97,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "10/12/2026 09:43:40",
-          "lat": -29.983392,
-          "lon": -51.1866368
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "ITJ024382-5",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "POA",
-        "dest_city": "PORTO ALEGRE/RS",
-        "placa": "UMG2C94",
-        "motorista": "FELIPE ALVES DOS SANTOS",
-        "peso_real_kg": 74.8,
-        "frete_rs": 442.75,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "10/12/2026 09:43:40",
-          "lat": -29.983392,
-          "lon": -51.1866368
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "RSL044924-5",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "POA",
-        "dest_city": "PORTO ALEGRE/RS",
-        "placa": "RXT0B60",
-        "motorista": "DENIS VICENTIN",
-        "peso_real_kg": 5025.64,
-        "frete_rs": 4165.96,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "7.4 km de POSTO FISCAL (CIDASC) CAPAO ALTO - CAPAO ALTO/SC",
-          "data_hora_posicao": "10/12/2026 09:37:41",
-          "lat": -28.1741824,
-          "lon": -50.692224
-        },
-        "distancia_km": 206.8,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Itajaí": {
-        "peso_kg": 11247.14,
-        "frete_rs": 21358.72,
-        "qtde": 2
-      },
-      "Rio do Sul": {
-        "peso_kg": 5025.64,
-        "frete_rs": 4165.96,
-        "qtde": 1
-      }
-    }
-  },
   "CRC": {
     "veiculos": [
       {
@@ -282,10 +206,10 @@
         "frete_rs": 7973.61,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "2.75 km de POSTO SIMON 01 - MARACAJA/SC",
-          "data_hora_posicao": "10/12/2026 09:44:55",
-          "lat": -28.8475573,
-          "lon": -49.4339513
+          "referencia": "0.16 km de CONCESSIONARIA VOLVO - ICARA/SC",
+          "data_hora_posicao": "10/12/2026 10:00:01",
+          "lat": -28.755367,
+          "lon": -49.2780803
         },
         "distancia_km": null,
         "proximo": false
@@ -302,10 +226,10 @@
         "frete_rs": 449.99,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "2.75 km de POSTO SIMON 01 - MARACAJA/SC",
-          "data_hora_posicao": "10/12/2026 09:44:55",
-          "lat": -28.8475573,
-          "lon": -49.4339513
+          "referencia": "0.16 km de CONCESSIONARIA VOLVO - ICARA/SC",
+          "data_hora_posicao": "10/12/2026 10:00:01",
+          "lat": -28.755367,
+          "lon": -49.2780803
         },
         "distancia_km": null,
         "proximo": false
@@ -333,12 +257,12 @@
         "frete_rs": 12062.38,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "1.5 km de POSTO FAZENDA CARIBÓ - ITARIRI/SP",
-          "data_hora_posicao": "10/12/2026 09:44:10",
-          "lat": -24.3027264,
-          "lon": -47.1318048
+          "referencia": "2.28 km de POSTO DE GASOLINA BR OÁSIS - PERUIBE/SP",
+          "data_hora_posicao": "10/12/2026 10:00:10",
+          "lat": -24.2709408,
+          "lon": -46.9656992
         },
-        "distancia_km": 114.9,
+        "distancia_km": 102.7,
         "proximo": false
       },
       {
@@ -353,12 +277,12 @@
         "frete_rs": 5247.71,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "1.5 km de POSTO FAZENDA CARIBÓ - ITARIRI/SP",
-          "data_hora_posicao": "10/12/2026 09:44:10",
-          "lat": -24.3027264,
-          "lon": -47.1318048
+          "referencia": "2.28 km de POSTO DE GASOLINA BR OÁSIS - PERUIBE/SP",
+          "data_hora_posicao": "10/12/2026 10:00:10",
+          "lat": -24.2709408,
+          "lon": -46.9656992
         },
-        "distancia_km": 114.9,
+        "distancia_km": 102.7,
         "proximo": false
       },
       {
@@ -373,12 +297,12 @@
         "frete_rs": 7960.94,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.5 km de POSTO FAZENDA CARIBÓ - ITARIRI/SP",
-          "data_hora_posicao": "10/12/2026 09:44:10",
-          "lat": -24.3027264,
-          "lon": -47.1318048
+          "referencia": "2.28 km de POSTO DE GASOLINA BR OÁSIS - PERUIBE/SP",
+          "data_hora_posicao": "10/12/2026 10:00:10",
+          "lat": -24.2709408,
+          "lon": -46.9656992
         },
-        "distancia_km": 114.9,
+        "distancia_km": 102.7,
         "proximo": false
       },
       {
@@ -393,12 +317,12 @@
         "frete_rs": 20195.12,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.86 km de MECANICA - TIJUCAS DO SUL/PR",
-          "data_hora_posicao": "10/12/2026 09:43:44",
-          "lat": -25.8547264,
-          "lon": -48.9501792
+          "referencia": "1.12 km de POSTO MONTE CARLO 01 - TIJUCAS DO SUL/PR",
+          "data_hora_posicao": "10/12/2026 09:59:44",
+          "lat": -25.84508,
+          "lon": -49.076976
         },
-        "distancia_km": 365.3,
+        "distancia_km": 373.5,
         "proximo": false
       },
       {
@@ -413,12 +337,12 @@
         "frete_rs": 115.0,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.86 km de MECANICA - TIJUCAS DO SUL/PR",
-          "data_hora_posicao": "10/12/2026 09:43:44",
-          "lat": -25.8547264,
-          "lon": -48.9501792
+          "referencia": "1.12 km de POSTO MONTE CARLO 01 - TIJUCAS DO SUL/PR",
+          "data_hora_posicao": "10/12/2026 09:59:44",
+          "lat": -25.84508,
+          "lon": -49.076976
         },
-        "distancia_km": 365.3,
+        "distancia_km": 373.5,
         "proximo": false
       },
       {
@@ -510,10 +434,10 @@
         "frete_rs": 1057.53,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "7.4 km de POSTO FISCAL (CIDASC) CAPAO ALTO - CAPAO ALTO/SC",
-          "data_hora_posicao": "10/12/2026 09:37:41",
-          "lat": -28.1741824,
-          "lon": -50.692224
+          "referencia": "0.04 km de POSTO FISCAL - PASSO DO SOCORRO - VACARIA/RS",
+          "data_hora_posicao": "10/12/2026 09:59:47",
+          "lat": -28.2659711,
+          "lon": -50.7882676
         },
         "distancia_km": null,
         "proximo": false
@@ -527,5 +451,36 @@
       }
     }
   },
-  "_gerado_em": "2026-12-10T09:47:36"
+  "POA": {
+    "veiculos": [
+      {
+        "manif": "RSL044924-5",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "POA",
+        "dest_city": "PORTO ALEGRE/RS",
+        "placa": "RXT0B60",
+        "motorista": "DENIS VICENTIN",
+        "peso_real_kg": 5025.64,
+        "frete_rs": 4165.96,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.04 km de POSTO FISCAL - PASSO DO SOCORRO - VACARIA/RS",
+          "data_hora_posicao": "10/12/2026 09:59:47",
+          "lat": -28.2659711,
+          "lon": -50.7882676
+        },
+        "distancia_km": 194.8,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Rio do Sul": {
+        "peso_kg": 5025.64,
+        "frete_rs": 4165.96,
+        "qtde": 1
+      }
+    }
+  },
+  "_gerado_em": "2026-12-10T10:02:40"
 }
