@@ -14,12 +14,52 @@
         "grupo_origem": "Curitiba",
         "posicao_raster": {
           "referencia": "0.08 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "10/12/2026 01:14:39",
+          "data_hora_posicao": "10/12/2026 01:28:39",
           "lat": -23.470888,
           "lon": -46.4613632
         },
         "distancia_km": 0.1,
         "proximo": true
+      },
+      {
+        "manif": "ITJ024388-4",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "SXM8A25",
+        "motorista": "CLAUDIOMIRO CORREA",
+        "peso_real_kg": 8655.01,
+        "frete_rs": 12062.38,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "10/12/2026 01:30:10",
+          "lat": -26.8876736,
+          "lon": -48.720672
+        },
+        "distancia_km": 442.7,
+        "proximo": false
+      },
+      {
+        "manif": "ITJ024389-2",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "SXM8A25",
+        "motorista": "CLAUDIOMIRO CORREA",
+        "peso_real_kg": 3852.08,
+        "frete_rs": 5247.71,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "10/12/2026 01:30:10",
+          "lat": -26.8876736,
+          "lon": -48.720672
+        },
+        "distancia_km": 442.7,
+        "proximo": false
       },
       {
         "manif": "RSL044912-1",
@@ -34,7 +74,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "10/12/2026 01:14:10",
+          "data_hora_posicao": "10/12/2026 01:30:10",
           "lat": -26.8876736,
           "lon": -48.720672
         },
@@ -78,6 +118,11 @@
         "frete_rs": 7257.95,
         "qtde": 1
       },
+      "Itajaí": {
+        "peso_kg": 12507.09,
+        "frete_rs": 17310.09,
+        "qtde": 2
+      },
       "Rio do Sul": {
         "peso_kg": 38058.90000000001,
         "frete_rs": 34819.2,
@@ -99,12 +144,12 @@
         "frete_rs": 2654.91,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "2.79 km de POSTO MARCHETTI - IBIRAMA/SC",
-          "data_hora_posicao": "10/12/2026 01:11:39",
-          "lat": -27.0831648,
-          "lon": -49.5099456
+          "referencia": "0.02 km de POSTO RUSSI - LONTRAS/SC",
+          "data_hora_posicao": "10/12/2026 01:29:39",
+          "lat": -27.1357696,
+          "lon": -49.5435616
         },
-        "distancia_km": 19.4,
+        "distancia_km": 13.1,
         "proximo": true
       },
       {
@@ -119,12 +164,12 @@
         "frete_rs": 9415.44,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "4.04 km de PEDAGIO - JUQUIA - JUQUIA/SP",
-          "data_hora_posicao": "10/12/2026 01:13:13",
-          "lat": -24.4116704,
-          "lon": -47.7539136
+          "referencia": "3.43 km de CONCESSIONARIA SCANIA - REGISTRO/SP",
+          "data_hora_posicao": "10/12/2026 01:29:13",
+          "lat": -24.560384,
+          "lon": -47.8672224
         },
-        "distancia_km": 364.1,
+        "distancia_km": 344.0,
         "proximo": false
       },
       {
@@ -140,7 +185,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.05 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "10/12/2026 01:13:57",
+          "data_hora_posicao": "10/12/2026 01:29:57",
           "lat": -23.4702752,
           "lon": -46.461856
         },
@@ -174,12 +219,12 @@
         "frete_rs": 3120.99,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "2.79 km de POSTO MARCHETTI - IBIRAMA/SC",
-          "data_hora_posicao": "10/12/2026 01:11:39",
-          "lat": -27.0831648,
-          "lon": -49.5099456
+          "referencia": "0.02 km de POSTO RUSSI - LONTRAS/SC",
+          "data_hora_posicao": "10/12/2026 01:29:39",
+          "lat": -27.1357696,
+          "lon": -49.5435616
         },
-        "distancia_km": 19.4,
+        "distancia_km": 13.1,
         "proximo": true
       },
       {
@@ -195,7 +240,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "10/12/2026 01:14:31",
+          "data_hora_posicao": "10/12/2026 01:28:31",
           "lat": -29.146384,
           "lon": -51.164912
         },
@@ -301,12 +346,12 @@
         "frete_rs": 11746.84,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "1.32 km de ESTACIONAMENTO E RESTAURANTE DIONISIO 88 - MIRACATU/SP",
-          "data_hora_posicao": "10/12/2026 01:06:44",
-          "lat": -24.0104224,
-          "lon": -47.1643552
+          "referencia": "4.67 km de POSTO DOM PEDRO MIRACATU NORTE REDE PELANDA - MIRACATU/SP",
+          "data_hora_posicao": "10/12/2026 01:27:26",
+          "lat": -24.1374208,
+          "lon": -47.2730112
         },
-        "distancia_km": 356.0,
+        "distancia_km": 338.6,
         "proximo": false
       },
       {
@@ -347,12 +392,12 @@
         "frete_rs": 8702.85,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.3 km de POSTO DIONÍSIO 88 (BRASKEM PARADA PROIBIDA PARA PERNOITE) - MIRACATU/SP",
-          "data_hora_posicao": "10/12/2026 01:14:28",
-          "lat": -24.0231328,
-          "lon": -47.172736
+          "referencia": "7.21 km de POSTO DOM PEDRO MIRACATU NORTE REDE PELANDA - MIRACATU/SP",
+          "data_hora_posicao": "10/12/2026 01:28:28",
+          "lat": -24.1079424,
+          "lon": -47.2638816
         },
-        "distancia_km": 271.9,
+        "distancia_km": 258.8,
         "proximo": false
       },
       {
@@ -368,7 +413,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "10/12/2026 01:14:46",
+          "data_hora_posicao": "10/12/2026 01:28:46",
           "lat": -26.887345,
           "lon": -48.72112
         },
@@ -388,7 +433,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "10/12/2026 01:14:46",
+          "data_hora_posicao": "10/12/2026 01:28:46",
           "lat": -26.887345,
           "lon": -48.72112
         },
@@ -408,7 +453,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "10/12/2026 01:14:46",
+          "data_hora_posicao": "10/12/2026 01:28:46",
           "lat": -26.887345,
           "lon": -48.72112
         },
@@ -448,10 +493,10 @@
         "frete_rs": 7573.02,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.25 km de POSTO FRANGO ASSADO - ITUPEVA/SP",
-          "data_hora_posicao": "10/12/2026 01:10:42",
-          "lat": -23.1081616666667,
-          "lon": -47.0059416666667
+          "referencia": "2.98 km de GEFCO - BOSCH LTDA - CAMPINAS/SP",
+          "data_hora_posicao": "10/12/2026 01:29:51",
+          "lat": -22.91834,
+          "lon": -47.134255
         },
         "distancia_km": null,
         "proximo": false
@@ -468,10 +513,10 @@
         "frete_rs": 124.46,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.25 km de POSTO FRANGO ASSADO - ITUPEVA/SP",
-          "data_hora_posicao": "10/12/2026 01:10:42",
-          "lat": -23.1081616666667,
-          "lon": -47.0059416666667
+          "referencia": "2.98 km de GEFCO - BOSCH LTDA - CAMPINAS/SP",
+          "data_hora_posicao": "10/12/2026 01:29:51",
+          "lat": -22.91834,
+          "lon": -47.134255
         },
         "distancia_km": null,
         "proximo": false
@@ -488,10 +533,10 @@
         "frete_rs": 3288.48,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.47 km de POSTO E RESTAURANTE DIONISIO 88 JUQUITIBA - JUQUITIBA/SP",
-          "data_hora_posicao": "10/12/2026 01:14:42",
-          "lat": -23.9066912,
-          "lon": -46.99152
+          "referencia": "0.66 km de PEDAGIO - SAO LOURENCO DA SERRA - SAO LOURENCO DA SERRA/SP",
+          "data_hora_posicao": "10/12/2026 01:29:50",
+          "lat": -23.7934496,
+          "lon": -46.9150496
         },
         "distancia_km": null,
         "proximo": false
@@ -508,10 +553,10 @@
         "frete_rs": 8210.99,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.47 km de POSTO E RESTAURANTE DIONISIO 88 JUQUITIBA - JUQUITIBA/SP",
-          "data_hora_posicao": "10/12/2026 01:14:42",
-          "lat": -23.9066912,
-          "lon": -46.99152
+          "referencia": "0.66 km de PEDAGIO - SAO LOURENCO DA SERRA - SAO LOURENCO DA SERRA/SP",
+          "data_hora_posicao": "10/12/2026 01:29:50",
+          "lat": -23.7934496,
+          "lon": -46.9150496
         },
         "distancia_km": null,
         "proximo": false
@@ -528,10 +573,10 @@
         "frete_rs": 370.84,
         "grupo_origem": "Timbó",
         "posicao_raster": {
-          "referencia": "0.47 km de POSTO E RESTAURANTE DIONISIO 88 JUQUITIBA - JUQUITIBA/SP",
-          "data_hora_posicao": "10/12/2026 01:14:42",
-          "lat": -23.9066912,
-          "lon": -46.99152
+          "referencia": "0.66 km de PEDAGIO - SAO LOURENCO DA SERRA - SAO LOURENCO DA SERRA/SP",
+          "data_hora_posicao": "10/12/2026 01:29:50",
+          "lat": -23.7934496,
+          "lon": -46.9150496
         },
         "distancia_km": null,
         "proximo": false
@@ -574,12 +619,12 @@
         "frete_rs": 20915.97,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "1.69 km de POSTO RONSANI - ICARA/SC",
-          "data_hora_posicao": "10/12/2026 01:13:40",
-          "lat": -28.6950336,
-          "lon": -49.1724672
+          "referencia": "0.44 km de FILIAL MIR CRICIÚMA - ICARA/SC",
+          "data_hora_posicao": "10/12/2026 01:29:40",
+          "lat": -28.7919008,
+          "lon": -49.3490144
         },
-        "distancia_km": 242.1,
+        "distancia_km": 221.9,
         "proximo": false
       },
       {
@@ -594,12 +639,12 @@
         "frete_rs": 442.75,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "1.69 km de POSTO RONSANI - ICARA/SC",
-          "data_hora_posicao": "10/12/2026 01:13:40",
-          "lat": -28.6950336,
-          "lon": -49.1724672
+          "referencia": "0.44 km de FILIAL MIR CRICIÚMA - ICARA/SC",
+          "data_hora_posicao": "10/12/2026 01:29:40",
+          "lat": -28.7919008,
+          "lon": -49.3490144
         },
-        "distancia_km": 242.1,
+        "distancia_km": 221.9,
         "proximo": false
       },
       {
@@ -615,7 +660,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.03 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "10/12/2026 01:13:59",
+          "data_hora_posicao": "10/12/2026 01:29:58",
           "lat": -29.9835566666667,
           "lon": -51.18661
         },
@@ -635,7 +680,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "10/12/2026 01:14:02",
+          "data_hora_posicao": "10/12/2026 01:30:02",
           "lat": -27.206082,
           "lon": -49.6494166
         },
@@ -671,7 +716,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "10/12/2026 01:14:02",
+          "data_hora_posicao": "10/12/2026 01:30:02",
           "lat": -27.206082,
           "lon": -49.6494166
         },
@@ -702,7 +747,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "10/12/2026 01:14:02",
+          "data_hora_posicao": "10/12/2026 01:30:02",
           "lat": -27.206082,
           "lon": -49.6494166
         },
@@ -718,5 +763,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-10T01:17:26"
+  "_gerado_em": "2026-12-10T01:32:23"
 }
