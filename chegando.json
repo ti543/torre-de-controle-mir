@@ -13,12 +13,12 @@
         "frete_rs": 1133.77,
         "grupo_origem": "ARR",
         "posicao_raster": {
-          "referencia": "1.42 km de HOTEL MEURER - BIGUACU/SC",
-          "data_hora_posicao": "10/12/2026 17:45:15",
-          "lat": -27.485588,
-          "lon": -48.7141095
+          "referencia": "1.14 km de DEPOSITO DE RESIDUOS - GOVERNADOR CELSO RAMOS/SC",
+          "data_hora_posicao": "10/12/2026 17:59:59",
+          "lat": -27.3548473,
+          "lon": -48.6349103
         },
-        "distancia_km": 66.5,
+        "distancia_km": 52.7,
         "proximo": false
       },
       {
@@ -33,12 +33,52 @@
         "frete_rs": 2304.51,
         "grupo_origem": "CRC",
         "posicao_raster": {
-          "referencia": "1.42 km de HOTEL MEURER - BIGUACU/SC",
-          "data_hora_posicao": "10/12/2026 17:45:15",
-          "lat": -27.485588,
-          "lon": -48.7141095
+          "referencia": "1.14 km de DEPOSITO DE RESIDUOS - GOVERNADOR CELSO RAMOS/SC",
+          "data_hora_posicao": "10/12/2026 17:59:59",
+          "lat": -27.3548473,
+          "lon": -48.6349103
         },
-        "distancia_km": 66.5,
+        "distancia_km": 52.7,
+        "proximo": false
+      },
+      {
+        "manif": "POA016380-5",
+        "origin_unit": "POA",
+        "origin_city": "PORTO ALEGRE/RS",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "UMG2C94",
+        "motorista": "FELIPE ALVES DOS SANTOS",
+        "peso_real_kg": 2924.96,
+        "frete_rs": 4846.08,
+        "grupo_origem": "Porto Alegre",
+        "posicao_raster": {
+          "referencia": "0.02 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
+          "data_hora_posicao": "10/12/2026 17:59:40",
+          "lat": -29.9840128,
+          "lon": -51.1868672
+        },
+        "distancia_km": 420.3,
+        "proximo": false
+      },
+      {
+        "manif": "POA016381-3",
+        "origin_unit": "POA",
+        "origin_city": "PORTO ALEGRE/RS",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "UMG2C94",
+        "motorista": "FELIPE ALVES DOS SANTOS",
+        "peso_real_kg": 3017.76,
+        "frete_rs": 2758.07,
+        "grupo_origem": "Porto Alegre",
+        "posicao_raster": {
+          "referencia": "0.02 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
+          "data_hora_posicao": "10/12/2026 17:59:40",
+          "lat": -29.9840128,
+          "lon": -51.1868672
+        },
+        "distancia_km": 420.3,
         "proximo": false
       },
       {
@@ -54,7 +94,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.01 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "10/12/2026 17:44:20",
+          "data_hora_posicao": "10/12/2026 17:59:40",
           "lat": -27.2058976,
           "lon": -49.6492736
         },
@@ -73,12 +113,12 @@
         "frete_rs": 3510.4,
         "grupo_origem": "TUB",
         "posicao_raster": {
-          "referencia": "1.42 km de HOTEL MEURER - BIGUACU/SC",
-          "data_hora_posicao": "10/12/2026 17:45:15",
-          "lat": -27.485588,
-          "lon": -48.7141095
+          "referencia": "1.14 km de DEPOSITO DE RESIDUOS - GOVERNADOR CELSO RAMOS/SC",
+          "data_hora_posicao": "10/12/2026 17:59:59",
+          "lat": -27.3548473,
+          "lon": -48.6349103
         },
-        "distancia_km": 66.5,
+        "distancia_km": 52.7,
         "proximo": false
       }
     ],
@@ -92,6 +132,11 @@
         "peso_kg": 1389.65,
         "frete_rs": 2304.51,
         "qtde": 1
+      },
+      "Porto Alegre": {
+        "peso_kg": 5942.72,
+        "frete_rs": 7604.15,
+        "qtde": 2
       },
       "Rio do Sul": {
         "peso_kg": 7.62,
@@ -119,12 +164,12 @@
         "frete_rs": 11223.39,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "0.53 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "10/12/2026 17:44:53",
-          "lat": -27.8238336,
-          "lon": -50.3625984
+          "referencia": "1.19 km de TRANSPORTES RODOVIARIO DE CARGAS ZAPPELLINI LTDA - LAGES/SC",
+          "data_hora_posicao": "10/12/2026 17:58:31",
+          "lat": -27.7873696,
+          "lon": -50.3532704
         },
-        "distancia_km": 98.3,
+        "distancia_km": 94.8,
         "proximo": false
       },
       {
@@ -139,12 +184,12 @@
         "frete_rs": 20240.15,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "1.12 km de POSTO COLIBRIS - LONTRAS/SC",
-          "data_hora_posicao": "10/12/2026 17:43:57",
-          "lat": -27.1598496,
-          "lon": -49.5565888
+          "referencia": "0.26 km de CONCESSIONARIA IVECO - RIO DO SUL/SC",
+          "data_hora_posicao": "10/12/2026 17:59:57",
+          "lat": -27.2049728,
+          "lon": -49.6408096
         },
-        "distancia_km": 10.5,
+        "distancia_km": 0.9,
         "proximo": true
       },
       {
@@ -159,12 +204,12 @@
         "frete_rs": 7111.89,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.68 km de PEDAGIO - OSASCO (SENTIDO BARUERI) - OSASCO/SP",
-          "data_hora_posicao": "10/12/2026 17:45:33",
-          "lat": -23.5095936,
-          "lon": -46.8076064
+          "referencia": "0.28 km de PRE - BARUERI/SP",
+          "data_hora_posicao": "10/12/2026 17:59:33",
+          "lat": -23.5195088,
+          "lon": -46.816384
         },
-        "distancia_km": 500.4,
+        "distancia_km": 499.0,
         "proximo": false
       },
       {
@@ -179,12 +224,12 @@
         "frete_rs": 346.01,
         "grupo_origem": "JCB",
         "posicao_raster": {
-          "referencia": "0.7 km de POSTO ASSOTRAN - CATANDUVAS/SC",
-          "data_hora_posicao": "10/12/2026 17:41:03",
-          "lat": -27.0683193,
-          "lon": -51.652175
+          "referencia": "2.65 km de AUTO POSTO ÁGUA DOCE - AGUA DOCE/SC",
+          "data_hora_posicao": "10/12/2026 17:59:28",
+          "lat": -27.024935,
+          "lon": -51.5576305
         },
-        "distancia_km": 198.7,
+        "distancia_km": 189.9,
         "proximo": false
       },
       {
@@ -199,12 +244,12 @@
         "frete_rs": 1179.55,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "0.53 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "10/12/2026 17:44:53",
-          "lat": -27.8238336,
-          "lon": -50.3625984
+          "referencia": "1.19 km de TRANSPORTES RODOVIARIO DE CARGAS ZAPPELLINI LTDA - LAGES/SC",
+          "data_hora_posicao": "10/12/2026 17:58:31",
+          "lat": -27.7873696,
+          "lon": -50.3532704
         },
-        "distancia_km": 98.3,
+        "distancia_km": 94.8,
         "proximo": false
       },
       {
@@ -219,12 +264,12 @@
         "frete_rs": 2827.04,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.53 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "10/12/2026 17:44:53",
-          "lat": -27.8238336,
-          "lon": -50.3625984
+          "referencia": "1.19 km de TRANSPORTES RODOVIARIO DE CARGAS ZAPPELLINI LTDA - LAGES/SC",
+          "data_hora_posicao": "10/12/2026 17:58:31",
+          "lat": -27.7873696,
+          "lon": -50.3532704
         },
-        "distancia_km": 98.3,
+        "distancia_km": 94.8,
         "proximo": false
       }
     ],
@@ -300,6 +345,26 @@
   "GRU": {
     "veiculos": [
       {
+        "manif": "ITJ024395-7",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "SXS3A23",
+        "motorista": "NILSON PORTO",
+        "peso_real_kg": 14326.6,
+        "frete_rs": 16991.9,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "10/12/2026 17:59:47",
+          "lat": -26.8873568,
+          "lon": -48.7212448
+        },
+        "distancia_km": 442.7,
+        "proximo": false
+      },
+      {
         "manif": "RSL044915-6",
         "origin_unit": "RSL",
         "origin_city": "RIO DO SUL/SC",
@@ -311,12 +376,12 @@
         "frete_rs": 20195.12,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.43 km de O BOTICÁRIO - BOTICA COMERCIAL FARMACÊUTICA (CENTRO DE DISTRIBUIÇÃO) - REGISTRO/SP",
-          "data_hora_posicao": "10/12/2026 17:43:44",
-          "lat": -24.4357488,
-          "lon": -47.7921152
+          "referencia": "2.94 km de POSTO FASE QUATTRO - JUQUIA/SP",
+          "data_hora_posicao": "10/12/2026 17:59:44",
+          "lat": -24.3486288,
+          "lon": -47.6511808
         },
-        "distancia_km": 172.6,
+        "distancia_km": 155.4,
         "proximo": false
       },
       {
@@ -331,12 +396,12 @@
         "frete_rs": 115.0,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.43 km de O BOTICÁRIO - BOTICA COMERCIAL FARMACÊUTICA (CENTRO DE DISTRIBUIÇÃO) - REGISTRO/SP",
-          "data_hora_posicao": "10/12/2026 17:43:44",
-          "lat": -24.4357488,
-          "lon": -47.7921152
+          "referencia": "2.94 km de POSTO FASE QUATTRO - JUQUIA/SP",
+          "data_hora_posicao": "10/12/2026 17:59:44",
+          "lat": -24.3486288,
+          "lon": -47.6511808
         },
-        "distancia_km": 172.6,
+        "distancia_km": 155.4,
         "proximo": false
       },
       {
@@ -352,7 +417,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.01 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "10/12/2026 17:44:20",
+          "data_hora_posicao": "10/12/2026 17:59:40",
           "lat": -27.2058976,
           "lon": -49.6492736
         },
@@ -372,7 +437,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.01 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "10/12/2026 17:44:20",
+          "data_hora_posicao": "10/12/2026 17:59:40",
           "lat": -27.2058976,
           "lon": -49.6492736
         },
@@ -381,6 +446,11 @@
       }
     ],
     "por_origem": {
+      "Itajaí": {
+        "peso_kg": 14326.6,
+        "frete_rs": 16991.9,
+        "qtde": 1
+      },
       "Rio do Sul": {
         "peso_kg": 53641.2,
         "frete_rs": 32562.59,
@@ -403,7 +473,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.01 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "10/12/2026 17:40:29",
+          "data_hora_posicao": "10/12/2026 17:59:56",
           "lat": -29.983723,
           "lon": -51.1868713
         },
@@ -419,5 +489,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-10T17:47:34"
+  "_gerado_em": "2026-12-10T18:02:37"
 }
