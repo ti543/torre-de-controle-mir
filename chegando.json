@@ -2,21 +2,6 @@
   "RSL": {
     "veiculos": [
       {
-        "manif": "CTB013770-7",
-        "origin_unit": "CTB",
-        "origin_city": "CURITIBA/PR",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "TQB5A94",
-        "motorista": "NILTON ABEL DA SILVA",
-        "peso_real_kg": 1664.76,
-        "frete_rs": 2654.91,
-        "grupo_origem": "Curitiba",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
         "manif": "GRU075778-1",
         "origin_unit": "GRU",
         "origin_city": "GUARULHOS/SP",
@@ -28,12 +13,12 @@
         "frete_rs": 9415.44,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.2 km de DICAVE BLUMENAU - BLUMENAU/SC",
-          "data_hora_posicao": "10/12/2026 07:59:13",
-          "lat": -26.8707584,
-          "lon": -49.1069024
+          "referencia": "0.2 km de ALBANY INTERNATIONAL - INDAIAL/SC",
+          "data_hora_posicao": "10/12/2026 08:15:13",
+          "lat": -26.870784,
+          "lon": -49.2174304
         },
-        "distancia_km": 65.4,
+        "distancia_km": 56.8,
         "proximo": false
       },
       {
@@ -49,7 +34,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.08 km de POSTO E RESTAURANTE ONGARATO 500 - CAJATI/SP",
-          "data_hora_posicao": "10/12/2026 07:59:57",
+          "data_hora_posicao": "10/12/2026 08:13:57",
           "lat": -24.7798416,
           "lon": -48.1866272
         },
@@ -72,21 +57,6 @@
         "proximo": false
       },
       {
-        "manif": "ITJ024385-0",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "TQB5A94",
-        "motorista": "NILTON ABEL DA SILVA",
-        "peso_real_kg": 2971.44,
-        "frete_rs": 3120.99,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
         "manif": "POA016377-5",
         "origin_unit": "POA",
         "origin_city": "PORTO ALEGRE/RS",
@@ -99,7 +69,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "10/12/2026 08:00:04",
+          "data_hora_posicao": "10/12/2026 08:14:31",
           "lat": -29.1463104,
           "lon": -51.1648736
         },
@@ -108,20 +78,10 @@
       }
     ],
     "por_origem": {
-      "Curitiba": {
-        "peso_kg": 1664.76,
-        "frete_rs": 2654.91,
-        "qtde": 1
-      },
       "Guarulhos": {
         "peso_kg": 33650.35,
         "frete_rs": 42075.43000000001,
         "qtde": 3
-      },
-      "Itajaí": {
-        "peso_kg": 2971.44,
-        "frete_rs": 3120.99,
-        "qtde": 1
       },
       "Porto Alegre": {
         "peso_kg": 2031.45,
@@ -144,12 +104,12 @@
         "frete_rs": 11746.84,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.18 km de POSTO FISCAL (CIDASC) GARUVA - GARUVA/SC",
-          "data_hora_posicao": "10/12/2026 07:58:44",
-          "lat": -26.0567872,
-          "lon": -48.8597024
+          "referencia": "0.2 km de POSTO BAVÁRIA - JOINVILLE/SC",
+          "data_hora_posicao": "10/12/2026 08:14:44",
+          "lat": -26.2208832,
+          "lon": -48.9163328
         },
-        "distancia_km": 93.4,
+        "distancia_km": 76.6,
         "proximo": false
       },
       {
@@ -216,12 +176,12 @@
         "frete_rs": 20915.97,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "9.19 km de DACOLÔNIA ALIMENTOS NATURAIS - FÁBRICA - SANTO ANTONIO DA PATRULHA/RS",
-          "data_hora_posicao": "10/12/2026 07:59:40",
-          "lat": -29.8896672,
-          "lon": -50.6928192
+          "referencia": "1.73 km de PEDÁGIO DE GRAVATAÍ - GRAVATAI/RS",
+          "data_hora_posicao": "10/12/2026 08:13:40",
+          "lat": -29.9312256,
+          "lon": -50.8757632
         },
-        "distancia_km": 48.7,
+        "distancia_km": 30.5,
         "proximo": false
       },
       {
@@ -236,33 +196,13 @@
         "frete_rs": 442.75,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "9.19 km de DACOLÔNIA ALIMENTOS NATURAIS - FÁBRICA - SANTO ANTONIO DA PATRULHA/RS",
-          "data_hora_posicao": "10/12/2026 07:59:40",
-          "lat": -29.8896672,
-          "lon": -50.6928192
+          "referencia": "1.73 km de PEDÁGIO DE GRAVATAÍ - GRAVATAI/RS",
+          "data_hora_posicao": "10/12/2026 08:13:40",
+          "lat": -29.9312256,
+          "lon": -50.8757632
         },
-        "distancia_km": 48.7,
+        "distancia_km": 30.5,
         "proximo": false
-      },
-      {
-        "manif": "RSL044893-1",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "POA",
-        "dest_city": "PORTO ALEGRE/RS",
-        "placa": "RXT2B48",
-        "motorista": "ALEX DO PRADO",
-        "peso_real_kg": 3317.88,
-        "frete_rs": 6214.02,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "10/12/2026 07:58:50",
-          "lat": -29.983425,
-          "lon": -51.18661
-        },
-        "distancia_km": 0.0,
-        "proximo": true
       },
       {
         "manif": "RSL044924-5",
@@ -277,7 +217,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "10/12/2026 07:58:46",
+          "data_hora_posicao": "10/12/2026 08:14:46",
           "lat": -27.8239103,
           "lon": -50.362819
         },
@@ -292,9 +232,9 @@
         "qtde": 2
       },
       "Rio do Sul": {
-        "peso_kg": 8343.52,
-        "frete_rs": 10379.98,
-        "qtde": 2
+        "peso_kg": 5025.64,
+        "frete_rs": 4165.96,
+        "qtde": 1
       }
     }
   },
@@ -313,7 +253,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.32 km de POSTO IRMÃO DA ESTRADA (SIMON) - ARARANGUA/SC",
-          "data_hora_posicao": "10/12/2026 07:58:29",
+          "data_hora_posicao": "10/12/2026 08:14:29",
           "lat": -28.9753246,
           "lon": -49.5331946
         },
@@ -344,7 +284,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.32 km de POSTO IRMÃO DA ESTRADA (SIMON) - ARARANGUA/SC",
-          "data_hora_posicao": "10/12/2026 07:58:29",
+          "data_hora_posicao": "10/12/2026 08:14:29",
           "lat": -28.9753246,
           "lon": -49.5331946
         },
@@ -364,7 +304,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.32 km de POSTO IRMÃO DA ESTRADA (SIMON) - ARARANGUA/SC",
-          "data_hora_posicao": "10/12/2026 07:58:29",
+          "data_hora_posicao": "10/12/2026 08:14:29",
           "lat": -28.9753246,
           "lon": -49.5331946
         },
@@ -394,12 +334,12 @@
         "frete_rs": 12062.38,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "1.39 km de BORRACHARIA ITORORÓ - JACUPIRANGA/SP",
-          "data_hora_posicao": "10/12/2026 08:00:10",
-          "lat": -24.719128,
-          "lon": -48.0392416
+          "referencia": "0.11 km de POSTO BUFALO DO VALE - PARIQUERA-ACU/SP",
+          "data_hora_posicao": "10/12/2026 08:14:10",
+          "lat": -24.6272128,
+          "lon": -47.9003648
         },
-        "distancia_km": 211.9,
+        "distancia_km": 194.6,
         "proximo": false
       },
       {
@@ -414,12 +354,12 @@
         "frete_rs": 5247.71,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "1.39 km de BORRACHARIA ITORORÓ - JACUPIRANGA/SP",
-          "data_hora_posicao": "10/12/2026 08:00:10",
-          "lat": -24.719128,
-          "lon": -48.0392416
+          "referencia": "0.11 km de POSTO BUFALO DO VALE - PARIQUERA-ACU/SP",
+          "data_hora_posicao": "10/12/2026 08:14:10",
+          "lat": -24.6272128,
+          "lon": -47.9003648
         },
-        "distancia_km": 211.9,
+        "distancia_km": 194.6,
         "proximo": false
       },
       {
@@ -434,12 +374,12 @@
         "frete_rs": 7960.94,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.39 km de BORRACHARIA ITORORÓ - JACUPIRANGA/SP",
-          "data_hora_posicao": "10/12/2026 08:00:10",
-          "lat": -24.719128,
-          "lon": -48.0392416
+          "referencia": "0.11 km de POSTO BUFALO DO VALE - PARIQUERA-ACU/SP",
+          "data_hora_posicao": "10/12/2026 08:14:10",
+          "lat": -24.6272128,
+          "lon": -47.9003648
         },
-        "distancia_km": 211.9,
+        "distancia_km": 194.6,
         "proximo": false
       },
       {
@@ -454,12 +394,12 @@
         "frete_rs": 20195.12,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.09 km de POSTO MAIOCHI NORTE - BARRA VELHA/SC",
-          "data_hora_posicao": "10/12/2026 07:59:44",
-          "lat": -26.6294992,
-          "lon": -48.7063904
+          "referencia": "2.06 km de FORTLEV - ARAQUARI/SC",
+          "data_hora_posicao": "10/12/2026 08:13:44",
+          "lat": -26.4831696,
+          "lon": -48.7351136
         },
-        "distancia_km": 417.7,
+        "distancia_km": 405.8,
         "proximo": false
       },
       {
@@ -474,12 +414,12 @@
         "frete_rs": 115.0,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.09 km de POSTO MAIOCHI NORTE - BARRA VELHA/SC",
-          "data_hora_posicao": "10/12/2026 07:59:44",
-          "lat": -26.6294992,
-          "lon": -48.7063904
+          "referencia": "2.06 km de FORTLEV - ARAQUARI/SC",
+          "data_hora_posicao": "10/12/2026 08:13:44",
+          "lat": -26.4831696,
+          "lon": -48.7351136
         },
-        "distancia_km": 417.7,
+        "distancia_km": 405.8,
         "proximo": false
       },
       {
@@ -540,10 +480,10 @@
         "frete_rs": 7001.24,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "2.42 km de POSTO SCARIOTTI - SANTA CECILIA/SC",
-          "data_hora_posicao": "10/12/2026 07:55:40",
-          "lat": -26.976637,
-          "lon": -50.3956755
+          "referencia": "2.27 km de POSTO SCARIOTTI - SANTA CECILIA/SC",
+          "data_hora_posicao": "10/12/2026 08:10:30",
+          "lat": -26.9776575,
+          "lon": -50.3968688
         },
         "distancia_km": null,
         "proximo": false
@@ -572,7 +512,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "10/12/2026 07:58:46",
+          "data_hora_posicao": "10/12/2026 08:14:46",
           "lat": -27.8239103,
           "lon": -50.362819
         },
@@ -588,5 +528,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-10T08:02:37"
+  "_gerado_em": "2026-12-10T08:17:47"
 }
