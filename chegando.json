@@ -13,12 +13,12 @@
         "frete_rs": 1133.77,
         "grupo_origem": "ARR",
         "posicao_raster": {
-          "referencia": "1.44 km de RESTAURANTE TRÊS BARRAS - PALHOCA/SC",
-          "data_hora_posicao": "10/12/2026 17:00:13",
-          "lat": -27.9045841,
-          "lon": -48.6491221
+          "referencia": "0.14 km de CONCESSIONARIA VOLVO - PALHOCA/SC",
+          "data_hora_posicao": "10/12/2026 17:14:19",
+          "lat": -27.7573028,
+          "lon": -48.6316466
         },
-        "distancia_km": 113.3,
+        "distancia_km": 97.1,
         "proximo": false
       },
       {
@@ -33,12 +33,12 @@
         "frete_rs": 2304.51,
         "grupo_origem": "CRC",
         "posicao_raster": {
-          "referencia": "1.44 km de RESTAURANTE TRÊS BARRAS - PALHOCA/SC",
-          "data_hora_posicao": "10/12/2026 17:00:13",
-          "lat": -27.9045841,
-          "lon": -48.6491221
+          "referencia": "0.14 km de CONCESSIONARIA VOLVO - PALHOCA/SC",
+          "data_hora_posicao": "10/12/2026 17:14:19",
+          "lat": -27.7573028,
+          "lon": -48.6316466
         },
-        "distancia_km": 113.3,
+        "distancia_km": 97.1,
         "proximo": false
       },
       {
@@ -53,12 +53,12 @@
         "frete_rs": 3510.4,
         "grupo_origem": "TUB",
         "posicao_raster": {
-          "referencia": "1.44 km de RESTAURANTE TRÊS BARRAS - PALHOCA/SC",
-          "data_hora_posicao": "10/12/2026 17:00:13",
-          "lat": -27.9045841,
-          "lon": -48.6491221
+          "referencia": "0.14 km de CONCESSIONARIA VOLVO - PALHOCA/SC",
+          "data_hora_posicao": "10/12/2026 17:14:19",
+          "lat": -27.7573028,
+          "lon": -48.6316466
         },
-        "distancia_km": 113.3,
+        "distancia_km": 97.1,
         "proximo": false
       }
     ],
@@ -95,7 +95,7 @@
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
           "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "10/12/2026 16:58:31",
+          "data_hora_posicao": "10/12/2026 17:14:31",
           "lat": -27.8238528,
           "lon": -50.362752
         },
@@ -114,12 +114,12 @@
         "frete_rs": 20240.15,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "2.75 km de POSTO MARCHETTI - IBIRAMA/SC",
-          "data_hora_posicao": "10/12/2026 16:59:07",
-          "lat": -27.0830048,
-          "lon": -49.5108608
+          "referencia": "0.01 km de POSTO RUSSI - LONTRAS/SC",
+          "data_hora_posicao": "10/12/2026 17:13:57",
+          "lat": -27.1358112,
+          "lon": -49.5434784
         },
-        "distancia_km": 19.4,
+        "distancia_km": 13.1,
         "proximo": true
       },
       {
@@ -134,12 +134,32 @@
         "frete_rs": 7111.89,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.66 km de GVINAH INDÚSTRIA E COMERCIO DE ALIMENTOS E PANIFICAÇÃO LTDA (CD) - SAO PAULO/SP",
-          "data_hora_posicao": "10/12/2026 16:59:49",
-          "lat": -23.5180384,
-          "lon": -46.6393024
+          "referencia": "0.22 km de CUMMINS VENDAS E SERVIÇOS DE MOTORES E GERADORES LTDA (BC624) - SAO PAULO/SP",
+          "data_hora_posicao": "10/12/2026 17:13:33",
+          "lat": -23.5147392,
+          "lon": -46.6667392
         },
-        "distancia_km": 509.5,
+        "distancia_km": 508.2,
+        "proximo": false
+      },
+      {
+        "manif": "JCB000023-0",
+        "origin_unit": "JCB",
+        "origin_city": "JOACABA/SC",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "RXU6I96",
+        "motorista": "RENATO REIS RIBEIRO",
+        "peso_real_kg": 45.0,
+        "frete_rs": 346.01,
+        "grupo_origem": "JCB",
+        "posicao_raster": {
+          "referencia": "0.07 km de POSTO SÃO CRISTÓVÃO - JOACABA/SC",
+          "data_hora_posicao": "10/12/2026 17:15:09",
+          "lat": -27.1772445,
+          "lon": -51.5459725
+        },
+        "distancia_km": 187.6,
         "proximo": false
       },
       {
@@ -155,7 +175,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "10/12/2026 16:58:31",
+          "data_hora_posicao": "10/12/2026 17:14:31",
           "lat": -27.8238528,
           "lon": -50.362752
         },
@@ -173,6 +193,11 @@
         "peso_kg": 23403.579999999998,
         "frete_rs": 27352.04,
         "qtde": 2
+      },
+      "JCB": {
+        "peso_kg": 45.0,
+        "frete_rs": 346.01,
+        "qtde": 1
       },
       "Porto Alegre": {
         "peso_kg": 2031.45,
@@ -241,12 +266,12 @@
         "frete_rs": 20195.12,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.93 km de LANCHONETE E HOTEL CORTESIA - CAJATI/SP",
-          "data_hora_posicao": "10/12/2026 16:59:44",
-          "lat": -24.749016,
-          "lon": -48.1504608
+          "referencia": "0.37 km de FROMA COMÉRCIO DE MATERIAIS DE CONSTRUÇÃO E TRANSPORTES - JACUPIRANGA/SP",
+          "data_hora_posicao": "10/12/2026 17:13:44",
+          "lat": -24.693928,
+          "lon": -47.9968672
         },
-        "distancia_km": 222.6,
+        "distancia_km": 206.8,
         "proximo": false
       },
       {
@@ -261,12 +286,12 @@
         "frete_rs": 115.0,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.93 km de LANCHONETE E HOTEL CORTESIA - CAJATI/SP",
-          "data_hora_posicao": "10/12/2026 16:59:44",
-          "lat": -24.749016,
-          "lon": -48.1504608
+          "referencia": "0.37 km de FROMA COMÉRCIO DE MATERIAIS DE CONSTRUÇÃO E TRANSPORTES - JACUPIRANGA/SP",
+          "data_hora_posicao": "10/12/2026 17:13:44",
+          "lat": -24.693928,
+          "lon": -47.9968672
         },
-        "distancia_km": 222.6,
+        "distancia_km": 206.8,
         "proximo": false
       }
     ],
@@ -293,7 +318,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.01 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "10/12/2026 17:00:29",
+          "data_hora_posicao": "10/12/2026 17:12:29",
           "lat": -29.983723,
           "lon": -51.1868713
         },
@@ -309,5 +334,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-10T17:02:41"
+  "_gerado_em": "2026-12-10T17:17:34"
 }
