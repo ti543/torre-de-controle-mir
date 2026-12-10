@@ -14,9 +14,29 @@
         "grupo_origem": "ARR",
         "posicao_raster": {
           "referencia": "0.21 km de CHROMO IND. E COM. DE EMBALAGENS PLASTICAS LTDA - ICARA/SC",
-          "data_hora_posicao": "10/12/2026 12:52:08",
-          "lat": -28.690031,
-          "lon": -49.3156806
+          "data_hora_posicao": "10/12/2026 13:00:08",
+          "lat": -28.6900166,
+          "lon": -49.3156705
+        },
+        "distancia_km": 208.8,
+        "proximo": false
+      },
+      {
+        "manif": "CRC000406-5",
+        "origin_unit": "CRC",
+        "origin_city": "ICARA/SC",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "RDY9A53",
+        "motorista": "ONESIO MARTINS",
+        "peso_real_kg": 1389.65,
+        "frete_rs": 2304.51,
+        "grupo_origem": "CRC",
+        "posicao_raster": {
+          "referencia": "0.21 km de CHROMO IND. E COM. DE EMBALAGENS PLASTICAS LTDA - ICARA/SC",
+          "data_hora_posicao": "10/12/2026 13:00:08",
+          "lat": -28.6900166,
+          "lon": -49.3156705
         },
         "distancia_km": 208.8,
         "proximo": false
@@ -34,7 +54,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "10/12/2026 12:52:44",
+          "data_hora_posicao": "10/12/2026 12:58:44",
           "lat": -26.8875968,
           "lon": -48.7206752
         },
@@ -46,6 +66,11 @@
       "ARR": {
         "peso_kg": 812.0,
         "frete_rs": 1133.77,
+        "qtde": 1
+      },
+      "CRC": {
+        "peso_kg": 1389.65,
+        "frete_rs": 2304.51,
         "qtde": 1
       },
       "Guarulhos": {
@@ -69,12 +94,12 @@
         "frete_rs": 11223.39,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "8.15 km de POSTO BERNARDI - VACARIA/RS",
-          "data_hora_posicao": "10/12/2026 12:52:31",
-          "lat": -28.3501408,
-          "lon": -50.8242944
+          "referencia": "2.23 km de POSTO BERNARDI - VACARIA/RS",
+          "data_hora_posicao": "10/12/2026 12:57:45",
+          "lat": -28.2998464,
+          "lon": -50.8038944
         },
-        "distancia_km": 171.9,
+        "distancia_km": 166.4,
         "proximo": false
       },
       {
@@ -90,7 +115,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "1.34 km de POSTO MONTE CARLO 01 - TIJUCAS DO SUL/PR",
-          "data_hora_posicao": "10/12/2026 12:45:57",
+          "data_hora_posicao": "10/12/2026 12:57:57",
           "lat": -25.8452096,
           "lon": -49.0792
         },
@@ -124,12 +149,12 @@
         "frete_rs": 2827.04,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "8.15 km de POSTO BERNARDI - VACARIA/RS",
-          "data_hora_posicao": "10/12/2026 12:52:31",
-          "lat": -28.3501408,
-          "lon": -50.8242944
+          "referencia": "2.23 km de POSTO BERNARDI - VACARIA/RS",
+          "data_hora_posicao": "10/12/2026 12:57:45",
+          "lat": -28.2998464,
+          "lon": -50.8038944
         },
-        "distancia_km": 171.9,
+        "distancia_km": 166.4,
         "proximo": false
       }
     ],
@@ -197,57 +222,6 @@
       }
     }
   },
-  "CRC": {
-    "veiculos": [
-      {
-        "manif": "ITJ024384-1",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "CRC",
-        "dest_city": "ICARA/SC",
-        "placa": "RDY9A53",
-        "motorista": "ONESIO MARTINS",
-        "peso_real_kg": 4270.14,
-        "frete_rs": 7973.61,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.21 km de CHROMO IND. E COM. DE EMBALAGENS PLASTICAS LTDA - ICARA/SC",
-          "data_hora_posicao": "10/12/2026 12:52:08",
-          "lat": -28.690031,
-          "lon": -49.3156806
-        },
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "ITJ024386-8",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "CRC",
-        "dest_city": "ICARA/SC",
-        "placa": "RDY9A53",
-        "motorista": "ONESIO MARTINS",
-        "peso_real_kg": 780.0,
-        "frete_rs": 449.99,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.21 km de CHROMO IND. E COM. DE EMBALAGENS PLASTICAS LTDA - ICARA/SC",
-          "data_hora_posicao": "10/12/2026 12:52:08",
-          "lat": -28.690031,
-          "lon": -49.3156806
-        },
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Itajaí": {
-        "peso_kg": 5050.14,
-        "frete_rs": 8423.6,
-        "qtde": 2
-      }
-    }
-  },
   "GRU": {
     "veiculos": [
       {
@@ -262,12 +236,12 @@
         "frete_rs": 12062.38,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.58 km de DALLA VALLE TRANSPORTES - SAO PAULO/SP",
-          "data_hora_posicao": "10/12/2026 12:52:30",
-          "lat": -23.5069504,
-          "lon": -46.456224
+          "referencia": "0.21 km de TREND PARK ESTACIONAMENTO CAMINHÕES - GUARULHOS/SP",
+          "data_hora_posicao": "10/12/2026 13:00:10",
+          "lat": -23.4803328,
+          "lon": -46.4677376
         },
-        "distancia_km": 4.1,
+        "distancia_km": 1.2,
         "proximo": true
       },
       {
@@ -282,12 +256,12 @@
         "frete_rs": 5247.71,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.58 km de DALLA VALLE TRANSPORTES - SAO PAULO/SP",
-          "data_hora_posicao": "10/12/2026 12:52:30",
-          "lat": -23.5069504,
-          "lon": -46.456224
+          "referencia": "0.21 km de TREND PARK ESTACIONAMENTO CAMINHÕES - GUARULHOS/SP",
+          "data_hora_posicao": "10/12/2026 13:00:10",
+          "lat": -23.4803328,
+          "lon": -46.4677376
         },
-        "distancia_km": 4.1,
+        "distancia_km": 1.2,
         "proximo": true
       },
       {
@@ -302,12 +276,12 @@
         "frete_rs": 7960.94,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.58 km de DALLA VALLE TRANSPORTES - SAO PAULO/SP",
-          "data_hora_posicao": "10/12/2026 12:52:30",
-          "lat": -23.5069504,
-          "lon": -46.456224
+          "referencia": "0.21 km de TREND PARK ESTACIONAMENTO CAMINHÕES - GUARULHOS/SP",
+          "data_hora_posicao": "10/12/2026 13:00:10",
+          "lat": -23.4803328,
+          "lon": -46.4677376
         },
-        "distancia_km": 4.1,
+        "distancia_km": 1.2,
         "proximo": true
       },
       {
@@ -322,12 +296,12 @@
         "frete_rs": 20195.12,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.04 km de POSTO PELANDA ALPINO 1 - CAMPINA GRANDE DO SUL/PR",
-          "data_hora_posicao": "10/12/2026 12:51:44",
-          "lat": -25.1086688,
-          "lon": -48.817264
+          "referencia": "1.22 km de POSTO PELANDA ALPINO 02 - CAMPINA GRANDE DO SUL/PR",
+          "data_hora_posicao": "10/12/2026 12:59:44",
+          "lat": -25.11248,
+          "lon": -48.8045184
         },
-        "distancia_km": 300.2,
+        "distancia_km": 299.5,
         "proximo": false
       },
       {
@@ -342,12 +316,12 @@
         "frete_rs": 115.0,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.04 km de POSTO PELANDA ALPINO 1 - CAMPINA GRANDE DO SUL/PR",
-          "data_hora_posicao": "10/12/2026 12:51:44",
-          "lat": -25.1086688,
-          "lon": -48.817264
+          "referencia": "1.22 km de POSTO PELANDA ALPINO 02 - CAMPINA GRANDE DO SUL/PR",
+          "data_hora_posicao": "10/12/2026 12:59:44",
+          "lat": -25.11248,
+          "lon": -48.8045184
         },
-        "distancia_km": 300.2,
+        "distancia_km": 299.5,
         "proximo": false
       },
       {
@@ -440,7 +414,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.22 km de SAUER-DANFOSS POWER SOLUTIONS IND E COM ELETROHIDRAULICA LTDA - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "10/12/2026 12:49:58",
+          "data_hora_posicao": "10/12/2026 12:57:58",
           "lat": -29.1493601,
           "lon": -51.1647071
         },
@@ -471,7 +445,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.22 km de SAUER-DANFOSS POWER SOLUTIONS IND E COM ELETROHIDRAULICA LTDA - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "10/12/2026 12:49:58",
+          "data_hora_posicao": "10/12/2026 12:57:58",
           "lat": -29.1493601,
           "lon": -51.1647071
         },
@@ -487,5 +461,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-10T12:55:36"
+  "_gerado_em": "2026-12-10T13:02:41"
 }
