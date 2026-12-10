@@ -1,135 +1,4 @@
 {
-  "GRU": {
-    "veiculos": [
-      {
-        "manif": "CTB013768-5",
-        "origin_unit": "CTB",
-        "origin_city": "CURITIBA/PR",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "TQM0A22",
-        "motorista": "DANIEL QUINA",
-        "peso_real_kg": 8460.23,
-        "frete_rs": 7257.95,
-        "grupo_origem": "Curitiba",
-        "posicao_raster": {
-          "referencia": "0.08 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "10/12/2026 04:28:39",
-          "lat": -23.4709104,
-          "lon": -46.4613792
-        },
-        "distancia_km": 0.1,
-        "proximo": true
-      },
-      {
-        "manif": "ITJ024388-4",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "SXM8A25",
-        "motorista": "CLAUDIOMIRO CORREA",
-        "peso_real_kg": 8655.01,
-        "frete_rs": 12062.38,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.14 km de DAF BARIGÜI CAMINHÕES - SAO JOSE DOS PINHAIS/PR",
-          "data_hora_posicao": "10/12/2026 04:30:10",
-          "lat": -25.5527472,
-          "lon": -49.149776
-        },
-        "distancia_km": 357.1,
-        "proximo": false
-      },
-      {
-        "manif": "ITJ024389-2",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "SXM8A25",
-        "motorista": "CLAUDIOMIRO CORREA",
-        "peso_real_kg": 3852.08,
-        "frete_rs": 5247.71,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.14 km de DAF BARIGÜI CAMINHÕES - SAO JOSE DOS PINHAIS/PR",
-          "data_hora_posicao": "10/12/2026 04:30:10",
-          "lat": -25.5527472,
-          "lon": -49.149776
-        },
-        "distancia_km": 357.1,
-        "proximo": false
-      },
-      {
-        "manif": "RSL044912-1",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "SXM8A25",
-        "motorista": "CLAUDIOMIRO CORREA",
-        "peso_real_kg": 14501.2,
-        "frete_rs": 7960.94,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.14 km de DAF BARIGÜI CAMINHÕES - SAO JOSE DOS PINHAIS/PR",
-          "data_hora_posicao": "10/12/2026 04:30:10",
-          "lat": -25.5527472,
-          "lon": -49.149776
-        },
-        "distancia_km": 357.1,
-        "proximo": false
-      },
-      {
-        "manif": "RSL044920-2",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "FWF0J53",
-        "motorista": "MARINO JOSE ODORIZZI",
-        "peso_real_kg": 23129.65,
-        "frete_rs": 25765.7,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "RSL044921-1",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "FWF0J53",
-        "motorista": "MARINO JOSE ODORIZZI",
-        "peso_real_kg": 428.05,
-        "frete_rs": 1092.56,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Curitiba": {
-        "peso_kg": 8460.23,
-        "frete_rs": 7257.95,
-        "qtde": 1
-      },
-      "Itajaí": {
-        "peso_kg": 12507.09,
-        "frete_rs": 17310.09,
-        "qtde": 2
-      },
-      "Rio do Sul": {
-        "peso_kg": 38058.90000000001,
-        "frete_rs": 34819.2,
-        "qtde": 3
-      }
-    }
-  },
   "RSL": {
     "veiculos": [
       {
@@ -159,12 +28,12 @@
         "frete_rs": 9415.44,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.77 km de ENAEX BRASIL - QUATRO BARRAS/PR",
-          "data_hora_posicao": "10/12/2026 04:29:14",
-          "lat": -25.3649216,
-          "lon": -49.042064
+          "referencia": "0.27 km de ASTRAC - SAO JOSE DOS PINHAIS/PR",
+          "data_hora_posicao": "10/12/2026 04:43:13",
+          "lat": -25.5119728,
+          "lon": -49.1284256
         },
-        "distancia_km": 213.5,
+        "distancia_km": 195.4,
         "proximo": false
       },
       {
@@ -179,12 +48,12 @@
         "frete_rs": 20240.15,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.24 km de GM LOG E TRANSPORTE LTDA - ITAPECERICA DA SERRA/SP",
-          "data_hora_posicao": "10/12/2026 04:29:57",
-          "lat": -23.696304,
-          "lon": -46.865264
+          "referencia": "2.25 km de KLEBER 50 - ESTACIONAMENTO - SAO LOURENCO DA SERRA/SP",
+          "data_hora_posicao": "10/12/2026 04:43:57",
+          "lat": -23.8208144,
+          "lon": -46.9250336
         },
-        "distancia_km": 480.0,
+        "distancia_km": 465.2,
         "proximo": false
       },
       {
@@ -230,7 +99,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "10/12/2026 04:28:31",
+          "data_hora_posicao": "10/12/2026 04:44:31",
           "lat": -29.146384,
           "lon": -51.164912
         },
@@ -336,12 +205,12 @@
         "frete_rs": 11746.84,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.16 km de BARRACA DO NALDINHO - CAJATI/SP",
-          "data_hora_posicao": "10/12/2026 04:27:44",
-          "lat": -24.7935936,
-          "lon": -48.211216
+          "referencia": "0.83 km de PAMONHARIA FOODDELICIA - CAJATI/SP",
+          "data_hora_posicao": "10/12/2026 04:38:08",
+          "lat": -24.8704,
+          "lon": -48.2162432
         },
-        "distancia_km": 238.4,
+        "distancia_km": 229.9,
         "proximo": false
       },
       {
@@ -382,12 +251,12 @@
         "frete_rs": 8702.85,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.04 km de POSTO E RESTAURANTE ONGARATO 500 - CAJATI/SP",
-          "data_hora_posicao": "10/12/2026 04:30:28",
-          "lat": -24.7798576,
-          "lon": -48.1862592
+          "referencia": "1.71 km de BARRACA DO NALDINHO - CAJATI/SP",
+          "data_hora_posicao": "10/12/2026 04:44:46",
+          "lat": -24.7785888,
+          "lon": -48.2114368
         },
-        "distancia_km": 139.2,
+        "distancia_km": 137.3,
         "proximo": false
       },
       {
@@ -402,12 +271,12 @@
         "frete_rs": 1521.6,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.14 km de POSTO PELANDA 03 (REDE PEDRO PELANDA) - SAO JOSE DOS PINHAIS/PR",
-          "data_hora_posicao": "10/12/2026 04:28:45",
-          "lat": -25.7086783333333,
-          "lon": -49.1404516666667
+          "referencia": "0.2 km de FLORENÇA CAMINHÕES - SAO JOSE DOS PINHAIS/PR",
+          "data_hora_posicao": "10/12/2026 04:43:07",
+          "lat": -25.5710933333333,
+          "lon": -49.195015
         },
-        "distancia_km": 25.4,
+        "distancia_km": 11.2,
         "proximo": true
       },
       {
@@ -422,12 +291,12 @@
         "frete_rs": 5139.52,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.14 km de POSTO PELANDA 03 (REDE PEDRO PELANDA) - SAO JOSE DOS PINHAIS/PR",
-          "data_hora_posicao": "10/12/2026 04:28:45",
-          "lat": -25.7086783333333,
-          "lon": -49.1404516666667
+          "referencia": "0.2 km de FLORENÇA CAMINHÕES - SAO JOSE DOS PINHAIS/PR",
+          "data_hora_posicao": "10/12/2026 04:43:07",
+          "lat": -25.5710933333333,
+          "lon": -49.195015
         },
-        "distancia_km": 25.4,
+        "distancia_km": 11.2,
         "proximo": true
       },
       {
@@ -442,12 +311,12 @@
         "frete_rs": 637.37,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.14 km de POSTO PELANDA 03 (REDE PEDRO PELANDA) - SAO JOSE DOS PINHAIS/PR",
-          "data_hora_posicao": "10/12/2026 04:28:45",
-          "lat": -25.7086783333333,
-          "lon": -49.1404516666667
+          "referencia": "0.2 km de FLORENÇA CAMINHÕES - SAO JOSE DOS PINHAIS/PR",
+          "data_hora_posicao": "10/12/2026 04:43:07",
+          "lat": -25.5710933333333,
+          "lon": -49.195015
         },
-        "distancia_km": 25.4,
+        "distancia_km": 11.2,
         "proximo": true
       }
     ],
@@ -484,9 +353,9 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "1.06 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
-          "data_hora_posicao": "10/12/2026 04:30:03",
-          "lat": -22.84696,
-          "lon": -47.1247583333333
+          "data_hora_posicao": "10/12/2026 04:44:04",
+          "lat": -22.8469583333333,
+          "lon": -47.1247516666667
         },
         "distancia_km": null,
         "proximo": false
@@ -504,9 +373,9 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "1.06 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
-          "data_hora_posicao": "10/12/2026 04:30:03",
-          "lat": -22.84696,
-          "lon": -47.1247583333333
+          "data_hora_posicao": "10/12/2026 04:44:04",
+          "lat": -22.8469583333333,
+          "lon": -47.1247516666667
         },
         "distancia_km": null,
         "proximo": false
@@ -524,7 +393,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "1.06 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
-          "data_hora_posicao": "10/12/2026 04:29:20",
+          "data_hora_posicao": "10/12/2026 04:43:20",
           "lat": -22.8469984,
           "lon": -47.1247488
         },
@@ -544,7 +413,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "1.06 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
-          "data_hora_posicao": "10/12/2026 04:29:20",
+          "data_hora_posicao": "10/12/2026 04:43:20",
           "lat": -22.8469984,
           "lon": -47.1247488
         },
@@ -564,7 +433,7 @@
         "grupo_origem": "Timbó",
         "posicao_raster": {
           "referencia": "1.06 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
-          "data_hora_posicao": "10/12/2026 04:29:20",
+          "data_hora_posicao": "10/12/2026 04:43:20",
           "lat": -22.8469984,
           "lon": -47.1247488
         },
@@ -610,7 +479,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.06 km de POSTO VALE MATRIZ - PASSO DE TORRES/SC",
-          "data_hora_posicao": "10/12/2026 04:29:40",
+          "data_hora_posicao": "10/12/2026 04:43:40",
           "lat": -29.252208,
           "lon": -49.7545312
         },
@@ -630,7 +499,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.06 km de POSTO VALE MATRIZ - PASSO DE TORRES/SC",
-          "data_hora_posicao": "10/12/2026 04:29:40",
+          "data_hora_posicao": "10/12/2026 04:43:40",
           "lat": -29.252208,
           "lon": -49.7545312
         },
@@ -650,7 +519,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.03 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "10/12/2026 04:29:56",
+          "data_hora_posicao": "10/12/2026 04:43:56",
           "lat": -29.9835566666667,
           "lon": -51.18661
         },
@@ -670,7 +539,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "10/12/2026 04:30:02",
+          "data_hora_posicao": "10/12/2026 04:42:02",
           "lat": -27.206082,
           "lon": -49.6494166
         },
@@ -705,10 +574,10 @@
         "frete_rs": 5959.79,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.12 km de POSTO ROSSO - LAGUNA/SC",
-          "data_hora_posicao": "10/12/2026 04:30:08",
-          "lat": -28.3391621,
-          "lon": -48.732795
+          "referencia": "1.3 km de LAGO PESCA IND. E COM. DE PESCADOS - LAGUNA/SC",
+          "data_hora_posicao": "10/12/2026 04:43:25",
+          "lat": -28.4369263,
+          "lon": -48.837473
         },
         "distancia_km": null,
         "proximo": false
@@ -736,10 +605,10 @@
         "frete_rs": 7973.61,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.12 km de POSTO ROSSO - LAGUNA/SC",
-          "data_hora_posicao": "10/12/2026 04:30:08",
-          "lat": -28.3391621,
-          "lon": -48.732795
+          "referencia": "1.3 km de LAGO PESCA IND. E COM. DE PESCADOS - LAGUNA/SC",
+          "data_hora_posicao": "10/12/2026 04:43:25",
+          "lat": -28.4369263,
+          "lon": -48.837473
         },
         "distancia_km": null,
         "proximo": false
@@ -756,10 +625,10 @@
         "frete_rs": 449.99,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.12 km de POSTO ROSSO - LAGUNA/SC",
-          "data_hora_posicao": "10/12/2026 04:30:08",
-          "lat": -28.3391621,
-          "lon": -48.732795
+          "referencia": "1.3 km de LAGO PESCA IND. E COM. DE PESCADOS - LAGUNA/SC",
+          "data_hora_posicao": "10/12/2026 04:43:25",
+          "lat": -28.4369263,
+          "lon": -48.837473
         },
         "distancia_km": null,
         "proximo": false
@@ -770,6 +639,112 @@
         "peso_kg": 5050.14,
         "frete_rs": 8423.6,
         "qtde": 2
+      }
+    }
+  },
+  "GRU": {
+    "veiculos": [
+      {
+        "manif": "ITJ024388-4",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "SXM8A25",
+        "motorista": "CLAUDIOMIRO CORREA",
+        "peso_real_kg": 8655.01,
+        "frete_rs": 12062.38,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "2.27 km de BPG - PIRAQUARA, - PIRAQUARA/PR",
+          "data_hora_posicao": "10/12/2026 04:42:10",
+          "lat": -25.433168,
+          "lon": -49.0870816
+        },
+        "distancia_km": 343.8,
+        "proximo": false
+      },
+      {
+        "manif": "ITJ024389-2",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "SXM8A25",
+        "motorista": "CLAUDIOMIRO CORREA",
+        "peso_real_kg": 3852.08,
+        "frete_rs": 5247.71,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "2.27 km de BPG - PIRAQUARA, - PIRAQUARA/PR",
+          "data_hora_posicao": "10/12/2026 04:42:10",
+          "lat": -25.433168,
+          "lon": -49.0870816
+        },
+        "distancia_km": 343.8,
+        "proximo": false
+      },
+      {
+        "manif": "RSL044912-1",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "SXM8A25",
+        "motorista": "CLAUDIOMIRO CORREA",
+        "peso_real_kg": 14501.2,
+        "frete_rs": 7960.94,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "2.27 km de BPG - PIRAQUARA, - PIRAQUARA/PR",
+          "data_hora_posicao": "10/12/2026 04:42:10",
+          "lat": -25.433168,
+          "lon": -49.0870816
+        },
+        "distancia_km": 343.8,
+        "proximo": false
+      },
+      {
+        "manif": "RSL044920-2",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "FWF0J53",
+        "motorista": "MARINO JOSE ODORIZZI",
+        "peso_real_kg": 23129.65,
+        "frete_rs": 25765.7,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
+      },
+      {
+        "manif": "RSL044921-1",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "FWF0J53",
+        "motorista": "MARINO JOSE ODORIZZI",
+        "peso_real_kg": 428.05,
+        "frete_rs": 1092.56,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Itajaí": {
+        "peso_kg": 12507.09,
+        "frete_rs": 17310.09,
+        "qtde": 2
+      },
+      "Rio do Sul": {
+        "peso_kg": 38058.90000000001,
+        "frete_rs": 34819.2,
+        "qtde": 3
       }
     }
   },
@@ -788,7 +763,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "10/12/2026 04:30:02",
+          "data_hora_posicao": "10/12/2026 04:42:02",
           "lat": -27.206082,
           "lon": -49.6494166
         },
@@ -819,7 +794,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "10/12/2026 04:30:02",
+          "data_hora_posicao": "10/12/2026 04:42:02",
           "lat": -27.206082,
           "lon": -49.6494166
         },
@@ -835,5 +810,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-10T04:32:24"
+  "_gerado_em": "2026-12-10T04:47:27"
 }
