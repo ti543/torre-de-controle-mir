@@ -13,12 +13,12 @@
         "frete_rs": 4247.99,
         "grupo_origem": "Campinas",
         "posicao_raster": {
-          "referencia": "0.86 km de BASE OPERACIONAL DA AUTOPISTA FERNÃO DIAS (BASE APOIO) - SAO PAULO/SP",
-          "data_hora_posicao": "09/12/2026 20:55:01",
-          "lat": -23.3677016666667,
-          "lon": -46.552645
+          "referencia": "0.12 km de TVR TRANSPORTES - TOP FLORIPA TRANSPORTES E LOGÍSTICA LTDA - GUARULHOS/SP",
+          "data_hora_posicao": "09/12/2026 21:13:28",
+          "lat": -23.483025,
+          "lon": -46.5599316666667
         },
-        "distancia_km": 14.7,
+        "distancia_km": 10.1,
         "proximo": true
       },
       {
@@ -33,12 +33,12 @@
         "frete_rs": 7257.95,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "4.17 km de POSTO GIOVANELA - BARRA DO TURVO/SP",
-          "data_hora_posicao": "09/12/2026 20:54:00",
-          "lat": -24.9665024,
-          "lon": -48.4655872
+          "referencia": "2.77 km de PRF - UOP BARRA DO TURVO - BARRA DO TURVO/SP",
+          "data_hora_posicao": "09/12/2026 21:14:39",
+          "lat": -24.912384,
+          "lon": -48.25288
         },
-        "distancia_km": 262.6,
+        "distancia_km": 242.3,
         "proximo": false
       },
       {
@@ -53,12 +53,12 @@
         "frete_rs": 7960.94,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "2.14 km de R B RECAPAGENS - BLUMENAU/SC",
-          "data_hora_posicao": "09/12/2026 21:00:10",
-          "lat": -26.8604448,
-          "lon": -49.0645088
+          "referencia": "0.59 km de CHURRASCARIA TONI - GASPAR/SC",
+          "data_hora_posicao": "09/12/2026 21:14:10",
+          "lat": -26.8961856,
+          "lon": -48.9207264
         },
-        "distancia_km": 459.0,
+        "distancia_km": 454.2,
         "proximo": false
       }
     ],
@@ -94,13 +94,13 @@
         "frete_rs": 2733.1,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.48 km de PRF - BARRA VELHA/SC",
-          "data_hora_posicao": "09/12/2026 20:59:39",
-          "lat": -26.606352,
-          "lon": -48.7241216
+          "referencia": "0.27 km de POSTO BUFFON 88 - BALNEARIO PICARRAS/SC",
+          "data_hora_posicao": "09/12/2026 21:13:39",
+          "lat": -26.7434048,
+          "lon": -48.6978144
         },
-        "distancia_km": 31.3,
-        "proximo": false
+        "distancia_km": 16.2,
+        "proximo": true
       },
       {
         "manif": "GRU075779-9",
@@ -114,12 +114,12 @@
         "frete_rs": 11746.84,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.28 km de ENCAIXE EMPRESA DE TRANSPORTE LTDA (CUMBICA) - GUARULHOS/SP",
-          "data_hora_posicao": "09/12/2026 20:59:10",
-          "lat": -23.4543184,
-          "lon": -46.4709632
+          "referencia": "0.47 km de PEDAGIO - P9 (SENTIDO RODOVIA AYRTON SENNA) - ITAQUAQUECETUBA/SP",
+          "data_hora_posicao": "09/12/2026 21:14:44",
+          "lat": -23.4621856,
+          "lon": -46.3462336
         },
-        "distancia_km": 443.8,
+        "distancia_km": 449.6,
         "proximo": false
       },
       {
@@ -134,13 +134,13 @@
         "frete_rs": 851.19,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "2.14 km de R B RECAPAGENS - BLUMENAU/SC",
-          "data_hora_posicao": "09/12/2026 21:00:10",
-          "lat": -26.8604448,
-          "lon": -49.0645088
+          "referencia": "0.59 km de CHURRASCARIA TONI - GASPAR/SC",
+          "data_hora_posicao": "09/12/2026 21:14:10",
+          "lat": -26.8961856,
+          "lon": -48.9207264
         },
-        "distancia_km": 34.2,
-        "proximo": false
+        "distancia_km": 19.8,
+        "proximo": true
       }
     ],
     "por_origem": {
@@ -175,33 +175,13 @@
         "frete_rs": 2654.91,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.48 km de PRF - BARRA VELHA/SC",
-          "data_hora_posicao": "09/12/2026 20:59:39",
-          "lat": -26.606352,
-          "lon": -48.7241216
+          "referencia": "0.27 km de POSTO BUFFON 88 - BALNEARIO PICARRAS/SC",
+          "data_hora_posicao": "09/12/2026 21:13:39",
+          "lat": -26.7434048,
+          "lon": -48.6978144
         },
-        "distancia_km": 113.4,
+        "distancia_km": 107.4,
         "proximo": false
-      },
-      {
-        "manif": "GRU075720-9",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "RXW1A77",
-        "motorista": "FERNANDO DE OLIVEIRA",
-        "peso_real_kg": 11589.81,
-        "frete_rs": 12388.64,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "09/12/2026 20:59:44",
-          "lat": -27.2059008,
-          "lon": -49.6490368
-        },
-        "distancia_km": 0.1,
-        "proximo": true
       },
       {
         "manif": "GRU075778-1",
@@ -215,12 +195,12 @@
         "frete_rs": 9415.44,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.3 km de PRE - BASE 02 - GUARULHOS/SP",
-          "data_hora_posicao": "09/12/2026 20:59:58",
-          "lat": -23.4732176,
-          "lon": -46.4922592
+          "referencia": "0.09 km de POSTO DE SERVIÇOS APOLO & - SAO PAULO/SP",
+          "data_hora_posicao": "09/12/2026 21:15:13",
+          "lat": -23.522736,
+          "lon": -46.6097408
         },
-        "distancia_km": 522.4,
+        "distancia_km": 510.9,
         "proximo": false
       },
       {
@@ -236,7 +216,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "09/12/2026 21:00:15",
+          "data_hora_posicao": "09/12/2026 21:14:31",
           "lat": -29.146384,
           "lon": -51.164912
         },
@@ -251,9 +231,9 @@
         "qtde": 1
       },
       "Guarulhos": {
-        "peso_kg": 17558.08,
-        "frete_rs": 21804.08,
-        "qtde": 2
+        "peso_kg": 5968.27,
+        "frete_rs": 9415.44,
+        "qtde": 1
       },
       "Porto Alegre": {
         "peso_kg": 2031.45,
@@ -322,10 +302,10 @@
         "frete_rs": 3288.48,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "1.68 km de PRF - UOP BARRA DO TURVO - BARRA DO TURVO/SP",
-          "data_hora_posicao": "09/12/2026 20:55:20",
-          "lat": -24.9209136,
-          "lon": -48.2592192
+          "referencia": "0.8 km de LAVADOR 500 - CAJATI/SP",
+          "data_hora_posicao": "09/12/2026 21:15:20",
+          "lat": -24.779472,
+          "lon": -48.1955712
         },
         "distancia_km": null,
         "proximo": false
@@ -342,10 +322,10 @@
         "frete_rs": 8210.99,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.68 km de PRF - UOP BARRA DO TURVO - BARRA DO TURVO/SP",
-          "data_hora_posicao": "09/12/2026 20:55:20",
-          "lat": -24.9209136,
-          "lon": -48.2592192
+          "referencia": "0.8 km de LAVADOR 500 - CAJATI/SP",
+          "data_hora_posicao": "09/12/2026 21:15:20",
+          "lat": -24.779472,
+          "lon": -48.1955712
         },
         "distancia_km": null,
         "proximo": false
@@ -362,10 +342,10 @@
         "frete_rs": 370.84,
         "grupo_origem": "Timbó",
         "posicao_raster": {
-          "referencia": "1.68 km de PRF - UOP BARRA DO TURVO - BARRA DO TURVO/SP",
-          "data_hora_posicao": "09/12/2026 20:55:20",
-          "lat": -24.9209136,
-          "lon": -48.2592192
+          "referencia": "0.8 km de LAVADOR 500 - CAJATI/SP",
+          "data_hora_posicao": "09/12/2026 21:15:20",
+          "lat": -24.779472,
+          "lon": -48.1955712
         },
         "distancia_km": null,
         "proximo": false
@@ -403,12 +383,12 @@
         "frete_rs": 20915.97,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "09/12/2026 20:59:40",
-          "lat": -26.8875456,
-          "lon": -48.7207456
+          "referencia": "0.23 km de PATIO PASETTO - ITAJAI - ITAJAI/SC",
+          "data_hora_posicao": "09/12/2026 21:13:40",
+          "lat": -26.905328,
+          "lon": -48.7151424
         },
-        "distancia_km": 420.2,
+        "distancia_km": 418.9,
         "proximo": false
       },
       {
@@ -423,12 +403,12 @@
         "frete_rs": 442.75,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "09/12/2026 20:59:40",
-          "lat": -26.8875456,
-          "lon": -48.7207456
+          "referencia": "0.23 km de PATIO PASETTO - ITAJAI - ITAJAI/SC",
+          "data_hora_posicao": "09/12/2026 21:13:40",
+          "lat": -26.905328,
+          "lon": -48.7151424
         },
-        "distancia_km": 420.2,
+        "distancia_km": 418.9,
         "proximo": false
       },
       {
@@ -444,7 +424,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.03 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "09/12/2026 21:00:02",
+          "data_hora_posicao": "09/12/2026 21:14:02",
           "lat": -29.9835566666667,
           "lon": -51.18661
         },
@@ -465,5 +445,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-09T21:02:30"
+  "_gerado_em": "2026-12-09T21:17:29"
 }
