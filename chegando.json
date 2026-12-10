@@ -13,12 +13,12 @@
         "frete_rs": 1133.77,
         "grupo_origem": "ARR",
         "posicao_raster": {
-          "referencia": "4.01 km de PRIMALTA FRUTAS - PALHOCA/SC",
-          "data_hora_posicao": "10/12/2026 17:30:25",
-          "lat": -27.6347316,
-          "lon": -48.7177735
+          "referencia": "1.42 km de HOTEL MEURER - BIGUACU/SC",
+          "data_hora_posicao": "10/12/2026 17:45:15",
+          "lat": -27.485588,
+          "lon": -48.7141095
         },
-        "distancia_km": 83.1,
+        "distancia_km": 66.5,
         "proximo": false
       },
       {
@@ -33,12 +33,32 @@
         "frete_rs": 2304.51,
         "grupo_origem": "CRC",
         "posicao_raster": {
-          "referencia": "4.01 km de PRIMALTA FRUTAS - PALHOCA/SC",
-          "data_hora_posicao": "10/12/2026 17:30:25",
-          "lat": -27.6347316,
-          "lon": -48.7177735
+          "referencia": "1.42 km de HOTEL MEURER - BIGUACU/SC",
+          "data_hora_posicao": "10/12/2026 17:45:15",
+          "lat": -27.485588,
+          "lon": -48.7141095
         },
-        "distancia_km": 83.1,
+        "distancia_km": 66.5,
+        "proximo": false
+      },
+      {
+        "manif": "RSL044939-3",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "TQB5A94",
+        "motorista": "NILTON ABEL DA SILVA",
+        "peso_real_kg": 7.62,
+        "frete_rs": 151.7,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.01 km de MATRIZ  MIRIN - RIO DO SUL/SC",
+          "data_hora_posicao": "10/12/2026 17:44:20",
+          "lat": -27.2058976,
+          "lon": -49.6492736
+        },
+        "distancia_km": 98.5,
         "proximo": false
       },
       {
@@ -53,12 +73,12 @@
         "frete_rs": 3510.4,
         "grupo_origem": "TUB",
         "posicao_raster": {
-          "referencia": "4.01 km de PRIMALTA FRUTAS - PALHOCA/SC",
-          "data_hora_posicao": "10/12/2026 17:30:25",
-          "lat": -27.6347316,
-          "lon": -48.7177735
+          "referencia": "1.42 km de HOTEL MEURER - BIGUACU/SC",
+          "data_hora_posicao": "10/12/2026 17:45:15",
+          "lat": -27.485588,
+          "lon": -48.7141095
         },
-        "distancia_km": 83.1,
+        "distancia_km": 66.5,
         "proximo": false
       }
     ],
@@ -71,6 +91,11 @@
       "CRC": {
         "peso_kg": 1389.65,
         "frete_rs": 2304.51,
+        "qtde": 1
+      },
+      "Rio do Sul": {
+        "peso_kg": 7.62,
+        "frete_rs": 151.7,
         "qtde": 1
       },
       "TUB": {
@@ -94,10 +119,10 @@
         "frete_rs": 11223.39,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "10/12/2026 17:30:31",
-          "lat": -27.8238528,
-          "lon": -50.362752
+          "referencia": "0.53 km de COMERCIAL GERDAU LTDA - LAGES/SC",
+          "data_hora_posicao": "10/12/2026 17:44:53",
+          "lat": -27.8238336,
+          "lon": -50.3625984
         },
         "distancia_km": 98.3,
         "proximo": false
@@ -114,12 +139,12 @@
         "frete_rs": 20240.15,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.03 km de POSTO RUSSI - LONTRAS/SC",
-          "data_hora_posicao": "10/12/2026 17:29:57",
-          "lat": -27.135808,
-          "lon": -49.5436832
+          "referencia": "1.12 km de POSTO COLIBRIS - LONTRAS/SC",
+          "data_hora_posicao": "10/12/2026 17:43:57",
+          "lat": -27.1598496,
+          "lon": -49.5565888
         },
-        "distancia_km": 13.1,
+        "distancia_km": 10.5,
         "proximo": true
       },
       {
@@ -134,12 +159,12 @@
         "frete_rs": 7111.89,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.41 km de INFOTEL - SAO PAULO/SP",
-          "data_hora_posicao": "10/12/2026 17:29:33",
-          "lat": -23.507544,
-          "lon": -46.7158016
+          "referencia": "0.68 km de PEDAGIO - OSASCO (SENTIDO BARUERI) - OSASCO/SP",
+          "data_hora_posicao": "10/12/2026 17:45:33",
+          "lat": -23.5095936,
+          "lon": -46.8076064
         },
-        "distancia_km": 506.0,
+        "distancia_km": 500.4,
         "proximo": false
       },
       {
@@ -154,12 +179,32 @@
         "frete_rs": 346.01,
         "grupo_origem": "JCB",
         "posicao_raster": {
-          "referencia": "0.39 km de PRF - DELEGACIA - JOACABA/SC",
-          "data_hora_posicao": "10/12/2026 17:19:09",
-          "lat": -27.171758,
-          "lon": -51.5561305
+          "referencia": "0.7 km de POSTO ASSOTRAN - CATANDUVAS/SC",
+          "data_hora_posicao": "10/12/2026 17:41:03",
+          "lat": -27.0683193,
+          "lon": -51.652175
         },
-        "distancia_km": 188.6,
+        "distancia_km": 198.7,
+        "proximo": false
+      },
+      {
+        "manif": "LGS001628-4",
+        "origin_unit": "LGS",
+        "origin_city": "LAGES/SC",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "SXQ8C23",
+        "motorista": "CLAUDIOMIRO TAVARES DA SILVA",
+        "peso_real_kg": 865.0,
+        "frete_rs": 1179.55,
+        "grupo_origem": "Caxias do Sul / Lages",
+        "posicao_raster": {
+          "referencia": "0.53 km de COMERCIAL GERDAU LTDA - LAGES/SC",
+          "data_hora_posicao": "10/12/2026 17:44:53",
+          "lat": -27.8238336,
+          "lon": -50.3625984
+        },
+        "distancia_km": 98.3,
         "proximo": false
       },
       {
@@ -174,10 +219,10 @@
         "frete_rs": 2827.04,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "10/12/2026 17:30:31",
-          "lat": -27.8238528,
-          "lon": -50.362752
+          "referencia": "0.53 km de COMERCIAL GERDAU LTDA - LAGES/SC",
+          "data_hora_posicao": "10/12/2026 17:44:53",
+          "lat": -27.8238336,
+          "lon": -50.3625984
         },
         "distancia_km": 98.3,
         "proximo": false
@@ -185,9 +230,9 @@
     ],
     "por_origem": {
       "Caxias do Sul / Lages": {
-        "peso_kg": 4125.17,
-        "frete_rs": 11223.39,
-        "qtde": 1
+        "peso_kg": 4990.17,
+        "frete_rs": 12402.939999999999,
+        "qtde": 2
       },
       "Guarulhos": {
         "peso_kg": 23403.579999999998,
@@ -266,12 +311,12 @@
         "frete_rs": 20195.12,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "4.77 km de CONCESSIONARIA SCANIA - REGISTRO/SP",
-          "data_hora_posicao": "10/12/2026 17:29:44",
-          "lat": -24.5690912,
-          "lon": -47.878544
+          "referencia": "1.43 km de O BOTICÁRIO - BOTICA COMERCIAL FARMACÊUTICA (CENTRO DE DISTRIBUIÇÃO) - REGISTRO/SP",
+          "data_hora_posicao": "10/12/2026 17:43:44",
+          "lat": -24.4357488,
+          "lon": -47.7921152
         },
-        "distancia_km": 188.7,
+        "distancia_km": 172.6,
         "proximo": false
       },
       {
@@ -286,20 +331,60 @@
         "frete_rs": 115.0,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "4.77 km de CONCESSIONARIA SCANIA - REGISTRO/SP",
-          "data_hora_posicao": "10/12/2026 17:29:44",
-          "lat": -24.5690912,
-          "lon": -47.878544
+          "referencia": "1.43 km de O BOTICÁRIO - BOTICA COMERCIAL FARMACÊUTICA (CENTRO DE DISTRIBUIÇÃO) - REGISTRO/SP",
+          "data_hora_posicao": "10/12/2026 17:43:44",
+          "lat": -24.4357488,
+          "lon": -47.7921152
         },
-        "distancia_km": 188.7,
+        "distancia_km": 172.6,
+        "proximo": false
+      },
+      {
+        "manif": "RSL044937-7",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "TQB5A94",
+        "motorista": "NILTON ABEL DA SILVA",
+        "peso_real_kg": 19979.8,
+        "frete_rs": 11996.52,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.01 km de MATRIZ  MIRIN - RIO DO SUL/SC",
+          "data_hora_posicao": "10/12/2026 17:44:20",
+          "lat": -27.2058976,
+          "lon": -49.6492736
+        },
+        "distancia_km": 524.4,
+        "proximo": false
+      },
+      {
+        "manif": "RSL044938-5",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "TQB5A94",
+        "motorista": "NILTON ABEL DA SILVA",
+        "peso_real_kg": 341.0,
+        "frete_rs": 255.95,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.01 km de MATRIZ  MIRIN - RIO DO SUL/SC",
+          "data_hora_posicao": "10/12/2026 17:44:20",
+          "lat": -27.2058976,
+          "lon": -49.6492736
+        },
+        "distancia_km": 524.4,
         "proximo": false
       }
     ],
     "por_origem": {
       "Rio do Sul": {
-        "peso_kg": 33320.4,
-        "frete_rs": 20310.12,
-        "qtde": 2
+        "peso_kg": 53641.2,
+        "frete_rs": 32562.59,
+        "qtde": 4
       }
     }
   },
@@ -318,7 +403,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.01 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "10/12/2026 17:28:29",
+          "data_hora_posicao": "10/12/2026 17:40:29",
           "lat": -29.983723,
           "lon": -51.1868713
         },
@@ -334,5 +419,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-10T17:32:36"
+  "_gerado_em": "2026-12-10T17:47:34"
 }
