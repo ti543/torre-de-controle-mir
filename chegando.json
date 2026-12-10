@@ -14,7 +14,7 @@
         "grupo_origem": "ARR",
         "posicao_raster": {
           "referencia": "0.03 km de EXPRESSO LEOMAR - TUBARÃO/SC (TUB) - TUBARAO/SC",
-          "data_hora_posicao": "10/12/2026 15:14:53",
+          "data_hora_posicao": "10/12/2026 15:26:53",
           "lat": -28.4685451,
           "lon": -49.0189926
         },
@@ -34,7 +34,7 @@
         "grupo_origem": "CRC",
         "posicao_raster": {
           "referencia": "0.03 km de EXPRESSO LEOMAR - TUBARÃO/SC (TUB) - TUBARAO/SC",
-          "data_hora_posicao": "10/12/2026 15:14:53",
+          "data_hora_posicao": "10/12/2026 15:26:53",
           "lat": -28.4685451,
           "lon": -49.0189926
         },
@@ -54,12 +54,32 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "10/12/2026 15:14:44",
-          "lat": -26.8876544,
-          "lon": -48.7205824
+          "data_hora_posicao": "10/12/2026 15:28:44",
+          "lat": -26.887664,
+          "lon": -48.7206848
         },
-        "distancia_km": 0.1,
+        "distancia_km": 0.0,
         "proximo": true
+      },
+      {
+        "manif": "TUB000429-4",
+        "origin_unit": "TUB",
+        "origin_city": "TUBARAO/SC",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "RDY9A53",
+        "motorista": "ONESIO MARTINS",
+        "peso_real_kg": 2256.79,
+        "frete_rs": 3510.4,
+        "grupo_origem": "TUB",
+        "posicao_raster": {
+          "referencia": "0.03 km de EXPRESSO LEOMAR - TUBARÃO/SC (TUB) - TUBARAO/SC",
+          "data_hora_posicao": "10/12/2026 15:26:53",
+          "lat": -28.4685451,
+          "lon": -49.0189926
+        },
+        "distancia_km": 178.2,
+        "proximo": false
       }
     ],
     "por_origem": {
@@ -76,6 +96,11 @@
       "Guarulhos": {
         "peso_kg": 14519.77,
         "frete_rs": 11746.84,
+        "qtde": 1
+      },
+      "TUB": {
+        "peso_kg": 2256.79,
+        "frete_rs": 3510.4,
         "qtde": 1
       }
     }
@@ -95,7 +120,7 @@
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
           "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "10/12/2026 15:14:31",
+          "data_hora_posicao": "10/12/2026 15:28:31",
           "lat": -27.8237856,
           "lon": -50.3628224
         },
@@ -114,12 +139,32 @@
         "frete_rs": 20240.15,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "4 km de 2ªCIA/1ºPEL/1ºGP - 1º GRUPO - MASSARANDUBA/SC",
-          "data_hora_posicao": "10/12/2026 15:14:06",
-          "lat": -26.6456112,
-          "lon": -49.0157088
+          "referencia": "0.33 km de 3ª COMPANHIA DE POLÍCIA MILITAR RODOVIÁRIA - BLUMENAU/SC",
+          "data_hora_posicao": "10/12/2026 15:29:57",
+          "lat": -26.7656848,
+          "lon": -49.0793632
         },
-        "distancia_km": 88.5,
+        "distancia_km": 74.8,
+        "proximo": false
+      },
+      {
+        "manif": "GRU075833-7",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "TPV8F30",
+        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
+        "peso_real_kg": 3615.21,
+        "frete_rs": 7111.89,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "0.01 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "10/12/2026 15:29:33",
+          "lat": -23.4705296,
+          "lon": -46.4620928
+        },
+        "distancia_km": 524.5,
         "proximo": false
       },
       {
@@ -135,7 +180,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "10/12/2026 15:14:31",
+          "data_hora_posicao": "10/12/2026 15:28:31",
           "lat": -27.8237856,
           "lon": -50.3628224
         },
@@ -150,9 +195,9 @@
         "qtde": 1
       },
       "Guarulhos": {
-        "peso_kg": 19788.37,
-        "frete_rs": 20240.15,
-        "qtde": 1
+        "peso_kg": 23403.579999999998,
+        "frete_rs": 27352.04,
+        "qtde": 2
       },
       "Porto Alegre": {
         "peso_kg": 2031.45,
@@ -177,12 +222,32 @@
         "posicao_raster": null,
         "distancia_km": null,
         "proximo": false
+      },
+      {
+        "manif": "ITJ024394-9",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "TBO",
+        "dest_city": "TIMBO/SC",
+        "placa": "RKX5I33",
+        "motorista": "REGINALDO ALAN ROHWEDER",
+        "peso_real_kg": 5909.32,
+        "frete_rs": 5129.61,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
       }
     ],
     "por_origem": {
       "Guarulhos": {
         "peso_kg": 2160.03,
         "frete_rs": 5940.13,
+        "qtde": 1
+      },
+      "Itajaí": {
+        "peso_kg": 5909.32,
+        "frete_rs": 5129.61,
         "qtde": 1
       }
     }
@@ -202,7 +267,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.05 km de REUNIDAS TURISMO S/A - JB1 - JOACABA/SC",
-          "data_hora_posicao": "10/12/2026 15:14:02",
+          "data_hora_posicao": "10/12/2026 15:30:02",
           "lat": -27.1846108,
           "lon": -51.5198506
         },
@@ -233,7 +298,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.08 km de POSTO 500 REAL DE CAJATI - CAJATI/SP",
-          "data_hora_posicao": "10/12/2026 15:13:44",
+          "data_hora_posicao": "10/12/2026 15:29:44",
           "lat": -24.7855696,
           "lon": -48.174848
         },
@@ -253,7 +318,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.08 km de POSTO 500 REAL DE CAJATI - CAJATI/SP",
-          "data_hora_posicao": "10/12/2026 15:13:44",
+          "data_hora_posicao": "10/12/2026 15:29:44",
           "lat": -24.7855696,
           "lon": -48.174848
         },
@@ -283,12 +348,12 @@
         "frete_rs": 4165.96,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.36 km de POSTO CHARRUA - SAO VENDELINO/RS",
-          "data_hora_posicao": "10/12/2026 15:14:25",
-          "lat": -29.3573486,
-          "lon": -51.370184
+          "referencia": "3.32 km de POSTO SIM RETRO - SAO SEBASTIAO DO CAI/RS",
+          "data_hora_posicao": "10/12/2026 15:29:38",
+          "lat": -29.526689,
+          "lon": -51.3565363
         },
-        "distancia_km": 71.8,
+        "distancia_km": 53.4,
         "proximo": false
       }
     ],
@@ -300,5 +365,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-10T15:17:36"
+  "_gerado_em": "2026-12-10T15:32:48"
 }
