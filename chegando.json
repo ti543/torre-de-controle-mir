@@ -28,12 +28,12 @@
         "frete_rs": 9415.44,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "1.26 km de COLETA EUDORA SC - BLUMENAU/SC",
-          "data_hora_posicao": "10/12/2026 07:29:13",
-          "lat": -26.8347152,
-          "lon": -49.091024
+          "referencia": "0.99 km de TRANSHENRIQUE TRANSPORTES - BLUMENAU/SC",
+          "data_hora_posicao": "10/12/2026 07:43:13",
+          "lat": -26.840832,
+          "lon": -49.0913344
         },
-        "distancia_km": 69.0,
+        "distancia_km": 68.6,
         "proximo": false
       },
       {
@@ -49,7 +49,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.08 km de POSTO E RESTAURANTE ONGARATO 500 - CAJATI/SP",
-          "data_hora_posicao": "10/12/2026 07:29:57",
+          "data_hora_posicao": "10/12/2026 07:43:57",
           "lat": -24.7798416,
           "lon": -48.1866272
         },
@@ -99,7 +99,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "10/12/2026 07:28:31",
+          "data_hora_posicao": "10/12/2026 07:44:31",
           "lat": -29.1463104,
           "lon": -51.1648736
         },
@@ -130,67 +130,6 @@
       }
     }
   },
-  "TBO": {
-    "veiculos": [
-      {
-        "manif": "GRU075718-7",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "TBO",
-        "dest_city": "TIMBO/SC",
-        "placa": "FTN2J59",
-        "motorista": "ALISSON JEAN MILCHERT",
-        "peso_real_kg": 6449.66,
-        "frete_rs": 8716.58,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "GRU075784-5",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "TBO",
-        "dest_city": "TIMBO/SC",
-        "placa": "RKX5I33",
-        "motorista": "REGINALDO ALAN ROHWEDER",
-        "peso_real_kg": 2160.03,
-        "frete_rs": 5940.13,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "ITJ024380-9",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "TBO",
-        "dest_city": "TIMBO/SC",
-        "placa": "FTN2J59",
-        "motorista": "ALISSON JEAN MILCHERT",
-        "peso_real_kg": 5000.5,
-        "frete_rs": 4373.89,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Guarulhos": {
-        "peso_kg": 8609.69,
-        "frete_rs": 14656.71,
-        "qtde": 2
-      },
-      "Itajaí": {
-        "peso_kg": 5000.5,
-        "frete_rs": 4373.89,
-        "qtde": 1
-      }
-    }
-  },
   "ITJ": {
     "veiculos": [
       {
@@ -205,12 +144,12 @@
         "frete_rs": 11746.84,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.71 km de MECANICA - TIJUCAS DO SUL/PR",
-          "data_hora_posicao": "10/12/2026 07:29:18",
-          "lat": -25.8561264,
-          "lon": -48.9520832
+          "referencia": "1.15 km de AREA DE ESCAPE BR 376 - GUARATUBA/PR",
+          "data_hora_posicao": "10/12/2026 07:33:49",
+          "lat": -25.8737264,
+          "lon": -48.9360992
         },
-        "distancia_km": 117.0,
+        "distancia_km": 114.7,
         "proximo": false
       },
       {
@@ -237,6 +176,32 @@
       }
     }
   },
+  "TBO": {
+    "veiculos": [
+      {
+        "manif": "GRU075784-5",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "TBO",
+        "dest_city": "TIMBO/SC",
+        "placa": "RKX5I33",
+        "motorista": "REGINALDO ALAN ROHWEDER",
+        "peso_real_kg": 2160.03,
+        "frete_rs": 5940.13,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Guarulhos": {
+        "peso_kg": 2160.03,
+        "frete_rs": 5940.13,
+        "qtde": 1
+      }
+    }
+  },
   "POA": {
     "veiculos": [
       {
@@ -251,12 +216,12 @@
         "frete_rs": 20915.97,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "1.2 km de CD OSORIO - OSORIO/RS",
-          "data_hora_posicao": "10/12/2026 07:29:40",
-          "lat": -29.8977792,
-          "lon": -50.3017856
+          "referencia": "1.77 km de PEDAGIO - S. A. DA PATRULHA (BR 290 SENTIDO LITORAL) - SANTO ANTONIO DA PATRULHA/RS",
+          "data_hora_posicao": "10/12/2026 07:43:40",
+          "lat": -29.8898816,
+          "lon": -50.4667296
         },
-        "distancia_km": 85.8,
+        "distancia_km": 70.1,
         "proximo": false
       },
       {
@@ -271,12 +236,12 @@
         "frete_rs": 442.75,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "1.2 km de CD OSORIO - OSORIO/RS",
-          "data_hora_posicao": "10/12/2026 07:29:40",
-          "lat": -29.8977792,
-          "lon": -50.3017856
+          "referencia": "1.77 km de PEDAGIO - S. A. DA PATRULHA (BR 290 SENTIDO LITORAL) - SANTO ANTONIO DA PATRULHA/RS",
+          "data_hora_posicao": "10/12/2026 07:43:40",
+          "lat": -29.8898816,
+          "lon": -50.4667296
         },
-        "distancia_km": 85.8,
+        "distancia_km": 70.1,
         "proximo": false
       },
       {
@@ -292,7 +257,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "10/12/2026 07:26:43",
+          "data_hora_posicao": "10/12/2026 07:44:50",
           "lat": -29.983425,
           "lon": -51.18661
         },
@@ -311,12 +276,12 @@
         "frete_rs": 4165.96,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.48 km de PEDAGIO - CORREIA PINTO - CORREIA PINTO/SC",
-          "data_hora_posicao": "10/12/2026 07:25:40",
-          "lat": -27.7110272,
-          "lon": -50.3360768
+          "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
+          "data_hora_posicao": "10/12/2026 07:42:48",
+          "lat": -27.8239103,
+          "lon": -50.362819
         },
-        "distancia_km": 265.9,
+        "distancia_km": 253.2,
         "proximo": false
       }
     ],
@@ -348,7 +313,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.32 km de POSTO IRMÃO DA ESTRADA (SIMON) - ARARANGUA/SC",
-          "data_hora_posicao": "10/12/2026 07:26:29",
+          "data_hora_posicao": "10/12/2026 07:43:34",
           "lat": -28.9753246,
           "lon": -49.5331946
         },
@@ -379,7 +344,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.32 km de POSTO IRMÃO DA ESTRADA (SIMON) - ARARANGUA/SC",
-          "data_hora_posicao": "10/12/2026 07:26:29",
+          "data_hora_posicao": "10/12/2026 07:43:34",
           "lat": -28.9753246,
           "lon": -49.5331946
         },
@@ -399,7 +364,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.32 km de POSTO IRMÃO DA ESTRADA (SIMON) - ARARANGUA/SC",
-          "data_hora_posicao": "10/12/2026 07:26:29",
+          "data_hora_posicao": "10/12/2026 07:43:34",
           "lat": -28.9753246,
           "lon": -49.5331946
         },
@@ -430,7 +395,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.06 km de POSTO 500 REAL DE CAJATI - CAJATI/SP",
-          "data_hora_posicao": "10/12/2026 07:28:10",
+          "data_hora_posicao": "10/12/2026 07:44:10",
           "lat": -24.7857616,
           "lon": -48.17496
         },
@@ -450,7 +415,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.06 km de POSTO 500 REAL DE CAJATI - CAJATI/SP",
-          "data_hora_posicao": "10/12/2026 07:28:10",
+          "data_hora_posicao": "10/12/2026 07:44:10",
           "lat": -24.7857616,
           "lon": -48.17496
         },
@@ -470,7 +435,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.06 km de POSTO 500 REAL DE CAJATI - CAJATI/SP",
-          "data_hora_posicao": "10/12/2026 07:28:10",
+          "data_hora_posicao": "10/12/2026 07:44:10",
           "lat": -24.7857616,
           "lon": -48.17496
         },
@@ -489,12 +454,12 @@
         "frete_rs": 20195.12,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.57 km de POSTO BOUTIQUE - ILHOTA/SC",
-          "data_hora_posicao": "10/12/2026 07:29:44",
-          "lat": -26.8440288,
-          "lon": -48.7956096
+          "referencia": "1.81 km de BENDINI - OPERADOR LOGÍSTICO - PENHA/SC",
+          "data_hora_posicao": "10/12/2026 07:43:46",
+          "lat": -26.7997424,
+          "lon": -48.678992
         },
-        "distancia_km": 442.5,
+        "distancia_km": 432.2,
         "proximo": false
       },
       {
@@ -509,12 +474,12 @@
         "frete_rs": 115.0,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.57 km de POSTO BOUTIQUE - ILHOTA/SC",
-          "data_hora_posicao": "10/12/2026 07:29:44",
-          "lat": -26.8440288,
-          "lon": -48.7956096
+          "referencia": "1.81 km de BENDINI - OPERADOR LOGÍSTICO - PENHA/SC",
+          "data_hora_posicao": "10/12/2026 07:43:46",
+          "lat": -26.7997424,
+          "lon": -48.678992
         },
-        "distancia_km": 442.5,
+        "distancia_km": 432.2,
         "proximo": false
       },
       {
@@ -575,10 +540,10 @@
         "frete_rs": 7001.24,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "4.07 km de POSTO TANGARA - PONTE ALTA DO NORTE/SC",
-          "data_hora_posicao": "10/12/2026 07:27:27",
-          "lat": -27.1224813,
-          "lon": -50.4567818
+          "referencia": "2.28 km de POSTO SCARIOTTI - SANTA CECILIA/SC",
+          "data_hora_posicao": "10/12/2026 07:44:38",
+          "lat": -26.977677,
+          "lon": -50.3967038
         },
         "distancia_km": null,
         "proximo": false
@@ -606,10 +571,10 @@
         "frete_rs": 1057.53,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.48 km de PEDAGIO - CORREIA PINTO - CORREIA PINTO/SC",
-          "data_hora_posicao": "10/12/2026 07:25:40",
-          "lat": -27.7110272,
-          "lon": -50.3360768
+          "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
+          "data_hora_posicao": "10/12/2026 07:42:48",
+          "lat": -27.8239103,
+          "lon": -50.362819
         },
         "distancia_km": null,
         "proximo": false
@@ -637,10 +602,10 @@
         "frete_rs": 1887.05,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.48 km de PEDAGIO - CORREIA PINTO - CORREIA PINTO/SC",
-          "data_hora_posicao": "10/12/2026 07:25:40",
-          "lat": -27.7110272,
-          "lon": -50.3360768
+          "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
+          "data_hora_posicao": "10/12/2026 07:42:48",
+          "lat": -27.8239103,
+          "lon": -50.362819
         },
         "distancia_km": null,
         "proximo": false
@@ -654,5 +619,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-10T07:32:37"
+  "_gerado_em": "2026-12-10T07:47:34"
 }
