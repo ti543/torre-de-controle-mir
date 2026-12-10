@@ -13,12 +13,12 @@
         "frete_rs": 7257.95,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.13 km de ESTACIONAMENTO DESCANSO DOS CAMINHONEIROS - MIRACATU/SP",
-          "data_hora_posicao": "09/12/2026 22:44:39",
-          "lat": -24.2742096,
-          "lon": -47.4096224
+          "referencia": "0.36 km de MECÂNICA BOTTARO - MIRACATU/SP",
+          "data_hora_posicao": "09/12/2026 22:58:39",
+          "lat": -24.154936,
+          "lon": -47.324448
         },
-        "distancia_km": 131.4,
+        "distancia_km": 116.1,
         "proximo": false
       },
       {
@@ -34,7 +34,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "09/12/2026 22:44:10",
+          "data_hora_posicao": "09/12/2026 23:00:10",
           "lat": -26.8877024,
           "lon": -48.7206848
         },
@@ -100,7 +100,7 @@
         "grupo_origem": "Curitiba",
         "posicao_raster": {
           "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "09/12/2026 22:43:39",
+          "data_hora_posicao": "09/12/2026 22:59:39",
           "lat": -26.887424,
           "lon": -48.7211712
         },
@@ -119,12 +119,12 @@
         "frete_rs": 9415.44,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.07 km de FILIAL TIC TRANSPORTES - EMBU DAS ARTES/SP",
-          "data_hora_posicao": "09/12/2026 22:43:13",
-          "lat": -23.6410176,
-          "lon": -46.8367296
+          "referencia": "0.11 km de ESTACIONAMENTO DE CAMINHÕES 28 SP - EMBU DAS ARTES/SP",
+          "data_hora_posicao": "09/12/2026 22:59:13",
+          "lat": -23.6674672,
+          "lon": -46.8554272
         },
-        "distancia_km": 486.7,
+        "distancia_km": 483.2,
         "proximo": false
       },
       {
@@ -140,11 +140,26 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.05 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "09/12/2026 22:45:10",
-          "lat": -23.4703104,
-          "lon": -46.461792
+          "data_hora_posicao": "09/12/2026 22:59:57",
+          "lat": -23.4702752,
+          "lon": -46.461856
         },
         "distancia_km": 524.5,
+        "proximo": false
+      },
+      {
+        "manif": "GRU075787-0",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "DCU9H14",
+        "motorista": "ADALBERTO KICH",
+        "peso_real_kg": 7893.71,
+        "frete_rs": 12419.84,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": null,
+        "distancia_km": null,
         "proximo": false
       },
       {
@@ -160,7 +175,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "09/12/2026 22:44:31",
+          "data_hora_posicao": "09/12/2026 22:58:31",
           "lat": -29.146384,
           "lon": -51.164912
         },
@@ -175,9 +190,9 @@
         "qtde": 1
       },
       "Guarulhos": {
-        "peso_kg": 25756.64,
-        "frete_rs": 29655.590000000004,
-        "qtde": 2
+        "peso_kg": 33650.35,
+        "frete_rs": 42075.43000000001,
+        "qtde": 3
       },
       "Porto Alegre": {
         "peso_kg": 2031.45,
@@ -204,6 +219,21 @@
         "proximo": false
       },
       {
+        "manif": "GRU075784-5",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "TBO",
+        "dest_city": "TIMBO/SC",
+        "placa": "RKX5I33",
+        "motorista": "REGINALDO ALAN ROHWEDER",
+        "peso_real_kg": 2160.03,
+        "frete_rs": 5940.13,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
+      },
+      {
         "manif": "ITJ024380-9",
         "origin_unit": "ITJ",
         "origin_city": "ITAJAI/SC",
@@ -221,9 +251,9 @@
     ],
     "por_origem": {
       "Guarulhos": {
-        "peso_kg": 6449.66,
-        "frete_rs": 8716.58,
-        "qtde": 1
+        "peso_kg": 8609.69,
+        "frete_rs": 14656.71,
+        "qtde": 2
       },
       "Itajaí": {
         "peso_kg": 5000.5,
@@ -246,12 +276,27 @@
         "frete_rs": 11746.84,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.7 km de BASE SAU 01 - SERVIÇO DE AJUDA AO USUÁRIO SPMAR - ITAPECERICA DA SERRA/SP",
-          "data_hora_posicao": "09/12/2026 22:44:44",
-          "lat": -23.7181824,
-          "lon": -46.8060672
+          "referencia": "1.4 km de ATACADÃO - ITAPECERICA DA SERRA - ITAPECERICA DA SERRA/SP",
+          "data_hora_posicao": "09/12/2026 22:58:44",
+          "lat": -23.6977408,
+          "lon": -46.8160832
         },
-        "distancia_km": 401.5,
+        "distancia_km": 403.1,
+        "proximo": false
+      },
+      {
+        "manif": "GRU075783-7",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "RKX5I33",
+        "motorista": "REGINALDO ALAN ROHWEDER",
+        "peso_real_kg": 9963.91,
+        "frete_rs": 13811.12,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": null,
+        "distancia_km": null,
         "proximo": false
       },
       {
@@ -266,20 +311,20 @@
         "frete_rs": 4566.34,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "2.4 km de POSTO FERRARI - ASCURRA/SC",
-          "data_hora_posicao": "09/12/2026 22:44:51",
-          "lat": -26.9862,
-          "lon": -49.3731633333333
+          "referencia": "2.25 km de BORRACHARIA SOCORRO 24 H - RODEIO/SC",
+          "data_hora_posicao": "09/12/2026 22:59:26",
+          "lat": -26.9488033333333,
+          "lon": -49.2972133333333
         },
-        "distancia_km": 65.6,
+        "distancia_km": 57.5,
         "proximo": false
       }
     ],
     "por_origem": {
       "Guarulhos": {
-        "peso_kg": 14519.77,
-        "frete_rs": 11746.84,
-        "qtde": 1
+        "peso_kg": 24483.68,
+        "frete_rs": 25557.96,
+        "qtde": 2
       },
       "Rio do Sul": {
         "peso_kg": 2764.12,
@@ -302,10 +347,10 @@
         "frete_rs": 8702.85,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.05 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "09/12/2026 22:44:28",
-          "lat": -23.4704768,
-          "lon": -46.4616608
+          "referencia": "0.21 km de PACAEMBU AUTOPEÇAS LTDA - GUARULHOS/SP",
+          "data_hora_posicao": "09/12/2026 22:59:26",
+          "lat": -23.459352,
+          "lon": -46.4707296
         },
         "distancia_km": 366.8,
         "proximo": false
@@ -322,12 +367,12 @@
         "frete_rs": 5139.52,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "2.4 km de POSTO FERRARI - ASCURRA/SC",
-          "data_hora_posicao": "09/12/2026 22:44:51",
-          "lat": -26.9862,
-          "lon": -49.3731633333333
+          "referencia": "2.25 km de BORRACHARIA SOCORRO 24 H - RODEIO/SC",
+          "data_hora_posicao": "09/12/2026 22:59:26",
+          "lat": -26.9488033333333,
+          "lon": -49.2972133333333
         },
-        "distancia_km": 162.4,
+        "distancia_km": 158.0,
         "proximo": false
       },
       {
@@ -342,12 +387,12 @@
         "frete_rs": 637.37,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "2.4 km de POSTO FERRARI - ASCURRA/SC",
-          "data_hora_posicao": "09/12/2026 22:44:51",
-          "lat": -26.9862,
-          "lon": -49.3731633333333
+          "referencia": "2.25 km de BORRACHARIA SOCORRO 24 H - RODEIO/SC",
+          "data_hora_posicao": "09/12/2026 22:59:26",
+          "lat": -26.9488033333333,
+          "lon": -49.2972133333333
         },
-        "distancia_km": 162.4,
+        "distancia_km": 158.0,
         "proximo": false
       }
     ],
@@ -367,6 +412,26 @@
   "CMP": {
     "veiculos": [
       {
+        "manif": "GRU075786-1",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "CMP",
+        "dest_city": "CAMPINAS/SP",
+        "placa": "QIV0I77",
+        "motorista": "MATEUS CARDOSO CHAVES",
+        "peso_real_kg": 5086.69,
+        "frete_rs": 7573.02,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "0.09 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "09/12/2026 22:58:26",
+          "lat": -23.4709416666667,
+          "lon": -46.46132
+        },
+        "distancia_km": null,
+        "proximo": false
+      },
+      {
         "manif": "ITJ024379-5",
         "origin_unit": "ITJ",
         "origin_city": "ITAJAI/SC",
@@ -378,10 +443,10 @@
         "frete_rs": 3288.48,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.49 km de POSTO POTENCIAL CAJATI 230 - CAJATI/SP",
-          "data_hora_posicao": "09/12/2026 22:45:20",
-          "lat": -24.7337376,
-          "lon": -48.1143136
+          "referencia": "1.53 km de LANCHONETE E RESTAURANTE VITORIA - JACUPIRANGA/SP",
+          "data_hora_posicao": "09/12/2026 22:59:20",
+          "lat": -24.66528,
+          "lon": -47.9741408
         },
         "distancia_km": null,
         "proximo": false
@@ -398,10 +463,10 @@
         "frete_rs": 8210.99,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.49 km de POSTO POTENCIAL CAJATI 230 - CAJATI/SP",
-          "data_hora_posicao": "09/12/2026 22:45:20",
-          "lat": -24.7337376,
-          "lon": -48.1143136
+          "referencia": "1.53 km de LANCHONETE E RESTAURANTE VITORIA - JACUPIRANGA/SP",
+          "data_hora_posicao": "09/12/2026 22:59:20",
+          "lat": -24.66528,
+          "lon": -47.9741408
         },
         "distancia_km": null,
         "proximo": false
@@ -418,16 +483,21 @@
         "frete_rs": 370.84,
         "grupo_origem": "Timbó",
         "posicao_raster": {
-          "referencia": "0.49 km de POSTO POTENCIAL CAJATI 230 - CAJATI/SP",
-          "data_hora_posicao": "09/12/2026 22:45:20",
-          "lat": -24.7337376,
-          "lon": -48.1143136
+          "referencia": "1.53 km de LANCHONETE E RESTAURANTE VITORIA - JACUPIRANGA/SP",
+          "data_hora_posicao": "09/12/2026 22:59:20",
+          "lat": -24.66528,
+          "lon": -47.9741408
         },
         "distancia_km": null,
         "proximo": false
       }
     ],
     "por_origem": {
+      "Guarulhos": {
+        "peso_kg": 5086.69,
+        "frete_rs": 7573.02,
+        "qtde": 1
+      },
       "Itajaí": {
         "peso_kg": 1002.47,
         "frete_rs": 3288.48,
@@ -459,12 +529,12 @@
         "frete_rs": 20915.97,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.2 km de POSTO HAVAN - PALHOCA/SC",
-          "data_hora_posicao": "09/12/2026 22:43:40",
-          "lat": -27.662112,
-          "lon": -48.6764448
+          "referencia": "3.47 km de POSTO MACIAMBU - PALHOCA/SC",
+          "data_hora_posicao": "09/12/2026 22:59:40",
+          "lat": -27.8127712,
+          "lon": -48.6333504
         },
-        "distancia_km": 355.5,
+        "distancia_km": 346.4,
         "proximo": false
       },
       {
@@ -479,12 +549,12 @@
         "frete_rs": 442.75,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.2 km de POSTO HAVAN - PALHOCA/SC",
-          "data_hora_posicao": "09/12/2026 22:43:40",
-          "lat": -27.662112,
-          "lon": -48.6764448
+          "referencia": "3.47 km de POSTO MACIAMBU - PALHOCA/SC",
+          "data_hora_posicao": "09/12/2026 22:59:40",
+          "lat": -27.8127712,
+          "lon": -48.6333504
         },
-        "distancia_km": 355.5,
+        "distancia_km": 346.4,
         "proximo": false
       },
       {
@@ -500,7 +570,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.03 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "09/12/2026 22:44:01",
+          "data_hora_posicao": "09/12/2026 23:00:01",
           "lat": -29.9835566666667,
           "lon": -51.18661
         },
@@ -519,10 +589,10 @@
         "frete_rs": 4165.96,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "09/12/2026 22:42:02",
-          "lat": -27.2060778,
-          "lon": -49.649401
+          "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
+          "data_hora_posicao": "09/12/2026 22:58:02",
+          "lat": -27.206082,
+          "lon": -49.6494166
         },
         "distancia_km": 343.3,
         "proximo": false
@@ -555,10 +625,10 @@
         "frete_rs": 1057.53,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "09/12/2026 22:42:02",
-          "lat": -27.2060778,
-          "lon": -49.649401
+          "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
+          "data_hora_posicao": "09/12/2026 22:58:02",
+          "lat": -27.206082,
+          "lon": -49.6494166
         },
         "distancia_km": null,
         "proximo": false
@@ -586,10 +656,10 @@
         "frete_rs": 1887.05,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "09/12/2026 22:42:02",
-          "lat": -27.2060778,
-          "lon": -49.649401
+          "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
+          "data_hora_posicao": "09/12/2026 22:58:02",
+          "lat": -27.206082,
+          "lon": -49.6494166
         },
         "distancia_km": null,
         "proximo": false
@@ -603,5 +673,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-09T22:47:44"
+  "_gerado_em": "2026-12-09T23:02:34"
 }
