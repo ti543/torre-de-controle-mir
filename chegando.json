@@ -13,12 +13,12 @@
         "frete_rs": 9415.44,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "3.56 km de POSTO PILÃO - IBIRAMA - IBIRAMA/SC",
-          "data_hora_posicao": "10/12/2026 08:59:13",
-          "lat": -27.0838432,
-          "lon": -49.4476352
+          "referencia": "3.56 km de POSTO SCUSSEL - IBIRAMA/SC",
+          "data_hora_posicao": "10/12/2026 09:10:31",
+          "lat": -27.0920928,
+          "lon": -49.5211968
         },
-        "distancia_km": 24.2,
+        "distancia_km": 18.0,
         "proximo": true
       },
       {
@@ -33,12 +33,12 @@
         "frete_rs": 20240.15,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "1.31 km de BASE OPERACIONAL DA AUTOPISTA RÉGIS BITTENCOURT (BASE 07) - BARRA DO TURVO/SP",
-          "data_hora_posicao": "10/12/2026 08:59:16",
-          "lat": -24.9551872,
-          "lon": -48.4224512
+          "referencia": "0.38 km de POSTO GIOVANELA - BARRA DO TURVO/SP",
+          "data_hora_posicao": "10/12/2026 09:09:16",
+          "lat": -24.9830912,
+          "lon": -48.5068288
         },
-        "distancia_km": 278.7,
+        "distancia_km": 272.3,
         "proximo": false
       },
       {
@@ -69,7 +69,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.07 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "10/12/2026 09:00:31",
+          "data_hora_posicao": "10/12/2026 09:14:31",
           "lat": -29.1469024,
           "lon": -51.1647648
         },
@@ -105,9 +105,9 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.02 km de POSTO RUSSI ARAQUARI - ARAQUARI/SC",
-          "data_hora_posicao": "10/12/2026 08:58:44",
-          "lat": -26.5539552,
-          "lon": -48.719664
+          "data_hora_posicao": "10/12/2026 09:14:44",
+          "lat": -26.5539728,
+          "lon": -48.7196896
         },
         "distancia_km": 37.1,
         "proximo": false
@@ -152,12 +152,32 @@
         "posicao_raster": null,
         "distancia_km": null,
         "proximo": false
+      },
+      {
+        "manif": "RSL044928-8",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "TBO",
+        "dest_city": "TIMBO/SC",
+        "placa": "MBR6B68",
+        "motorista": "VALDINEI PINHEIRO",
+        "peso_real_kg": 2189.34,
+        "frete_rs": 775.26,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
       }
     ],
     "por_origem": {
       "Guarulhos": {
         "peso_kg": 2160.03,
         "frete_rs": 5940.13,
+        "qtde": 1
+      },
+      "Rio do Sul": {
+        "peso_kg": 2189.34,
+        "frete_rs": 775.26,
         "qtde": 1
       }
     }
@@ -176,12 +196,12 @@
         "frete_rs": 20915.97,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.03 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "10/12/2026 09:00:01",
-          "lat": -29.983744,
-          "lon": -51.1870688
+          "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
+          "data_hora_posicao": "10/12/2026 09:13:40",
+          "lat": -29.983392,
+          "lon": -51.1866368
         },
-        "distancia_km": 0.1,
+        "distancia_km": 0.0,
         "proximo": true
       },
       {
@@ -196,12 +216,12 @@
         "frete_rs": 442.75,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.03 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "10/12/2026 09:00:01",
-          "lat": -29.983744,
-          "lon": -51.1870688
+          "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
+          "data_hora_posicao": "10/12/2026 09:13:40",
+          "lat": -29.983392,
+          "lon": -51.1866368
         },
-        "distancia_km": 0.1,
+        "distancia_km": 0.0,
         "proximo": true
       },
       {
@@ -216,12 +236,12 @@
         "frete_rs": 4165.96,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.54 km de MULTI EXPRESS - LAGES/SC",
-          "data_hora_posicao": "10/12/2026 08:50:58",
-          "lat": -27.8334765,
-          "lon": -50.3811886
+          "referencia": "0.25 km de QUEIJO & CIA - CAPAO ALTO/SC",
+          "data_hora_posicao": "10/12/2026 09:12:42",
+          "lat": -28.007808,
+          "lon": -50.54272
         },
-        "distancia_km": 251.6,
+        "distancia_km": 228.4,
         "proximo": false
       }
     ],
@@ -234,37 +254,6 @@
       "Rio do Sul": {
         "peso_kg": 5025.64,
         "frete_rs": 4165.96,
-        "qtde": 1
-      }
-    }
-  },
-  "ARR": {
-    "veiculos": [
-      {
-        "manif": "ITJ024383-3",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "ARR",
-        "dest_city": "ARARANGUA/SC",
-        "placa": "RDY9A53",
-        "motorista": "ONESIO MARTINS",
-        "peso_real_kg": 4291.14,
-        "frete_rs": 5959.79,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.3 km de POSTO IRMÃO DA ESTRADA (SIMON) - ARARANGUA/SC",
-          "data_hora_posicao": "10/12/2026 08:58:31",
-          "lat": -28.975174,
-          "lon": -49.533168
-        },
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Itajaí": {
-        "peso_kg": 4291.14,
-        "frete_rs": 5959.79,
         "qtde": 1
       }
     }
@@ -284,7 +273,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.3 km de POSTO IRMÃO DA ESTRADA (SIMON) - ARARANGUA/SC",
-          "data_hora_posicao": "10/12/2026 08:58:31",
+          "data_hora_posicao": "10/12/2026 09:14:31",
           "lat": -28.975174,
           "lon": -49.533168
         },
@@ -304,7 +293,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.3 km de POSTO IRMÃO DA ESTRADA (SIMON) - ARARANGUA/SC",
-          "data_hora_posicao": "10/12/2026 08:58:31",
+          "data_hora_posicao": "10/12/2026 09:14:31",
           "lat": -28.975174,
           "lon": -49.533168
         },
@@ -334,12 +323,12 @@
         "frete_rs": 12062.38,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "1.12 km de POSTO 150 - MIRACATU/SP",
-          "data_hora_posicao": "10/12/2026 09:00:10",
-          "lat": -24.328064,
-          "lon": -47.5720704
+          "referencia": "0.36 km de CARAVAGGIO GRILL - MIRACATU/SP",
+          "data_hora_posicao": "10/12/2026 09:14:10",
+          "lat": -24.270424,
+          "lon": -47.4004736
         },
-        "distancia_km": 147.7,
+        "distancia_km": 130.4,
         "proximo": false
       },
       {
@@ -354,12 +343,12 @@
         "frete_rs": 5247.71,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "1.12 km de POSTO 150 - MIRACATU/SP",
-          "data_hora_posicao": "10/12/2026 09:00:10",
-          "lat": -24.328064,
-          "lon": -47.5720704
+          "referencia": "0.36 km de CARAVAGGIO GRILL - MIRACATU/SP",
+          "data_hora_posicao": "10/12/2026 09:14:10",
+          "lat": -24.270424,
+          "lon": -47.4004736
         },
-        "distancia_km": 147.7,
+        "distancia_km": 130.4,
         "proximo": false
       },
       {
@@ -374,12 +363,12 @@
         "frete_rs": 7960.94,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.12 km de POSTO 150 - MIRACATU/SP",
-          "data_hora_posicao": "10/12/2026 09:00:10",
-          "lat": -24.328064,
-          "lon": -47.5720704
+          "referencia": "0.36 km de CARAVAGGIO GRILL - MIRACATU/SP",
+          "data_hora_posicao": "10/12/2026 09:14:10",
+          "lat": -24.270424,
+          "lon": -47.4004736
         },
-        "distancia_km": 147.7,
+        "distancia_km": 130.4,
         "proximo": false
       },
       {
@@ -394,12 +383,12 @@
         "frete_rs": 20195.12,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.18 km de KRONA TUBOS E ACESSÓRIOS - JOINVILLE/SC",
-          "data_hora_posicao": "10/12/2026 08:59:52",
-          "lat": -26.1475296,
-          "lon": -48.908528
+          "referencia": "0.2 km de BANCA DA PEDRA - GARUVA/SC",
+          "data_hora_posicao": "10/12/2026 09:13:44",
+          "lat": -26.0093968,
+          "lon": -48.8641696
         },
-        "distancia_km": 386.7,
+        "distancia_km": 372.2,
         "proximo": false
       },
       {
@@ -414,12 +403,12 @@
         "frete_rs": 115.0,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.18 km de KRONA TUBOS E ACESSÓRIOS - JOINVILLE/SC",
-          "data_hora_posicao": "10/12/2026 08:59:52",
-          "lat": -26.1475296,
-          "lon": -48.908528
+          "referencia": "0.2 km de BANCA DA PEDRA - GARUVA/SC",
+          "data_hora_posicao": "10/12/2026 09:13:44",
+          "lat": -26.0093968,
+          "lon": -48.8641696
         },
-        "distancia_km": 386.7,
+        "distancia_km": 372.2,
         "proximo": false
       },
       {
@@ -480,10 +469,10 @@
         "frete_rs": 7001.24,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "2.55 km de POSTO SERRANO - SAO CRISTOVAO DO SUL/SC",
-          "data_hora_posicao": "10/12/2026 08:56:29",
-          "lat": -27.303408,
-          "lon": -50.4498128
+          "referencia": "0.6 km de BPM - SÃO FRANCISCO - CURITIBANOS/SC",
+          "data_hora_posicao": "10/12/2026 09:13:52",
+          "lat": -27.291587,
+          "lon": -50.5886973
         },
         "distancia_km": null,
         "proximo": false
@@ -511,10 +500,10 @@
         "frete_rs": 1057.53,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.54 km de MULTI EXPRESS - LAGES/SC",
-          "data_hora_posicao": "10/12/2026 08:50:58",
-          "lat": -27.8334765,
-          "lon": -50.3811886
+          "referencia": "0.25 km de QUEIJO & CIA - CAPAO ALTO/SC",
+          "data_hora_posicao": "10/12/2026 09:12:42",
+          "lat": -28.007808,
+          "lon": -50.54272
         },
         "distancia_km": null,
         "proximo": false
@@ -528,5 +517,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-10T09:02:29"
+  "_gerado_em": "2026-12-10T09:17:33"
 }
