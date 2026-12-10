@@ -13,12 +13,12 @@
         "frete_rs": 1133.77,
         "grupo_origem": "ARR",
         "posicao_raster": {
-          "referencia": "0.16 km de CONCESSIONARIA VOLVO - ICARA/SC",
-          "data_hora_posicao": "10/12/2026 10:00:01",
-          "lat": -28.755367,
-          "lon": -49.2780803
+          "referencia": "0.42 km de CHROMO IND. E COM. DE EMBALAGENS PLASTICAS LTDA - ICARA/SC",
+          "data_hora_posicao": "10/12/2026 10:13:41",
+          "lat": -28.6947461,
+          "lon": -49.3167375
         },
-        "distancia_km": 214.8,
+        "distancia_km": 209.3,
         "proximo": false
       },
       {
@@ -33,12 +33,12 @@
         "frete_rs": 11746.84,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.52 km de POSTO BUFFON 88 - BALNEARIO PICARRAS/SC",
-          "data_hora_posicao": "10/12/2026 09:59:21",
-          "lat": -26.749432,
-          "lon": -48.6944512
+          "referencia": "0.65 km de MEVEPI - CONCESSIONARIA SCANIA - BALNEARIO PICARRAS/SC",
+          "data_hora_posicao": "10/12/2026 10:14:44",
+          "lat": -26.7568208,
+          "lon": -48.688928
         },
-        "distancia_km": 15.6,
+        "distancia_km": 14.9,
         "proximo": true
       }
     ],
@@ -58,24 +58,24 @@
   "RSL": {
     "veiculos": [
       {
-        "manif": "GRU075778-1",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
+        "manif": "CXS002271-3",
+        "origin_unit": "CXS",
+        "origin_city": "CAXIAS DO SUL/RS",
         "dest_unit": "RSL",
         "dest_city": "RIO DO SUL/SC",
-        "placa": "TPJ0A49",
-        "motorista": "EDMILSON MAGERANT DA SILVA",
-        "peso_real_kg": 5968.27,
-        "frete_rs": 9415.44,
-        "grupo_origem": "Guarulhos",
+        "placa": "SXQ8C23",
+        "motorista": "CLAUDIOMIRO TAVARES DA SILVA",
+        "peso_real_kg": 4125.17,
+        "frete_rs": 11223.39,
+        "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "0.02 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "10/12/2026 10:00:15",
-          "lat": -27.2057344,
-          "lon": -49.6490336
+          "referencia": "0.25 km de SAUER-DANFOSS POWER SOLUTIONS IND E COM ELETROHIDRAULICA LTDA - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "10/12/2026 10:15:06",
+          "lat": -29.1489856,
+          "lon": -51.1647808
         },
-        "distancia_km": 0.1,
-        "proximo": true
+        "distancia_km": 262.2,
+        "proximo": false
       },
       {
         "manif": "GRU075780-2",
@@ -89,12 +89,12 @@
         "frete_rs": 20240.15,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.86 km de POSTO JUNINHO BR 116 SUL - CAMPINA GRANDE DO SUL/PR",
-          "data_hora_posicao": "10/12/2026 10:00:26",
-          "lat": -25.1135504,
-          "lon": -48.8536448
+          "referencia": "1.41 km de POSTO TULIO RIO BONITO - CAMPINA GRANDE DO SUL/PR",
+          "data_hora_posicao": "10/12/2026 10:13:57",
+          "lat": -25.2378896,
+          "lon": -48.9068384
         },
-        "distancia_km": 245.9,
+        "distancia_km": 231.1,
         "proximo": false
       },
       {
@@ -124,20 +124,25 @@
         "frete_rs": 2827.04,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.07 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "10/12/2026 09:58:31",
-          "lat": -29.1469024,
-          "lon": -51.1647648
+          "referencia": "0.25 km de SAUER-DANFOSS POWER SOLUTIONS IND E COM ELETROHIDRAULICA LTDA - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "10/12/2026 10:15:06",
+          "lat": -29.1489856,
+          "lon": -51.1647808
         },
-        "distancia_km": 262.0,
+        "distancia_km": 262.2,
         "proximo": false
       }
     ],
     "por_origem": {
+      "Caxias do Sul / Lages": {
+        "peso_kg": 4125.17,
+        "frete_rs": 11223.39,
+        "qtde": 1
+      },
       "Guarulhos": {
-        "peso_kg": 33650.35,
-        "frete_rs": 42075.43000000001,
-        "qtde": 3
+        "peso_kg": 27682.079999999998,
+        "frete_rs": 32659.99,
+        "qtde": 2
       },
       "Porto Alegre": {
         "peso_kg": 2031.45,
@@ -206,10 +211,10 @@
         "frete_rs": 7973.61,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.16 km de CONCESSIONARIA VOLVO - ICARA/SC",
-          "data_hora_posicao": "10/12/2026 10:00:01",
-          "lat": -28.755367,
-          "lon": -49.2780803
+          "referencia": "0.42 km de CHROMO IND. E COM. DE EMBALAGENS PLASTICAS LTDA - ICARA/SC",
+          "data_hora_posicao": "10/12/2026 10:13:41",
+          "lat": -28.6947461,
+          "lon": -49.3167375
         },
         "distancia_km": null,
         "proximo": false
@@ -226,10 +231,10 @@
         "frete_rs": 449.99,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.16 km de CONCESSIONARIA VOLVO - ICARA/SC",
-          "data_hora_posicao": "10/12/2026 10:00:01",
-          "lat": -28.755367,
-          "lon": -49.2780803
+          "referencia": "0.42 km de CHROMO IND. E COM. DE EMBALAGENS PLASTICAS LTDA - ICARA/SC",
+          "data_hora_posicao": "10/12/2026 10:13:41",
+          "lat": -28.6947461,
+          "lon": -49.3167375
         },
         "distancia_km": null,
         "proximo": false
@@ -257,12 +262,12 @@
         "frete_rs": 12062.38,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "2.28 km de POSTO DE GASOLINA BR OÁSIS - PERUIBE/SP",
-          "data_hora_posicao": "10/12/2026 10:00:10",
-          "lat": -24.2709408,
-          "lon": -46.9656992
+          "referencia": "0.67 km de RINCO E MATSUYAMA COMERCIO DE BEB - ITANHAEM/SP",
+          "data_hora_posicao": "10/12/2026 10:14:10",
+          "lat": -24.1921328,
+          "lon": -46.8319584
         },
-        "distancia_km": 102.7,
+        "distancia_km": 88.6,
         "proximo": false
       },
       {
@@ -277,12 +282,12 @@
         "frete_rs": 5247.71,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "2.28 km de POSTO DE GASOLINA BR OÁSIS - PERUIBE/SP",
-          "data_hora_posicao": "10/12/2026 10:00:10",
-          "lat": -24.2709408,
-          "lon": -46.9656992
+          "referencia": "0.67 km de RINCO E MATSUYAMA COMERCIO DE BEB - ITANHAEM/SP",
+          "data_hora_posicao": "10/12/2026 10:14:10",
+          "lat": -24.1921328,
+          "lon": -46.8319584
         },
-        "distancia_km": 102.7,
+        "distancia_km": 88.6,
         "proximo": false
       },
       {
@@ -297,12 +302,12 @@
         "frete_rs": 7960.94,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "2.28 km de POSTO DE GASOLINA BR OÁSIS - PERUIBE/SP",
-          "data_hora_posicao": "10/12/2026 10:00:10",
-          "lat": -24.2709408,
-          "lon": -46.9656992
+          "referencia": "0.67 km de RINCO E MATSUYAMA COMERCIO DE BEB - ITANHAEM/SP",
+          "data_hora_posicao": "10/12/2026 10:14:10",
+          "lat": -24.1921328,
+          "lon": -46.8319584
         },
-        "distancia_km": 102.7,
+        "distancia_km": 88.6,
         "proximo": false
       },
       {
@@ -317,12 +322,12 @@
         "frete_rs": 20195.12,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.12 km de POSTO MONTE CARLO 01 - TIJUCAS DO SUL/PR",
-          "data_hora_posicao": "10/12/2026 09:59:44",
-          "lat": -25.84508,
-          "lon": -49.076976
+          "referencia": "0.04 km de BASE OPERACIONAL DA AUTOPISTA LITORAL SUL (BASE 02) - SAO JOSE DOS PINHAIS/PR",
+          "data_hora_posicao": "10/12/2026 10:13:44",
+          "lat": -25.7500768,
+          "lon": -49.1282272
         },
-        "distancia_km": 373.5,
+        "distancia_km": 370.0,
         "proximo": false
       },
       {
@@ -337,12 +342,12 @@
         "frete_rs": 115.0,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.12 km de POSTO MONTE CARLO 01 - TIJUCAS DO SUL/PR",
-          "data_hora_posicao": "10/12/2026 09:59:44",
-          "lat": -25.84508,
-          "lon": -49.076976
+          "referencia": "0.04 km de BASE OPERACIONAL DA AUTOPISTA LITORAL SUL (BASE 02) - SAO JOSE DOS PINHAIS/PR",
+          "data_hora_posicao": "10/12/2026 10:13:44",
+          "lat": -25.7500768,
+          "lon": -49.1282272
         },
-        "distancia_km": 373.5,
+        "distancia_km": 370.0,
         "proximo": false
       },
       {
@@ -403,10 +408,10 @@
         "frete_rs": 7001.24,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.1 km de SUPERGASBRAS - CURITIBANOS/SC",
-          "data_hora_posicao": "10/12/2026 09:41:47",
-          "lat": -27.3152938,
-          "lon": -50.545108
+          "referencia": "0.21 km de BERNECK - CURITIBANOS/SC",
+          "data_hora_posicao": "10/12/2026 10:06:13",
+          "lat": -27.316736,
+          "lon": -50.5152512
         },
         "distancia_km": null,
         "proximo": false
@@ -434,10 +439,10 @@
         "frete_rs": 1057.53,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.04 km de POSTO FISCAL - PASSO DO SOCORRO - VACARIA/RS",
-          "data_hora_posicao": "10/12/2026 09:59:47",
-          "lat": -28.2659711,
-          "lon": -50.7882676
+          "referencia": "11.24 km de RASIP AGRO PASTORIL S/A - VACARIA/RS",
+          "data_hora_posicao": "10/12/2026 10:11:04",
+          "lat": -28.3790263,
+          "lon": -50.8405451
         },
         "distancia_km": null,
         "proximo": false
@@ -465,12 +470,12 @@
         "frete_rs": 4165.96,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.04 km de POSTO FISCAL - PASSO DO SOCORRO - VACARIA/RS",
-          "data_hora_posicao": "10/12/2026 09:59:47",
-          "lat": -28.2659711,
-          "lon": -50.7882676
+          "referencia": "11.24 km de RASIP AGRO PASTORIL S/A - VACARIA/RS",
+          "data_hora_posicao": "10/12/2026 10:11:04",
+          "lat": -28.3790263,
+          "lon": -50.8405451
         },
-        "distancia_km": 194.8,
+        "distancia_km": 181.5,
         "proximo": false
       }
     ],
@@ -482,5 +487,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-10T10:02:40"
+  "_gerado_em": "2026-12-10T10:17:33"
 }
