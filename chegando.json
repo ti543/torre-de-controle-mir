@@ -1,4 +1,60 @@
 {
+  "ITJ": {
+    "veiculos": [
+      {
+        "manif": "ARR000257-7",
+        "origin_unit": "ARR",
+        "origin_city": "ARARANGUA/SC",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "RDY9A53",
+        "motorista": "ONESIO MARTINS",
+        "peso_real_kg": 812.0,
+        "frete_rs": 1133.77,
+        "grupo_origem": "ARR",
+        "posicao_raster": {
+          "referencia": "0.98 km de BENOIT ELETRODOMESTICOS LTDA - ARARANGUA/SC",
+          "data_hora_posicao": "10/12/2026 09:30:09",
+          "lat": -28.9631225,
+          "lon": -49.5192355
+        },
+        "distancia_km": 243.8,
+        "proximo": false
+      },
+      {
+        "manif": "GRU075779-9",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "SXQ3J83",
+        "motorista": "VOLMIR ANTONIO SANDER",
+        "peso_real_kg": 14519.77,
+        "frete_rs": 11746.84,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "0.02 km de POSTO RUSSI ARAQUARI - ARAQUARI/SC",
+          "data_hora_posicao": "10/12/2026 09:28:44",
+          "lat": -26.5539728,
+          "lon": -48.7196896
+        },
+        "distancia_km": 37.1,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "ARR": {
+        "peso_kg": 812.0,
+        "frete_rs": 1133.77,
+        "qtde": 1
+      },
+      "Guarulhos": {
+        "peso_kg": 14519.77,
+        "frete_rs": 11746.84,
+        "qtde": 1
+      }
+    }
+  },
   "RSL": {
     "veiculos": [
       {
@@ -13,12 +69,12 @@
         "frete_rs": 9415.44,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "3.56 km de POSTO SCUSSEL - IBIRAMA/SC",
-          "data_hora_posicao": "10/12/2026 09:10:31",
-          "lat": -27.0920928,
-          "lon": -49.5211968
+          "referencia": "0.02 km de POSTO RUSSI - LONTRAS/SC",
+          "data_hora_posicao": "10/12/2026 09:29:13",
+          "lat": -27.135792,
+          "lon": -49.5435872
         },
-        "distancia_km": 18.0,
+        "distancia_km": 13.1,
         "proximo": true
       },
       {
@@ -33,12 +89,12 @@
         "frete_rs": 20240.15,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.38 km de POSTO GIOVANELA - BARRA DO TURVO/SP",
-          "data_hora_posicao": "10/12/2026 09:09:16",
-          "lat": -24.9830912,
-          "lon": -48.5068288
+          "referencia": "0.05 km de RESTAURANTE E LANCHONETE BANDEIRA - CAMPINA GRANDE DO SUL/PR",
+          "data_hora_posicao": "10/12/2026 09:29:57",
+          "lat": -25.0967712,
+          "lon": -48.6604128
         },
-        "distancia_km": 272.3,
+        "distancia_km": 254.5,
         "proximo": false
       },
       {
@@ -69,7 +125,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.07 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "10/12/2026 09:14:31",
+          "data_hora_posicao": "10/12/2026 09:28:31",
           "lat": -29.1469024,
           "lon": -51.1647648
         },
@@ -87,52 +143,6 @@
         "peso_kg": 2031.45,
         "frete_rs": 2827.04,
         "qtde": 1
-      }
-    }
-  },
-  "ITJ": {
-    "veiculos": [
-      {
-        "manif": "GRU075779-9",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "SXQ3J83",
-        "motorista": "VOLMIR ANTONIO SANDER",
-        "peso_real_kg": 14519.77,
-        "frete_rs": 11746.84,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.02 km de POSTO RUSSI ARAQUARI - ARAQUARI/SC",
-          "data_hora_posicao": "10/12/2026 09:14:44",
-          "lat": -26.5539728,
-          "lon": -48.7196896
-        },
-        "distancia_km": 37.1,
-        "proximo": false
-      },
-      {
-        "manif": "GRU075783-7",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "RKX5I33",
-        "motorista": "REGINALDO ALAN ROHWEDER",
-        "peso_real_kg": 9963.91,
-        "frete_rs": 13811.12,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Guarulhos": {
-        "peso_kg": 24483.68,
-        "frete_rs": 25557.96,
-        "qtde": 2
       }
     }
   },
@@ -197,7 +207,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "10/12/2026 09:13:40",
+          "data_hora_posicao": "10/12/2026 09:29:40",
           "lat": -29.983392,
           "lon": -51.1866368
         },
@@ -217,7 +227,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "10/12/2026 09:13:40",
+          "data_hora_posicao": "10/12/2026 09:29:40",
           "lat": -29.983392,
           "lon": -51.1866368
         },
@@ -236,12 +246,12 @@
         "frete_rs": 4165.96,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.25 km de QUEIJO & CIA - CAPAO ALTO/SC",
-          "data_hora_posicao": "10/12/2026 09:12:42",
-          "lat": -28.007808,
-          "lon": -50.54272
+          "referencia": "10.24 km de PRF - CAPÃO ALTO/SC - CAPAO ALTO/SC",
+          "data_hora_posicao": "10/12/2026 09:27:40",
+          "lat": -28.1086208,
+          "lon": -50.6193152
         },
-        "distancia_km": 228.4,
+        "distancia_km": 215.6,
         "proximo": false
       }
     ],
@@ -272,10 +282,10 @@
         "frete_rs": 7973.61,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.3 km de POSTO IRMÃO DA ESTRADA (SIMON) - ARARANGUA/SC",
-          "data_hora_posicao": "10/12/2026 09:14:31",
-          "lat": -28.975174,
-          "lon": -49.533168
+          "referencia": "0.98 km de BENOIT ELETRODOMESTICOS LTDA - ARARANGUA/SC",
+          "data_hora_posicao": "10/12/2026 09:30:09",
+          "lat": -28.9631225,
+          "lon": -49.5192355
         },
         "distancia_km": null,
         "proximo": false
@@ -292,10 +302,10 @@
         "frete_rs": 449.99,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.3 km de POSTO IRMÃO DA ESTRADA (SIMON) - ARARANGUA/SC",
-          "data_hora_posicao": "10/12/2026 09:14:31",
-          "lat": -28.975174,
-          "lon": -49.533168
+          "referencia": "0.98 km de BENOIT ELETRODOMESTICOS LTDA - ARARANGUA/SC",
+          "data_hora_posicao": "10/12/2026 09:30:09",
+          "lat": -28.9631225,
+          "lon": -49.5192355
         },
         "distancia_km": null,
         "proximo": false
@@ -323,12 +333,12 @@
         "frete_rs": 12062.38,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.36 km de CARAVAGGIO GRILL - MIRACATU/SP",
-          "data_hora_posicao": "10/12/2026 09:14:10",
-          "lat": -24.270424,
-          "lon": -47.4004736
+          "referencia": "4.08 km de BARÃO COMERCIO DE CARNES LITORAL - PEDRO DE TOLEDO/SP",
+          "data_hora_posicao": "10/12/2026 09:27:39",
+          "lat": -24.2692368,
+          "lon": -47.2848128
         },
-        "distancia_km": 130.4,
+        "distancia_km": 122.0,
         "proximo": false
       },
       {
@@ -343,12 +353,12 @@
         "frete_rs": 5247.71,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.36 km de CARAVAGGIO GRILL - MIRACATU/SP",
-          "data_hora_posicao": "10/12/2026 09:14:10",
-          "lat": -24.270424,
-          "lon": -47.4004736
+          "referencia": "4.08 km de BARÃO COMERCIO DE CARNES LITORAL - PEDRO DE TOLEDO/SP",
+          "data_hora_posicao": "10/12/2026 09:27:39",
+          "lat": -24.2692368,
+          "lon": -47.2848128
         },
-        "distancia_km": 130.4,
+        "distancia_km": 122.0,
         "proximo": false
       },
       {
@@ -363,12 +373,12 @@
         "frete_rs": 7960.94,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.36 km de CARAVAGGIO GRILL - MIRACATU/SP",
-          "data_hora_posicao": "10/12/2026 09:14:10",
-          "lat": -24.270424,
-          "lon": -47.4004736
+          "referencia": "4.08 km de BARÃO COMERCIO DE CARNES LITORAL - PEDRO DE TOLEDO/SP",
+          "data_hora_posicao": "10/12/2026 09:27:39",
+          "lat": -24.2692368,
+          "lon": -47.2848128
         },
-        "distancia_km": 130.4,
+        "distancia_km": 122.0,
         "proximo": false
       },
       {
@@ -383,12 +393,12 @@
         "frete_rs": 20195.12,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.2 km de BANCA DA PEDRA - GARUVA/SC",
-          "data_hora_posicao": "10/12/2026 09:13:44",
-          "lat": -26.0093968,
-          "lon": -48.8641696
+          "referencia": "0.37 km de RESTAURANTE COSTELÃO DO GAUCHO - GUARATUBA/PR",
+          "data_hora_posicao": "10/12/2026 09:29:44",
+          "lat": -25.8953648,
+          "lon": -48.9300928
         },
-        "distancia_km": 372.2,
+        "distancia_km": 367.2,
         "proximo": false
       },
       {
@@ -403,12 +413,12 @@
         "frete_rs": 115.0,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.2 km de BANCA DA PEDRA - GARUVA/SC",
-          "data_hora_posicao": "10/12/2026 09:13:44",
-          "lat": -26.0093968,
-          "lon": -48.8641696
+          "referencia": "0.37 km de RESTAURANTE COSTELÃO DO GAUCHO - GUARATUBA/PR",
+          "data_hora_posicao": "10/12/2026 09:29:44",
+          "lat": -25.8953648,
+          "lon": -48.9300928
         },
-        "distancia_km": 372.2,
+        "distancia_km": 367.2,
         "proximo": false
       },
       {
@@ -469,10 +479,10 @@
         "frete_rs": 7001.24,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.6 km de BPM - SÃO FRANCISCO - CURITIBANOS/SC",
-          "data_hora_posicao": "10/12/2026 09:13:52",
-          "lat": -27.291587,
-          "lon": -50.5886973
+          "referencia": "0.62 km de BPM - SÃO FRANCISCO - CURITIBANOS/SC",
+          "data_hora_posicao": "10/12/2026 09:29:47",
+          "lat": -27.2918573,
+          "lon": -50.588777
         },
         "distancia_km": null,
         "proximo": false
@@ -500,10 +510,10 @@
         "frete_rs": 1057.53,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.25 km de QUEIJO & CIA - CAPAO ALTO/SC",
-          "data_hora_posicao": "10/12/2026 09:12:42",
-          "lat": -28.007808,
-          "lon": -50.54272
+          "referencia": "10.24 km de PRF - CAPÃO ALTO/SC - CAPAO ALTO/SC",
+          "data_hora_posicao": "10/12/2026 09:27:40",
+          "lat": -28.1086208,
+          "lon": -50.6193152
         },
         "distancia_km": null,
         "proximo": false
@@ -517,5 +527,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-10T09:17:33"
+  "_gerado_em": "2026-12-10T09:32:28"
 }
