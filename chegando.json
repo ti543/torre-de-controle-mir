@@ -13,12 +13,12 @@
         "frete_rs": 1133.77,
         "grupo_origem": "ARR",
         "posicao_raster": {
-          "referencia": "0.07 km de POSTO TREVO SUL BR - TUBARAO/SC",
-          "data_hora_posicao": "10/12/2026 13:59:11",
-          "lat": -28.507246,
-          "lon": -49.0491445
+          "referencia": "0.93 km de ZANOTTO DIESEL TRUCK - TUBARAO/SC",
+          "data_hora_posicao": "10/12/2026 14:14:58",
+          "lat": -28.4978913,
+          "lon": -49.0331798
         },
-        "distancia_km": 183.0,
+        "distancia_km": 181.7,
         "proximo": false
       },
       {
@@ -33,12 +33,12 @@
         "frete_rs": 2304.51,
         "grupo_origem": "CRC",
         "posicao_raster": {
-          "referencia": "0.07 km de POSTO TREVO SUL BR - TUBARAO/SC",
-          "data_hora_posicao": "10/12/2026 13:59:11",
-          "lat": -28.507246,
-          "lon": -49.0491445
+          "referencia": "0.93 km de ZANOTTO DIESEL TRUCK - TUBARAO/SC",
+          "data_hora_posicao": "10/12/2026 14:14:58",
+          "lat": -28.4978913,
+          "lon": -49.0331798
         },
-        "distancia_km": 183.0,
+        "distancia_km": 181.7,
         "proximo": false
       },
       {
@@ -54,7 +54,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "10/12/2026 13:58:44",
+          "data_hora_posicao": "10/12/2026 14:14:44",
           "lat": -26.8875968,
           "lon": -48.7206752
         },
@@ -94,12 +94,12 @@
         "frete_rs": 11223.39,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "5.91 km de 1ªCIA/2ºPEL/4ºGP - 4º GRUPO - CAPAO ALTO/SC",
-          "data_hora_posicao": "10/12/2026 13:58:42",
-          "lat": -27.924352,
-          "lon": -50.4534016
+          "referencia": "0.18 km de COMERCIAL GERDAU LTDA - LAGES/SC",
+          "data_hora_posicao": "10/12/2026 14:14:43",
+          "lat": -27.8190432,
+          "lon": -50.3620832
         },
-        "distancia_km": 112.5,
+        "distancia_km": 97.9,
         "proximo": false
       },
       {
@@ -114,27 +114,12 @@
         "frete_rs": 20240.15,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.09 km de POSTO RICHTER - JOINVILLE/SC",
-          "data_hora_posicao": "10/12/2026 13:59:57",
-          "lat": -26.1787968,
-          "lon": -48.9088352
+          "referencia": "0.68 km de MAKRO ATACADISTA S/A - JOINVILLE/SC",
+          "data_hora_posicao": "10/12/2026 14:13:57",
+          "lat": -26.311016,
+          "lon": -48.8766336
         },
-        "distancia_km": 135.9,
-        "proximo": false
-      },
-      {
-        "manif": "GRU075787-0",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "DCU9H14",
-        "motorista": "ADALBERTO KICH",
-        "peso_real_kg": 7893.71,
-        "frete_rs": 12419.84,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": null,
-        "distancia_km": null,
+        "distancia_km": 125.7,
         "proximo": false
       },
       {
@@ -149,12 +134,12 @@
         "frete_rs": 2827.04,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "5.91 km de 1ªCIA/2ºPEL/4ºGP - 4º GRUPO - CAPAO ALTO/SC",
-          "data_hora_posicao": "10/12/2026 13:58:42",
-          "lat": -27.924352,
-          "lon": -50.4534016
+          "referencia": "0.18 km de COMERCIAL GERDAU LTDA - LAGES/SC",
+          "data_hora_posicao": "10/12/2026 14:14:43",
+          "lat": -27.8190432,
+          "lon": -50.3620832
         },
-        "distancia_km": 112.5,
+        "distancia_km": 97.9,
         "proximo": false
       }
     ],
@@ -165,9 +150,9 @@
         "qtde": 1
       },
       "Guarulhos": {
-        "peso_kg": 27682.079999999998,
-        "frete_rs": 32659.99,
-        "qtde": 2
+        "peso_kg": 19788.37,
+        "frete_rs": 20240.15,
+        "qtde": 1
       },
       "Porto Alegre": {
         "peso_kg": 2031.45,
@@ -192,32 +177,12 @@
         "posicao_raster": null,
         "distancia_km": null,
         "proximo": false
-      },
-      {
-        "manif": "RSL044928-8",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "TBO",
-        "dest_city": "TIMBO/SC",
-        "placa": "MBR6B68",
-        "motorista": "VALDINEI PINHEIRO",
-        "peso_real_kg": 2189.34,
-        "frete_rs": 775.26,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
       }
     ],
     "por_origem": {
       "Guarulhos": {
         "peso_kg": 2160.03,
         "frete_rs": 5940.13,
-        "qtde": 1
-      },
-      "Rio do Sul": {
-        "peso_kg": 2189.34,
-        "frete_rs": 775.26,
         "qtde": 1
       }
     }
@@ -236,10 +201,10 @@
         "frete_rs": 7001.24,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.26 km de POSTO FALCÃO - CAMPOS NOVOS/SC",
-          "data_hora_posicao": "10/12/2026 13:59:17",
-          "lat": -27.395771,
-          "lon": -51.2223265
+          "referencia": "2.98 km de BRF UNIDADE DE CAMPOS NOVOS - CAMPOS NOVOS/SC",
+          "data_hora_posicao": "10/12/2026 14:13:36",
+          "lat": -27.3577378,
+          "lon": -51.330654
         },
         "distancia_km": null,
         "proximo": false
@@ -267,12 +232,12 @@
         "frete_rs": 20195.12,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "3.2 km de POSTO GIOVANELA - BARRA DO TURVO/SP",
-          "data_hora_posicao": "10/12/2026 13:59:39",
-          "lat": -24.966656,
-          "lon": -48.4763648
+          "referencia": "0.14 km de PEDAGIO BARRA DO TURVO - BARRA DO TURVO/SP",
+          "data_hora_posicao": "10/12/2026 14:13:18",
+          "lat": -24.9651968,
+          "lon": -48.4112896
         },
-        "distancia_km": 263.4,
+        "distancia_km": 258.2,
         "proximo": false
       },
       {
@@ -287,12 +252,12 @@
         "frete_rs": 115.0,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "3.2 km de POSTO GIOVANELA - BARRA DO TURVO/SP",
-          "data_hora_posicao": "10/12/2026 13:59:39",
-          "lat": -24.966656,
-          "lon": -48.4763648
+          "referencia": "0.14 km de PEDAGIO BARRA DO TURVO - BARRA DO TURVO/SP",
+          "data_hora_posicao": "10/12/2026 14:13:18",
+          "lat": -24.9651968,
+          "lon": -48.4112896
         },
-        "distancia_km": 263.4,
+        "distancia_km": 258.2,
         "proximo": false
       }
     ],
@@ -318,12 +283,12 @@
         "frete_rs": 4165.96,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.17 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "10/12/2026 13:58:58",
-          "lat": -29.1478646,
-          "lon": -51.164802
+          "referencia": "0.19 km de BEMAUTOPERASRAXIAS - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "10/12/2026 14:14:39",
+          "lat": -29.1493101,
+          "lon": -51.1803055
         },
-        "distancia_km": 92.9,
+        "distancia_km": 92.7,
         "proximo": false
       }
     ],
@@ -335,5 +300,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-10T14:02:42"
+  "_gerado_em": "2026-12-10T14:17:42"
 }
