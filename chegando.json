@@ -14,7 +14,7 @@
         "grupo_origem": "ARR",
         "posicao_raster": {
           "referencia": "0.01 km de EXPRESSO LEOMAR - TUBARÃO/SC (TUB) - TUBARAO/SC",
-          "data_hora_posicao": "11/12/2026 14:14:12",
+          "data_hora_posicao": "11/12/2026 14:30:12",
           "lat": -28.4687025,
           "lon": -49.018905
         },
@@ -22,24 +22,24 @@
         "proximo": false
       },
       {
-        "manif": "GRU075837-0",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
+        "manif": "FLN000147-3",
+        "origin_unit": "FLN",
+        "origin_city": "PALHOCA/SC",
         "dest_unit": "ITJ",
         "dest_city": "ITAJAI/SC",
-        "placa": "SXM8A25",
-        "motorista": "CLAUDIOMIRO CORREA",
-        "peso_real_kg": 6899.64,
-        "frete_rs": 12065.8,
-        "grupo_origem": "Guarulhos",
+        "placa": "RDW1H87",
+        "motorista": "RHUAN RODRIGO ROMAN",
+        "peso_real_kg": 675.36,
+        "frete_rs": 830.38,
+        "grupo_origem": "FLN",
         "posicao_raster": {
-          "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "11/12/2026 14:16:10",
-          "lat": -26.8876448,
-          "lon": -48.720704
+          "referencia": "2.36 km de POSTO SHELL - PALHOCA - PALHOCA/SC",
+          "data_hora_posicao": "11/12/2026 14:29:49",
+          "lat": -27.6675596,
+          "lon": -48.7154543
         },
-        "distancia_km": 0.0,
-        "proximo": true
+        "distancia_km": 86.7,
+        "proximo": false
       },
       {
         "manif": "POA016380-5",
@@ -54,7 +54,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "11/12/2026 14:15:40",
+          "data_hora_posicao": "11/12/2026 14:29:40",
           "lat": -26.8875552,
           "lon": -48.7207296
         },
@@ -74,12 +74,32 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "11/12/2026 14:15:40",
+          "data_hora_posicao": "11/12/2026 14:29:40",
           "lat": -26.8875552,
           "lon": -48.7207296
         },
         "distancia_km": 0.0,
         "proximo": true
+      },
+      {
+        "manif": "TUB000431-6",
+        "origin_unit": "TUB",
+        "origin_city": "TUBARAO/SC",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "RDY9A53",
+        "motorista": "ONESIO MARTINS",
+        "peso_real_kg": 2343.67,
+        "frete_rs": 3869.9,
+        "grupo_origem": "TUB",
+        "posicao_raster": {
+          "referencia": "0.01 km de EXPRESSO LEOMAR - TUBARÃO/SC (TUB) - TUBARAO/SC",
+          "data_hora_posicao": "11/12/2026 14:30:12",
+          "lat": -28.4687025,
+          "lon": -49.018905
+        },
+        "distancia_km": 178.3,
+        "proximo": false
       }
     ],
     "por_origem": {
@@ -88,15 +108,20 @@
         "frete_rs": 115.01,
         "qtde": 1
       },
-      "Guarulhos": {
-        "peso_kg": 6899.64,
-        "frete_rs": 12065.8,
+      "FLN": {
+        "peso_kg": 675.36,
+        "frete_rs": 830.38,
         "qtde": 1
       },
       "Porto Alegre": {
         "peso_kg": 5942.72,
         "frete_rs": 7604.15,
         "qtde": 2
+      },
+      "TUB": {
+        "peso_kg": 2343.67,
+        "frete_rs": 3869.9,
+        "qtde": 1
       }
     }
   },
@@ -114,12 +139,12 @@
         "frete_rs": 13216.22,
         "grupo_origem": "Campinas",
         "posicao_raster": {
-          "referencia": "1.56 km de POSTO COLIBRIS - LONTRAS/SC",
-          "data_hora_posicao": "11/12/2026 14:15:20",
-          "lat": -27.1692128,
-          "lon": -49.5632672
+          "referencia": "0.32 km de CONCESSIONARIA IVECO - RIO DO SUL/SC",
+          "data_hora_posicao": "11/12/2026 14:29:20",
+          "lat": -27.205008,
+          "lon": -49.6414464
         },
-        "distancia_km": 9.5,
+        "distancia_km": 0.8,
         "proximo": true
       },
       {
@@ -135,7 +160,7 @@
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
           "referencia": "0.56 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "11/12/2026 14:15:27",
+          "data_hora_posicao": "11/12/2026 14:29:27",
           "lat": -27.8239333333333,
           "lon": -50.3629166666667
         },
@@ -154,10 +179,10 @@
         "frete_rs": 1271.77,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "11/12/2026 14:16:10",
-          "lat": -26.8876448,
-          "lon": -48.720704
+          "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "11/12/2026 14:30:10",
+          "lat": -26.887712,
+          "lon": -48.7207424
         },
         "distancia_km": 98.6,
         "proximo": false
@@ -174,12 +199,12 @@
         "frete_rs": 346.01,
         "grupo_origem": "JCB",
         "posicao_raster": {
-          "referencia": "3.28 km de BATISTELLA INDUSTRIA E COMERCIO LTDA - RIO NEGRINHO/SC",
-          "data_hora_posicao": "11/12/2026 14:15:13",
-          "lat": -26.2220544,
-          "lon": -49.607552
+          "referencia": "3.08 km de BATISTELLA INDUSTRIA E COMERCIO LTDA - RIO NEGRINHO/SC",
+          "data_hora_posicao": "11/12/2026 14:25:31",
+          "lat": -26.2230784,
+          "lon": -49.6056576
         },
-        "distancia_km": 109.5,
+        "distancia_km": 109.4,
         "proximo": false
       },
       {
@@ -195,7 +220,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.56 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "11/12/2026 14:15:27",
+          "data_hora_posicao": "11/12/2026 14:29:27",
           "lat": -27.8239333333333,
           "lon": -50.3629166666667
         },
@@ -245,10 +270,10 @@
         "frete_rs": 9111.61,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "11/12/2026 14:16:10",
-          "lat": -26.8876448,
-          "lon": -48.720704
+          "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "11/12/2026 14:30:10",
+          "lat": -26.887712,
+          "lon": -48.7207424
         },
         "distancia_km": null,
         "proximo": false
@@ -276,12 +301,12 @@
         "frete_rs": 16991.9,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.06 km de ENCAIXE EMPRESA DE TRANSPORTE LTDA (CUMBICA) - GUARULHOS/SP",
-          "data_hora_posicao": "11/12/2026 14:15:04",
-          "lat": -23.4564112,
-          "lon": -46.4734304
+          "referencia": "0.02 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "11/12/2026 14:28:48",
+          "lat": -23.4706976,
+          "lon": -46.4622688
         },
-        "distancia_km": 1.9,
+        "distancia_km": 0.0,
         "proximo": true
       },
       {
@@ -296,12 +321,12 @@
         "frete_rs": 18028.55,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.26 km de ESTACIONAMENTO PARA CAMINHÕES E CARRETAS ESPLENDOR - SAO PAULO/SP",
-          "data_hora_posicao": "11/12/2026 14:14:44",
-          "lat": -23.574,
-          "lon": -46.4453056
+          "referencia": "0.61 km de DALLA VALLE TRANSPORTES - SAO PAULO/SP",
+          "data_hora_posicao": "11/12/2026 14:30:20",
+          "lat": -23.5071888,
+          "lon": -46.456192
         },
-        "distancia_km": 11.6,
+        "distancia_km": 4.1,
         "proximo": true
       },
       {
@@ -316,12 +341,12 @@
         "frete_rs": 6637.99,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.26 km de ESTACIONAMENTO PARA CAMINHÕES E CARRETAS ESPLENDOR - SAO PAULO/SP",
-          "data_hora_posicao": "11/12/2026 14:14:44",
-          "lat": -23.574,
-          "lon": -46.4453056
+          "referencia": "0.61 km de DALLA VALLE TRANSPORTES - SAO PAULO/SP",
+          "data_hora_posicao": "11/12/2026 14:30:20",
+          "lat": -23.5071888,
+          "lon": -46.456192
         },
-        "distancia_km": 11.6,
+        "distancia_km": 4.1,
         "proximo": true
       },
       {
@@ -336,12 +361,12 @@
         "frete_rs": 8500.02,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.33 km de ANDORINHAS (LIVRARIA SPO) - SAO PAULO/SP",
-          "data_hora_posicao": "11/12/2026 14:15:40",
-          "lat": -23.5179536,
-          "lon": -46.6500864
+          "referencia": "0.17 km de ESTACIONAMENTO  - COOPARK - SAO PAULO/SP",
+          "data_hora_posicao": "11/12/2026 14:29:40",
+          "lat": -23.5200608,
+          "lon": -46.6166368
         },
-        "distancia_km": 19.9,
+        "distancia_km": 16.7,
         "proximo": true
       },
       {
@@ -356,12 +381,12 @@
         "frete_rs": 11996.52,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.33 km de ANDORINHAS (LIVRARIA SPO) - SAO PAULO/SP",
-          "data_hora_posicao": "11/12/2026 14:15:40",
-          "lat": -23.5179536,
-          "lon": -46.6500864
+          "referencia": "0.17 km de ESTACIONAMENTO  - COOPARK - SAO PAULO/SP",
+          "data_hora_posicao": "11/12/2026 14:29:40",
+          "lat": -23.5200608,
+          "lon": -46.6166368
         },
-        "distancia_km": 19.9,
+        "distancia_km": 16.7,
         "proximo": true
       },
       {
@@ -376,28 +401,13 @@
         "frete_rs": 255.95,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.33 km de ANDORINHAS (LIVRARIA SPO) - SAO PAULO/SP",
-          "data_hora_posicao": "11/12/2026 14:15:40",
-          "lat": -23.5179536,
-          "lon": -46.6500864
+          "referencia": "0.17 km de ESTACIONAMENTO  - COOPARK - SAO PAULO/SP",
+          "data_hora_posicao": "11/12/2026 14:29:40",
+          "lat": -23.5200608,
+          "lon": -46.6166368
         },
-        "distancia_km": 19.9,
+        "distancia_km": 16.7,
         "proximo": true
-      },
-      {
-        "manif": "TBO016684-7",
-        "origin_unit": "TBO",
-        "origin_city": "TIMBO/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "RKX5I33",
-        "motorista": "REGINALDO ALAN ROHWEDER",
-        "peso_real_kg": 15540.99,
-        "frete_rs": 21263.09,
-        "grupo_origem": "Timbó",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
       }
     ],
     "por_origem": {
@@ -410,11 +420,6 @@
         "peso_kg": 20320.8,
         "frete_rs": 12252.470000000001,
         "qtde": 2
-      },
-      "Timbó": {
-        "peso_kg": 15540.99,
-        "frete_rs": 21263.09,
-        "qtde": 1
       }
     }
   },
@@ -433,7 +438,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.01 km de EXPRESSO LEOMAR - TUBARÃO/SC (TUB) - TUBARAO/SC",
-          "data_hora_posicao": "11/12/2026 14:14:12",
+          "data_hora_posicao": "11/12/2026 14:30:12",
           "lat": -28.4687025,
           "lon": -49.018905
         },
@@ -446,57 +451,6 @@
         "peso_kg": 973.0,
         "frete_rs": 960.2,
         "qtde": 1
-      }
-    }
-  },
-  "FLN": {
-    "veiculos": [
-      {
-        "manif": "ITJ024409-1",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "FLN",
-        "dest_city": "PALHOCA/SC",
-        "placa": "RDW1H87",
-        "motorista": "RHUAN RODRIGO ROMAN",
-        "peso_real_kg": 5392.81,
-        "frete_rs": 5623.78,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.94 km de POSTOS GALO ARIRIÚ - PALHOCA/SC",
-          "data_hora_posicao": "11/12/2026 14:16:17",
-          "lat": -27.6744948,
-          "lon": -48.6979651
-        },
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "ITJ024410-4",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "FLN",
-        "dest_city": "PALHOCA/SC",
-        "placa": "RDW1H87",
-        "motorista": "RHUAN RODRIGO ROMAN",
-        "peso_real_kg": 38.16,
-        "frete_rs": 79.21,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.94 km de POSTOS GALO ARIRIÚ - PALHOCA/SC",
-          "data_hora_posicao": "11/12/2026 14:16:17",
-          "lat": -27.6744948,
-          "lon": -48.6979651
-        },
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Itajaí": {
-        "peso_kg": 5430.97,
-        "frete_rs": 5702.99,
-        "qtde": 2
       }
     }
   },
@@ -515,7 +469,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.56 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "11/12/2026 14:15:27",
+          "data_hora_posicao": "11/12/2026 14:29:27",
           "lat": -27.8239333333333,
           "lon": -50.3629166666667
         },
@@ -531,5 +485,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-11T14:18:42"
+  "_gerado_em": "2026-12-11T14:32:34"
 }
