@@ -1,81 +1,51 @@
 {
-  "ITJ": {
+  "GRU": {
     "veiculos": [
       {
-        "manif": "ARR000258-5",
-        "origin_unit": "ARR",
-        "origin_city": "ARARANGUA/SC",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "RDY9A53",
-        "motorista": "ONESIO MARTINS",
-        "peso_real_kg": 15.0,
-        "frete_rs": 115.01,
-        "grupo_origem": "ARR",
+        "manif": "CMP010558-9",
+        "origin_unit": "CMP",
+        "origin_city": "CAMPINAS/SP",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "QIV0I77",
+        "motorista": "MATEUS CARDOSO CHAVES",
+        "peso_real_kg": 8010.15,
+        "frete_rs": 8816.94,
+        "grupo_origem": "Campinas",
         "posicao_raster": {
-          "referencia": "0.06 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "11/12/2026 18:59:45",
-          "lat": -26.8877351,
-          "lon": -48.7206123
+          "referencia": "1.06 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
+          "data_hora_posicao": "11/12/2026 19:14:01",
+          "lat": -22.846935,
+          "lon": -47.1246983333333
         },
-        "distancia_km": 0.1,
-        "proximo": true
-      },
-      {
-        "manif": "FLN000147-3",
-        "origin_unit": "FLN",
-        "origin_city": "PALHOCA/SC",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "RDW1H87",
-        "motorista": "RHUAN RODRIGO ROMAN",
-        "peso_real_kg": 675.36,
-        "frete_rs": 830.38,
-        "grupo_origem": "FLN",
-        "posicao_raster": {
-          "referencia": "0.73 km de HIPERMERCADO KOCH - BRUSQUE/SC",
-          "data_hora_posicao": "11/12/2026 19:00:16",
-          "lat": -27.0963875,
-          "lon": -48.930773
-        },
-        "distancia_km": 31.2,
+        "distancia_km": 96.9,
         "proximo": false
       },
       {
-        "manif": "TUB000431-6",
-        "origin_unit": "TUB",
-        "origin_city": "TUBARAO/SC",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "RDY9A53",
-        "motorista": "ONESIO MARTINS",
-        "peso_real_kg": 2343.67,
-        "frete_rs": 3869.9,
-        "grupo_origem": "TUB",
-        "posicao_raster": {
-          "referencia": "0.06 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "11/12/2026 18:59:45",
-          "lat": -26.8877351,
-          "lon": -48.7206123
-        },
-        "distancia_km": 0.1,
-        "proximo": true
+        "manif": "ITJ024414-7",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "TQB5B04",
+        "motorista": "FABIANO FISCHER",
+        "peso_real_kg": 14366.54,
+        "frete_rs": 16173.78,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
       }
     ],
     "por_origem": {
-      "ARR": {
-        "peso_kg": 15.0,
-        "frete_rs": 115.01,
+      "Campinas": {
+        "peso_kg": 8010.15,
+        "frete_rs": 8816.94,
         "qtde": 1
       },
-      "FLN": {
-        "peso_kg": 675.36,
-        "frete_rs": 830.38,
-        "qtde": 1
-      },
-      "TUB": {
-        "peso_kg": 2343.67,
-        "frete_rs": 3869.9,
+      "Itajaí": {
+        "peso_kg": 14366.54,
+        "frete_rs": 16173.78,
         "qtde": 1
       }
     }
@@ -94,12 +64,32 @@
         "frete_rs": 4258.37,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "1.15 km de FAZENDA CERRO VERDE - SAO CRISTOVAO DO SUL/SC",
-          "data_hora_posicao": "11/12/2026 18:59:36",
-          "lat": -27.3104,
-          "lon": -50.3103466666667
+          "referencia": "3.46 km de SABOR DA SERRA - SAO CRISTOVAO DO SUL/SC",
+          "data_hora_posicao": "11/12/2026 19:09:50",
+          "lat": -27.2917066666667,
+          "lon": -50.2037333333333
         },
-        "distancia_km": 66.3,
+        "distancia_km": 55.6,
+        "proximo": false
+      },
+      {
+        "manif": "CXS002273-0",
+        "origin_unit": "CXS",
+        "origin_city": "CAXIAS DO SUL/RS",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "REB7J30",
+        "motorista": "ANDERSON LUIS COSTA RAMOS",
+        "peso_real_kg": 1856.47,
+        "frete_rs": 4860.32,
+        "grupo_origem": "Caxias do Sul / Lages",
+        "posicao_raster": {
+          "referencia": "0.05 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "11/12/2026 19:14:50",
+          "lat": -29.1467456,
+          "lon": -51.164768
+        },
+        "distancia_km": 261.9,
         "proximo": false
       },
       {
@@ -115,7 +105,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.08 km de FILIAL MIRIN - TIMBO/SC",
-          "data_hora_posicao": "11/12/2026 19:00:10",
+          "data_hora_posicao": "11/12/2026 19:14:10",
           "lat": -26.8424096,
           "lon": -49.272384
         },
@@ -135,7 +125,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.04 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "11/12/2026 19:00:16",
+          "data_hora_posicao": "11/12/2026 19:14:16",
           "lat": -23.4705488,
           "lon": -46.462464
         },
@@ -154,12 +144,12 @@
         "frete_rs": 346.01,
         "grupo_origem": "JCB",
         "posicao_raster": {
-          "referencia": "1.27 km de 7ªRPM/GEIN/2ªCIA/1ºPEL - 1º PELOTÃO - POMERODE/SC",
-          "data_hora_posicao": "11/12/2026 18:57:38",
-          "lat": -26.7310406,
-          "lon": -49.1890956
+          "referencia": "1.97 km de 7ªRPM/GEIN/2ªCIA 2ª COMPANHIA - TIMBO/SC",
+          "data_hora_posicao": "11/12/2026 19:13:45",
+          "lat": -26.8239201,
+          "lon": -49.2564353
         },
-        "distancia_km": 69.8,
+        "distancia_km": 57.6,
         "proximo": false
       },
       {
@@ -175,7 +165,7 @@
         "grupo_origem": "JCB",
         "posicao_raster": {
           "referencia": "0.34 km de CULTIVAR INSUMOS AGRÍCOLAS - CURITIBANOS/SC",
-          "data_hora_posicao": "11/12/2026 18:54:06",
+          "data_hora_posicao": "11/12/2026 19:01:51",
           "lat": -27.3115466666667,
           "lon": -50.58144
         },
@@ -194,12 +184,12 @@
         "frete_rs": 2857.48,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "1.15 km de FAZENDA CERRO VERDE - SAO CRISTOVAO DO SUL/SC",
-          "data_hora_posicao": "11/12/2026 18:59:36",
-          "lat": -27.3104,
-          "lon": -50.3103466666667
+          "referencia": "3.46 km de SABOR DA SERRA - SAO CRISTOVAO DO SUL/SC",
+          "data_hora_posicao": "11/12/2026 19:09:50",
+          "lat": -27.2917066666667,
+          "lon": -50.2037333333333
         },
-        "distancia_km": 66.3,
+        "distancia_km": 55.6,
         "proximo": false
       },
       {
@@ -214,12 +204,12 @@
         "frete_rs": 1529.9,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "1.15 km de FAZENDA CERRO VERDE - SAO CRISTOVAO DO SUL/SC",
-          "data_hora_posicao": "11/12/2026 18:59:36",
-          "lat": -27.3104,
-          "lon": -50.3103466666667
+          "referencia": "3.46 km de SABOR DA SERRA - SAO CRISTOVAO DO SUL/SC",
+          "data_hora_posicao": "11/12/2026 19:09:50",
+          "lat": -27.2917066666667,
+          "lon": -50.2037333333333
         },
-        "distancia_km": 66.3,
+        "distancia_km": 55.6,
         "proximo": false
       },
       {
@@ -235,7 +225,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.02 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "11/12/2026 19:00:18",
+          "data_hora_posicao": "11/12/2026 19:12:18",
           "lat": -29.9839805,
           "lon": -51.1868573
         },
@@ -255,7 +245,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.02 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "11/12/2026 19:00:18",
+          "data_hora_posicao": "11/12/2026 19:12:18",
           "lat": -29.9839805,
           "lon": -51.1868573
         },
@@ -280,9 +270,9 @@
     ],
     "por_origem": {
       "Caxias do Sul / Lages": {
-        "peso_kg": 4658.58,
-        "frete_rs": 7115.85,
-        "qtde": 2
+        "peso_kg": 6515.05,
+        "frete_rs": 11976.169999999998,
+        "qtde": 3
       },
       "Guarulhos": {
         "peso_kg": 15093.88,
@@ -306,6 +296,37 @@
       }
     }
   },
+  "ITJ": {
+    "veiculos": [
+      {
+        "manif": "FLN000147-3",
+        "origin_unit": "FLN",
+        "origin_city": "PALHOCA/SC",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "RDW1H87",
+        "motorista": "RHUAN RODRIGO ROMAN",
+        "peso_real_kg": 675.36,
+        "frete_rs": 830.38,
+        "grupo_origem": "FLN",
+        "posicao_raster": {
+          "referencia": "0.73 km de HIPERMERCADO KOCH - BRUSQUE/SC",
+          "data_hora_posicao": "11/12/2026 19:14:03",
+          "lat": -27.0963875,
+          "lon": -48.930773
+        },
+        "distancia_km": 31.2,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "FLN": {
+        "peso_kg": 675.36,
+        "frete_rs": 830.38,
+        "qtde": 1
+      }
+    }
+  },
   "CRC": {
     "veiculos": [
       {
@@ -321,7 +342,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.06 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "11/12/2026 18:59:45",
+          "data_hora_posicao": "11/12/2026 19:15:17",
           "lat": -26.8877351,
           "lon": -48.7206123
         },
@@ -337,31 +358,5 @@
       }
     }
   },
-  "GRU": {
-    "veiculos": [
-      {
-        "manif": "ITJ024414-7",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "TQB5B04",
-        "motorista": "FABIANO FISCHER",
-        "peso_real_kg": 14366.54,
-        "frete_rs": 16173.78,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Itajaí": {
-        "peso_kg": 14366.54,
-        "frete_rs": 16173.78,
-        "qtde": 1
-      }
-    }
-  },
-  "_gerado_em": "2026-12-11T19:02:57"
+  "_gerado_em": "2026-12-11T19:17:33"
 }
