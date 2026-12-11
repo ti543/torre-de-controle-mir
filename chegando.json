@@ -13,13 +13,33 @@
         "frete_rs": 4739.48,
         "grupo_origem": "Brusque",
         "posicao_raster": {
-          "referencia": "0.12 km de ESTAPAR ESTACIONAMENTO - BRUSQUE/SC",
-          "data_hora_posicao": "11/12/2026 19:59:58",
-          "lat": -27.0692151,
-          "lon": -48.8833328
+          "referencia": "4.95 km de VALLE DORO - ILHOTA/SC",
+          "data_hora_posicao": "11/12/2026 20:14:25",
+          "lat": -26.9916258,
+          "lon": -48.813738
         },
-        "distancia_km": 25.8,
+        "distancia_km": 14.8,
         "proximo": true
+      },
+      {
+        "manif": "CTB013787-1",
+        "origin_unit": "CTB",
+        "origin_city": "CURITIBA/PR",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "RYD5B26",
+        "motorista": "CELIO PEREIRA",
+        "peso_real_kg": 1933.88,
+        "frete_rs": 2524.71,
+        "grupo_origem": "Curitiba",
+        "posicao_raster": {
+          "referencia": "0.03 km de FILIAL MIRIN - CURITIBA/PR",
+          "data_hora_posicao": "11/12/2026 20:14:05",
+          "lat": -25.5277296,
+          "lon": -49.2955136
+        },
+        "distancia_km": 161.7,
+        "proximo": false
       },
       {
         "manif": "FLN000147-3",
@@ -33,12 +53,12 @@
         "frete_rs": 830.38,
         "grupo_origem": "FLN",
         "posicao_raster": {
-          "referencia": "0.12 km de ESTAPAR ESTACIONAMENTO - BRUSQUE/SC",
-          "data_hora_posicao": "11/12/2026 19:59:58",
-          "lat": -27.0692151,
-          "lon": -48.8833328
+          "referencia": "4.95 km de VALLE DORO - ILHOTA/SC",
+          "data_hora_posicao": "11/12/2026 20:14:25",
+          "lat": -26.9916258,
+          "lon": -48.813738
         },
-        "distancia_km": 25.8,
+        "distancia_km": 14.8,
         "proximo": true
       }
     ],
@@ -46,6 +66,11 @@
       "Brusque": {
         "peso_kg": 2826.49,
         "frete_rs": 4739.48,
+        "qtde": 1
+      },
+      "Curitiba": {
+        "peso_kg": 1933.88,
+        "frete_rs": 2524.71,
         "qtde": 1
       },
       "FLN": {
@@ -69,12 +94,12 @@
         "frete_rs": 8816.94,
         "grupo_origem": "Campinas",
         "posicao_raster": {
-          "referencia": "0.56 km de ÁREA DE DESCANSO PARA CAMINHONEIROS - ITATIBA/SP",
-          "data_hora_posicao": "11/12/2026 19:58:50",
-          "lat": -22.94562,
-          "lon": -46.872445
+          "referencia": "2.85 km de MCASSAB (CENTRO DE DISTRIBUIÇÃO) - JARINU/SP",
+          "data_hora_posicao": "11/12/2026 20:14:50",
+          "lat": -23.0357916666667,
+          "lon": -46.72076
         },
-        "distancia_km": 71.9,
+        "distancia_km": 55.1,
         "proximo": false
       },
       {
@@ -88,8 +113,13 @@
         "peso_real_kg": 14366.54,
         "frete_rs": 16173.78,
         "grupo_origem": "Itajaí",
-        "posicao_raster": null,
-        "distancia_km": null,
+        "posicao_raster": {
+          "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "11/12/2026 20:14:57",
+          "lat": -26.8876416,
+          "lon": -48.7207168
+        },
+        "distancia_km": 442.7,
         "proximo": false
       }
     ],
@@ -109,6 +139,26 @@
   "RSL": {
     "veiculos": [
       {
+        "manif": "CTB013788-0",
+        "origin_unit": "CTB",
+        "origin_city": "CURITIBA/PR",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "RYD5B26",
+        "motorista": "CELIO PEREIRA",
+        "peso_real_kg": 1810.38,
+        "frete_rs": 3679.15,
+        "grupo_origem": "Curitiba",
+        "posicao_raster": {
+          "referencia": "0.03 km de FILIAL MIRIN - CURITIBA/PR",
+          "data_hora_posicao": "11/12/2026 20:14:05",
+          "lat": -25.5277296,
+          "lon": -49.2955136
+        },
+        "distancia_km": 189.9,
+        "proximo": false
+      },
+      {
         "manif": "CXS002272-1",
         "origin_unit": "CXS",
         "origin_city": "CAXIAS DO SUL/RS",
@@ -120,12 +170,12 @@
         "frete_rs": 4258.37,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "2.84 km de CORN PRODUCTS BRASIL - TROMBUDO CENTRAL/SC",
-          "data_hora_posicao": "11/12/2026 19:59:36",
-          "lat": -27.28445,
-          "lon": -49.8102466666667
+          "referencia": "1.58 km de 1ºPEL/1ºGP - 1º GRUPO - AGRONOMICA/SC",
+          "data_hora_posicao": "11/12/2026 20:14:28",
+          "lat": -27.253315,
+          "lon": -49.7035166666667
         },
-        "distancia_km": 18.1,
+        "distancia_km": 7.5,
         "proximo": true
       },
       {
@@ -140,10 +190,10 @@
         "frete_rs": 4860.32,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "0.01 km de CD REDE SIM - FLORES DA CUNHA/RS",
-          "data_hora_posicao": "11/12/2026 19:58:50",
-          "lat": -29.050192,
-          "lon": -51.193776
+          "referencia": "0.03 km de POSTOS SIM REDE - FLORES DA CUNHA - FLORES DA CUNHA/RS",
+          "data_hora_posicao": "11/12/2026 20:14:50",
+          "lat": -29.050496,
+          "lon": -51.1941536
         },
         "distancia_km": 254.9,
         "proximo": false
@@ -161,7 +211,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.08 km de FILIAL MIRIN - TIMBO/SC",
-          "data_hora_posicao": "11/12/2026 20:00:10",
+          "data_hora_posicao": "11/12/2026 20:14:10",
           "lat": -26.8424096,
           "lon": -49.272384
         },
@@ -181,7 +231,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.04 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "11/12/2026 20:00:16",
+          "data_hora_posicao": "11/12/2026 20:14:16",
           "lat": -23.4705488,
           "lon": -46.462464
         },
@@ -200,13 +250,13 @@
         "frete_rs": 346.01,
         "grupo_origem": "JCB",
         "posicao_raster": {
-          "referencia": "1.16 km de POSTO FERRARI - ASCURRA/SC",
-          "data_hora_posicao": "11/12/2026 19:54:49",
-          "lat": -26.9754463,
-          "lon": -49.3679
+          "referencia": "0.89 km de RESTAURANTE PARADA BEIJA FLOR - APIUNA/SC",
+          "data_hora_posicao": "11/12/2026 20:07:53",
+          "lat": -27.0622308,
+          "lon": -49.3942966
         },
-        "distancia_km": 37.9,
-        "proximo": false
+        "distancia_km": 29.9,
+        "proximo": true
       },
       {
         "manif": "JCB000024-8",
@@ -221,7 +271,7 @@
         "grupo_origem": "JCB",
         "posicao_raster": {
           "referencia": "0.34 km de CULTIVAR INSUMOS AGRÍCOLAS - CURITIBANOS/SC",
-          "data_hora_posicao": "11/12/2026 19:43:51",
+          "data_hora_posicao": "11/12/2026 20:12:15",
           "lat": -27.3115466666667,
           "lon": -50.58144
         },
@@ -240,12 +290,12 @@
         "frete_rs": 2857.48,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "2.84 km de CORN PRODUCTS BRASIL - TROMBUDO CENTRAL/SC",
-          "data_hora_posicao": "11/12/2026 19:59:36",
-          "lat": -27.28445,
-          "lon": -49.8102466666667
+          "referencia": "1.58 km de 1ºPEL/1ºGP - 1º GRUPO - AGRONOMICA/SC",
+          "data_hora_posicao": "11/12/2026 20:14:28",
+          "lat": -27.253315,
+          "lon": -49.7035166666667
         },
-        "distancia_km": 18.1,
+        "distancia_km": 7.5,
         "proximo": true
       },
       {
@@ -260,12 +310,12 @@
         "frete_rs": 1529.9,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "2.84 km de CORN PRODUCTS BRASIL - TROMBUDO CENTRAL/SC",
-          "data_hora_posicao": "11/12/2026 19:59:36",
-          "lat": -27.28445,
-          "lon": -49.8102466666667
+          "referencia": "1.58 km de 1ºPEL/1ºGP - 1º GRUPO - AGRONOMICA/SC",
+          "data_hora_posicao": "11/12/2026 20:14:28",
+          "lat": -27.253315,
+          "lon": -49.7035166666667
         },
-        "distancia_km": 18.1,
+        "distancia_km": 7.5,
         "proximo": true
       },
       {
@@ -280,12 +330,12 @@
         "frete_rs": 3398.12,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.43 km de ATACADÃO DISTRIBUIÇÃO COMÉRCIO E INDÚSTRIA LTDA - SAPUCAIA DO SUL/RS",
-          "data_hora_posicao": "11/12/2026 19:59:08",
-          "lat": -29.8094333,
-          "lon": -51.167552
+          "referencia": "0.23 km de POSTO SIM PORTAO RS - PORTAO/RS",
+          "data_hora_posicao": "11/12/2026 20:15:08",
+          "lat": -29.6970571,
+          "lon": -51.2234296
         },
-        "distancia_km": 325.3,
+        "distancia_km": 316.8,
         "proximo": false
       },
       {
@@ -300,12 +350,12 @@
         "frete_rs": 6963.53,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.43 km de ATACADÃO DISTRIBUIÇÃO COMÉRCIO E INDÚSTRIA LTDA - SAPUCAIA DO SUL/RS",
-          "data_hora_posicao": "11/12/2026 19:59:08",
-          "lat": -29.8094333,
-          "lon": -51.167552
+          "referencia": "0.23 km de POSTO SIM PORTAO RS - PORTAO/RS",
+          "data_hora_posicao": "11/12/2026 20:15:08",
+          "lat": -29.6970571,
+          "lon": -51.2234296
         },
-        "distancia_km": 325.3,
+        "distancia_km": 316.8,
         "proximo": false
       },
       {
@@ -325,6 +375,11 @@
       }
     ],
     "por_origem": {
+      "Curitiba": {
+        "peso_kg": 1810.38,
+        "frete_rs": 3679.15,
+        "qtde": 1
+      },
       "Caxias do Sul / Lages": {
         "peso_kg": 6515.05,
         "frete_rs": 11976.169999999998,
@@ -352,6 +407,37 @@
       }
     }
   },
+  "CMP": {
+    "veiculos": [
+      {
+        "manif": "GRU075889-2",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "CMP",
+        "dest_city": "ITUPEVA/SP",
+        "placa": "SXH1H49",
+        "motorista": "ROGERINO DA SILVA",
+        "peso_real_kg": 840.0,
+        "frete_rs": 1966.09,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "0.07 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "11/12/2026 20:13:33",
+          "lat": -23.4708768,
+          "lon": -46.4614368
+        },
+        "distancia_km": null,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Guarulhos": {
+        "peso_kg": 840.0,
+        "frete_rs": 1966.09,
+        "qtde": 1
+      }
+    }
+  },
   "CRC": {
     "veiculos": [
       {
@@ -367,7 +453,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "11/12/2026 19:59:17",
+          "data_hora_posicao": "11/12/2026 20:15:17",
           "lat": -26.887553,
           "lon": -48.7206675
         },
@@ -383,5 +469,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-11T20:02:33"
+  "_gerado_em": "2026-12-11T20:17:24"
 }
