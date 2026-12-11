@@ -13,12 +13,12 @@
         "frete_rs": 13216.22,
         "grupo_origem": "Campinas",
         "posicao_raster": {
-          "referencia": "0.89 km de POSTO SHELL - ITUPEVA - ITUPEVA/SP",
-          "data_hora_posicao": "10/12/2026 23:59:20",
-          "lat": -23.09812,
-          "lon": -47.0148096
+          "referencia": "0.5 km de OKI BRASIL S/A (ITAUTEC) - JUNDIAI/SP",
+          "data_hora_posicao": "11/12/2026 00:15:20",
+          "lat": -23.170872,
+          "lon": -46.9397056
         },
-        "distancia_km": 528.1,
+        "distancia_km": 525.0,
         "proximo": false
       },
       {
@@ -33,12 +33,12 @@
         "frete_rs": 4644.57,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "10/12/2026 23:59:29",
-          "lat": -26.8874016666667,
-          "lon": -48.7211916666667
+          "referencia": "0.16 km de RODAN TRANSPORTES - ITAJAI/SC",
+          "data_hora_posicao": "11/12/2026 00:14:20",
+          "lat": -26.847295,
+          "lon": -48.72275
         },
-        "distancia_km": 98.5,
+        "distancia_km": 100.1,
         "proximo": false
       },
       {
@@ -69,7 +69,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.07 km de POSTO E RESTAURANTE ONGARATO 500 - CAJATI/SP",
-          "data_hora_posicao": "10/12/2026 23:59:33",
+          "data_hora_posicao": "11/12/2026 00:15:33",
           "lat": -24.7797264,
           "lon": -48.1865728
         },
@@ -103,12 +103,32 @@
         "frete_rs": 1271.77,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.44 km de POSTO PORTAL DE POÁ - POA/SP",
-          "data_hora_posicao": "11/12/2026 00:00:10",
-          "lat": -23.51656,
-          "lon": -46.3285664
+          "referencia": "2.7 km de BASE SAU 03 - SERVIÇO DE AJUDA AO USUÁRIO SPMAR - SUZANO/SP",
+          "data_hora_posicao": "11/12/2026 00:12:10",
+          "lat": -23.6440144,
+          "lon": -46.391712
         },
-        "distancia_km": 528.8,
+        "distancia_km": 513.7,
+        "proximo": false
+      },
+      {
+        "manif": "ITJ024402-3",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "RXT0A19",
+        "motorista": "VINICIO EWALD",
+        "peso_real_kg": 1195.13,
+        "frete_rs": 1696.82,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "0.16 km de RODAN TRANSPORTES - ITAJAI/SC",
+          "data_hora_posicao": "11/12/2026 00:14:20",
+          "lat": -26.847295,
+          "lon": -48.72275
+        },
+        "distancia_km": 100.1,
         "proximo": false
       },
       {
@@ -143,12 +163,12 @@
         "frete_rs": 1529.9,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.03 km de POSTO HOFF - PORTAO/RS",
-          "data_hora_posicao": "10/12/2026 23:58:41",
-          "lat": -29.6782116666667,
-          "lon": -51.2461433333333
+          "referencia": "0.17 km de POSTO VALE DO CAÍ - SAO SEBASTIAO DO CAI/RS",
+          "data_hora_posicao": "11/12/2026 00:14:38",
+          "lat": -29.6219533333333,
+          "lon": -51.317185
         },
-        "distancia_km": 316.1,
+        "distancia_km": 314.2,
         "proximo": false
       }
     ],
@@ -167,6 +187,11 @@
         "peso_kg": 29967.64,
         "frete_rs": 39082.95,
         "qtde": 4
+      },
+      "Itajaí": {
+        "peso_kg": 1195.13,
+        "frete_rs": 1696.82,
+        "qtde": 1
       },
       "JCB": {
         "peso_kg": 45.0,
@@ -194,12 +219,12 @@
         "frete_rs": 9121.24,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.73 km de POSTO E RESTAURANTE DIONISIO 88 JUQUITIBA - JUQUITIBA/SP",
-          "data_hora_posicao": "11/12/2026 00:00:18",
-          "lat": -23.9042224,
-          "lon": -46.9914528
+          "referencia": "0.22 km de BALANÇA - ITAPECERICA DA SERRA/SP",
+          "data_hora_posicao": "11/12/2026 00:15:14",
+          "lat": -23.769672,
+          "lon": -46.910352
         },
-        "distancia_km": 72.3,
+        "distancia_km": 56.5,
         "proximo": false
       },
       {
@@ -215,7 +240,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.01 km de POSTO RUSSI ARAQUARI - ARAQUARI/SC",
-          "data_hora_posicao": "10/12/2026 23:58:47",
+          "data_hora_posicao": "11/12/2026 00:14:47",
           "lat": -26.553936,
           "lon": -48.719888
         },
@@ -235,7 +260,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.04 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "10/12/2026 23:59:44",
+          "data_hora_posicao": "11/12/2026 00:13:09",
           "lat": -23.4705168,
           "lon": -46.4624448
         },
@@ -255,7 +280,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.04 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "10/12/2026 23:59:44",
+          "data_hora_posicao": "11/12/2026 00:13:09",
           "lat": -23.4705168,
           "lon": -46.4624448
         },
@@ -275,7 +300,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "10/12/2026 23:59:40",
+          "data_hora_posicao": "11/12/2026 00:15:40",
           "lat": -26.8876992,
           "lon": -48.7207136
         },
@@ -295,7 +320,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "10/12/2026 23:59:40",
+          "data_hora_posicao": "11/12/2026 00:15:40",
           "lat": -26.8876992,
           "lon": -48.7207136
         },
@@ -385,12 +410,12 @@
         "frete_rs": 5960.04,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.46 km de IBEMA COMPANHIA BRASILEIRA DE PAPEL LTDA - EMBU DAS ARTES/SP",
-          "data_hora_posicao": "10/12/2026 23:58:39",
-          "lat": -23.6580032,
-          "lon": -46.85088
+          "referencia": "0.16 km de BASE OPERACIONAL DA AUTOPISTA RÉGIS BITTENCOURT (BASE 02) - SAO LOURENCO DA SERRA/SP",
+          "data_hora_posicao": "11/12/2026 00:14:39",
+          "lat": -23.7853584,
+          "lon": -46.9139072
         },
-        "distancia_km": 323.0,
+        "distancia_km": 308.9,
         "proximo": false
       },
       {
@@ -405,12 +430,12 @@
         "frete_rs": 5594.36,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.46 km de IBEMA COMPANHIA BRASILEIRA DE PAPEL LTDA - EMBU DAS ARTES/SP",
-          "data_hora_posicao": "10/12/2026 23:58:39",
-          "lat": -23.6580032,
-          "lon": -46.85088
+          "referencia": "0.16 km de BASE OPERACIONAL DA AUTOPISTA RÉGIS BITTENCOURT (BASE 02) - SAO LOURENCO DA SERRA/SP",
+          "data_hora_posicao": "11/12/2026 00:14:39",
+          "lat": -23.7853584,
+          "lon": -46.9139072
         },
-        "distancia_km": 323.0,
+        "distancia_km": 308.9,
         "proximo": false
       },
       {
@@ -425,10 +450,10 @@
         "frete_rs": 5954.51,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.01 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "11/12/2026 00:00:05",
+          "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "11/12/2026 00:14:05",
           "lat": -26.8873696,
-          "lon": -48.7208896
+          "lon": -48.7212032
         },
         "distancia_km": 161.7,
         "proximo": false
@@ -461,12 +486,12 @@
         "frete_rs": 12065.8,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.44 km de POSTO PORTAL DE POÁ - POA/SP",
-          "data_hora_posicao": "11/12/2026 00:00:10",
-          "lat": -23.51656,
-          "lon": -46.3285664
+          "referencia": "2.7 km de BASE SAU 03 - SERVIÇO DE AJUDA AO USUÁRIO SPMAR - SUZANO/SP",
+          "data_hora_posicao": "11/12/2026 00:12:10",
+          "lat": -23.6440144,
+          "lon": -46.391712
         },
-        "distancia_km": 445.4,
+        "distancia_km": 430.0,
         "proximo": false
       },
       {
@@ -482,7 +507,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.02 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "10/12/2026 23:59:40",
+          "data_hora_posicao": "11/12/2026 00:15:40",
           "lat": -29.98376,
           "lon": -51.187008
         },
@@ -502,7 +527,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.02 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "10/12/2026 23:59:40",
+          "data_hora_posicao": "11/12/2026 00:15:40",
           "lat": -29.98376,
           "lon": -51.187008
         },
@@ -537,10 +562,10 @@
         "frete_rs": 9111.61,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.44 km de POSTO PORTAL DE POÁ - POA/SP",
-          "data_hora_posicao": "11/12/2026 00:00:10",
-          "lat": -23.51656,
-          "lon": -46.3285664
+          "referencia": "2.7 km de BASE SAU 03 - SERVIÇO DE AJUDA AO USUÁRIO SPMAR - SUZANO/SP",
+          "data_hora_posicao": "11/12/2026 00:12:10",
+          "lat": -23.6440144,
+          "lon": -46.391712
         },
         "distancia_km": null,
         "proximo": false
@@ -568,10 +593,10 @@
         "frete_rs": 12838.19,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.75 km de POSTO PIRITUBANO - SAO PAULO/SP",
-          "data_hora_posicao": "10/12/2026 23:59:45",
-          "lat": -23.49616,
-          "lon": -46.7303466666667
+          "referencia": "0.11 km de POSTO CAMPEÃO 38 (BRASKEM PARADA PROIBIDA PARA PERNOITE) - CAIEIRAS/SP",
+          "data_hora_posicao": "11/12/2026 00:15:46",
+          "lat": -23.335315,
+          "lon": -46.8224466666667
         },
         "distancia_km": null,
         "proximo": false
@@ -588,10 +613,10 @@
         "frete_rs": 485.81,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.75 km de POSTO PIRITUBANO - SAO PAULO/SP",
-          "data_hora_posicao": "10/12/2026 23:59:45",
-          "lat": -23.49616,
-          "lon": -46.7303466666667
+          "referencia": "0.11 km de POSTO CAMPEÃO 38 (BRASKEM PARADA PROIBIDA PARA PERNOITE) - CAIEIRAS/SP",
+          "data_hora_posicao": "11/12/2026 00:15:46",
+          "lat": -23.335315,
+          "lon": -46.8224466666667
         },
         "distancia_km": null,
         "proximo": false
@@ -619,10 +644,10 @@
         "frete_rs": 172.86,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.03 km de POSTO HOFF - PORTAO/RS",
-          "data_hora_posicao": "10/12/2026 23:58:41",
-          "lat": -29.6782116666667,
-          "lon": -51.2461433333333
+          "referencia": "0.17 km de POSTO VALE DO CAÍ - SAO SEBASTIAO DO CAI/RS",
+          "data_hora_posicao": "11/12/2026 00:14:38",
+          "lat": -29.6219533333333,
+          "lon": -51.317185
         },
         "distancia_km": null,
         "proximo": false
@@ -639,10 +664,10 @@
         "frete_rs": 2157.27,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.03 km de POSTO HOFF - PORTAO/RS",
-          "data_hora_posicao": "10/12/2026 23:58:41",
-          "lat": -29.6782116666667,
-          "lon": -51.2461433333333
+          "referencia": "0.17 km de POSTO VALE DO CAÍ - SAO SEBASTIAO DO CAI/RS",
+          "data_hora_posicao": "11/12/2026 00:14:38",
+          "lat": -29.6219533333333,
+          "lon": -51.317185
         },
         "distancia_km": null,
         "proximo": false
@@ -670,10 +695,10 @@
         "frete_rs": 273.27,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.03 km de POSTO HOFF - PORTAO/RS",
-          "data_hora_posicao": "10/12/2026 23:58:41",
-          "lat": -29.6782116666667,
-          "lon": -51.2461433333333
+          "referencia": "0.17 km de POSTO VALE DO CAÍ - SAO SEBASTIAO DO CAI/RS",
+          "data_hora_posicao": "11/12/2026 00:14:38",
+          "lat": -29.6219533333333,
+          "lon": -51.317185
         },
         "distancia_km": null,
         "proximo": false
@@ -702,7 +727,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "11/12/2026 00:00:01",
+          "data_hora_posicao": "11/12/2026 00:12:01",
           "lat": -29.9833865,
           "lon": -51.1866213
         },
@@ -718,5 +743,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-11T00:02:35"
+  "_gerado_em": "2026-12-11T00:17:53"
 }
