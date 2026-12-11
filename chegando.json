@@ -13,12 +13,12 @@
         "frete_rs": 115.01,
         "grupo_origem": "ARR",
         "posicao_raster": {
-          "referencia": "0.02 km de EXPRESSO LEOMAR - TUBARÃO/SC (TUB) - TUBARAO/SC",
-          "data_hora_posicao": "11/12/2026 13:58:17",
-          "lat": -28.4686051,
-          "lon": -49.0189576
+          "referencia": "0.01 km de EXPRESSO LEOMAR - TUBARÃO/SC (TUB) - TUBARAO/SC",
+          "data_hora_posicao": "11/12/2026 14:14:12",
+          "lat": -28.4687025,
+          "lon": -49.018905
         },
-        "distancia_km": 178.2,
+        "distancia_km": 178.3,
         "proximo": false
       },
       {
@@ -34,7 +34,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "11/12/2026 14:00:10",
+          "data_hora_posicao": "11/12/2026 14:16:10",
           "lat": -26.8876448,
           "lon": -48.720704
         },
@@ -54,7 +54,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "11/12/2026 13:59:40",
+          "data_hora_posicao": "11/12/2026 14:15:40",
           "lat": -26.8875552,
           "lon": -48.7207296
         },
@@ -74,7 +74,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "11/12/2026 13:59:40",
+          "data_hora_posicao": "11/12/2026 14:15:40",
           "lat": -26.8875552,
           "lon": -48.7207296
         },
@@ -114,12 +114,12 @@
         "frete_rs": 13216.22,
         "grupo_origem": "Campinas",
         "posicao_raster": {
-          "referencia": "0.01 km de POSTO RUSSI - LONTRAS/SC",
-          "data_hora_posicao": "11/12/2026 13:59:20",
-          "lat": -27.1358112,
-          "lon": -49.5434176
+          "referencia": "1.56 km de POSTO COLIBRIS - LONTRAS/SC",
+          "data_hora_posicao": "11/12/2026 14:15:20",
+          "lat": -27.1692128,
+          "lon": -49.5632672
         },
-        "distancia_km": 13.1,
+        "distancia_km": 9.5,
         "proximo": true
       },
       {
@@ -135,7 +135,7 @@
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
           "referencia": "0.56 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "11/12/2026 14:00:14",
+          "data_hora_posicao": "11/12/2026 14:15:27",
           "lat": -27.8239333333333,
           "lon": -50.3629166666667
         },
@@ -155,7 +155,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "11/12/2026 14:00:10",
+          "data_hora_posicao": "11/12/2026 14:16:10",
           "lat": -26.8876448,
           "lon": -48.720704
         },
@@ -174,12 +174,12 @@
         "frete_rs": 346.01,
         "grupo_origem": "JCB",
         "posicao_raster": {
-          "referencia": "5.33 km de BATISTELLA INDUSTRIA E COMERCIO LTDA - RIO NEGRINHO/SC",
-          "data_hora_posicao": "11/12/2026 13:49:40",
-          "lat": -26.2442816,
-          "lon": -49.6393043
+          "referencia": "3.28 km de BATISTELLA INDUSTRIA E COMERCIO LTDA - RIO NEGRINHO/SC",
+          "data_hora_posicao": "11/12/2026 14:15:13",
+          "lat": -26.2220544,
+          "lon": -49.607552
         },
-        "distancia_km": 106.9,
+        "distancia_km": 109.5,
         "proximo": false
       },
       {
@@ -195,7 +195,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.56 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "11/12/2026 14:00:14",
+          "data_hora_posicao": "11/12/2026 14:15:27",
           "lat": -27.8239333333333,
           "lon": -50.3629166666667
         },
@@ -246,25 +246,10 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "11/12/2026 14:00:10",
+          "data_hora_posicao": "11/12/2026 14:16:10",
           "lat": -26.8876448,
           "lon": -48.720704
         },
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "RSL044958-0",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "TBO",
-        "dest_city": "TIMBO/SC",
-        "placa": "MBR6B68",
-        "motorista": "VALDINEI PINHEIRO",
-        "peso_real_kg": 4924.93,
-        "frete_rs": 4409.29,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": null,
         "distancia_km": null,
         "proximo": false
       }
@@ -273,11 +258,6 @@
       "Guarulhos": {
         "peso_kg": 7284.58,
         "frete_rs": 9111.61,
-        "qtde": 1
-      },
-      "Rio do Sul": {
-        "peso_kg": 4924.93,
-        "frete_rs": 4409.29,
         "qtde": 1
       }
     }
@@ -296,12 +276,12 @@
         "frete_rs": 16991.9,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.38 km de ESTACIONAMENTO DE CAMINHÕES MEGA PARK MARGINAL TRUCK - SAO PAULO/SP",
-          "data_hora_posicao": "11/12/2026 13:58:48",
-          "lat": -23.5282592,
-          "lon": -46.5827968
+          "referencia": "0.06 km de ENCAIXE EMPRESA DE TRANSPORTE LTDA (CUMBICA) - GUARULHOS/SP",
+          "data_hora_posicao": "11/12/2026 14:15:04",
+          "lat": -23.4564112,
+          "lon": -46.4734304
         },
-        "distancia_km": 13.9,
+        "distancia_km": 1.9,
         "proximo": true
       },
       {
@@ -316,12 +296,12 @@
         "frete_rs": 18028.55,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "1.68 km de 38º BATALHÃO DE POLÍCIA MILITAR - SAO PAULO/SP",
-          "data_hora_posicao": "11/12/2026 13:59:56",
-          "lat": -23.6292656,
-          "lon": -46.4507104
+          "referencia": "0.26 km de ESTACIONAMENTO PARA CAMINHÕES E CARRETAS ESPLENDOR - SAO PAULO/SP",
+          "data_hora_posicao": "11/12/2026 14:14:44",
+          "lat": -23.574,
+          "lon": -46.4453056
         },
-        "distancia_km": 17.7,
+        "distancia_km": 11.6,
         "proximo": true
       },
       {
@@ -336,12 +316,12 @@
         "frete_rs": 6637.99,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "1.68 km de 38º BATALHÃO DE POLÍCIA MILITAR - SAO PAULO/SP",
-          "data_hora_posicao": "11/12/2026 13:59:56",
-          "lat": -23.6292656,
-          "lon": -46.4507104
+          "referencia": "0.26 km de ESTACIONAMENTO PARA CAMINHÕES E CARRETAS ESPLENDOR - SAO PAULO/SP",
+          "data_hora_posicao": "11/12/2026 14:14:44",
+          "lat": -23.574,
+          "lon": -46.4453056
         },
-        "distancia_km": 17.7,
+        "distancia_km": 11.6,
         "proximo": true
       },
       {
@@ -356,12 +336,12 @@
         "frete_rs": 8500.02,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.31 km de GIGA ATACADO - SAO PAULO/SP",
-          "data_hora_posicao": "11/12/2026 13:59:40",
-          "lat": -23.5104672,
-          "lon": -46.6853472
+          "referencia": "0.33 km de ANDORINHAS (LIVRARIA SPO) - SAO PAULO/SP",
+          "data_hora_posicao": "11/12/2026 14:15:40",
+          "lat": -23.5179536,
+          "lon": -46.6500864
         },
-        "distancia_km": 23.2,
+        "distancia_km": 19.9,
         "proximo": true
       },
       {
@@ -376,12 +356,12 @@
         "frete_rs": 11996.52,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.31 km de GIGA ATACADO - SAO PAULO/SP",
-          "data_hora_posicao": "11/12/2026 13:59:40",
-          "lat": -23.5104672,
-          "lon": -46.6853472
+          "referencia": "0.33 km de ANDORINHAS (LIVRARIA SPO) - SAO PAULO/SP",
+          "data_hora_posicao": "11/12/2026 14:15:40",
+          "lat": -23.5179536,
+          "lon": -46.6500864
         },
-        "distancia_km": 23.2,
+        "distancia_km": 19.9,
         "proximo": true
       },
       {
@@ -396,12 +376,12 @@
         "frete_rs": 255.95,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.31 km de GIGA ATACADO - SAO PAULO/SP",
-          "data_hora_posicao": "11/12/2026 13:59:40",
-          "lat": -23.5104672,
-          "lon": -46.6853472
+          "referencia": "0.33 km de ANDORINHAS (LIVRARIA SPO) - SAO PAULO/SP",
+          "data_hora_posicao": "11/12/2026 14:15:40",
+          "lat": -23.5179536,
+          "lon": -46.6500864
         },
-        "distancia_km": 23.2,
+        "distancia_km": 19.9,
         "proximo": true
       },
       {
@@ -452,10 +432,10 @@
         "frete_rs": 960.2,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.02 km de EXPRESSO LEOMAR - TUBARÃO/SC (TUB) - TUBARAO/SC",
-          "data_hora_posicao": "11/12/2026 13:58:17",
-          "lat": -28.4686051,
-          "lon": -49.0189576
+          "referencia": "0.01 km de EXPRESSO LEOMAR - TUBARÃO/SC (TUB) - TUBARAO/SC",
+          "data_hora_posicao": "11/12/2026 14:14:12",
+          "lat": -28.4687025,
+          "lon": -49.018905
         },
         "distancia_km": null,
         "proximo": false
@@ -484,9 +464,9 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.94 km de POSTOS GALO ARIRIÚ - PALHOCA/SC",
-          "data_hora_posicao": "11/12/2026 14:00:03",
-          "lat": -27.6745293,
-          "lon": -48.6979425
+          "data_hora_posicao": "11/12/2026 14:16:17",
+          "lat": -27.6744948,
+          "lon": -48.6979651
         },
         "distancia_km": null,
         "proximo": false
@@ -504,9 +484,9 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.94 km de POSTOS GALO ARIRIÚ - PALHOCA/SC",
-          "data_hora_posicao": "11/12/2026 14:00:03",
-          "lat": -27.6745293,
-          "lon": -48.6979425
+          "data_hora_posicao": "11/12/2026 14:16:17",
+          "lat": -27.6744948,
+          "lon": -48.6979651
         },
         "distancia_km": null,
         "proximo": false
@@ -535,7 +515,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.56 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "11/12/2026 14:00:14",
+          "data_hora_posicao": "11/12/2026 14:15:27",
           "lat": -27.8239333333333,
           "lon": -50.3629166666667
         },
@@ -551,5 +531,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-11T14:02:46"
+  "_gerado_em": "2026-12-11T14:18:42"
 }
