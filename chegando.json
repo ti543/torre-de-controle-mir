@@ -1,4 +1,60 @@
 {
+  "ITJ": {
+    "veiculos": [
+      {
+        "manif": "BRQ000787-1",
+        "origin_unit": "BRQ",
+        "origin_city": "BRUSQUE/SC",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "RDW1H87",
+        "motorista": "CLOVIS GIRARDI",
+        "peso_real_kg": 2826.49,
+        "frete_rs": 4739.48,
+        "grupo_origem": "Brusque",
+        "posicao_raster": {
+          "referencia": "0.73 km de HIPERMERCADO KOCH - BRUSQUE/SC",
+          "data_hora_posicao": "11/12/2026 19:44:09",
+          "lat": -27.0963875,
+          "lon": -48.930773
+        },
+        "distancia_km": 31.2,
+        "proximo": false
+      },
+      {
+        "manif": "FLN000147-3",
+        "origin_unit": "FLN",
+        "origin_city": "PALHOCA/SC",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "RDW1H87",
+        "motorista": "RHUAN RODRIGO ROMAN",
+        "peso_real_kg": 675.36,
+        "frete_rs": 830.38,
+        "grupo_origem": "FLN",
+        "posicao_raster": {
+          "referencia": "0.73 km de HIPERMERCADO KOCH - BRUSQUE/SC",
+          "data_hora_posicao": "11/12/2026 19:44:09",
+          "lat": -27.0963875,
+          "lon": -48.930773
+        },
+        "distancia_km": 31.2,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Brusque": {
+        "peso_kg": 2826.49,
+        "frete_rs": 4739.48,
+        "qtde": 1
+      },
+      "FLN": {
+        "peso_kg": 675.36,
+        "frete_rs": 830.38,
+        "qtde": 1
+      }
+    }
+  },
   "GRU": {
     "veiculos": [
       {
@@ -13,12 +69,12 @@
         "frete_rs": 8816.94,
         "grupo_origem": "Campinas",
         "posicao_raster": {
-          "referencia": "0.36 km de ATACADÃO DISTRIBUIÇÃO COMÉRCIO E INDÚSTRIA LTDA (DOM PEDRO) - CAMPINAS/SP",
-          "data_hora_posicao": "11/12/2026 19:28:50",
-          "lat": -22.8476083333333,
-          "lon": -47.09287
+          "referencia": "1.28 km de ECP CARREFOUR HIPERMERCADO CAMPINAS - CAMPINAS/SP",
+          "data_hora_posicao": "11/12/2026 19:44:50",
+          "lat": -22.8847733333333,
+          "lon": -47.01315
         },
-        "distancia_km": 94.6,
+        "distancia_km": 86.1,
         "proximo": false
       },
       {
@@ -64,12 +120,12 @@
         "frete_rs": 4258.37,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "8.89 km de POSTO AGRICOPEL (MIME 14) - POUSO REDONDO/SC",
-          "data_hora_posicao": "11/12/2026 19:29:50",
-          "lat": -27.2830666666667,
-          "lon": -50.07056
+          "referencia": "1.19 km de FRIGORÍFICO VERDI LTDA - POUSO REDONDO/SC",
+          "data_hora_posicao": "11/12/2026 19:43:27",
+          "lat": -27.2541483333333,
+          "lon": -49.9488233333333
         },
-        "distancia_km": 42.5,
+        "distancia_km": 30.1,
         "proximo": false
       },
       {
@@ -84,12 +140,12 @@
         "frete_rs": 4860.32,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "0.27 km de REUNIDAS TURISMO S/A - CX1 - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "11/12/2026 19:30:26",
-          "lat": -29.1333696,
-          "lon": -51.1854976
+          "referencia": "0.03 km de POSTO SIM PÉROLA - FLORES DA CUNHA/RS",
+          "data_hora_posicao": "11/12/2026 19:44:50",
+          "lat": -29.05024,
+          "lon": -51.193488
         },
-        "distancia_km": 261.9,
+        "distancia_km": 254.9,
         "proximo": false
       },
       {
@@ -105,7 +161,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.08 km de FILIAL MIRIN - TIMBO/SC",
-          "data_hora_posicao": "11/12/2026 19:30:10",
+          "data_hora_posicao": "11/12/2026 19:44:10",
           "lat": -26.8424096,
           "lon": -49.272384
         },
@@ -125,7 +181,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.04 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "11/12/2026 19:30:16",
+          "data_hora_posicao": "11/12/2026 19:44:16",
           "lat": -23.4705488,
           "lon": -46.462464
         },
@@ -144,12 +200,12 @@
         "frete_rs": 346.01,
         "grupo_origem": "JCB",
         "posicao_raster": {
-          "referencia": "0.62 km de POSTO ZANDONÁ 03 - INDAIAL/SC",
-          "data_hora_posicao": "11/12/2026 19:29:51",
-          "lat": -26.8839446,
-          "lon": -49.2477765
+          "referencia": "2.51 km de BORRACHARIA SOCORRO 24 H - RODEIO/SC",
+          "data_hora_posicao": "11/12/2026 19:42:23",
+          "lat": -26.9457701,
+          "lon": -49.2948223
         },
-        "distancia_km": 53.5,
+        "distancia_km": 45.5,
         "proximo": false
       },
       {
@@ -165,7 +221,7 @@
         "grupo_origem": "JCB",
         "posicao_raster": {
           "referencia": "0.34 km de CULTIVAR INSUMOS AGRÍCOLAS - CURITIBANOS/SC",
-          "data_hora_posicao": "11/12/2026 19:01:51",
+          "data_hora_posicao": "11/12/2026 19:43:51",
           "lat": -27.3115466666667,
           "lon": -50.58144
         },
@@ -184,12 +240,12 @@
         "frete_rs": 2857.48,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "8.89 km de POSTO AGRICOPEL (MIME 14) - POUSO REDONDO/SC",
-          "data_hora_posicao": "11/12/2026 19:29:50",
-          "lat": -27.2830666666667,
-          "lon": -50.07056
+          "referencia": "1.19 km de FRIGORÍFICO VERDI LTDA - POUSO REDONDO/SC",
+          "data_hora_posicao": "11/12/2026 19:43:27",
+          "lat": -27.2541483333333,
+          "lon": -49.9488233333333
         },
-        "distancia_km": 42.5,
+        "distancia_km": 30.1,
         "proximo": false
       },
       {
@@ -204,12 +260,12 @@
         "frete_rs": 1529.9,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "8.89 km de POSTO AGRICOPEL (MIME 14) - POUSO REDONDO/SC",
-          "data_hora_posicao": "11/12/2026 19:29:50",
-          "lat": -27.2830666666667,
-          "lon": -50.07056
+          "referencia": "1.19 km de FRIGORÍFICO VERDI LTDA - POUSO REDONDO/SC",
+          "data_hora_posicao": "11/12/2026 19:43:27",
+          "lat": -27.2541483333333,
+          "lon": -49.9488233333333
         },
-        "distancia_km": 42.5,
+        "distancia_km": 30.1,
         "proximo": false
       },
       {
@@ -224,12 +280,12 @@
         "frete_rs": 3398.12,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.02 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "11/12/2026 19:30:23",
-          "lat": -29.9839805,
-          "lon": -51.1868573
+          "referencia": "2.12 km de MONTE SEU SOM - CANOAS/RS",
+          "data_hora_posicao": "11/12/2026 19:43:47",
+          "lat": -29.9270526,
+          "lon": -51.2181581
         },
-        "distancia_km": 343.4,
+        "distancia_km": 339.1,
         "proximo": false
       },
       {
@@ -244,12 +300,12 @@
         "frete_rs": 6963.53,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.02 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "11/12/2026 19:30:23",
-          "lat": -29.9839805,
-          "lon": -51.1868573
+          "referencia": "2.12 km de MONTE SEU SOM - CANOAS/RS",
+          "data_hora_posicao": "11/12/2026 19:43:47",
+          "lat": -29.9270526,
+          "lon": -51.2181581
         },
-        "distancia_km": 343.4,
+        "distancia_km": 339.1,
         "proximo": false
       },
       {
@@ -296,37 +352,6 @@
       }
     }
   },
-  "ITJ": {
-    "veiculos": [
-      {
-        "manif": "FLN000147-3",
-        "origin_unit": "FLN",
-        "origin_city": "PALHOCA/SC",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "RDW1H87",
-        "motorista": "RHUAN RODRIGO ROMAN",
-        "peso_real_kg": 675.36,
-        "frete_rs": 830.38,
-        "grupo_origem": "FLN",
-        "posicao_raster": {
-          "referencia": "0.73 km de HIPERMERCADO KOCH - BRUSQUE/SC",
-          "data_hora_posicao": "11/12/2026 19:29:29",
-          "lat": -27.0963875,
-          "lon": -48.930773
-        },
-        "distancia_km": 31.2,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "FLN": {
-        "peso_kg": 675.36,
-        "frete_rs": 830.38,
-        "qtde": 1
-      }
-    }
-  },
   "CRC": {
     "veiculos": [
       {
@@ -342,7 +367,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "11/12/2026 19:29:14",
+          "data_hora_posicao": "11/12/2026 19:43:17",
           "lat": -26.887553,
           "lon": -48.7206675
         },
@@ -358,5 +383,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-11T19:32:39"
+  "_gerado_em": "2026-12-11T19:47:32"
 }
