@@ -1,4 +1,105 @@
 {
+  "ITJ": {
+    "veiculos": [
+      {
+        "manif": "ARR000258-5",
+        "origin_unit": "ARR",
+        "origin_city": "ARARANGUA/SC",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "RDY9A53",
+        "motorista": "ONESIO MARTINS",
+        "peso_real_kg": 15.0,
+        "frete_rs": 115.01,
+        "grupo_origem": "ARR",
+        "posicao_raster": {
+          "referencia": "0.3 km de POSTO IRMÃO DA ESTRADA (SIMON) - ARARANGUA/SC",
+          "data_hora_posicao": "11/12/2026 11:29:35",
+          "lat": -28.9752036,
+          "lon": -49.5331245
+        },
+        "distancia_km": 245.5,
+        "proximo": false
+      },
+      {
+        "manif": "GRU075837-0",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "SXM8A25",
+        "motorista": "CLAUDIOMIRO CORREA",
+        "peso_real_kg": 6899.64,
+        "frete_rs": 12065.8,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "0.11 km de CARBONI IVECO - ITAJAI/SC",
+          "data_hora_posicao": "11/12/2026 11:28:10",
+          "lat": -26.8778496,
+          "lon": -48.7265472
+        },
+        "distancia_km": 1.2,
+        "proximo": true
+      },
+      {
+        "manif": "POA016380-5",
+        "origin_unit": "POA",
+        "origin_city": "PORTO ALEGRE/RS",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "UMG2C94",
+        "motorista": "FELIPE ALVES DOS SANTOS",
+        "peso_real_kg": 2924.96,
+        "frete_rs": 4846.08,
+        "grupo_origem": "Porto Alegre",
+        "posicao_raster": {
+          "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "11/12/2026 11:29:40",
+          "lat": -26.8875552,
+          "lon": -48.7207296
+        },
+        "distancia_km": 0.0,
+        "proximo": true
+      },
+      {
+        "manif": "POA016381-3",
+        "origin_unit": "POA",
+        "origin_city": "PORTO ALEGRE/RS",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "UMG2C94",
+        "motorista": "FELIPE ALVES DOS SANTOS",
+        "peso_real_kg": 3017.76,
+        "frete_rs": 2758.07,
+        "grupo_origem": "Porto Alegre",
+        "posicao_raster": {
+          "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "11/12/2026 11:29:40",
+          "lat": -26.8875552,
+          "lon": -48.7207296
+        },
+        "distancia_km": 0.0,
+        "proximo": true
+      }
+    ],
+    "por_origem": {
+      "ARR": {
+        "peso_kg": 15.0,
+        "frete_rs": 115.01,
+        "qtde": 1
+      },
+      "Guarulhos": {
+        "peso_kg": 6899.64,
+        "frete_rs": 12065.8,
+        "qtde": 1
+      },
+      "Porto Alegre": {
+        "peso_kg": 5942.72,
+        "frete_rs": 7604.15,
+        "qtde": 2
+      }
+    }
+  },
   "RSL": {
     "veiculos": [
       {
@@ -13,12 +114,12 @@
         "frete_rs": 13216.22,
         "grupo_origem": "Campinas",
         "posicao_raster": {
-          "referencia": "2.18 km de POSTO ZANDONÁ 04 - MASSARANDUBA/SC",
-          "data_hora_posicao": "11/12/2026 11:14:23",
-          "lat": -26.5664736,
-          "lon": -48.9779808
+          "referencia": "3.98 km de 2ªCIA/1ºPEL/1ºGP - 1º GRUPO - MASSARANDUBA/SC",
+          "data_hora_posicao": "11/12/2026 11:26:24",
+          "lat": -26.64548,
+          "lon": -49.0156864
         },
-        "distancia_km": 97.4,
+        "distancia_km": 88.5,
         "proximo": false
       },
       {
@@ -34,32 +135,12 @@
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
           "referencia": "0.05 km de POSTO FISCAL - PASSO DO SOCORRO - VACARIA/RS",
-          "data_hora_posicao": "11/12/2026 11:15:19",
-          "lat": -28.2663233333333,
-          "lon": -50.7881916666667
+          "data_hora_posicao": "11/12/2026 11:20:31",
+          "lat": -28.2663166666667,
+          "lon": -50.7881716666667
         },
         "distancia_km": 162.6,
         "proximo": false
-      },
-      {
-        "manif": "GRU075833-7",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "TPV8F30",
-        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
-        "peso_real_kg": 3615.21,
-        "frete_rs": 7111.89,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "11/12/2026 11:15:33",
-          "lat": -27.2057088,
-          "lon": -49.6490048
-        },
-        "distancia_km": 0.1,
-        "proximo": true
       },
       {
         "manif": "GRU075836-1",
@@ -88,12 +169,12 @@
         "frete_rs": 1271.77,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.21 km de POSTO SHELL - NAVEGANTES - NAVEGANTES/SC",
-          "data_hora_posicao": "11/12/2026 11:14:10",
-          "lat": -26.8378336,
-          "lon": -48.7126624
+          "referencia": "0.11 km de CARBONI IVECO - ITAJAI/SC",
+          "data_hora_posicao": "11/12/2026 11:28:10",
+          "lat": -26.8778496,
+          "lon": -48.7265472
         },
-        "distancia_km": 101.4,
+        "distancia_km": 98.4,
         "proximo": false
       },
       {
@@ -108,12 +189,12 @@
         "frete_rs": 346.01,
         "grupo_origem": "JCB",
         "posicao_raster": {
-          "referencia": "4.59 km de MECANICA SABIA - AUTORIZADA CARBONI IVECO - MAFRA/SC",
-          "data_hora_posicao": "11/12/2026 11:13:10",
-          "lat": -26.177664,
-          "lon": -49.8789376
+          "referencia": "1.46 km de JBS - ITAIOPOLIS/SC",
+          "data_hora_posicao": "11/12/2026 11:28:13",
+          "lat": -26.2937344,
+          "lon": -49.9095296
         },
-        "distancia_km": 116.6,
+        "distancia_km": 104.7,
         "proximo": false
       },
       {
@@ -129,9 +210,9 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.05 km de POSTO FISCAL - PASSO DO SOCORRO - VACARIA/RS",
-          "data_hora_posicao": "11/12/2026 11:15:19",
-          "lat": -28.2663233333333,
-          "lon": -50.7881916666667
+          "data_hora_posicao": "11/12/2026 11:20:31",
+          "lat": -28.2663166666667,
+          "lon": -50.7881716666667
         },
         "distancia_km": 162.6,
         "proximo": false
@@ -149,9 +230,9 @@
         "qtde": 1
       },
       "Guarulhos": {
-        "peso_kg": 10179.27,
-        "frete_rs": 18842.8,
-        "qtde": 3
+        "peso_kg": 6564.06,
+        "frete_rs": 11730.91,
+        "qtde": 2
       },
       "JCB": {
         "peso_kg": 45.0,
@@ -162,82 +243,6 @@
         "peso_kg": 2040.52,
         "frete_rs": 1529.9,
         "qtde": 1
-      }
-    }
-  },
-  "ITJ": {
-    "veiculos": [
-      {
-        "manif": "GRU075837-0",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "SXM8A25",
-        "motorista": "CLAUDIOMIRO CORREA",
-        "peso_real_kg": 6899.64,
-        "frete_rs": 12065.8,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.21 km de POSTO SHELL - NAVEGANTES - NAVEGANTES/SC",
-          "data_hora_posicao": "11/12/2026 11:14:10",
-          "lat": -26.8378336,
-          "lon": -48.7126624
-        },
-        "distancia_km": 5.6,
-        "proximo": true
-      },
-      {
-        "manif": "POA016380-5",
-        "origin_unit": "POA",
-        "origin_city": "PORTO ALEGRE/RS",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "UMG2C94",
-        "motorista": "FELIPE ALVES DOS SANTOS",
-        "peso_real_kg": 2924.96,
-        "frete_rs": 4846.08,
-        "grupo_origem": "Porto Alegre",
-        "posicao_raster": {
-          "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "11/12/2026 11:13:40",
-          "lat": -26.8875552,
-          "lon": -48.7207296
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "POA016381-3",
-        "origin_unit": "POA",
-        "origin_city": "PORTO ALEGRE/RS",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "UMG2C94",
-        "motorista": "FELIPE ALVES DOS SANTOS",
-        "peso_real_kg": 3017.76,
-        "frete_rs": 2758.07,
-        "grupo_origem": "Porto Alegre",
-        "posicao_raster": {
-          "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "11/12/2026 11:13:40",
-          "lat": -26.8875552,
-          "lon": -48.7207296
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      }
-    ],
-    "por_origem": {
-      "Guarulhos": {
-        "peso_kg": 6899.64,
-        "frete_rs": 12065.8,
-        "qtde": 1
-      },
-      "Porto Alegre": {
-        "peso_kg": 5942.72,
-        "frete_rs": 7604.15,
-        "qtde": 2
       }
     }
   },
@@ -255,10 +260,10 @@
         "frete_rs": 9111.61,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.21 km de POSTO SHELL - NAVEGANTES - NAVEGANTES/SC",
-          "data_hora_posicao": "11/12/2026 11:14:10",
-          "lat": -26.8378336,
-          "lon": -48.7126624
+          "referencia": "0.11 km de CARBONI IVECO - ITAJAI/SC",
+          "data_hora_posicao": "11/12/2026 11:28:10",
+          "lat": -26.8778496,
+          "lon": -48.7265472
         },
         "distancia_km": null,
         "proximo": false
@@ -306,12 +311,12 @@
         "frete_rs": 16991.9,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.58 km de POSTO DOM PEDRO MIRACATU NORTE REDE PELANDA - MIRACATU/SP",
-          "data_hora_posicao": "11/12/2026 11:15:19",
-          "lat": -24.152744,
-          "lon": -47.3218656
+          "referencia": "4.57 km de POSTO DOM PEDRO MIRACATU NORTE REDE PELANDA - MIRACATU/SP",
+          "data_hora_posicao": "11/12/2026 11:19:15",
+          "lat": -24.1434912,
+          "lon": -47.2721632
         },
-        "distancia_km": 115.8,
+        "distancia_km": 111.3,
         "proximo": false
       },
       {
@@ -326,12 +331,12 @@
         "frete_rs": 18028.55,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.12 km de POSTO DOM PEDRO MIRACATU SUL REDE PELANDA - MIRACATU/SP",
-          "data_hora_posicao": "11/12/2026 11:14:44",
-          "lat": -24.2674752,
-          "lon": -47.393312
+          "referencia": "3.79 km de BARÃO COMERCIO DE CARNES LITORAL - PEDRO DE TOLEDO/SP",
+          "data_hora_posicao": "11/12/2026 11:27:38",
+          "lat": -24.266848,
+          "lon": -47.2818656
         },
-        "distancia_km": 129.7,
+        "distancia_km": 121.6,
         "proximo": false
       },
       {
@@ -346,12 +351,12 @@
         "frete_rs": 6637.99,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.12 km de POSTO DOM PEDRO MIRACATU SUL REDE PELANDA - MIRACATU/SP",
-          "data_hora_posicao": "11/12/2026 11:14:44",
-          "lat": -24.2674752,
-          "lon": -47.393312
+          "referencia": "3.79 km de BARÃO COMERCIO DE CARNES LITORAL - PEDRO DE TOLEDO/SP",
+          "data_hora_posicao": "11/12/2026 11:27:38",
+          "lat": -24.266848,
+          "lon": -47.2818656
         },
-        "distancia_km": 129.7,
+        "distancia_km": 121.6,
         "proximo": false
       },
       {
@@ -367,7 +372,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "1.08 km de POSTO LAMBARI - MIRACATU/SP",
-          "data_hora_posicao": "11/12/2026 11:13:40",
+          "data_hora_posicao": "11/12/2026 11:21:40",
           "lat": -24.1898272,
           "lon": -47.3598528
         },
@@ -387,7 +392,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "1.08 km de POSTO LAMBARI - MIRACATU/SP",
-          "data_hora_posicao": "11/12/2026 11:13:40",
+          "data_hora_posicao": "11/12/2026 11:21:40",
           "lat": -24.1898272,
           "lon": -47.3598528
         },
@@ -407,7 +412,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "1.08 km de POSTO LAMBARI - MIRACATU/SP",
-          "data_hora_posicao": "11/12/2026 11:13:40",
+          "data_hora_posicao": "11/12/2026 11:21:40",
           "lat": -24.1898272,
           "lon": -47.3598528
         },
@@ -478,37 +483,6 @@
       }
     }
   },
-  "ARR": {
-    "veiculos": [
-      {
-        "manif": "ITJ024399-0",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "ARR",
-        "dest_city": "ARARANGUA/SC",
-        "placa": "RDY9A53",
-        "motorista": "ONESIO MARTINS",
-        "peso_real_kg": 828.74,
-        "frete_rs": 873.32,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.3 km de POSTO IRMÃO DA ESTRADA (SIMON) - ARARANGUA/SC",
-          "data_hora_posicao": "11/12/2026 11:15:21",
-          "lat": -28.9752036,
-          "lon": -49.5331245
-        },
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Itajaí": {
-        "peso_kg": 828.74,
-        "frete_rs": 873.32,
-        "qtde": 1
-      }
-    }
-  },
   "CRC": {
     "veiculos": [
       {
@@ -524,7 +498,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.3 km de POSTO IRMÃO DA ESTRADA (SIMON) - ARARANGUA/SC",
-          "data_hora_posicao": "11/12/2026 11:15:21",
+          "data_hora_posicao": "11/12/2026 11:29:35",
           "lat": -28.9752036,
           "lon": -49.5331245
         },
@@ -554,10 +528,10 @@
         "frete_rs": 5623.78,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.27 km de SUPERMERCADOS ANGELONI (A. ANGELONI & CIA LTDA) CENTRO DE DISTRIBUIÇÃO - PORTO BELO/SC",
-          "data_hora_posicao": "11/12/2026 11:14:31",
-          "lat": -27.1769595,
-          "lon": -48.6118943
+          "referencia": "0.97 km de POSTINHO BR - TIJUCAS/SC",
+          "data_hora_posicao": "11/12/2026 11:28:32",
+          "lat": -27.3294245,
+          "lon": -48.626872
         },
         "distancia_km": null,
         "proximo": false
@@ -574,10 +548,10 @@
         "frete_rs": 79.21,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.27 km de SUPERMERCADOS ANGELONI (A. ANGELONI & CIA LTDA) CENTRO DE DISTRIBUIÇÃO - PORTO BELO/SC",
-          "data_hora_posicao": "11/12/2026 11:14:31",
-          "lat": -27.1769595,
-          "lon": -48.6118943
+          "referencia": "0.97 km de POSTINHO BR - TIJUCAS/SC",
+          "data_hora_posicao": "11/12/2026 11:28:32",
+          "lat": -27.3294245,
+          "lon": -48.626872
         },
         "distancia_km": null,
         "proximo": false
@@ -606,9 +580,9 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.05 km de POSTO FISCAL - PASSO DO SOCORRO - VACARIA/RS",
-          "data_hora_posicao": "11/12/2026 11:15:19",
-          "lat": -28.2663233333333,
-          "lon": -50.7881916666667
+          "data_hora_posicao": "11/12/2026 11:20:31",
+          "lat": -28.2663166666667,
+          "lon": -50.7881716666667
         },
         "distancia_km": null,
         "proximo": false
@@ -636,10 +610,10 @@
         "frete_rs": 1585.78,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.27 km de RESTAURANTE KAPELLI - VACARIA/RS",
-          "data_hora_posicao": "11/12/2026 11:12:50",
-          "lat": -28.5396416,
-          "lon": -50.9700736
+          "referencia": "5.22 km de CAFETERIA TENDA DO BELEZA - CAMPESTRE DA SERRA/RS",
+          "data_hora_posicao": "11/12/2026 11:28:50",
+          "lat": -28.6218656,
+          "lon": -51.0616384
         },
         "distancia_km": null,
         "proximo": false
@@ -653,5 +627,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-11T11:17:32"
+  "_gerado_em": "2026-12-11T11:32:34"
 }
