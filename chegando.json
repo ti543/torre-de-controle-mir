@@ -1,4 +1,185 @@
 {
+  "RSL": {
+    "veiculos": [
+      {
+        "manif": "CMP010551-1",
+        "origin_unit": "CMP",
+        "origin_city": "CAMPINAS/SP",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "UMG2D54",
+        "motorista": "DANIEL DE LIMA EUFRAZIO",
+        "peso_real_kg": 12953.01,
+        "frete_rs": 13216.22,
+        "grupo_origem": "Campinas",
+        "posicao_raster": {
+          "referencia": "0.29 km de TOM CAR CENTRO AUTOMOTIVO - CAMPINAS/SP",
+          "data_hora_posicao": "10/12/2026 23:14:52",
+          "lat": -22.8597264,
+          "lon": -47.1456
+        },
+        "distancia_km": 545.1,
+        "proximo": false
+      },
+      {
+        "manif": "CTB013780-4",
+        "origin_unit": "CTB",
+        "origin_city": "CURITIBA/PR",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "RXT0A19",
+        "motorista": "VINICIO EWALD",
+        "peso_real_kg": 5150.34,
+        "frete_rs": 4644.57,
+        "grupo_origem": "Curitiba",
+        "posicao_raster": {
+          "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "10/12/2026 23:14:16",
+          "lat": -26.8874066666667,
+          "lon": -48.72119
+        },
+        "distancia_km": 98.5,
+        "proximo": false
+      },
+      {
+        "manif": "GRU075780-2",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "TQB5B04",
+        "motorista": "FABIANO FISCHER",
+        "peso_real_kg": 19788.37,
+        "frete_rs": 20240.15,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
+      },
+      {
+        "manif": "GRU075833-7",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "TPV8F30",
+        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
+        "peso_real_kg": 3615.21,
+        "frete_rs": 7111.89,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "0.58 km de POSTO E RESTAURANTE ONGARATO 500 - CAJATI/SP",
+          "data_hora_posicao": "10/12/2026 23:14:46",
+          "lat": -24.7837808,
+          "lon": -48.1826208
+        },
+        "distancia_km": 306.7,
+        "proximo": false
+      },
+      {
+        "manif": "GRU075836-1",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "FWF0J53",
+        "motorista": "MARINO JOSE ODORIZZI",
+        "peso_real_kg": 5922.06,
+        "frete_rs": 10459.14,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
+      },
+      {
+        "manif": "GRU075838-8",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "SXM8A25",
+        "motorista": "CLAUDIOMIRO CORREA",
+        "peso_real_kg": 642.0,
+        "frete_rs": 1271.77,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "0.05 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "10/12/2026 23:14:10",
+          "lat": -23.4702992,
+          "lon": -46.46184
+        },
+        "distancia_km": 524.5,
+        "proximo": false
+      },
+      {
+        "manif": "JCB000023-0",
+        "origin_unit": "JCB",
+        "origin_city": "JOACABA/SC",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "RXU6I96",
+        "motorista": "RENATO REIS RIBEIRO",
+        "peso_real_kg": 45.0,
+        "frete_rs": 346.01,
+        "grupo_origem": "JCB",
+        "posicao_raster": {
+          "referencia": "1.18 km de 27° BATALHÃO DE POLÍCIA MILITAR - UNIAO DA VITORIA/PR",
+          "data_hora_posicao": "10/12/2026 22:43:13",
+          "lat": -26.252544,
+          "lon": -51.0933248
+        },
+        "distancia_km": 178.3,
+        "proximo": false
+      },
+      {
+        "manif": "POA016384-8",
+        "origin_unit": "POA",
+        "origin_city": "PORTO ALEGRE/RS",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "RXT2B48",
+        "motorista": "ALEX DO PRADO",
+        "peso_real_kg": 2040.52,
+        "frete_rs": 1529.9,
+        "grupo_origem": "Porto Alegre",
+        "posicao_raster": {
+          "referencia": "0.35 km de FILIAL MIRIN - PORTO ALEGRE/RS",
+          "data_hora_posicao": "10/12/2026 23:14:04",
+          "lat": -29.97584,
+          "lon": -51.1830966666667
+        },
+        "distancia_km": 342.4,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Campinas": {
+        "peso_kg": 12953.01,
+        "frete_rs": 13216.22,
+        "qtde": 1
+      },
+      "Curitiba": {
+        "peso_kg": 5150.34,
+        "frete_rs": 4644.57,
+        "qtde": 1
+      },
+      "Guarulhos": {
+        "peso_kg": 29967.64,
+        "frete_rs": 39082.95,
+        "qtde": 4
+      },
+      "JCB": {
+        "peso_kg": 45.0,
+        "frete_rs": 346.01,
+        "qtde": 1
+      },
+      "Porto Alegre": {
+        "peso_kg": 2040.52,
+        "frete_rs": 1529.9,
+        "qtde": 1
+      }
+    }
+  },
   "GRU": {
     "veiculos": [
       {
@@ -13,12 +194,12 @@
         "frete_rs": 9121.24,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.17 km de POSTO LARIDANY - MIRACATU/SP",
-          "data_hora_posicao": "10/12/2026 22:59:14",
-          "lat": -24.2874672,
-          "lon": -47.4553344
+          "referencia": "0.33 km de BORRACHARIA DO PASSARINHO - MIRACATU/SP",
+          "data_hora_posicao": "10/12/2026 23:13:14",
+          "lat": -24.1798512,
+          "lon": -47.3506752
         },
-        "distancia_km": 135.8,
+        "distancia_km": 119.9,
         "proximo": false
       },
       {
@@ -33,12 +214,12 @@
         "frete_rs": 16991.9,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "10/12/2026 22:58:47",
-          "lat": -26.8873888,
-          "lon": -48.721152
+          "referencia": "0.48 km de POSTO SHELL - NAVEGANTES - NAVEGANTES/SC",
+          "data_hora_posicao": "10/12/2026 23:14:47",
+          "lat": -26.8361632,
+          "lon": -48.7106016
         },
-        "distancia_km": 442.7,
+        "distancia_km": 437.3,
         "proximo": false
       },
       {
@@ -54,7 +235,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.04 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "10/12/2026 22:59:44",
+          "data_hora_posicao": "10/12/2026 23:13:44",
           "lat": -23.4705168,
           "lon": -46.4624448
         },
@@ -74,7 +255,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.04 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "10/12/2026 22:59:44",
+          "data_hora_posicao": "10/12/2026 23:13:44",
           "lat": -23.4705168,
           "lon": -46.4624448
         },
@@ -94,7 +275,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "10/12/2026 22:59:40",
+          "data_hora_posicao": "10/12/2026 23:13:40",
           "lat": -26.8876992,
           "lon": -48.7207136
         },
@@ -114,7 +295,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "10/12/2026 22:59:40",
+          "data_hora_posicao": "10/12/2026 23:13:40",
           "lat": -26.8876992,
           "lon": -48.7207136
         },
@@ -190,162 +371,6 @@
       }
     }
   },
-  "RSL": {
-    "veiculos": [
-      {
-        "manif": "CTB013780-4",
-        "origin_unit": "CTB",
-        "origin_city": "CURITIBA/PR",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "RXT0A19",
-        "motorista": "VINICIO EWALD",
-        "peso_real_kg": 5150.34,
-        "frete_rs": 4644.57,
-        "grupo_origem": "Curitiba",
-        "posicao_raster": {
-          "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "10/12/2026 22:59:18",
-          "lat": -26.8874333333333,
-          "lon": -48.7211966666667
-        },
-        "distancia_km": 98.5,
-        "proximo": false
-      },
-      {
-        "manif": "GRU075780-2",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "TQB5B04",
-        "motorista": "FABIANO FISCHER",
-        "peso_real_kg": 19788.37,
-        "frete_rs": 20240.15,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "GRU075833-7",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "TPV8F30",
-        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
-        "peso_real_kg": 3615.21,
-        "frete_rs": 7111.89,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "1.08 km de BORRACHARIA ITORORÓ - JACUPIRANGA/SP",
-          "data_hora_posicao": "10/12/2026 22:59:33",
-          "lat": -24.7171744,
-          "lon": -48.0368544
-        },
-        "distancia_km": 320.3,
-        "proximo": false
-      },
-      {
-        "manif": "GRU075836-1",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "FWF0J53",
-        "motorista": "MARINO JOSE ODORIZZI",
-        "peso_real_kg": 5922.06,
-        "frete_rs": 10459.14,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "GRU075838-8",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "SXM8A25",
-        "motorista": "CLAUDIOMIRO CORREA",
-        "peso_real_kg": 642.0,
-        "frete_rs": 1271.77,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.01 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "10/12/2026 22:59:58",
-          "lat": -23.4705408,
-          "lon": -46.4621504
-        },
-        "distancia_km": 524.5,
-        "proximo": false
-      },
-      {
-        "manif": "JCB000023-0",
-        "origin_unit": "JCB",
-        "origin_city": "JOACABA/SC",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "RXU6I96",
-        "motorista": "RENATO REIS RIBEIRO",
-        "peso_real_kg": 45.0,
-        "frete_rs": 346.01,
-        "grupo_origem": "JCB",
-        "posicao_raster": {
-          "referencia": "1.18 km de 27° BATALHÃO DE POLÍCIA MILITAR - UNIAO DA VITORIA/PR",
-          "data_hora_posicao": "10/12/2026 22:43:13",
-          "lat": -26.252544,
-          "lon": -51.0933248
-        },
-        "distancia_km": 178.3,
-        "proximo": false
-      },
-      {
-        "manif": "POA016384-8",
-        "origin_unit": "POA",
-        "origin_city": "PORTO ALEGRE/RS",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "RXT2B48",
-        "motorista": "ALEX DO PRADO",
-        "peso_real_kg": 2040.52,
-        "frete_rs": 1529.9,
-        "grupo_origem": "Porto Alegre",
-        "posicao_raster": {
-          "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "10/12/2026 22:59:40",
-          "lat": -29.983445,
-          "lon": -51.1869733333333
-        },
-        "distancia_km": 343.4,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Curitiba": {
-        "peso_kg": 5150.34,
-        "frete_rs": 4644.57,
-        "qtde": 1
-      },
-      "Guarulhos": {
-        "peso_kg": 29967.64,
-        "frete_rs": 39082.95,
-        "qtde": 4
-      },
-      "JCB": {
-        "peso_kg": 45.0,
-        "frete_rs": 346.01,
-        "qtde": 1
-      },
-      "Porto Alegre": {
-        "peso_kg": 2040.52,
-        "frete_rs": 1529.9,
-        "qtde": 1
-      }
-    }
-  },
   "CTB": {
     "veiculos": [
       {
@@ -360,12 +385,12 @@
         "frete_rs": 5960.04,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.47 km de BCV CARREFOUR CASA VERDE - SAO PAULO/SP",
-          "data_hora_posicao": "10/12/2026 22:58:39",
-          "lat": -23.5156224,
-          "lon": -46.6592608
+          "referencia": "0.67 km de PEDAGIO - OSASCO (SENTIDO BARUERI) - OSASCO/SP",
+          "data_hora_posicao": "10/12/2026 23:14:47",
+          "lat": -23.5095184,
+          "lon": -46.8074464
         },
-        "distancia_km": 348.1,
+        "distancia_km": 337.2,
         "proximo": false
       },
       {
@@ -380,12 +405,12 @@
         "frete_rs": 5594.36,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.47 km de BCV CARREFOUR CASA VERDE - SAO PAULO/SP",
-          "data_hora_posicao": "10/12/2026 22:58:39",
-          "lat": -23.5156224,
-          "lon": -46.6592608
+          "referencia": "0.67 km de PEDAGIO - OSASCO (SENTIDO BARUERI) - OSASCO/SP",
+          "data_hora_posicao": "10/12/2026 23:14:47",
+          "lat": -23.5095184,
+          "lon": -46.8074464
         },
-        "distancia_km": 348.1,
+        "distancia_km": 337.2,
         "proximo": false
       },
       {
@@ -400,12 +425,12 @@
         "frete_rs": 5954.51,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.77 km de R B RECAPAGENS - BLUMENAU/SC",
-          "data_hora_posicao": "10/12/2026 22:58:05",
-          "lat": -26.8617184,
-          "lon": -49.0688128
+          "referencia": "1.5 km de CHURRASCARIA TONI - GASPAR/SC",
+          "data_hora_posicao": "10/12/2026 23:14:05",
+          "lat": -26.893488,
+          "lon": -48.9119136
         },
-        "distancia_km": 150.1,
+        "distancia_km": 156.6,
         "proximo": false
       }
     ],
@@ -436,12 +461,12 @@
         "frete_rs": 12065.8,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.01 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "10/12/2026 22:59:58",
-          "lat": -23.4705408,
-          "lon": -46.4621504
+          "referencia": "0.05 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "10/12/2026 23:14:10",
+          "lat": -23.4702992,
+          "lon": -46.46184
         },
-        "distancia_km": 442.7,
+        "distancia_km": 442.8,
         "proximo": false
       },
       {
@@ -457,7 +482,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.02 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "10/12/2026 22:59:40",
+          "data_hora_posicao": "10/12/2026 23:13:40",
           "lat": -29.98376,
           "lon": -51.187008
         },
@@ -477,7 +502,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.02 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "10/12/2026 22:59:40",
+          "data_hora_posicao": "10/12/2026 23:13:40",
           "lat": -29.98376,
           "lon": -51.187008
         },
@@ -496,13 +521,13 @@
         "frete_rs": 3236.83,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.77 km de R B RECAPAGENS - BLUMENAU/SC",
-          "data_hora_posicao": "10/12/2026 22:58:05",
-          "lat": -26.8617184,
-          "lon": -49.0688128
+          "referencia": "1.5 km de CHURRASCARIA TONI - GASPAR/SC",
+          "data_hora_posicao": "10/12/2026 23:14:05",
+          "lat": -26.893488,
+          "lon": -48.9119136
         },
-        "distancia_km": 34.6,
-        "proximo": false
+        "distancia_km": 18.9,
+        "proximo": true
       }
     ],
     "por_origem": {
@@ -537,10 +562,10 @@
         "frete_rs": 9111.61,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.01 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "10/12/2026 22:59:58",
-          "lat": -23.4705408,
-          "lon": -46.4621504
+          "referencia": "0.05 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "10/12/2026 23:14:10",
+          "lat": -23.4702992,
+          "lon": -46.46184
         },
         "distancia_km": null,
         "proximo": false
@@ -551,6 +576,57 @@
         "peso_kg": 7284.58,
         "frete_rs": 9111.61,
         "qtde": 1
+      }
+    }
+  },
+  "CMP": {
+    "veiculos": [
+      {
+        "manif": "GRU075840-0",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "CMP",
+        "dest_city": "CAMPINAS/SP",
+        "placa": "QIV0I77",
+        "motorista": "MATEUS CARDOSO CHAVES",
+        "peso_real_kg": 9971.78,
+        "frete_rs": 12838.19,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "0.1 km de CVS COM. DE ALIMENTOS E SERVS. DE CARTOES LTDA - GUARULHOS/SP",
+          "data_hora_posicao": "10/12/2026 23:13:45",
+          "lat": -23.4720816666667,
+          "lon": -46.4621533333333
+        },
+        "distancia_km": null,
+        "proximo": false
+      },
+      {
+        "manif": "GRU075841-8",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "CMP",
+        "dest_city": "CAMPINAS/SP",
+        "placa": "QIV0I77",
+        "motorista": "MATEUS CARDOSO CHAVES",
+        "peso_real_kg": 701.0,
+        "frete_rs": 485.81,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "0.1 km de CVS COM. DE ALIMENTOS E SERVS. DE CARTOES LTDA - GUARULHOS/SP",
+          "data_hora_posicao": "10/12/2026 23:13:45",
+          "lat": -23.4720816666667,
+          "lon": -46.4621533333333
+        },
+        "distancia_km": null,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Guarulhos": {
+        "peso_kg": 10672.78,
+        "frete_rs": 13324.0,
+        "qtde": 2
       }
     }
   },
@@ -568,10 +644,10 @@
         "frete_rs": 172.86,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "10/12/2026 22:59:40",
-          "lat": -29.983445,
-          "lon": -51.1869733333333
+          "referencia": "0.35 km de FILIAL MIRIN - PORTO ALEGRE/RS",
+          "data_hora_posicao": "10/12/2026 23:14:04",
+          "lat": -29.97584,
+          "lon": -51.1830966666667
         },
         "distancia_km": null,
         "proximo": false
@@ -588,10 +664,10 @@
         "frete_rs": 2157.27,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "10/12/2026 22:59:40",
-          "lat": -29.983445,
-          "lon": -51.1869733333333
+          "referencia": "0.35 km de FILIAL MIRIN - PORTO ALEGRE/RS",
+          "data_hora_posicao": "10/12/2026 23:14:04",
+          "lat": -29.97584,
+          "lon": -51.1830966666667
         },
         "distancia_km": null,
         "proximo": false
@@ -619,10 +695,10 @@
         "frete_rs": 273.27,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "10/12/2026 22:59:40",
-          "lat": -29.983445,
-          "lon": -51.1869733333333
+          "referencia": "0.35 km de FILIAL MIRIN - PORTO ALEGRE/RS",
+          "data_hora_posicao": "10/12/2026 23:14:04",
+          "lat": -29.97584,
+          "lon": -51.1830966666667
         },
         "distancia_km": null,
         "proximo": false
@@ -651,7 +727,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "10/12/2026 22:56:01",
+          "data_hora_posicao": "10/12/2026 23:12:01",
           "lat": -29.9833865,
           "lon": -51.1866213
         },
@@ -667,5 +743,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-10T23:02:32"
+  "_gerado_em": "2026-12-10T23:17:35"
 }
