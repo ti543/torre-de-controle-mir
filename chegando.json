@@ -13,12 +13,12 @@
         "frete_rs": 13216.22,
         "grupo_origem": "Campinas",
         "posicao_raster": {
-          "referencia": "2.73 km de BASE OPERACIONAL DA AUTOPISTA RÉGIS BITTENCOURT (BASE 07) - BARRA DO TURVO/SP",
-          "data_hora_posicao": "11/12/2026 06:09:54",
-          "lat": -24.94848,
-          "lon": -48.4344576
+          "referencia": "1.16 km de POSTO GIOVANELA - BARRA DO TURVO/SP",
+          "data_hora_posicao": "11/12/2026 06:19:54",
+          "lat": -24.9713408,
+          "lon": -48.500736
         },
-        "distancia_km": 278.8,
+        "distancia_km": 273.7,
         "proximo": false
       },
       {
@@ -34,7 +34,7 @@
         "grupo_origem": "Curitiba",
         "posicao_raster": {
           "referencia": "0.05 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "11/12/2026 06:13:24",
+          "data_hora_posicao": "11/12/2026 06:29:24",
           "lat": -27.2059566666667,
           "lon": -49.64883
         },
@@ -68,12 +68,12 @@
         "frete_rs": 7111.89,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.59 km de POSTO E COSTELAO MONTE CARLO III - TIJUCAS DO SUL/PR",
-          "data_hora_posicao": "11/12/2026 06:13:33",
-          "lat": -25.8209056,
-          "lon": -49.1282112
+          "referencia": "0.73 km de MECANICA - TIJUCAS DO SUL/PR",
+          "data_hora_posicao": "11/12/2026 06:30:03",
+          "lat": -25.8562464,
+          "lon": -48.9519968
         },
-        "distancia_km": 162.5,
+        "distancia_km": 165.4,
         "proximo": false
       },
       {
@@ -103,12 +103,12 @@
         "frete_rs": 1271.77,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.17 km de BARRACA DO NALDINHO - CAJATI/SP",
-          "data_hora_posicao": "11/12/2026 05:49:54",
-          "lat": -24.7934976,
-          "lon": -48.211056
+          "referencia": "0.86 km de POSTO GIOVANELA - BARRA DO TURVO/SP",
+          "data_hora_posicao": "11/12/2026 06:30:10",
+          "lat": -24.973744,
+          "lon": -48.5033952
         },
-        "distancia_km": 304.4,
+        "distancia_km": 273.3,
         "proximo": false
       },
       {
@@ -124,7 +124,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.05 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "11/12/2026 06:13:24",
+          "data_hora_posicao": "11/12/2026 06:29:24",
           "lat": -27.2059566666667,
           "lon": -49.64883
         },
@@ -164,7 +164,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "11/12/2026 06:13:34",
+          "data_hora_posicao": "11/12/2026 06:29:34",
           "lat": -29.1464066666667,
           "lon": -51.1648666666667
         },
@@ -205,107 +205,6 @@
       }
     }
   },
-  "CTB": {
-    "veiculos": [
-      {
-        "manif": "GRU075834-5",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "CTB",
-        "dest_city": "CURITIBA/PR",
-        "placa": "TQM0A22",
-        "motorista": "DANIEL QUINA",
-        "peso_real_kg": 5491.55,
-        "frete_rs": 5960.04,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.04 km de FILIAL MIRIN - CURITIBA/PR",
-          "data_hora_posicao": "11/12/2026 06:14:39",
-          "lat": -25.5276464,
-          "lon": -49.2953408
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "GRU075835-3",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "CTB",
-        "dest_city": "CURITIBA/PR",
-        "placa": "TQM0A22",
-        "motorista": "DANIEL QUINA",
-        "peso_real_kg": 3932.18,
-        "frete_rs": 5594.36,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.04 km de FILIAL MIRIN - CURITIBA/PR",
-          "data_hora_posicao": "11/12/2026 06:14:39",
-          "lat": -25.5276464,
-          "lon": -49.2953408
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "ITJ024403-1",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "CTB",
-        "dest_city": "CURITIBA/PR",
-        "placa": "RYD5B26",
-        "motorista": "CELIO PEREIRA",
-        "peso_real_kg": 2036.13,
-        "frete_rs": 2745.69,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.1 km de A.J. FUCHS TRANSPORTES LTDA (MATRIZ) - JF TRANSPORTES - CURITIBA/PR",
-          "data_hora_posicao": "11/12/2026 06:15:21",
-          "lat": -25.5271792,
-          "lon": -49.2967296
-        },
-        "distancia_km": 0.1,
-        "proximo": true
-      },
-      {
-        "manif": "RSL044941-5",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "CTB",
-        "dest_city": "CURITIBA/PR",
-        "placa": "RYD5B26",
-        "motorista": "CELIO PEREIRA",
-        "peso_real_kg": 12035.45,
-        "frete_rs": 5954.51,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.1 km de A.J. FUCHS TRANSPORTES LTDA (MATRIZ) - JF TRANSPORTES - CURITIBA/PR",
-          "data_hora_posicao": "11/12/2026 06:15:21",
-          "lat": -25.5271792,
-          "lon": -49.2967296
-        },
-        "distancia_km": 0.1,
-        "proximo": true
-      }
-    ],
-    "por_origem": {
-      "Guarulhos": {
-        "peso_kg": 9423.73,
-        "frete_rs": 11554.4,
-        "qtde": 2
-      },
-      "Itajaí": {
-        "peso_kg": 2036.13,
-        "frete_rs": 2745.69,
-        "qtde": 1
-      },
-      "Rio do Sul": {
-        "peso_kg": 12035.45,
-        "frete_rs": 5954.51,
-        "qtde": 1
-      }
-    }
-  },
   "ITJ": {
     "veiculos": [
       {
@@ -320,12 +219,12 @@
         "frete_rs": 12065.8,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.17 km de BARRACA DO NALDINHO - CAJATI/SP",
-          "data_hora_posicao": "11/12/2026 05:49:54",
-          "lat": -24.7934976,
-          "lon": -48.211056
+          "referencia": "0.86 km de POSTO GIOVANELA - BARRA DO TURVO/SP",
+          "data_hora_posicao": "11/12/2026 06:30:10",
+          "lat": -24.973744,
+          "lon": -48.5033952
         },
-        "distancia_km": 238.4,
+        "distancia_km": 213.9,
         "proximo": false
       },
       {
@@ -340,12 +239,12 @@
         "frete_rs": 4846.08,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.08 km de POSTO MAG (REDE FURNAS) - ARARANGUA/SC",
-          "data_hora_posicao": "11/12/2026 06:13:40",
-          "lat": -29.0255328,
-          "lon": -49.5989888
+          "referencia": "1.58 km de POSTO PERDIGÃO (SIMON) - MARACAJA/SC",
+          "data_hora_posicao": "11/12/2026 06:29:40",
+          "lat": -28.8889792,
+          "lon": -49.4656832
         },
-        "distancia_km": 252.9,
+        "distancia_km": 234.3,
         "proximo": false
       },
       {
@@ -360,12 +259,12 @@
         "frete_rs": 2758.07,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.08 km de POSTO MAG (REDE FURNAS) - ARARANGUA/SC",
-          "data_hora_posicao": "11/12/2026 06:13:40",
-          "lat": -29.0255328,
-          "lon": -49.5989888
+          "referencia": "1.58 km de POSTO PERDIGÃO (SIMON) - MARACAJA/SC",
+          "data_hora_posicao": "11/12/2026 06:29:40",
+          "lat": -28.8889792,
+          "lon": -49.4656832
         },
-        "distancia_km": 252.9,
+        "distancia_km": 234.3,
         "proximo": false
       }
     ],
@@ -396,10 +295,10 @@
         "frete_rs": 9111.61,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.17 km de BARRACA DO NALDINHO - CAJATI/SP",
-          "data_hora_posicao": "11/12/2026 05:49:54",
-          "lat": -24.7934976,
-          "lon": -48.211056
+          "referencia": "0.86 km de POSTO GIOVANELA - BARRA DO TURVO/SP",
+          "data_hora_posicao": "11/12/2026 06:30:10",
+          "lat": -24.973744,
+          "lon": -48.5033952
         },
         "distancia_km": null,
         "proximo": false
@@ -410,57 +309,6 @@
         "peso_kg": 7284.58,
         "frete_rs": 9111.61,
         "qtde": 1
-      }
-    }
-  },
-  "CMP": {
-    "veiculos": [
-      {
-        "manif": "GRU075840-0",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "CMP",
-        "dest_city": "CAMPINAS/SP",
-        "placa": "QIV0I77",
-        "motorista": "MATEUS CARDOSO CHAVES",
-        "peso_real_kg": 9971.78,
-        "frete_rs": 12838.19,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "1.07 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
-          "data_hora_posicao": "11/12/2026 06:14:21",
-          "lat": -22.846785,
-          "lon": -47.1247383333333
-        },
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "GRU075841-8",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "CMP",
-        "dest_city": "CAMPINAS/SP",
-        "placa": "QIV0I77",
-        "motorista": "MATEUS CARDOSO CHAVES",
-        "peso_real_kg": 701.0,
-        "frete_rs": 485.81,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "1.07 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
-          "data_hora_posicao": "11/12/2026 06:14:21",
-          "lat": -22.846785,
-          "lon": -47.1247383333333
-        },
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Guarulhos": {
-        "peso_kg": 10672.78,
-        "frete_rs": 13324.0,
-        "qtde": 2
       }
     }
   },
@@ -478,12 +326,12 @@
         "frete_rs": 16991.9,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "3.71 km de POSTO GIOVANELA - BARRA DO TURVO/SP",
-          "data_hora_posicao": "11/12/2026 06:09:42",
-          "lat": -24.9670144,
-          "lon": -48.4703488
+          "referencia": "1.45 km de PRF - UOP BARRA DO TURVO - BARRA DO TURVO/SP",
+          "data_hora_posicao": "11/12/2026 06:29:31",
+          "lat": -24.922568,
+          "lon": -48.2607008
         },
-        "distancia_km": 263.0,
+        "distancia_km": 243.6,
         "proximo": false
       },
       {
@@ -498,12 +346,12 @@
         "frete_rs": 18028.55,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "1.79 km de MERCADO PARAISO DA SERRA - TIJUCAS DO SUL/PR",
-          "data_hora_posicao": "11/12/2026 06:15:09",
-          "lat": -25.8397424,
-          "lon": -49.0191296
+          "referencia": "0.32 km de POSTO E COSTELAO MONTE CARLO III - TIJUCAS DO SUL/PR",
+          "data_hora_posicao": "11/12/2026 06:26:44",
+          "lat": -25.8225616,
+          "lon": -49.1262016
         },
-        "distancia_km": 369.0,
+        "distancia_km": 375.3,
         "proximo": false
       },
       {
@@ -518,12 +366,12 @@
         "frete_rs": 6637.99,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "1.79 km de MERCADO PARAISO DA SERRA - TIJUCAS DO SUL/PR",
-          "data_hora_posicao": "11/12/2026 06:15:09",
-          "lat": -25.8397424,
-          "lon": -49.0191296
+          "referencia": "0.32 km de POSTO E COSTELAO MONTE CARLO III - TIJUCAS DO SUL/PR",
+          "data_hora_posicao": "11/12/2026 06:26:44",
+          "lat": -25.8225616,
+          "lon": -49.1262016
         },
-        "distancia_km": 369.0,
+        "distancia_km": 375.3,
         "proximo": false
       },
       {
@@ -538,12 +386,12 @@
         "frete_rs": 8500.02,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.46 km de POSTO ALPINO 01 (REDE PELANDA) - CAMPINA GRANDE DO SUL/PR",
-          "data_hora_posicao": "11/12/2026 06:14:48",
-          "lat": -25.1076,
-          "lon": -48.8220512
+          "referencia": "0.38 km de RESTAURANTE E LANCHONETE BANDEIRA - CAMPINA GRANDE DO SUL/PR",
+          "data_hora_posicao": "11/12/2026 06:29:40",
+          "lat": -25.097784,
+          "lon": -48.6641088
         },
-        "distancia_km": 300.6,
+        "distancia_km": 287.3,
         "proximo": false
       },
       {
@@ -558,12 +406,12 @@
         "frete_rs": 11996.52,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.46 km de POSTO ALPINO 01 (REDE PELANDA) - CAMPINA GRANDE DO SUL/PR",
-          "data_hora_posicao": "11/12/2026 06:14:48",
-          "lat": -25.1076,
-          "lon": -48.8220512
+          "referencia": "0.38 km de RESTAURANTE E LANCHONETE BANDEIRA - CAMPINA GRANDE DO SUL/PR",
+          "data_hora_posicao": "11/12/2026 06:29:40",
+          "lat": -25.097784,
+          "lon": -48.6641088
         },
-        "distancia_km": 300.6,
+        "distancia_km": 287.3,
         "proximo": false
       },
       {
@@ -578,12 +426,12 @@
         "frete_rs": 255.95,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.46 km de POSTO ALPINO 01 (REDE PELANDA) - CAMPINA GRANDE DO SUL/PR",
-          "data_hora_posicao": "11/12/2026 06:14:48",
-          "lat": -25.1076,
-          "lon": -48.8220512
+          "referencia": "0.38 km de RESTAURANTE E LANCHONETE BANDEIRA - CAMPINA GRANDE DO SUL/PR",
+          "data_hora_posicao": "11/12/2026 06:29:40",
+          "lat": -25.097784,
+          "lon": -48.6641088
         },
-        "distancia_km": 300.6,
+        "distancia_km": 287.3,
         "proximo": false
       },
       {
@@ -664,10 +512,10 @@
         "frete_rs": 873.32,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.56 km de 12ºBPM/4ªCIA - 4ª COMPANHIA - ITAPEMA/SC",
-          "data_hora_posicao": "11/12/2026 06:13:22",
-          "lat": -27.097213,
-          "lon": -48.6186836
+          "referencia": "1.93 km de AUTO POSTO DINHO - TIJUCAS/SC",
+          "data_hora_posicao": "11/12/2026 06:30:04",
+          "lat": -27.262869,
+          "lon": -48.6318618
         },
         "distancia_km": null,
         "proximo": false
@@ -695,10 +543,10 @@
         "frete_rs": 960.2,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.56 km de 12ºBPM/4ªCIA - 4ª COMPANHIA - ITAPEMA/SC",
-          "data_hora_posicao": "11/12/2026 06:13:22",
-          "lat": -27.097213,
-          "lon": -48.6186836
+          "referencia": "1.93 km de AUTO POSTO DINHO - TIJUCAS/SC",
+          "data_hora_posicao": "11/12/2026 06:30:04",
+          "lat": -27.262869,
+          "lon": -48.6318618
         },
         "distancia_km": null,
         "proximo": false
@@ -726,10 +574,10 @@
         "frete_rs": 5724.78,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.56 km de 12ºBPM/4ªCIA - 4ª COMPANHIA - ITAPEMA/SC",
-          "data_hora_posicao": "11/12/2026 06:13:22",
-          "lat": -27.097213,
-          "lon": -48.6186836
+          "referencia": "1.93 km de AUTO POSTO DINHO - TIJUCAS/SC",
+          "data_hora_posicao": "11/12/2026 06:30:04",
+          "lat": -27.262869,
+          "lon": -48.6318618
         },
         "distancia_km": null,
         "proximo": false
@@ -758,7 +606,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "11/12/2026 06:13:34",
+          "data_hora_posicao": "11/12/2026 06:29:34",
           "lat": -29.1464066666667,
           "lon": -51.1648666666667
         },
@@ -778,7 +626,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "11/12/2026 06:13:34",
+          "data_hora_posicao": "11/12/2026 06:29:34",
           "lat": -29.1464066666667,
           "lon": -51.1648666666667
         },
@@ -797,10 +645,10 @@
         "frete_rs": 1585.78,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "9.15 km de POSTO AGRICOPEL (MIME 14) - POUSO REDONDO/SC",
-          "data_hora_posicao": "11/12/2026 06:07:11",
-          "lat": -27.283072,
-          "lon": -50.0734976
+          "referencia": "11.84 km de SABOR DA SERRA - SAO CRISTOVAO DO SUL/SC",
+          "data_hora_posicao": "11/12/2026 06:27:11",
+          "lat": -27.3691392,
+          "lon": -50.1347072
         },
         "distancia_km": null,
         "proximo": false
@@ -834,7 +682,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "11/12/2026 06:13:34",
+          "data_hora_posicao": "11/12/2026 06:29:34",
           "lat": -29.1464066666667,
           "lon": -51.1648666666667
         },
@@ -853,10 +701,10 @@
         "frete_rs": 7240.22,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "9.15 km de POSTO AGRICOPEL (MIME 14) - POUSO REDONDO/SC",
-          "data_hora_posicao": "11/12/2026 06:07:11",
-          "lat": -27.283072,
-          "lon": -50.0734976
+          "referencia": "11.84 km de SABOR DA SERRA - SAO CRISTOVAO DO SUL/SC",
+          "data_hora_posicao": "11/12/2026 06:27:11",
+          "lat": -27.3691392,
+          "lon": -50.1347072
         },
         "distancia_km": null,
         "proximo": false
@@ -873,10 +721,10 @@
         "frete_rs": 174.04,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "9.15 km de POSTO AGRICOPEL (MIME 14) - POUSO REDONDO/SC",
-          "data_hora_posicao": "11/12/2026 06:07:11",
-          "lat": -27.283072,
-          "lon": -50.0734976
+          "referencia": "11.84 km de SABOR DA SERRA - SAO CRISTOVAO DO SUL/SC",
+          "data_hora_posicao": "11/12/2026 06:27:11",
+          "lat": -27.3691392,
+          "lon": -50.1347072
         },
         "distancia_km": null,
         "proximo": false
@@ -893,10 +741,10 @@
         "frete_rs": 499.98,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "9.15 km de POSTO AGRICOPEL (MIME 14) - POUSO REDONDO/SC",
-          "data_hora_posicao": "11/12/2026 06:07:11",
-          "lat": -27.283072,
-          "lon": -50.0734976
+          "referencia": "11.84 km de SABOR DA SERRA - SAO CRISTOVAO DO SUL/SC",
+          "data_hora_posicao": "11/12/2026 06:27:11",
+          "lat": -27.3691392,
+          "lon": -50.1347072
         },
         "distancia_km": null,
         "proximo": false
@@ -930,7 +778,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "11/12/2026 06:12:01",
+          "data_hora_posicao": "11/12/2026 06:28:01",
           "lat": -29.9833865,
           "lon": -51.1866213
         },
@@ -946,5 +794,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-11T06:17:31"
+  "_gerado_em": "2026-12-11T06:32:31"
 }
