@@ -13,12 +13,12 @@
         "frete_rs": 10763.68,
         "grupo_origem": "Campinas",
         "posicao_raster": {
-          "referencia": "1.49 km de TOLIMAN ARMAZEM DE COLETA GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "10/12/2026 21:14:37",
-          "lat": -23.3489783333333,
-          "lon": -46.561005
+          "referencia": "1.07 km de PRF - SAO PAULO/SP",
+          "data_hora_posicao": "10/12/2026 21:28:37",
+          "lat": -23.43505,
+          "lon": -46.5685183333333
         },
-        "distancia_km": 16.9,
+        "distancia_km": 11.5,
         "proximo": true
       },
       {
@@ -33,12 +33,12 @@
         "frete_rs": 9121.24,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.73 km de POSTO GIOVANELA - BARRA DO TURVO/SP",
-          "data_hora_posicao": "10/12/2026 21:05:47",
-          "lat": -24.9765088,
-          "lon": -48.4987168
+          "referencia": "0.9 km de PRF - UOP BARRA DO TURVO - BARRA DO TURVO/SP",
+          "data_hora_posicao": "10/12/2026 21:25:14",
+          "lat": -24.9325296,
+          "lon": -48.2811456
         },
-        "distancia_km": 265.9,
+        "distancia_km": 245.9,
         "proximo": false
       },
       {
@@ -54,7 +54,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "10/12/2026 21:14:47",
+          "data_hora_posicao": "10/12/2026 21:28:47",
           "lat": -26.8873888,
           "lon": -48.721152
         },
@@ -73,12 +73,12 @@
         "frete_rs": 20195.12,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.46 km de BCV CARREFOUR CASA VERDE - SAO PAULO/SP",
-          "data_hora_posicao": "10/12/2026 21:13:44",
-          "lat": -23.5169008,
-          "lon": -46.6578336
+          "referencia": "0.39 km de ESTACIONAMENTO  - COOPARK - SAO PAULO/SP",
+          "data_hora_posicao": "10/12/2026 21:29:44",
+          "lat": -23.5194928,
+          "lon": -46.6208128
         },
-        "distancia_km": 20.6,
+        "distancia_km": 17.1,
         "proximo": true
       },
       {
@@ -93,12 +93,12 @@
         "frete_rs": 115.0,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.46 km de BCV CARREFOUR CASA VERDE - SAO PAULO/SP",
-          "data_hora_posicao": "10/12/2026 21:13:44",
-          "lat": -23.5169008,
-          "lon": -46.6578336
+          "referencia": "0.39 km de ESTACIONAMENTO  - COOPARK - SAO PAULO/SP",
+          "data_hora_posicao": "10/12/2026 21:29:44",
+          "lat": -23.5194928,
+          "lon": -46.6208128
         },
-        "distancia_km": 20.6,
+        "distancia_km": 17.1,
         "proximo": true
       },
       {
@@ -114,7 +114,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "10/12/2026 21:13:40",
+          "data_hora_posicao": "10/12/2026 21:29:40",
           "lat": -26.8876992,
           "lon": -48.7207136
         },
@@ -134,11 +134,41 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "10/12/2026 21:13:40",
+          "data_hora_posicao": "10/12/2026 21:29:40",
           "lat": -26.8876992,
           "lon": -48.7207136
         },
         "distancia_km": 442.7,
+        "proximo": false
+      },
+      {
+        "manif": "RSL044943-1",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "DCU9H14",
+        "motorista": "ADALBERTO KICH",
+        "peso_real_kg": 10645.17,
+        "frete_rs": 13315.89,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
+      },
+      {
+        "manif": "RSL044944-0",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "DCU9H14",
+        "motorista": "ADALBERTO KICH",
+        "peso_real_kg": 13785.0,
+        "frete_rs": 8212.72,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": null,
+        "distancia_km": null,
         "proximo": false
       }
     ],
@@ -159,9 +189,9 @@
         "qtde": 1
       },
       "Rio do Sul": {
-        "peso_kg": 53641.2,
-        "frete_rs": 32562.59,
-        "qtde": 4
+        "peso_kg": 78071.37,
+        "frete_rs": 54091.2,
+        "qtde": 6
       }
     }
   },
@@ -179,12 +209,12 @@
         "frete_rs": 2810.41,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.56 km de CD JOINVILLE - JVL - JOINVILLE/SC",
-          "data_hora_posicao": "10/12/2026 21:15:00",
-          "lat": -26.22581,
-          "lon": -48.91653
+          "referencia": "0.26 km de TVR TRANSPORTES - TOP FLORIPA TRANSPORTES E LOGÍSTICA LTDA - JOINVILLE/SC",
+          "data_hora_posicao": "10/12/2026 21:29:43",
+          "lat": -26.3721866666667,
+          "lon": -48.856605
         },
-        "distancia_km": 76.1,
+        "distancia_km": 58.9,
         "proximo": false
       },
       {
@@ -200,7 +230,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.02 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "10/12/2026 21:13:40",
+          "data_hora_posicao": "10/12/2026 21:29:40",
           "lat": -29.98376,
           "lon": -51.187008
         },
@@ -220,7 +250,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.02 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "10/12/2026 21:13:40",
+          "data_hora_posicao": "10/12/2026 21:29:40",
           "lat": -29.98376,
           "lon": -51.187008
         },
@@ -240,7 +270,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "10/12/2026 21:15:13",
+          "data_hora_posicao": "10/12/2026 21:29:13",
           "lat": -27.2059104,
           "lon": -49.6489248
         },
@@ -259,10 +289,10 @@
         "frete_rs": 3236.83,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "10/12/2026 21:14:05",
-          "lat": -27.2060768,
-          "lon": -49.6493568
+          "referencia": "0.11 km de CONCESSIONARIA MERCEDES BENZ - RIO DO SUL/SC",
+          "data_hora_posicao": "10/12/2026 21:28:58",
+          "lat": -27.2072768,
+          "lon": -49.6488
         },
         "distancia_km": 98.5,
         "proximo": false
@@ -300,12 +330,12 @@
         "frete_rs": 4644.57,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.56 km de CD JOINVILLE - JVL - JOINVILLE/SC",
-          "data_hora_posicao": "10/12/2026 21:15:00",
-          "lat": -26.22581,
-          "lon": -48.91653
+          "referencia": "0.26 km de TVR TRANSPORTES - TOP FLORIPA TRANSPORTES E LOGÍSTICA LTDA - JOINVILLE/SC",
+          "data_hora_posicao": "10/12/2026 21:29:43",
+          "lat": -26.3721866666667,
+          "lon": -48.856605
         },
-        "distancia_km": 131.1,
+        "distancia_km": 121.6,
         "proximo": false
       },
       {
@@ -335,12 +365,12 @@
         "frete_rs": 7111.89,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.37 km de AUTO POSTO RUFF - MIRACATU/SP",
-          "data_hora_posicao": "10/12/2026 21:15:06",
-          "lat": -24.03904,
-          "lon": -47.192912
+          "referencia": "3.22 km de POSTO DOM PEDRO MIRACATU NORTE REDE PELANDA - MIRACATU/SP",
+          "data_hora_posicao": "10/12/2026 21:29:33",
+          "lat": -24.1432112,
+          "lon": -47.285968
         },
-        "distancia_km": 429.7,
+        "distancia_km": 414.8,
         "proximo": false
       },
       {
@@ -375,10 +405,10 @@
         "frete_rs": 1529.9,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "10/12/2026 21:15:20",
-          "lat": -29.9838283333333,
-          "lon": -51.1872783333333
+          "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
+          "data_hora_posicao": "10/12/2026 21:29:46",
+          "lat": -29.983445,
+          "lon": -51.1869733333333
         },
         "distancia_km": 343.4,
         "proximo": false
@@ -421,10 +451,10 @@
         "frete_rs": 172.86,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "10/12/2026 21:15:20",
-          "lat": -29.9838283333333,
-          "lon": -51.1872783333333
+          "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
+          "data_hora_posicao": "10/12/2026 21:29:46",
+          "lat": -29.983445,
+          "lon": -51.1869733333333
         },
         "distancia_km": null,
         "proximo": false
@@ -441,10 +471,10 @@
         "frete_rs": 2157.27,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "10/12/2026 21:15:20",
-          "lat": -29.9838283333333,
-          "lon": -51.1872783333333
+          "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
+          "data_hora_posicao": "10/12/2026 21:29:46",
+          "lat": -29.983445,
+          "lon": -51.1869733333333
         },
         "distancia_km": null,
         "proximo": false
@@ -472,10 +502,10 @@
         "frete_rs": 273.27,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "10/12/2026 21:15:20",
-          "lat": -29.9838283333333,
-          "lon": -51.1872783333333
+          "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
+          "data_hora_posicao": "10/12/2026 21:29:46",
+          "lat": -29.983445,
+          "lon": -51.1869733333333
         },
         "distancia_km": null,
         "proximo": false
@@ -504,7 +534,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "10/12/2026 21:12:01",
+          "data_hora_posicao": "10/12/2026 21:28:01",
           "lat": -29.9833865,
           "lon": -51.1866213
         },
@@ -534,12 +564,12 @@
         "frete_rs": 5954.51,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "10/12/2026 21:14:05",
-          "lat": -27.2060768,
-          "lon": -49.6493568
+          "referencia": "0.11 km de CONCESSIONARIA MERCEDES BENZ - RIO DO SUL/SC",
+          "data_hora_posicao": "10/12/2026 21:28:58",
+          "lat": -27.2072768,
+          "lon": -49.6488
         },
-        "distancia_km": 189.9,
+        "distancia_km": 190.0,
         "proximo": false
       }
     ],
@@ -551,5 +581,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-10T21:17:31"
+  "_gerado_em": "2026-12-10T21:32:34"
 }
