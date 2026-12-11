@@ -2,26 +2,6 @@
   "GRU": {
     "veiculos": [
       {
-        "manif": "CMP010552-0",
-        "origin_unit": "CMP",
-        "origin_city": "CAMPINAS/SP",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "QIV0I77",
-        "motorista": "MATEUS CARDOSO CHAVES",
-        "peso_real_kg": 7321.81,
-        "frete_rs": 10763.68,
-        "grupo_origem": "Campinas",
-        "posicao_raster": {
-          "referencia": "0.02 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "10/12/2026 21:59:54",
-          "lat": -23.4708233333333,
-          "lon": -46.46215
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
         "manif": "CTB013778-2",
         "origin_unit": "CTB",
         "origin_city": "CURITIBA/PR",
@@ -33,12 +13,12 @@
         "frete_rs": 9121.24,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.96 km de BORRACHARIA ITORORÓ - JACUPIRANGA/SP",
-          "data_hora_posicao": "10/12/2026 21:59:14",
-          "lat": -24.7168688,
-          "lon": -48.0356896
+          "referencia": "1.18 km de POSTO GRAAL PETROPEN - PARIQUERA-ACU/SP",
+          "data_hora_posicao": "10/12/2026 22:13:14",
+          "lat": -24.615288,
+          "lon": -47.8878144
         },
-        "distancia_km": 211.5,
+        "distancia_km": 192.8,
         "proximo": false
       },
       {
@@ -54,7 +34,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "10/12/2026 21:58:47",
+          "data_hora_posicao": "10/12/2026 22:12:47",
           "lat": -26.8873888,
           "lon": -48.721152
         },
@@ -73,12 +53,12 @@
         "frete_rs": 20195.12,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.03 km de 2 COMPANHIA 44° BPM - GUARULHOS/SP",
-          "data_hora_posicao": "10/12/2026 21:59:56",
-          "lat": -23.4700512,
-          "lon": -46.4671264
+          "referencia": "0.04 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "10/12/2026 22:13:44",
+          "lat": -23.4705168,
+          "lon": -46.4624448
         },
-        "distancia_km": 0.5,
+        "distancia_km": 0.0,
         "proximo": true
       },
       {
@@ -93,12 +73,12 @@
         "frete_rs": 115.0,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.03 km de 2 COMPANHIA 44° BPM - GUARULHOS/SP",
-          "data_hora_posicao": "10/12/2026 21:59:56",
-          "lat": -23.4700512,
-          "lon": -46.4671264
+          "referencia": "0.04 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "10/12/2026 22:13:44",
+          "lat": -23.4705168,
+          "lon": -46.4624448
         },
-        "distancia_km": 0.5,
+        "distancia_km": 0.0,
         "proximo": true
       },
       {
@@ -114,7 +94,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "10/12/2026 21:59:40",
+          "data_hora_posicao": "10/12/2026 22:13:40",
           "lat": -26.8876992,
           "lon": -48.7207136
         },
@@ -134,7 +114,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "10/12/2026 21:59:40",
+          "data_hora_posicao": "10/12/2026 22:13:40",
           "lat": -26.8876992,
           "lon": -48.7207136
         },
@@ -170,14 +150,24 @@
         "posicao_raster": null,
         "distancia_km": null,
         "proximo": false
+      },
+      {
+        "manif": "TBO016684-7",
+        "origin_unit": "TBO",
+        "origin_city": "TIMBO/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "RKX5I33",
+        "motorista": "REGINALDO ALAN ROHWEDER",
+        "peso_real_kg": 15540.99,
+        "frete_rs": 21263.09,
+        "grupo_origem": "Timbó",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
       }
     ],
     "por_origem": {
-      "Campinas": {
-        "peso_kg": 7321.81,
-        "frete_rs": 10763.68,
-        "qtde": 1
-      },
       "Curitiba": {
         "peso_kg": 6760.27,
         "frete_rs": 9121.24,
@@ -192,6 +182,11 @@
         "peso_kg": 78071.37,
         "frete_rs": 54091.2,
         "qtde": 6
+      },
+      "Timbó": {
+        "peso_kg": 15540.99,
+        "frete_rs": 21263.09,
+        "qtde": 1
       }
     }
   },
@@ -209,12 +204,12 @@
         "frete_rs": 2810.41,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.32 km de FORT ATACADISTA - FILIAL 335 - BARRA VELHA/SC",
-          "data_hora_posicao": "10/12/2026 21:59:31",
-          "lat": -26.6418266666667,
-          "lon": -48.690265
+          "referencia": "1.75 km de BENDINI - OPERADOR LOGÍSTICO - PENHA/SC",
+          "data_hora_posicao": "10/12/2026 22:13:31",
+          "lat": -26.8002916666667,
+          "lon": -48.6790166666667
         },
-        "distancia_km": 27.5,
+        "distancia_km": 10.6,
         "proximo": true
       },
       {
@@ -230,7 +225,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.02 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "10/12/2026 21:59:40",
+          "data_hora_posicao": "10/12/2026 22:13:40",
           "lat": -29.98376,
           "lon": -51.187008
         },
@@ -250,7 +245,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.02 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "10/12/2026 21:59:40",
+          "data_hora_posicao": "10/12/2026 22:13:40",
           "lat": -29.98376,
           "lon": -51.187008
         },
@@ -269,12 +264,12 @@
         "frete_rs": 3236.83,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.37 km de POSTO PILÃO - IBIRAMA - IBIRAMA/SC",
-          "data_hora_posicao": "10/12/2026 21:58:05",
-          "lat": -27.079376,
-          "lon": -49.486528
+          "referencia": "0.25 km de RESTAURANTE E LANCHONETE CENTRAL - APIUNA/SC",
+          "data_hora_posicao": "10/12/2026 22:14:05",
+          "lat": -27.0354816,
+          "lon": -49.3897088
         },
-        "distancia_km": 78.8,
+        "distancia_km": 68.3,
         "proximo": false
       }
     ],
@@ -310,12 +305,12 @@
         "frete_rs": 4644.57,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.32 km de FORT ATACADISTA - FILIAL 335 - BARRA VELHA/SC",
-          "data_hora_posicao": "10/12/2026 21:59:31",
-          "lat": -26.6418266666667,
-          "lon": -48.690265
+          "referencia": "1.75 km de BENDINI - OPERADOR LOGÍSTICO - PENHA/SC",
+          "data_hora_posicao": "10/12/2026 22:13:31",
+          "lat": -26.8002916666667,
+          "lon": -48.6790166666667
         },
-        "distancia_km": 113.9,
+        "distancia_km": 106.2,
         "proximo": false
       },
       {
@@ -345,12 +340,12 @@
         "frete_rs": 7111.89,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.39 km de M. MOHRING COMERCIO E SERVICOS LTDA - ME - MIRACATU/SP",
-          "data_hora_posicao": "10/12/2026 21:59:33",
-          "lat": -24.3216992,
-          "lon": -47.5393216
+          "referencia": "2.78 km de POSTO FASE QUATTRO - JUQUIA/SP",
+          "data_hora_posicao": "10/12/2026 22:09:33",
+          "lat": -24.3474528,
+          "lon": -47.650192
         },
-        "distancia_km": 384.1,
+        "distancia_km": 375.6,
         "proximo": false
       },
       {
@@ -386,7 +381,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "10/12/2026 21:59:46",
+          "data_hora_posicao": "10/12/2026 22:13:41",
           "lat": -29.983445,
           "lon": -51.1869733333333
         },
@@ -432,7 +427,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "10/12/2026 21:59:46",
+          "data_hora_posicao": "10/12/2026 22:13:41",
           "lat": -29.983445,
           "lon": -51.1869733333333
         },
@@ -452,7 +447,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "10/12/2026 21:59:46",
+          "data_hora_posicao": "10/12/2026 22:13:41",
           "lat": -29.983445,
           "lon": -51.1869733333333
         },
@@ -483,7 +478,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "10/12/2026 21:59:46",
+          "data_hora_posicao": "10/12/2026 22:13:41",
           "lat": -29.983445,
           "lon": -51.1869733333333
         },
@@ -514,7 +509,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "10/12/2026 21:56:01",
+          "data_hora_posicao": "10/12/2026 22:12:01",
           "lat": -29.9833865,
           "lon": -51.1866213
         },
@@ -544,12 +539,12 @@
         "frete_rs": 5954.51,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.37 km de POSTO PILÃO - IBIRAMA - IBIRAMA/SC",
-          "data_hora_posicao": "10/12/2026 21:58:05",
-          "lat": -27.079376,
-          "lon": -49.486528
+          "referencia": "0.25 km de RESTAURANTE E LANCHONETE CENTRAL - APIUNA/SC",
+          "data_hora_posicao": "10/12/2026 22:14:05",
+          "lat": -27.0354816,
+          "lon": -49.3897088
         },
-        "distancia_km": 173.6,
+        "distancia_km": 167.9,
         "proximo": false
       }
     ],
@@ -561,5 +556,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-10T22:02:23"
+  "_gerado_em": "2026-12-10T22:17:31"
 }
