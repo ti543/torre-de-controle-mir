@@ -1,26 +1,298 @@
 {
-  "GRU": {
+  "ITJ": {
     "veiculos": [
       {
-        "manif": "CMP010558-9",
-        "origin_unit": "CMP",
-        "origin_city": "CAMPINAS/SP",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "QIV0I77",
-        "motorista": "MATEUS CARDOSO CHAVES",
-        "peso_real_kg": 8010.15,
-        "frete_rs": 8816.94,
-        "grupo_origem": "Campinas",
+        "manif": "CTB013789-8",
+        "origin_unit": "CTB",
+        "origin_city": "CURITIBA/PR",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "RYD5B26",
+        "motorista": "CELIO PEREIRA",
+        "peso_real_kg": 1451.58,
+        "frete_rs": 1660.02,
+        "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.01 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "11/12/2026 21:58:33",
-          "lat": -23.470755,
-          "lon": -46.4621116666667
+          "referencia": "0.15 km de FILIAL MIRIN - JOINVILLE/SC",
+          "data_hora_posicao": "11/12/2026 22:12:05",
+          "lat": -26.233768,
+          "lon": -48.9164512
+        },
+        "distancia_km": 75.2,
+        "proximo": false
+      },
+      {
+        "manif": "CTB013790-1",
+        "origin_unit": "CTB",
+        "origin_city": "CURITIBA/PR",
+        "dest_unit": "ITJ",
+        "dest_city": "TIMBO/SC",
+        "placa": "RYD5B26",
+        "motorista": "CELIO PEREIRA",
+        "peso_real_kg": 1610.3,
+        "frete_rs": 2665.5,
+        "grupo_origem": "Curitiba",
+        "posicao_raster": {
+          "referencia": "0.15 km de FILIAL MIRIN - JOINVILLE/SC",
+          "data_hora_posicao": "11/12/2026 22:12:05",
+          "lat": -26.233768,
+          "lon": -48.9164512
+        },
+        "distancia_km": 75.2,
+        "proximo": false
+      },
+      {
+        "manif": "GRU075891-4",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "SXQ3J83",
+        "motorista": "VOLMIR ANTONIO SANDER",
+        "peso_real_kg": 3002.63,
+        "frete_rs": 6440.16,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "0.02 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "11/12/2026 22:14:44",
+          "lat": -23.4705872,
+          "lon": -46.462304
+        },
+        "distancia_km": 442.7,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Curitiba": {
+        "peso_kg": 3061.88,
+        "frete_rs": 4325.52,
+        "qtde": 2
+      },
+      "Guarulhos": {
+        "peso_kg": 3002.63,
+        "frete_rs": 6440.16,
+        "qtde": 1
+      }
+    }
+  },
+  "RSL": {
+    "veiculos": [
+      {
+        "manif": "CTB013791-0",
+        "origin_unit": "CTB",
+        "origin_city": "CURITIBA/PR",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "RYD5B26",
+        "motorista": "CELIO PEREIRA",
+        "peso_real_kg": 1810.38,
+        "frete_rs": 3679.15,
+        "grupo_origem": "Curitiba",
+        "posicao_raster": {
+          "referencia": "0.15 km de FILIAL MIRIN - JOINVILLE/SC",
+          "data_hora_posicao": "11/12/2026 22:12:05",
+          "lat": -26.233768,
+          "lon": -48.9164512
+        },
+        "distancia_km": 130.4,
+        "proximo": false
+      },
+      {
+        "manif": "CXS002273-0",
+        "origin_unit": "CXS",
+        "origin_city": "CAXIAS DO SUL/RS",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "REB7J30",
+        "motorista": "ANDERSON LUIS COSTA RAMOS",
+        "peso_real_kg": 1856.47,
+        "frete_rs": 4860.32,
+        "grupo_origem": "Caxias do Sul / Lages",
+        "posicao_raster": {
+          "referencia": "6.94 km de RESTAURANTE QUIOSQUE DO GUARANÁ - VACARIA/RS",
+          "data_hora_posicao": "11/12/2026 22:15:02",
+          "lat": -28.612976,
+          "lon": -51.0426752
+        },
+        "distancia_km": 207.9,
+        "proximo": false
+      },
+      {
+        "manif": "GRU075888-4",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "RXW1A77",
+        "motorista": "FERNANDO DE OLIVEIRA",
+        "peso_real_kg": 14451.88,
+        "frete_rs": 16835.14,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "0.04 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "11/12/2026 22:14:16",
+          "lat": -23.4705488,
+          "lon": -46.462464
+        },
+        "distancia_km": 524.5,
+        "proximo": false
+      },
+      {
+        "manif": "ITJ024415-5",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "UMG2C94",
+        "motorista": "FELIPE ALVES DOS SANTOS",
+        "peso_real_kg": 2269.06,
+        "frete_rs": 3949.96,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "1.14 km de PATIO - ARMAZEM NELSON HEUSI 470 - NAVEGANTE - NAVEGANTES/SC",
+          "data_hora_posicao": "11/12/2026 22:13:40",
+          "lat": -26.8388832,
+          "lon": -48.7679552
+        },
+        "distancia_km": 96.4,
+        "proximo": false
+      },
+      {
+        "manif": "ITJ024416-3",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "UMG2C94",
+        "motorista": "FELIPE ALVES DOS SANTOS",
+        "peso_real_kg": 3300.4,
+        "frete_rs": 4148.71,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "1.14 km de PATIO - ARMAZEM NELSON HEUSI 470 - NAVEGANTE - NAVEGANTES/SC",
+          "data_hora_posicao": "11/12/2026 22:13:40",
+          "lat": -26.8388832,
+          "lon": -48.7679552
+        },
+        "distancia_km": 96.4,
+        "proximo": false
+      },
+      {
+        "manif": "ITJ024417-1",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "UMG2C94",
+        "motorista": "FELIPE ALVES DOS SANTOS",
+        "peso_real_kg": 382.3,
+        "frete_rs": 1384.5,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "1.14 km de PATIO - ARMAZEM NELSON HEUSI 470 - NAVEGANTE - NAVEGANTES/SC",
+          "data_hora_posicao": "11/12/2026 22:13:40",
+          "lat": -26.8388832,
+          "lon": -48.7679552
+        },
+        "distancia_km": 96.4,
+        "proximo": false
+      },
+      {
+        "manif": "JCB000023-0",
+        "origin_unit": "JCB",
+        "origin_city": "JOACABA/SC",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "RXU6I96",
+        "motorista": "RENATO REIS RIBEIRO",
+        "peso_real_kg": 45.0,
+        "frete_rs": 346.01,
+        "grupo_origem": "JCB",
+        "posicao_raster": {
+          "referencia": "0.05 km de MATRIZ  MIRIN - RIO DO SUL/SC",
+          "data_hora_posicao": "11/12/2026 22:12:00",
+          "lat": -27.2060316,
+          "lon": -49.6497376
         },
         "distancia_km": 0.0,
         "proximo": true
       },
+      {
+        "manif": "POA016394-5",
+        "origin_unit": "POA",
+        "origin_city": "PORTO ALEGRE/RS",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "RXT0B60",
+        "motorista": "DENIS VICENTIN",
+        "peso_real_kg": 2175.64,
+        "frete_rs": 3398.12,
+        "grupo_origem": "Porto Alegre",
+        "posicao_raster": {
+          "referencia": "3.79 km de RESTAURANTE E LANCHERIA DO ZÉCA - ANTONIO PRADO/RS",
+          "data_hora_posicao": "11/12/2026 22:14:27",
+          "lat": -28.9422316,
+          "lon": -51.1896023
+        },
+        "distancia_km": 245.1,
+        "proximo": false
+      },
+      {
+        "manif": "POA016395-3",
+        "origin_unit": "POA",
+        "origin_city": "PORTO ALEGRE/RS",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "RXT0B60",
+        "motorista": "DENIS VICENTIN",
+        "peso_real_kg": 8318.0,
+        "frete_rs": 6963.53,
+        "grupo_origem": "Porto Alegre",
+        "posicao_raster": {
+          "referencia": "3.79 km de RESTAURANTE E LANCHERIA DO ZÉCA - ANTONIO PRADO/RS",
+          "data_hora_posicao": "11/12/2026 22:14:27",
+          "lat": -28.9422316,
+          "lon": -51.1896023
+        },
+        "distancia_km": 245.1,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Curitiba": {
+        "peso_kg": 1810.38,
+        "frete_rs": 3679.15,
+        "qtde": 1
+      },
+      "Caxias do Sul / Lages": {
+        "peso_kg": 1856.47,
+        "frete_rs": 4860.32,
+        "qtde": 1
+      },
+      "Guarulhos": {
+        "peso_kg": 14451.88,
+        "frete_rs": 16835.14,
+        "qtde": 1
+      },
+      "Itajaí": {
+        "peso_kg": 5951.76,
+        "frete_rs": 9483.17,
+        "qtde": 3
+      },
+      "JCB": {
+        "peso_kg": 45.0,
+        "frete_rs": 346.01,
+        "qtde": 1
+      },
+      "Porto Alegre": {
+        "peso_kg": 10493.64,
+        "frete_rs": 10361.65,
+        "qtde": 2
+      }
+    }
+  },
+  "GRU": {
+    "veiculos": [
       {
         "manif": "CTB013792-8",
         "origin_unit": "CTB",
@@ -33,12 +305,12 @@
         "frete_rs": 3560.52,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "1.49 km de POSTO MAHLE CAMPINA (MESMO LUGAR) - CAMPINA GRANDE DO SUL/PR",
-          "data_hora_posicao": "11/12/2026 21:58:39",
-          "lat": -25.2315536,
-          "lon": -48.9079008
+          "referencia": "0.45 km de POSTO BR 116 SUL REDE JUNINHO - CAMPINA GRANDE DO SUL/PR",
+          "data_hora_posicao": "11/12/2026 22:14:39",
+          "lat": -25.1255968,
+          "lon": -48.8567744
         },
-        "distancia_km": 315.8,
+        "distancia_km": 304.6,
         "proximo": false
       },
       {
@@ -53,12 +325,12 @@
         "frete_rs": 2453.11,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "1.49 km de POSTO MAHLE CAMPINA (MESMO LUGAR) - CAMPINA GRANDE DO SUL/PR",
-          "data_hora_posicao": "11/12/2026 21:58:39",
-          "lat": -25.2315536,
-          "lon": -48.9079008
+          "referencia": "0.45 km de POSTO BR 116 SUL REDE JUNINHO - CAMPINA GRANDE DO SUL/PR",
+          "data_hora_posicao": "11/12/2026 22:14:39",
+          "lat": -25.1255968,
+          "lon": -48.8567744
         },
-        "distancia_km": 315.8,
+        "distancia_km": 304.6,
         "proximo": false
       },
       {
@@ -74,7 +346,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.09 km de POSTO SIM SANTA ROSA - ITAJAI/SC",
-          "data_hora_posicao": "11/12/2026 21:59:57",
+          "data_hora_posicao": "11/12/2026 22:13:57",
           "lat": -26.8879104,
           "lon": -48.7236896
         },
@@ -143,11 +415,6 @@
       }
     ],
     "por_origem": {
-      "Campinas": {
-        "peso_kg": 8010.15,
-        "frete_rs": 8816.94,
-        "qtde": 1
-      },
       "Curitiba": {
         "peso_kg": 4966.2,
         "frete_rs": 6013.63,
@@ -170,273 +437,6 @@
       }
     }
   },
-  "ITJ": {
-    "veiculos": [
-      {
-        "manif": "CTB013789-8",
-        "origin_unit": "CTB",
-        "origin_city": "CURITIBA/PR",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "RYD5B26",
-        "motorista": "CELIO PEREIRA",
-        "peso_real_kg": 1451.58,
-        "frete_rs": 1660.02,
-        "grupo_origem": "Curitiba",
-        "posicao_raster": {
-          "referencia": "0.92 km de BR COLD - GARUVA/SC",
-          "data_hora_posicao": "11/12/2026 21:56:05",
-          "lat": -26.0774288,
-          "lon": -48.8614336
-        },
-        "distancia_km": 91.1,
-        "proximo": false
-      },
-      {
-        "manif": "CTB013790-1",
-        "origin_unit": "CTB",
-        "origin_city": "CURITIBA/PR",
-        "dest_unit": "ITJ",
-        "dest_city": "TIMBO/SC",
-        "placa": "RYD5B26",
-        "motorista": "CELIO PEREIRA",
-        "peso_real_kg": 1610.3,
-        "frete_rs": 2665.5,
-        "grupo_origem": "Curitiba",
-        "posicao_raster": {
-          "referencia": "0.92 km de BR COLD - GARUVA/SC",
-          "data_hora_posicao": "11/12/2026 21:56:05",
-          "lat": -26.0774288,
-          "lon": -48.8614336
-        },
-        "distancia_km": 91.1,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Curitiba": {
-        "peso_kg": 3061.88,
-        "frete_rs": 4325.52,
-        "qtde": 2
-      }
-    }
-  },
-  "RSL": {
-    "veiculos": [
-      {
-        "manif": "CTB013791-0",
-        "origin_unit": "CTB",
-        "origin_city": "CURITIBA/PR",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "RYD5B26",
-        "motorista": "CELIO PEREIRA",
-        "peso_real_kg": 1810.38,
-        "frete_rs": 3679.15,
-        "grupo_origem": "Curitiba",
-        "posicao_raster": {
-          "referencia": "0.92 km de BR COLD - GARUVA/SC",
-          "data_hora_posicao": "11/12/2026 21:56:05",
-          "lat": -26.0774288,
-          "lon": -48.8614336
-        },
-        "distancia_km": 147.9,
-        "proximo": false
-      },
-      {
-        "manif": "CXS002273-0",
-        "origin_unit": "CXS",
-        "origin_city": "CAXIAS DO SUL/RS",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "REB7J30",
-        "motorista": "ANDERSON LUIS COSTA RAMOS",
-        "peso_real_kg": 1856.47,
-        "frete_rs": 4860.32,
-        "grupo_origem": "Caxias do Sul / Lages",
-        "posicao_raster": {
-          "referencia": "1.33 km de POSTO A B L - IPE/RS",
-          "data_hora_posicao": "11/12/2026 21:56:46",
-          "lat": -28.6905664,
-          "lon": -51.2045024
-        },
-        "distancia_km": 224.9,
-        "proximo": false
-      },
-      {
-        "manif": "GRU075888-4",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "RXW1A77",
-        "motorista": "FERNANDO DE OLIVEIRA",
-        "peso_real_kg": 14451.88,
-        "frete_rs": 16835.14,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.04 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "11/12/2026 22:00:16",
-          "lat": -23.4705488,
-          "lon": -46.462464
-        },
-        "distancia_km": 524.5,
-        "proximo": false
-      },
-      {
-        "manif": "ITJ024415-5",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "UMG2C94",
-        "motorista": "FELIPE ALVES DOS SANTOS",
-        "peso_real_kg": 2269.06,
-        "frete_rs": 3949.96,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.1 km de POSTO SANTA ROSA - SIM REDE DE POSTOS - ITAJAI/SC",
-          "data_hora_posicao": "11/12/2026 22:00:10",
-          "lat": -26.8861568,
-          "lon": -48.7234176
-        },
-        "distancia_km": 98.4,
-        "proximo": false
-      },
-      {
-        "manif": "ITJ024416-3",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "UMG2C94",
-        "motorista": "FELIPE ALVES DOS SANTOS",
-        "peso_real_kg": 3300.4,
-        "frete_rs": 4148.71,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.1 km de POSTO SANTA ROSA - SIM REDE DE POSTOS - ITAJAI/SC",
-          "data_hora_posicao": "11/12/2026 22:00:10",
-          "lat": -26.8861568,
-          "lon": -48.7234176
-        },
-        "distancia_km": 98.4,
-        "proximo": false
-      },
-      {
-        "manif": "ITJ024417-1",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "UMG2C94",
-        "motorista": "FELIPE ALVES DOS SANTOS",
-        "peso_real_kg": 382.3,
-        "frete_rs": 1384.5,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.1 km de POSTO SANTA ROSA - SIM REDE DE POSTOS - ITAJAI/SC",
-          "data_hora_posicao": "11/12/2026 22:00:10",
-          "lat": -26.8861568,
-          "lon": -48.7234176
-        },
-        "distancia_km": 98.4,
-        "proximo": false
-      },
-      {
-        "manif": "JCB000023-0",
-        "origin_unit": "JCB",
-        "origin_city": "JOACABA/SC",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "RXU6I96",
-        "motorista": "RENATO REIS RIBEIRO",
-        "peso_real_kg": 45.0,
-        "frete_rs": 346.01,
-        "grupo_origem": "JCB",
-        "posicao_raster": {
-          "referencia": "0.05 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "11/12/2026 22:00:00",
-          "lat": -27.2060316,
-          "lon": -49.6497376
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "POA016394-5",
-        "origin_unit": "POA",
-        "origin_city": "PORTO ALEGRE/RS",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "RXT0B60",
-        "motorista": "DENIS VICENTIN",
-        "peso_real_kg": 2175.64,
-        "frete_rs": 3398.12,
-        "grupo_origem": "Porto Alegre",
-        "posicao_raster": {
-          "referencia": "1.75 km de PEDAGIO - FLORES DA CUNHA - FLORES DA CUNHA/RS",
-          "data_hora_posicao": "11/12/2026 21:59:43",
-          "lat": -28.9800436,
-          "lon": -51.1831981
-        },
-        "distancia_km": 248.1,
-        "proximo": false
-      },
-      {
-        "manif": "POA016395-3",
-        "origin_unit": "POA",
-        "origin_city": "PORTO ALEGRE/RS",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "RXT0B60",
-        "motorista": "DENIS VICENTIN",
-        "peso_real_kg": 8318.0,
-        "frete_rs": 6963.53,
-        "grupo_origem": "Porto Alegre",
-        "posicao_raster": {
-          "referencia": "1.75 km de PEDAGIO - FLORES DA CUNHA - FLORES DA CUNHA/RS",
-          "data_hora_posicao": "11/12/2026 21:59:43",
-          "lat": -28.9800436,
-          "lon": -51.1831981
-        },
-        "distancia_km": 248.1,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Curitiba": {
-        "peso_kg": 1810.38,
-        "frete_rs": 3679.15,
-        "qtde": 1
-      },
-      "Caxias do Sul / Lages": {
-        "peso_kg": 1856.47,
-        "frete_rs": 4860.32,
-        "qtde": 1
-      },
-      "Guarulhos": {
-        "peso_kg": 14451.88,
-        "frete_rs": 16835.14,
-        "qtde": 1
-      },
-      "Itajaí": {
-        "peso_kg": 5951.76,
-        "frete_rs": 9483.17,
-        "qtde": 3
-      },
-      "JCB": {
-        "peso_kg": 45.0,
-        "frete_rs": 346.01,
-        "qtde": 1
-      },
-      "Porto Alegre": {
-        "peso_kg": 10493.64,
-        "frete_rs": 10361.65,
-        "qtde": 2
-      }
-    }
-  },
   "CMP": {
     "veiculos": [
       {
@@ -451,10 +451,10 @@
         "frete_rs": 1966.09,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.81 km de POSTO CAMPEÃO 68 - JUNDIAI/SP",
-          "data_hora_posicao": "11/12/2026 21:59:33",
-          "lat": -23.1255648,
-          "lon": -46.9846144
+          "referencia": "0.17 km de MERCEDES-BENS ITUPEVA - ITAPEVA/SP",
+          "data_hora_posicao": "11/12/2026 22:13:33",
+          "lat": -23.112656,
+          "lon": -47.0081984
         },
         "distancia_km": null,
         "proximo": false
@@ -464,37 +464,6 @@
       "Guarulhos": {
         "peso_kg": 840.0,
         "frete_rs": 1966.09,
-        "qtde": 1
-      }
-    }
-  },
-  "POA": {
-    "veiculos": [
-      {
-        "manif": "GRU075890-6",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "POA",
-        "dest_city": "PORTO ALEGRE/RS",
-        "placa": "SXQ3J83",
-        "motorista": "VOLMIR ANTONIO SANDER",
-        "peso_real_kg": 3002.63,
-        "frete_rs": 6440.16,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.03 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "11/12/2026 21:58:44",
-          "lat": -23.4704976,
-          "lon": -46.4622848
-        },
-        "distancia_km": 862.6,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Guarulhos": {
-        "peso_kg": 3002.63,
-        "frete_rs": 6440.16,
         "qtde": 1
       }
     }
@@ -514,7 +483,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "11/12/2026 21:57:01",
+          "data_hora_posicao": "11/12/2026 22:13:01",
           "lat": -26.887458,
           "lon": -48.7212253
         },
@@ -530,5 +499,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-11T22:02:24"
+  "_gerado_em": "2026-12-11T22:17:34"
 }
