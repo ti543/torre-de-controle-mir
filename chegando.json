@@ -13,12 +13,12 @@
         "frete_rs": 8816.94,
         "grupo_origem": "Campinas",
         "posicao_raster": {
-          "referencia": "0.16 km de RECRIS LOG - GUARULHOS/SP",
-          "data_hora_posicao": "11/12/2026 21:44:15",
-          "lat": -23.459685,
-          "lon": -46.4840733333333
+          "referencia": "0.01 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "11/12/2026 21:58:33",
+          "lat": -23.470755,
+          "lon": -46.4621116666667
         },
-        "distancia_km": 2.5,
+        "distancia_km": 0.0,
         "proximo": true
       },
       {
@@ -33,12 +33,12 @@
         "frete_rs": 3560.52,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.16 km de ESPAÇO DO CAMINHONEIRO - QUATRO BARRAS/PR",
-          "data_hora_posicao": "11/12/2026 21:44:39",
-          "lat": -25.3247296,
-          "lon": -49.0259424
+          "referencia": "1.49 km de POSTO MAHLE CAMPINA (MESMO LUGAR) - CAMPINA GRANDE DO SUL/PR",
+          "data_hora_posicao": "11/12/2026 21:58:39",
+          "lat": -25.2315536,
+          "lon": -48.9079008
         },
-        "distancia_km": 331.5,
+        "distancia_km": 315.8,
         "proximo": false
       },
       {
@@ -53,12 +53,12 @@
         "frete_rs": 2453.11,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.16 km de ESPAÇO DO CAMINHONEIRO - QUATRO BARRAS/PR",
-          "data_hora_posicao": "11/12/2026 21:44:39",
-          "lat": -25.3247296,
-          "lon": -49.0259424
+          "referencia": "1.49 km de POSTO MAHLE CAMPINA (MESMO LUGAR) - CAMPINA GRANDE DO SUL/PR",
+          "data_hora_posicao": "11/12/2026 21:58:39",
+          "lat": -25.2315536,
+          "lon": -48.9079008
         },
-        "distancia_km": 331.5,
+        "distancia_km": 315.8,
         "proximo": false
       },
       {
@@ -73,10 +73,10 @@
         "frete_rs": 16173.78,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.1 km de POSTO SIM SANTA ROSA - ITAJAI/SC",
-          "data_hora_posicao": "11/12/2026 21:43:57",
-          "lat": -26.8879232,
-          "lon": -48.7235904
+          "referencia": "0.09 km de POSTO SIM SANTA ROSA - ITAJAI/SC",
+          "data_hora_posicao": "11/12/2026 21:59:57",
+          "lat": -26.8879104,
+          "lon": -48.7236896
         },
         "distancia_km": 442.9,
         "proximo": false
@@ -110,6 +110,36 @@
         "posicao_raster": null,
         "distancia_km": null,
         "proximo": false
+      },
+      {
+        "manif": "TBO016698-7",
+        "origin_unit": "TBO",
+        "origin_city": "TIMBO/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "FTN2J59",
+        "motorista": "JONATHAN PEREIRA MORBACH",
+        "peso_real_kg": 2651.4,
+        "frete_rs": 3393.68,
+        "grupo_origem": "Timbó",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
+      },
+      {
+        "manif": "TBO016699-5",
+        "origin_unit": "TBO",
+        "origin_city": "TIMBO/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "FTN2J59",
+        "motorista": "JONATHAN PEREIRA MORBACH",
+        "peso_real_kg": 13354.66,
+        "frete_rs": 16371.04,
+        "grupo_origem": "Timbó",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
       }
     ],
     "por_origem": {
@@ -132,6 +162,11 @@
         "peso_kg": 28033.81,
         "frete_rs": 24982.49,
         "qtde": 2
+      },
+      "Timbó": {
+        "peso_kg": 16006.06,
+        "frete_rs": 19764.72,
+        "qtde": 2
       }
     }
   },
@@ -149,12 +184,12 @@
         "frete_rs": 1660.02,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "1.6 km de LANCHONETE JM - GUARATUBA/PR",
-          "data_hora_posicao": "11/12/2026 21:40:05",
-          "lat": -25.9178928,
-          "lon": -48.919296
+          "referencia": "0.92 km de BR COLD - GARUVA/SC",
+          "data_hora_posicao": "11/12/2026 21:56:05",
+          "lat": -26.0774288,
+          "lon": -48.8614336
         },
-        "distancia_km": 109.6,
+        "distancia_km": 91.1,
         "proximo": false
       },
       {
@@ -169,12 +204,12 @@
         "frete_rs": 2665.5,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "1.6 km de LANCHONETE JM - GUARATUBA/PR",
-          "data_hora_posicao": "11/12/2026 21:40:05",
-          "lat": -25.9178928,
-          "lon": -48.919296
+          "referencia": "0.92 km de BR COLD - GARUVA/SC",
+          "data_hora_posicao": "11/12/2026 21:56:05",
+          "lat": -26.0774288,
+          "lon": -48.8614336
         },
-        "distancia_km": 109.6,
+        "distancia_km": 91.1,
         "proximo": false
       }
     ],
@@ -200,12 +235,12 @@
         "frete_rs": 3679.15,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "1.6 km de LANCHONETE JM - GUARATUBA/PR",
-          "data_hora_posicao": "11/12/2026 21:40:05",
-          "lat": -25.9178928,
-          "lon": -48.919296
+          "referencia": "0.92 km de BR COLD - GARUVA/SC",
+          "data_hora_posicao": "11/12/2026 21:56:05",
+          "lat": -26.0774288,
+          "lon": -48.8614336
         },
-        "distancia_km": 160.6,
+        "distancia_km": 147.9,
         "proximo": false
       },
       {
@@ -220,12 +255,12 @@
         "frete_rs": 4860.32,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "1.11 km de POSTO ANDREZZA - IPE/RS",
-          "data_hora_posicao": "11/12/2026 21:42:00",
-          "lat": -28.8155872,
-          "lon": -51.26664
+          "referencia": "1.33 km de POSTO A B L - IPE/RS",
+          "data_hora_posicao": "11/12/2026 21:56:46",
+          "lat": -28.6905664,
+          "lon": -51.2045024
         },
-        "distancia_km": 239.2,
+        "distancia_km": 224.9,
         "proximo": false
       },
       {
@@ -241,7 +276,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.04 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "11/12/2026 21:44:16",
+          "data_hora_posicao": "11/12/2026 22:00:16",
           "lat": -23.4705488,
           "lon": -46.462464
         },
@@ -261,9 +296,9 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.1 km de POSTO SANTA ROSA - SIM REDE DE POSTOS - ITAJAI/SC",
-          "data_hora_posicao": "11/12/2026 21:43:40",
-          "lat": -26.8861856,
-          "lon": -48.723536
+          "data_hora_posicao": "11/12/2026 22:00:10",
+          "lat": -26.8861568,
+          "lon": -48.7234176
         },
         "distancia_km": 98.4,
         "proximo": false
@@ -281,9 +316,9 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.1 km de POSTO SANTA ROSA - SIM REDE DE POSTOS - ITAJAI/SC",
-          "data_hora_posicao": "11/12/2026 21:43:40",
-          "lat": -26.8861856,
-          "lon": -48.723536
+          "data_hora_posicao": "11/12/2026 22:00:10",
+          "lat": -26.8861568,
+          "lon": -48.7234176
         },
         "distancia_km": 98.4,
         "proximo": false
@@ -301,9 +336,9 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.1 km de POSTO SANTA ROSA - SIM REDE DE POSTOS - ITAJAI/SC",
-          "data_hora_posicao": "11/12/2026 21:43:40",
-          "lat": -26.8861856,
-          "lon": -48.723536
+          "data_hora_posicao": "11/12/2026 22:00:10",
+          "lat": -26.8861568,
+          "lon": -48.7234176
         },
         "distancia_km": 98.4,
         "proximo": false
@@ -321,7 +356,7 @@
         "grupo_origem": "JCB",
         "posicao_raster": {
           "referencia": "0.05 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "11/12/2026 21:44:00",
+          "data_hora_posicao": "11/12/2026 22:00:00",
           "lat": -27.2060316,
           "lon": -49.6497376
         },
@@ -340,12 +375,12 @@
         "frete_rs": 3398.12,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.25 km de POSTO ANDREAZZA SAO GOTARDO - FLORES DA CUNHA/RS",
-          "data_hora_posicao": "11/12/2026 21:44:39",
-          "lat": -29.0897466,
-          "lon": -51.1898941
+          "referencia": "1.75 km de PEDAGIO - FLORES DA CUNHA - FLORES DA CUNHA/RS",
+          "data_hora_posicao": "11/12/2026 21:59:43",
+          "lat": -28.9800436,
+          "lon": -51.1831981
         },
-        "distancia_km": 258.2,
+        "distancia_km": 248.1,
         "proximo": false
       },
       {
@@ -360,12 +395,12 @@
         "frete_rs": 6963.53,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.25 km de POSTO ANDREAZZA SAO GOTARDO - FLORES DA CUNHA/RS",
-          "data_hora_posicao": "11/12/2026 21:44:39",
-          "lat": -29.0897466,
-          "lon": -51.1898941
+          "referencia": "1.75 km de PEDAGIO - FLORES DA CUNHA - FLORES DA CUNHA/RS",
+          "data_hora_posicao": "11/12/2026 21:59:43",
+          "lat": -28.9800436,
+          "lon": -51.1831981
         },
-        "distancia_km": 258.2,
+        "distancia_km": 248.1,
         "proximo": false
       }
     ],
@@ -416,10 +451,10 @@
         "frete_rs": 1966.09,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.21 km de MANSÃO TERRA BLANCA - JUNDIAI/SP",
-          "data_hora_posicao": "11/12/2026 21:43:33",
-          "lat": -23.257368,
-          "lon": -46.8687936
+          "referencia": "0.81 km de POSTO CAMPEÃO 68 - JUNDIAI/SP",
+          "data_hora_posicao": "11/12/2026 21:59:33",
+          "lat": -23.1255648,
+          "lon": -46.9846144
         },
         "distancia_km": null,
         "proximo": false
@@ -447,10 +482,10 @@
         "frete_rs": 6440.16,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "11/12/2026 21:44:44",
-          "lat": -23.4706576,
-          "lon": -46.4621504
+          "referencia": "0.03 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "11/12/2026 21:58:44",
+          "lat": -23.4704976,
+          "lon": -46.4622848
         },
         "distancia_km": 862.6,
         "proximo": false
@@ -479,7 +514,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "11/12/2026 21:43:28",
+          "data_hora_posicao": "11/12/2026 21:57:01",
           "lat": -26.887458,
           "lon": -48.7212253
         },
@@ -495,5 +530,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-11T21:47:29"
+  "_gerado_em": "2026-12-11T22:02:24"
 }
