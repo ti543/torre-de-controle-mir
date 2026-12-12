@@ -13,13 +13,13 @@
         "frete_rs": 16835.14,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.06 km de RESTAURANTE E LANCHONETE CENTRAL - APIUNA/SC",
-          "data_hora_posicao": "12/12/2026 11:44:16",
-          "lat": -27.0343104,
-          "lon": -49.3882304
+          "referencia": "4.08 km de POSTO PILÃO - IBIRAMA - IBIRAMA/SC",
+          "data_hora_posicao": "12/12/2026 12:00:16",
+          "lat": -27.0816992,
+          "lon": -49.442272
         },
-        "distancia_km": 32.2,
-        "proximo": false
+        "distancia_km": 24.7,
+        "proximo": true
       },
       {
         "manif": "GRU075895-7",
@@ -34,7 +34,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "12/12/2026 11:44:48",
+          "data_hora_posicao": "12/12/2026 11:58:48",
           "lat": -26.8873952,
           "lon": -48.7208672
         },
@@ -69,7 +69,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.01 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "12/12/2026 11:41:50",
+          "data_hora_posicao": "12/12/2026 11:57:50",
           "lat": -27.2058055,
           "lon": -49.6491516
         },
@@ -89,7 +89,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.01 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "12/12/2026 11:41:50",
+          "data_hora_posicao": "12/12/2026 11:57:50",
           "lat": -27.2058055,
           "lon": -49.6491516
         },
@@ -125,7 +125,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.06 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "12/12/2026 11:43:48",
+          "data_hora_posicao": "12/12/2026 11:59:48",
           "lat": -23.470536,
           "lon": -46.46264
         },
@@ -184,26 +184,6 @@
   "ITJ": {
     "veiculos": [
       {
-        "manif": "GRU075891-4",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "SXQ3J83",
-        "motorista": "VOLMIR ANTONIO SANDER",
-        "peso_real_kg": 3002.63,
-        "frete_rs": 6440.16,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "12/12/2026 11:44:44",
-          "lat": -26.8876448,
-          "lon": -48.7207328
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
         "manif": "GRU075897-3",
         "origin_unit": "GRU",
         "origin_city": "GUARULHOS/SP",
@@ -236,9 +216,9 @@
     ],
     "por_origem": {
       "Guarulhos": {
-        "peso_kg": 11855.699999999999,
-        "frete_rs": 18951.67,
-        "qtde": 3
+        "peso_kg": 8853.07,
+        "frete_rs": 12511.509999999998,
+        "qtde": 2
       }
     }
   },
@@ -283,7 +263,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "12/12/2026 11:43:17",
+          "data_hora_posicao": "12/12/2026 12:00:24",
           "lat": -26.8874095,
           "lon": -48.7215113
         },
@@ -314,7 +294,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.08 km de POSTO SIM SANTA ROSA - ITAJAI/SC",
-          "data_hora_posicao": "12/12/2026 11:43:58",
+          "data_hora_posicao": "12/12/2026 11:59:58",
           "lat": -26.8878528,
           "lon": -48.723728
         },
@@ -400,5 +380,56 @@
       }
     }
   },
-  "_gerado_em": "2026-12-12T11:47:35"
+  "POA": {
+    "veiculos": [
+      {
+        "manif": "ITJ024420-1",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "POA",
+        "dest_city": "PORTO ALEGRE/RS",
+        "placa": "SXQ3J83",
+        "motorista": "VOLMIR ANTONIO SANDER",
+        "peso_real_kg": 3047.76,
+        "frete_rs": 9481.97,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "12/12/2026 12:00:30",
+          "lat": -26.887312,
+          "lon": -48.7207264
+        },
+        "distancia_km": 420.3,
+        "proximo": false
+      },
+      {
+        "manif": "ITJ024421-0",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "POA",
+        "dest_city": "PORTO ALEGRE/RS",
+        "placa": "SXQ3J83",
+        "motorista": "VOLMIR ANTONIO SANDER",
+        "peso_real_kg": 3002.63,
+        "frete_rs": 6440.16,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "12/12/2026 12:00:30",
+          "lat": -26.887312,
+          "lon": -48.7207264
+        },
+        "distancia_km": 420.3,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Itajaí": {
+        "peso_kg": 6050.39,
+        "frete_rs": 15922.13,
+        "qtde": 2
+      }
+    }
+  },
+  "_gerado_em": "2026-12-12T12:02:44"
 }
