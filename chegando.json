@@ -13,12 +13,12 @@
         "frete_rs": 8816.94,
         "grupo_origem": "Campinas",
         "posicao_raster": {
-          "referencia": "1.72 km de POSTO GRAAL MAIRIPORA - MAIRIPORA/SP",
-          "data_hora_posicao": "11/12/2026 20:59:26",
-          "lat": -23.2880516666667,
-          "lon": -46.58913
+          "referencia": "0.53 km de TOLIMAN ARMAZEM DE COLETA GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "11/12/2026 21:13:26",
+          "lat": -23.3529,
+          "lon": -46.5515483333333
         },
-        "distancia_km": 24.1,
+        "distancia_km": 15.9,
         "proximo": true
       },
       {
@@ -33,12 +33,12 @@
         "frete_rs": 3560.52,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.51 km de DELEGACIA DA POLÍCIA RODOVIÁRIA FEDERAL (PÁTIO DA PRF E DNIT) - COLOMBO/PR",
-          "data_hora_posicao": "11/12/2026 20:58:39",
-          "lat": -25.3744736,
-          "lon": -49.1470496
+          "referencia": "0.02 km de POSTO MEGA POSTO CURITIBA - CAMPINA GRANDE DO SUL/PR",
+          "data_hora_posicao": "11/12/2026 21:14:39",
+          "lat": -25.350672,
+          "lon": -49.0601568
         },
-        "distancia_km": 344.5,
+        "distancia_km": 336.0,
         "proximo": false
       },
       {
@@ -53,12 +53,12 @@
         "frete_rs": 2453.11,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.51 km de DELEGACIA DA POLÍCIA RODOVIÁRIA FEDERAL (PÁTIO DA PRF E DNIT) - COLOMBO/PR",
-          "data_hora_posicao": "11/12/2026 20:58:39",
-          "lat": -25.3744736,
-          "lon": -49.1470496
+          "referencia": "0.02 km de POSTO MEGA POSTO CURITIBA - CAMPINA GRANDE DO SUL/PR",
+          "data_hora_posicao": "11/12/2026 21:14:39",
+          "lat": -25.350672,
+          "lon": -49.0601568
         },
-        "distancia_km": 344.5,
+        "distancia_km": 336.0,
         "proximo": false
       },
       {
@@ -74,11 +74,41 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "11/12/2026 20:59:57",
+          "data_hora_posicao": "11/12/2026 21:13:57",
           "lat": -26.8874176,
           "lon": -48.7211808
         },
         "distancia_km": 442.7,
+        "proximo": false
+      },
+      {
+        "manif": "RSL044967-9",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "FWF0J53",
+        "motorista": "MARINO JOSE ODORIZZI",
+        "peso_real_kg": 8093.31,
+        "frete_rs": 12267.87,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
+      },
+      {
+        "manif": "RSL044968-7",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "FWF0J53",
+        "motorista": "MARINO JOSE ODORIZZI",
+        "peso_real_kg": 19940.5,
+        "frete_rs": 12714.62,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": null,
+        "distancia_km": null,
         "proximo": false
       }
     ],
@@ -97,6 +127,11 @@
         "peso_kg": 14366.54,
         "frete_rs": 16173.78,
         "qtde": 1
+      },
+      "Rio do Sul": {
+        "peso_kg": 28033.81,
+        "frete_rs": 24982.49,
+        "qtde": 2
       }
     }
   },
@@ -114,12 +149,12 @@
         "frete_rs": 1660.02,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.37 km de POSTO IPIRANGA SAO JOSE DOS PINHAIS - SAO JOSE DOS PINHAIS/PR",
-          "data_hora_posicao": "11/12/2026 21:00:05",
-          "lat": -25.7002368,
-          "lon": -49.1433216
+          "referencia": "0.67 km de POSTO MONTE CARLO 02 - TIJUCAS DO SUL/PR",
+          "data_hora_posicao": "11/12/2026 21:14:05",
+          "lat": -25.8317376,
+          "lon": -49.1129696
         },
-        "distancia_km": 138.6,
+        "distancia_km": 123.7,
         "proximo": false
       },
       {
@@ -134,12 +169,12 @@
         "frete_rs": 2665.5,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.37 km de POSTO IPIRANGA SAO JOSE DOS PINHAIS - SAO JOSE DOS PINHAIS/PR",
-          "data_hora_posicao": "11/12/2026 21:00:05",
-          "lat": -25.7002368,
-          "lon": -49.1433216
+          "referencia": "0.67 km de POSTO MONTE CARLO 02 - TIJUCAS DO SUL/PR",
+          "data_hora_posicao": "11/12/2026 21:14:05",
+          "lat": -25.8317376,
+          "lon": -49.1129696
         },
-        "distancia_km": 138.6,
+        "distancia_km": 123.7,
         "proximo": false
       }
     ],
@@ -165,12 +200,12 @@
         "frete_rs": 3679.15,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.37 km de POSTO IPIRANGA SAO JOSE DOS PINHAIS - SAO JOSE DOS PINHAIS/PR",
-          "data_hora_posicao": "11/12/2026 21:00:05",
-          "lat": -25.7002368,
-          "lon": -49.1433216
+          "referencia": "0.67 km de POSTO MONTE CARLO 02 - TIJUCAS DO SUL/PR",
+          "data_hora_posicao": "11/12/2026 21:14:05",
+          "lat": -25.8317376,
+          "lon": -49.1129696
         },
-        "distancia_km": 174.9,
+        "distancia_km": 161.9,
         "proximo": false
       },
       {
@@ -185,32 +220,12 @@
         "frete_rs": 4860.32,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "0.1 km de CD REDE SIM - FLORES DA CUNHA/RS",
-          "data_hora_posicao": "11/12/2026 20:59:40",
-          "lat": -29.0496992,
-          "lon": -51.1930656
+          "referencia": "0.04 km de PEDAGIO - FLORES DA CUNHA - FLORES DA CUNHA/RS",
+          "data_hora_posicao": "11/12/2026 21:06:25",
+          "lat": -28.9960608,
+          "lon": -51.1821504
         },
-        "distancia_km": 254.8,
-        "proximo": false
-      },
-      {
-        "manif": "GRU075838-8",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "SXM8A25",
-        "motorista": "CLAUDIOMIRO CORREA",
-        "peso_real_kg": 642.0,
-        "frete_rs": 1271.77,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.08 km de FILIAL MIRIN - TIMBO/SC",
-          "data_hora_posicao": "11/12/2026 21:00:10",
-          "lat": -26.8424096,
-          "lon": -49.272384
-        },
-        "distancia_km": 55.1,
+        "distancia_km": 249.4,
         "proximo": false
       },
       {
@@ -226,7 +241,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.04 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "11/12/2026 21:00:16",
+          "data_hora_posicao": "11/12/2026 21:14:16",
           "lat": -23.4705488,
           "lon": -46.462464
         },
@@ -245,10 +260,10 @@
         "frete_rs": 3949.96,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "11/12/2026 20:59:53",
-          "lat": -26.8875136,
-          "lon": -48.7212224
+          "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "11/12/2026 21:13:40",
+          "lat": -26.887424,
+          "lon": -48.7211904
         },
         "distancia_km": 98.5,
         "proximo": false
@@ -265,10 +280,10 @@
         "frete_rs": 4148.71,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "11/12/2026 20:59:53",
-          "lat": -26.8875136,
-          "lon": -48.7212224
+          "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "11/12/2026 21:13:40",
+          "lat": -26.887424,
+          "lon": -48.7211904
         },
         "distancia_km": 98.5,
         "proximo": false
@@ -285,12 +300,12 @@
         "frete_rs": 346.01,
         "grupo_origem": "JCB",
         "posicao_raster": {
-          "referencia": "0.11 km de PRF - RIO DO SUL/SC",
-          "data_hora_posicao": "11/12/2026 20:59:39",
-          "lat": -27.1717738,
-          "lon": -49.5801143
+          "referencia": "0.06 km de MATRIZ  MIRIN - RIO DO SUL/SC",
+          "data_hora_posicao": "11/12/2026 21:12:35",
+          "lat": -27.2060233,
+          "lon": -49.6497651
         },
-        "distancia_km": 7.9,
+        "distancia_km": 0.0,
         "proximo": true
       },
       {
@@ -305,12 +320,12 @@
         "frete_rs": 3398.12,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "4.31 km de COCA COLA FEMSA - FARROUPILHA/RS",
-          "data_hora_posicao": "11/12/2026 21:00:18",
-          "lat": -29.3050111,
-          "lon": -51.3391715
+          "referencia": "0.51 km de SOPRANO ELETROMETALÚRGICA E HIDRÁULICA LTDA (UTILIDADES TÉRMICAS) - FARROUPILHA/RS",
+          "data_hora_posicao": "11/12/2026 21:14:42",
+          "lat": -29.2147245,
+          "lon": -51.3155186
         },
-        "distancia_km": 286.1,
+        "distancia_km": 276.6,
         "proximo": false
       },
       {
@@ -325,12 +340,12 @@
         "frete_rs": 6963.53,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "4.31 km de COCA COLA FEMSA - FARROUPILHA/RS",
-          "data_hora_posicao": "11/12/2026 21:00:18",
-          "lat": -29.3050111,
-          "lon": -51.3391715
+          "referencia": "0.51 km de SOPRANO ELETROMETALÚRGICA E HIDRÁULICA LTDA (UTILIDADES TÉRMICAS) - FARROUPILHA/RS",
+          "data_hora_posicao": "11/12/2026 21:14:42",
+          "lat": -29.2147245,
+          "lon": -51.3155186
         },
-        "distancia_km": 286.1,
+        "distancia_km": 276.6,
         "proximo": false
       }
     ],
@@ -346,9 +361,9 @@
         "qtde": 1
       },
       "Guarulhos": {
-        "peso_kg": 15093.88,
-        "frete_rs": 18106.91,
-        "qtde": 2
+        "peso_kg": 14451.88,
+        "frete_rs": 16835.14,
+        "qtde": 1
       },
       "Itajaí": {
         "peso_kg": 5569.46,
@@ -381,10 +396,10 @@
         "frete_rs": 1966.09,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.67 km de GVINAH INDÚSTRIA E COMERCIO DE ALIMENTOS E PANIFICAÇÃO LTDA (CD) - SAO PAULO/SP",
-          "data_hora_posicao": "11/12/2026 20:59:33",
-          "lat": -23.5181808,
-          "lon": -46.6377248
+          "referencia": "0.7 km de EATON LTDA - SAO PAULO/SP",
+          "data_hora_posicao": "11/12/2026 21:13:33",
+          "lat": -23.5077904,
+          "lon": -46.7104672
         },
         "distancia_km": null,
         "proximo": false
@@ -412,10 +427,10 @@
         "frete_rs": 960.2,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "11/12/2026 20:59:17",
-          "lat": -26.887553,
-          "lon": -48.7206675
+          "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "11/12/2026 21:11:19",
+          "lat": -26.8876971,
+          "lon": -48.7206923
         },
         "distancia_km": null,
         "proximo": false
@@ -429,5 +444,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-11T21:02:35"
+  "_gerado_em": "2026-12-11T21:17:36"
 }
