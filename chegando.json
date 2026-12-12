@@ -1,105 +1,4 @@
 {
-  "ITJ": {
-    "veiculos": [
-      {
-        "manif": "BRQ000787-1",
-        "origin_unit": "BRQ",
-        "origin_city": "BRUSQUE/SC",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "RDW1H87",
-        "motorista": "CLOVIS GIRARDI",
-        "peso_real_kg": 2826.49,
-        "frete_rs": 4739.48,
-        "grupo_origem": "Brusque",
-        "posicao_raster": {
-          "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "11/12/2026 20:44:55",
-          "lat": -26.8876591,
-          "lon": -48.720637
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "CTB013789-8",
-        "origin_unit": "CTB",
-        "origin_city": "CURITIBA/PR",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "RYD5B26",
-        "motorista": "CELIO PEREIRA",
-        "peso_real_kg": 1451.58,
-        "frete_rs": 1660.02,
-        "grupo_origem": "Curitiba",
-        "posicao_raster": {
-          "referencia": "1.4 km de FILIAL TRANSPORTES RODOVIARIO DE CARGAS ZAPPELLINI LTDA - SAO JOSE DOS PINHAIS/PR",
-          "data_hora_posicao": "11/12/2026 20:44:05",
-          "lat": -25.5682848,
-          "lon": -49.2332608
-        },
-        "distancia_km": 155.3,
-        "proximo": false
-      },
-      {
-        "manif": "CTB013790-1",
-        "origin_unit": "CTB",
-        "origin_city": "CURITIBA/PR",
-        "dest_unit": "ITJ",
-        "dest_city": "TIMBO/SC",
-        "placa": "RYD5B26",
-        "motorista": "CELIO PEREIRA",
-        "peso_real_kg": 1610.3,
-        "frete_rs": 2665.5,
-        "grupo_origem": "Curitiba",
-        "posicao_raster": {
-          "referencia": "1.4 km de FILIAL TRANSPORTES RODOVIARIO DE CARGAS ZAPPELLINI LTDA - SAO JOSE DOS PINHAIS/PR",
-          "data_hora_posicao": "11/12/2026 20:44:05",
-          "lat": -25.5682848,
-          "lon": -49.2332608
-        },
-        "distancia_km": 155.3,
-        "proximo": false
-      },
-      {
-        "manif": "FLN000147-3",
-        "origin_unit": "FLN",
-        "origin_city": "PALHOCA/SC",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "RDW1H87",
-        "motorista": "RHUAN RODRIGO ROMAN",
-        "peso_real_kg": 675.36,
-        "frete_rs": 830.38,
-        "grupo_origem": "FLN",
-        "posicao_raster": {
-          "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "11/12/2026 20:44:55",
-          "lat": -26.8876591,
-          "lon": -48.720637
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      }
-    ],
-    "por_origem": {
-      "Brusque": {
-        "peso_kg": 2826.49,
-        "frete_rs": 4739.48,
-        "qtde": 1
-      },
-      "Curitiba": {
-        "peso_kg": 3061.88,
-        "frete_rs": 4325.52,
-        "qtde": 2
-      },
-      "FLN": {
-        "peso_kg": 675.36,
-        "frete_rs": 830.38,
-        "qtde": 1
-      }
-    }
-  },
   "GRU": {
     "veiculos": [
       {
@@ -114,13 +13,13 @@
         "frete_rs": 8816.94,
         "grupo_origem": "Campinas",
         "posicao_raster": {
-          "referencia": "0.12 km de POSTO 22 II (SENTIDO MG) - ATIBAIA/SP",
-          "data_hora_posicao": "11/12/2026 20:43:25",
-          "lat": -23.1949816666667,
-          "lon": -46.5864266666667
+          "referencia": "1.72 km de POSTO GRAAL MAIRIPORA - MAIRIPORA/SP",
+          "data_hora_posicao": "11/12/2026 20:59:26",
+          "lat": -23.2880516666667,
+          "lon": -46.58913
         },
-        "distancia_km": 33.2,
-        "proximo": false
+        "distancia_km": 24.1,
+        "proximo": true
       },
       {
         "manif": "CTB013792-8",
@@ -134,12 +33,12 @@
         "frete_rs": 3560.52,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.08 km de SUPERINTENDÊNCIA DA POLÍCIA RODOVIÁRIA FEDERAL NO PARANÁ - CURITIBA/PR",
-          "data_hora_posicao": "11/12/2026 20:44:39",
-          "lat": -25.4531376,
-          "lon": -49.2423296
+          "referencia": "0.51 km de DELEGACIA DA POLÍCIA RODOVIÁRIA FEDERAL (PÁTIO DA PRF E DNIT) - COLOMBO/PR",
+          "data_hora_posicao": "11/12/2026 20:58:39",
+          "lat": -25.3744736,
+          "lon": -49.1470496
         },
-        "distancia_km": 357.4,
+        "distancia_km": 344.5,
         "proximo": false
       },
       {
@@ -154,12 +53,12 @@
         "frete_rs": 2453.11,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.08 km de SUPERINTENDÊNCIA DA POLÍCIA RODOVIÁRIA FEDERAL NO PARANÁ - CURITIBA/PR",
-          "data_hora_posicao": "11/12/2026 20:44:39",
-          "lat": -25.4531376,
-          "lon": -49.2423296
+          "referencia": "0.51 km de DELEGACIA DA POLÍCIA RODOVIÁRIA FEDERAL (PÁTIO DA PRF E DNIT) - COLOMBO/PR",
+          "data_hora_posicao": "11/12/2026 20:58:39",
+          "lat": -25.3744736,
+          "lon": -49.1470496
         },
-        "distancia_km": 357.4,
+        "distancia_km": 344.5,
         "proximo": false
       },
       {
@@ -175,7 +74,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "11/12/2026 20:43:57",
+          "data_hora_posicao": "11/12/2026 20:59:57",
           "lat": -26.8874176,
           "lon": -48.7211808
         },
@@ -201,6 +100,57 @@
       }
     }
   },
+  "ITJ": {
+    "veiculos": [
+      {
+        "manif": "CTB013789-8",
+        "origin_unit": "CTB",
+        "origin_city": "CURITIBA/PR",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "RYD5B26",
+        "motorista": "CELIO PEREIRA",
+        "peso_real_kg": 1451.58,
+        "frete_rs": 1660.02,
+        "grupo_origem": "Curitiba",
+        "posicao_raster": {
+          "referencia": "0.37 km de POSTO IPIRANGA SAO JOSE DOS PINHAIS - SAO JOSE DOS PINHAIS/PR",
+          "data_hora_posicao": "11/12/2026 21:00:05",
+          "lat": -25.7002368,
+          "lon": -49.1433216
+        },
+        "distancia_km": 138.6,
+        "proximo": false
+      },
+      {
+        "manif": "CTB013790-1",
+        "origin_unit": "CTB",
+        "origin_city": "CURITIBA/PR",
+        "dest_unit": "ITJ",
+        "dest_city": "TIMBO/SC",
+        "placa": "RYD5B26",
+        "motorista": "CELIO PEREIRA",
+        "peso_real_kg": 1610.3,
+        "frete_rs": 2665.5,
+        "grupo_origem": "Curitiba",
+        "posicao_raster": {
+          "referencia": "0.37 km de POSTO IPIRANGA SAO JOSE DOS PINHAIS - SAO JOSE DOS PINHAIS/PR",
+          "data_hora_posicao": "11/12/2026 21:00:05",
+          "lat": -25.7002368,
+          "lon": -49.1433216
+        },
+        "distancia_km": 138.6,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Curitiba": {
+        "peso_kg": 3061.88,
+        "frete_rs": 4325.52,
+        "qtde": 2
+      }
+    }
+  },
   "RSL": {
     "veiculos": [
       {
@@ -215,12 +165,12 @@
         "frete_rs": 3679.15,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "1.4 km de FILIAL TRANSPORTES RODOVIARIO DE CARGAS ZAPPELLINI LTDA - SAO JOSE DOS PINHAIS/PR",
-          "data_hora_posicao": "11/12/2026 20:44:05",
-          "lat": -25.5682848,
-          "lon": -49.2332608
+          "referencia": "0.37 km de POSTO IPIRANGA SAO JOSE DOS PINHAIS - SAO JOSE DOS PINHAIS/PR",
+          "data_hora_posicao": "11/12/2026 21:00:05",
+          "lat": -25.7002368,
+          "lon": -49.1433216
         },
-        "distancia_km": 186.8,
+        "distancia_km": 174.9,
         "proximo": false
       },
       {
@@ -235,12 +185,12 @@
         "frete_rs": 4860.32,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "0.03 km de POSTOS SIM REDE - FLORES DA CUNHA - FLORES DA CUNHA/RS",
-          "data_hora_posicao": "11/12/2026 20:44:50",
-          "lat": -29.050496,
-          "lon": -51.1941536
+          "referencia": "0.1 km de CD REDE SIM - FLORES DA CUNHA/RS",
+          "data_hora_posicao": "11/12/2026 20:59:40",
+          "lat": -29.0496992,
+          "lon": -51.1930656
         },
-        "distancia_km": 254.9,
+        "distancia_km": 254.8,
         "proximo": false
       },
       {
@@ -256,7 +206,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.08 km de FILIAL MIRIN - TIMBO/SC",
-          "data_hora_posicao": "11/12/2026 20:44:10",
+          "data_hora_posicao": "11/12/2026 21:00:10",
           "lat": -26.8424096,
           "lon": -49.272384
         },
@@ -276,11 +226,51 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.04 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "11/12/2026 20:44:16",
+          "data_hora_posicao": "11/12/2026 21:00:16",
           "lat": -23.4705488,
           "lon": -46.462464
         },
         "distancia_km": 524.5,
+        "proximo": false
+      },
+      {
+        "manif": "ITJ024415-5",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "UMG2C94",
+        "motorista": "FELIPE ALVES DOS SANTOS",
+        "peso_real_kg": 2269.06,
+        "frete_rs": 3949.96,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "11/12/2026 20:59:53",
+          "lat": -26.8875136,
+          "lon": -48.7212224
+        },
+        "distancia_km": 98.5,
+        "proximo": false
+      },
+      {
+        "manif": "ITJ024416-3",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "UMG2C94",
+        "motorista": "FELIPE ALVES DOS SANTOS",
+        "peso_real_kg": 3300.4,
+        "frete_rs": 4148.71,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "11/12/2026 20:59:53",
+          "lat": -26.8875136,
+          "lon": -48.7212224
+        },
+        "distancia_km": 98.5,
         "proximo": false
       },
       {
@@ -295,12 +285,12 @@
         "frete_rs": 346.01,
         "grupo_origem": "JCB",
         "posicao_raster": {
-          "referencia": "0.03 km de POSTO RUSSI - LONTRAS/SC",
-          "data_hora_posicao": "11/12/2026 20:43:34",
-          "lat": -27.1359328,
-          "lon": -49.5435918
+          "referencia": "0.11 km de PRF - RIO DO SUL/SC",
+          "data_hora_posicao": "11/12/2026 20:59:39",
+          "lat": -27.1717738,
+          "lon": -49.5801143
         },
-        "distancia_km": 13.1,
+        "distancia_km": 7.9,
         "proximo": true
       },
       {
@@ -315,12 +305,12 @@
         "frete_rs": 3398.12,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.27 km de POSTO REGIS CHARRUA - BOM PRINCIPIO/RS",
-          "data_hora_posicao": "11/12/2026 20:44:14",
-          "lat": -29.4008598,
-          "lon": -51.3560798
+          "referencia": "4.31 km de COCA COLA FEMSA - FARROUPILHA/RS",
+          "data_hora_posicao": "11/12/2026 21:00:18",
+          "lat": -29.3050111,
+          "lon": -51.3391715
         },
-        "distancia_km": 295.7,
+        "distancia_km": 286.1,
         "proximo": false
       },
       {
@@ -335,27 +325,12 @@
         "frete_rs": 6963.53,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.27 km de POSTO REGIS CHARRUA - BOM PRINCIPIO/RS",
-          "data_hora_posicao": "11/12/2026 20:44:14",
-          "lat": -29.4008598,
-          "lon": -51.3560798
+          "referencia": "4.31 km de COCA COLA FEMSA - FARROUPILHA/RS",
+          "data_hora_posicao": "11/12/2026 21:00:18",
+          "lat": -29.3050111,
+          "lon": -51.3391715
         },
-        "distancia_km": 295.7,
-        "proximo": false
-      },
-      {
-        "manif": "TBO016696-1",
-        "origin_unit": "TBO",
-        "origin_city": "TIMBO/SC",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "MBR6B68",
-        "motorista": "VALDINEI PINHEIRO",
-        "peso_real_kg": 6191.02,
-        "frete_rs": 10314.38,
-        "grupo_origem": "Timbó",
-        "posicao_raster": null,
-        "distancia_km": null,
+        "distancia_km": 286.1,
         "proximo": false
       }
     ],
@@ -375,6 +350,11 @@
         "frete_rs": 18106.91,
         "qtde": 2
       },
+      "Itajaí": {
+        "peso_kg": 5569.46,
+        "frete_rs": 8098.67,
+        "qtde": 2
+      },
       "JCB": {
         "peso_kg": 45.0,
         "frete_rs": 346.01,
@@ -384,11 +364,6 @@
         "peso_kg": 10493.64,
         "frete_rs": 10361.65,
         "qtde": 2
-      },
-      "Timbó": {
-        "peso_kg": 6191.02,
-        "frete_rs": 10314.38,
-        "qtde": 1
       }
     }
   },
@@ -406,10 +381,10 @@
         "frete_rs": 1966.09,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.28 km de DIA BRASIL SOCIEDADE LIMITADA (CENTRO DE DISTRIBUIÇÃO) - GUARULHOS/SP",
-          "data_hora_posicao": "11/12/2026 20:43:33",
-          "lat": -23.4822496,
-          "lon": -46.5255968
+          "referencia": "0.67 km de GVINAH INDÚSTRIA E COMERCIO DE ALIMENTOS E PANIFICAÇÃO LTDA (CD) - SAO PAULO/SP",
+          "data_hora_posicao": "11/12/2026 20:59:33",
+          "lat": -23.5181808,
+          "lon": -46.6377248
         },
         "distancia_km": null,
         "proximo": false
@@ -438,7 +413,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "11/12/2026 20:43:17",
+          "data_hora_posicao": "11/12/2026 20:59:17",
           "lat": -26.887553,
           "lon": -48.7206675
         },
@@ -454,5 +429,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-11T20:47:29"
+  "_gerado_em": "2026-12-11T21:02:35"
 }
