@@ -14,7 +14,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.02 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "13/12/2026 08:00:12",
+          "data_hora_posicao": "13/12/2026 08:14:12",
           "lat": -27.2059456,
           "lon": -49.6494368
         },
@@ -34,7 +34,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.02 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "13/12/2026 07:58:49",
+          "data_hora_posicao": "13/12/2026 08:14:49",
           "lat": -27.2059488,
           "lon": -49.649376
         },
@@ -69,7 +69,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.06 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "13/12/2026 07:57:50",
+          "data_hora_posicao": "13/12/2026 08:13:50",
           "lat": -27.206286,
           "lon": -49.6490878
         },
@@ -89,7 +89,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.06 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "13/12/2026 07:57:50",
+          "data_hora_posicao": "13/12/2026 08:13:50",
           "lat": -27.206286,
           "lon": -49.6490878
         },
@@ -125,7 +125,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.06 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "13/12/2026 07:59:48",
+          "data_hora_posicao": "13/12/2026 08:13:48",
           "lat": -23.470536,
           "lon": -46.46264
         },
@@ -184,10 +184,10 @@
         "frete_rs": 33974.86,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "13/12/2026 07:59:57",
-          "lat": -27.2061033333333,
-          "lon": -49.6495366666667
+          "referencia": "0.18 km de POSTO RUSSI 4 PAMPLONA RIO DO SUL - RIO DO SUL/SC",
+          "data_hora_posicao": "13/12/2026 08:15:19",
+          "lat": -27.24425,
+          "lon": -49.688935
         },
         "distancia_km": null,
         "proximo": false
@@ -288,7 +288,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "13/12/2026 07:58:15",
+          "data_hora_posicao": "13/12/2026 08:14:15",
           "lat": -26.8874953,
           "lon": -48.7210806
         },
@@ -319,7 +319,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.08 km de POSTO SIM SANTA ROSA - ITAJAI/SC",
-          "data_hora_posicao": "13/12/2026 07:59:58",
+          "data_hora_posicao": "13/12/2026 08:13:58",
           "lat": -26.887856,
           "lon": -48.7237408
         },
@@ -354,6 +354,26 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": null,
         "distancia_km": null,
+        "proximo": false
+      },
+      {
+        "manif": "RSL044984-9",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "SXQ8C23",
+        "motorista": "CLAUDIOMIRO TAVARES DA SILVA",
+        "peso_real_kg": 28679.1,
+        "frete_rs": 15658.9,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.1 km de PRF - RIO DO SUL/SC",
+          "data_hora_posicao": "13/12/2026 08:14:31",
+          "lat": -27.172304,
+          "lon": -49.5821152
+        },
+        "distancia_km": 517.4,
         "proximo": false
       },
       {
@@ -394,9 +414,9 @@
         "qtde": 1
       },
       "Rio do Sul": {
-        "peso_kg": 28033.81,
-        "frete_rs": 24982.49,
-        "qtde": 2
+        "peso_kg": 56712.91,
+        "frete_rs": 40641.39,
+        "qtde": 3
       },
       "Timbó": {
         "peso_kg": 16006.06,
@@ -420,7 +440,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "13/12/2026 07:58:44",
+          "data_hora_posicao": "13/12/2026 08:14:44",
           "lat": -26.887504,
           "lon": -48.72128
         },
@@ -440,7 +460,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "13/12/2026 07:58:44",
+          "data_hora_posicao": "13/12/2026 08:14:44",
           "lat": -26.887504,
           "lon": -48.72128
         },
@@ -456,5 +476,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-13T08:02:32"
+  "_gerado_em": "2026-12-13T08:17:30"
 }
