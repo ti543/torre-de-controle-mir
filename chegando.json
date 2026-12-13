@@ -14,7 +14,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.02 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "13/12/2026 17:00:12",
+          "data_hora_posicao": "13/12/2026 17:14:12",
           "lat": -27.2059456,
           "lon": -49.6494368
         },
@@ -34,7 +34,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "13/12/2026 16:58:49",
+          "data_hora_posicao": "13/12/2026 17:14:49",
           "lat": -27.2060352,
           "lon": -49.6494016
         },
@@ -69,7 +69,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.06 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "13/12/2026 16:57:49",
+          "data_hora_posicao": "13/12/2026 17:13:49",
           "lat": -27.206286,
           "lon": -49.6490878
         },
@@ -89,7 +89,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.06 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "13/12/2026 16:57:49",
+          "data_hora_posicao": "13/12/2026 17:13:49",
           "lat": -27.206286,
           "lon": -49.6490878
         },
@@ -125,7 +125,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.06 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "13/12/2026 16:59:48",
+          "data_hora_posicao": "13/12/2026 17:13:48",
           "lat": -23.470536,
           "lon": -46.46264
         },
@@ -184,10 +184,10 @@
         "frete_rs": 33974.86,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "3.45 km de POSTO GIOVANELA - BARRA DO TURVO/SP",
-          "data_hora_posicao": "13/12/2026 16:56:52",
-          "lat": -24.9668266666667,
-          "lon": -48.4733333333333
+          "referencia": "0.99 km de PRF - UOP BARRA DO TURVO - BARRA DO TURVO/SP",
+          "data_hora_posicao": "13/12/2026 17:15:28",
+          "lat": -24.9328433333333,
+          "lon": -48.28197
         },
         "distancia_km": null,
         "proximo": false
@@ -208,6 +208,26 @@
   },
   "ITJ": {
     "veiculos": [
+      {
+        "manif": "GRU075894-9",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "TQB5A94",
+        "motorista": "NILTON ABEL DA SILVA",
+        "peso_real_kg": 18506.0,
+        "frete_rs": 12468.95,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "0.05 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "13/12/2026 17:14:52",
+          "lat": -23.4702496,
+          "lon": -46.4620352
+        },
+        "distancia_km": 442.8,
+        "proximo": false
+      },
       {
         "manif": "GRU075897-3",
         "origin_unit": "GRU",
@@ -241,9 +261,9 @@
     ],
     "por_origem": {
       "Guarulhos": {
-        "peso_kg": 8853.07,
-        "frete_rs": 12511.509999999998,
-        "qtde": 2
+        "peso_kg": 27359.07,
+        "frete_rs": 24980.46,
+        "qtde": 3
       }
     }
   },
@@ -287,10 +307,10 @@
         "frete_rs": 960.2,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "13/12/2026 16:58:14",
-          "lat": -26.8875638,
-          "lon": -48.7212448
+          "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "13/12/2026 17:14:14",
+          "lat": -26.8875043,
+          "lon": -48.7210931
         },
         "distancia_km": null,
         "proximo": false
@@ -319,9 +339,9 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.09 km de POSTO SIM SANTA ROSA - ITAJAI/SC",
-          "data_hora_posicao": "13/12/2026 16:59:58",
-          "lat": -26.8879104,
-          "lon": -48.7237536
+          "data_hora_posicao": "13/12/2026 17:13:58",
+          "lat": -26.8878976,
+          "lon": -48.7236512
         },
         "distancia_km": 442.9,
         "proximo": false
@@ -338,12 +358,12 @@
         "frete_rs": 19678.07,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.72 km de POSTO GRAAL BUENOS AIRES - REGISTRO/SP",
-          "data_hora_posicao": "13/12/2026 16:59:14",
-          "lat": -24.5242992,
-          "lon": -47.8545504
+          "referencia": "0.13 km de PEDAGIO - JUQUIA - JUQUIA/SP",
+          "data_hora_posicao": "13/12/2026 17:15:14",
+          "lat": -24.390512,
+          "lon": -47.7227936
         },
-        "distancia_km": 183.7,
+        "distancia_km": 163.9,
         "proximo": false
       },
       {
@@ -388,12 +408,12 @@
         "frete_rs": 15658.9,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.25 km de PEDAGIO BARRA DO TURVO - BARRA DO TURVO/SP",
-          "data_hora_posicao": "13/12/2026 16:53:33",
-          "lat": -24.9658368,
-          "lon": -48.4105216
+          "referencia": "0.74 km de BMW LANCHONETE - CAJATI/SP",
+          "data_hora_posicao": "13/12/2026 17:13:33",
+          "lat": -24.8806144,
+          "lon": -48.2224128
         },
-        "distancia_km": 258.2,
+        "distancia_km": 237.6,
         "proximo": false
       },
       {
@@ -460,7 +480,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "13/12/2026 16:58:44",
+          "data_hora_posicao": "13/12/2026 17:14:44",
           "lat": -26.8875424,
           "lon": -48.7211968
         },
@@ -480,7 +500,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "13/12/2026 16:58:44",
+          "data_hora_posicao": "13/12/2026 17:14:44",
           "lat": -26.8875424,
           "lon": -48.7211968
         },
@@ -496,5 +516,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-13T17:02:29"
+  "_gerado_em": "2026-12-13T17:17:34"
 }
