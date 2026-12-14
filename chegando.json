@@ -30,6 +30,21 @@
         "posicao_raster": null,
         "distancia_km": null,
         "proximo": false
+      },
+      {
+        "manif": "ITJ024432-5",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "TBO",
+        "dest_city": "TIMBO/SC",
+        "placa": "RKX5I33",
+        "motorista": "REGINALDO ALAN ROHWEDER",
+        "peso_real_kg": 46.22,
+        "frete_rs": 126.54,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
       }
     ],
     "por_origem": {
@@ -39,9 +54,9 @@
         "qtde": 1
       },
       "Itajaí": {
-        "peso_kg": 2396.59,
-        "frete_rs": 4479.43,
-        "qtde": 1
+        "peso_kg": 2442.81,
+        "frete_rs": 4605.97,
+        "qtde": 2
       }
     }
   },
@@ -59,12 +74,12 @@
         "frete_rs": 6441.85,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.19 km de TIETE VEÍCULOS S/A - SAO PAULO/SP",
-          "data_hora_posicao": "14/12/2026 16:57:14",
-          "lat": -23.516936,
-          "lon": -46.7345824
+          "referencia": "0.09 km de PEDAGIO - PRACA 07 (CASTELO INTERNA) - OSASCO/SP",
+          "data_hora_posicao": "14/12/2026 17:14:06",
+          "lat": -23.5172208,
+          "lon": -46.8140224
         },
-        "distancia_km": 504.0,
+        "distancia_km": 499.4,
         "proximo": false
       }
     ],
@@ -90,12 +105,12 @@
         "frete_rs": 1120.86,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "0.23 km de BEPLAST INDÚSTRIA E COMÉRCIO DE PLÁSTICOS LTDA - SAO LEOPOLDO/RS",
-          "data_hora_posicao": "14/12/2026 16:58:22",
-          "lat": -29.7247168,
-          "lon": -51.1679616
+          "referencia": "1.98 km de PÁTIO TRANSPORTES JR QUADROS - ESTEIO/RS",
+          "data_hora_posicao": "14/12/2026 17:14:22",
+          "lat": -29.847136,
+          "lon": -51.2110112
         },
-        "distancia_km": 28.8,
+        "distancia_km": 15.3,
         "proximo": true
       },
       {
@@ -110,12 +125,12 @@
         "frete_rs": 11728.15,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.23 km de BEPLAST INDÚSTRIA E COMÉRCIO DE PLÁSTICOS LTDA - SAO LEOPOLDO/RS",
-          "data_hora_posicao": "14/12/2026 16:58:22",
-          "lat": -29.7247168,
-          "lon": -51.1679616
+          "referencia": "1.98 km de PÁTIO TRANSPORTES JR QUADROS - ESTEIO/RS",
+          "data_hora_posicao": "14/12/2026 17:14:22",
+          "lat": -29.847136,
+          "lon": -51.2110112
         },
-        "distancia_km": 28.8,
+        "distancia_km": 15.3,
         "proximo": true
       },
       {
@@ -130,12 +145,12 @@
         "frete_rs": 192.39,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.23 km de BEPLAST INDÚSTRIA E COMÉRCIO DE PLÁSTICOS LTDA - SAO LEOPOLDO/RS",
-          "data_hora_posicao": "14/12/2026 16:58:22",
-          "lat": -29.7247168,
-          "lon": -51.1679616
+          "referencia": "1.98 km de PÁTIO TRANSPORTES JR QUADROS - ESTEIO/RS",
+          "data_hora_posicao": "14/12/2026 17:14:22",
+          "lat": -29.847136,
+          "lon": -51.2110112
         },
-        "distancia_km": 28.8,
+        "distancia_km": 15.3,
         "proximo": true
       }
     ],
@@ -167,7 +182,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "14/12/2026 16:57:40",
+          "data_hora_posicao": "14/12/2026 17:13:40",
           "lat": -26.8875488,
           "lon": -48.7207456
         },
@@ -198,9 +213,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.03 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "14/12/2026 16:58:32",
-          "lat": -23.4704,
-          "lon": -46.4622496
+          "data_hora_posicao": "14/12/2026 17:12:32",
+          "lat": -23.470408,
+          "lon": -46.4622368
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -214,5 +229,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-14T17:02:33"
+  "_gerado_em": "2026-12-14T17:17:33"
 }
