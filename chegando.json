@@ -25,6 +25,37 @@
       }
     }
   },
+  "BRQ": {
+    "veiculos": [
+      {
+        "manif": "ITJ024430-9",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "BRQ",
+        "dest_city": "BRUSQUE/SC",
+        "placa": "RDW1H87",
+        "motorista": "RHUAN RODRIGO ROMAN",
+        "peso_real_kg": 3538.09,
+        "frete_rs": 3822.13,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "0.06 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "14/12/2026 15:29:18",
+          "lat": -26.8878581,
+          "lon": -48.7207211
+        },
+        "distancia_km": null,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Itajaí": {
+        "peso_kg": 3538.09,
+        "frete_rs": 3822.13,
+        "qtde": 1
+      }
+    }
+  },
   "POA": {
     "veiculos": [
       {
@@ -39,12 +70,12 @@
         "frete_rs": 1120.86,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "0.54 km de ESTRADA IMPLEMENTOS RODOVIÁRIOS - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "14/12/2026 15:14:22",
-          "lat": -29.1390688,
-          "lon": -51.218208
+          "referencia": "0.58 km de PLÁSTICOS ITÁLIA LTDA - FARROUPILHA/RS",
+          "data_hora_posicao": "14/12/2026 15:28:22",
+          "lat": -29.2136448,
+          "lon": -51.3078848
         },
-        "distancia_km": 93.9,
+        "distancia_km": 86.4,
         "proximo": false
       },
       {
@@ -59,12 +90,12 @@
         "frete_rs": 11728.15,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.54 km de ESTRADA IMPLEMENTOS RODOVIÁRIOS - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "14/12/2026 15:14:22",
-          "lat": -29.1390688,
-          "lon": -51.218208
+          "referencia": "0.58 km de PLÁSTICOS ITÁLIA LTDA - FARROUPILHA/RS",
+          "data_hora_posicao": "14/12/2026 15:28:22",
+          "lat": -29.2136448,
+          "lon": -51.3078848
         },
-        "distancia_km": 93.9,
+        "distancia_km": 86.4,
         "proximo": false
       },
       {
@@ -79,12 +110,12 @@
         "frete_rs": 192.39,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.54 km de ESTRADA IMPLEMENTOS RODOVIÁRIOS - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "14/12/2026 15:14:22",
-          "lat": -29.1390688,
-          "lon": -51.218208
+          "referencia": "0.58 km de PLÁSTICOS ITÁLIA LTDA - FARROUPILHA/RS",
+          "data_hora_posicao": "14/12/2026 15:28:22",
+          "lat": -29.2136448,
+          "lon": -51.3078848
         },
-        "distancia_km": 93.9,
+        "distancia_km": 86.4,
         "proximo": false
       }
     ],
@@ -116,7 +147,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "14/12/2026 15:13:40",
+          "data_hora_posicao": "14/12/2026 15:27:40",
           "lat": -26.8875488,
           "lon": -48.7207456
         },
@@ -147,9 +178,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.03 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "14/12/2026 15:14:32",
-          "lat": -23.4704272,
-          "lon": -46.4622528
+          "data_hora_posicao": "14/12/2026 15:28:32",
+          "lat": -23.4704176,
+          "lon": -46.4622624
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -163,5 +194,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-14T15:17:45"
+  "_gerado_em": "2026-12-14T15:32:36"
 }
