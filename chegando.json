@@ -1,26 +1,37 @@
 {
-  "ITJ": {
+  "GRU": {
     "veiculos": [
       {
-        "manif": "BRQ000788-9",
-        "origin_unit": "BRQ",
-        "origin_city": "BRUSQUE/SC",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "RDW1H87",
-        "motorista": "RHUAN RODRIGO ROMAN",
-        "peso_real_kg": 4190.17,
-        "frete_rs": 4388.99,
-        "grupo_origem": "Brusque",
+        "manif": "CTB013799-5",
+        "origin_unit": "CTB",
+        "origin_city": "CURITIBA/PR",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "TQM0A99",
+        "motorista": "SAMUEL RAMOS DO NASCIMENTO",
+        "peso_real_kg": 7093.09,
+        "frete_rs": 12307.88,
+        "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "14/12/2026 20:29:08",
-          "lat": -26.8873515,
-          "lon": -48.7213538
+          "referencia": "0.21 km de FRIGORIFICO DIPLOMATA - CURITIBA/PR",
+          "data_hora_posicao": "14/12/2026 20:43:14",
+          "lat": -25.4673904,
+          "lon": -49.2527744
         },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
+        "distancia_km": 359.2,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Curitiba": {
+        "peso_kg": 7093.09,
+        "frete_rs": 12307.88,
+        "qtde": 1
+      }
+    }
+  },
+  "ITJ": {
+    "veiculos": [
       {
         "manif": "CTB013800-2",
         "origin_unit": "CTB",
@@ -33,12 +44,12 @@
         "frete_rs": 3457.89,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.17 km de A.J. FUCHS TRANSPORTES LTDA (MATRIZ) - JF TRANSPORTES - CURITIBA/PR",
-          "data_hora_posicao": "14/12/2026 20:29:07",
-          "lat": -25.526592,
-          "lon": -49.2972832
+          "referencia": "0.44 km de A FAVORITA COMERCIO , IMPORTACAO E EXPORTACAO LTDA - SAO JOSE DOS PINHAIS/PR - SAO JOSE DOS PINHAIS/PR",
+          "data_hora_posicao": "14/12/2026 20:44:10",
+          "lat": -25.5719184,
+          "lon": -49.2051328
         },
-        "distancia_km": 161.9,
+        "distancia_km": 154.0,
         "proximo": false
       },
       {
@@ -53,12 +64,12 @@
         "frete_rs": 10764.13,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.05 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "14/12/2026 20:28:45",
-          "lat": -23.4702944,
-          "lon": -46.4618592
+          "referencia": "0.08 km de MARSUL TRANSPORTES - GUARULHOS/SP",
+          "data_hora_posicao": "14/12/2026 20:43:58",
+          "lat": -23.4748496,
+          "lon": -46.4604896
         },
-        "distancia_km": 442.8,
+        "distancia_km": 442.4,
         "proximo": false
       },
       {
@@ -74,7 +85,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "14/12/2026 20:27:40",
+          "data_hora_posicao": "14/12/2026 20:43:40",
           "lat": -26.8875488,
           "lon": -48.7207456
         },
@@ -83,11 +94,6 @@
       }
     ],
     "por_origem": {
-      "Brusque": {
-        "peso_kg": 4190.17,
-        "frete_rs": 4388.99,
-        "qtde": 1
-      },
       "Curitiba": {
         "peso_kg": 4418.29,
         "frete_rs": 3457.89,
@@ -101,37 +107,6 @@
       "Rio do Sul": {
         "peso_kg": 5848.2,
         "frete_rs": 5074.64,
-        "qtde": 1
-      }
-    }
-  },
-  "GRU": {
-    "veiculos": [
-      {
-        "manif": "CTB013799-5",
-        "origin_unit": "CTB",
-        "origin_city": "CURITIBA/PR",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "TQM0A99",
-        "motorista": "SAMUEL RAMOS DO NASCIMENTO",
-        "peso_real_kg": 7093.09,
-        "frete_rs": 12307.88,
-        "grupo_origem": "Curitiba",
-        "posicao_raster": {
-          "referencia": "0.02 km de FILIAL MIRIN - CURITIBA/PR",
-          "data_hora_posicao": "14/12/2026 20:27:39",
-          "lat": -25.528048,
-          "lon": -49.2956672
-        },
-        "distancia_km": 366.8,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Curitiba": {
-        "peso_kg": 7093.09,
-        "frete_rs": 12307.88,
         "qtde": 1
       }
     }
@@ -150,12 +125,12 @@
         "frete_rs": 3448.71,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.17 km de A.J. FUCHS TRANSPORTES LTDA (MATRIZ) - JF TRANSPORTES - CURITIBA/PR",
-          "data_hora_posicao": "14/12/2026 20:29:07",
-          "lat": -25.526592,
-          "lon": -49.2972832
+          "referencia": "0.44 km de A FAVORITA COMERCIO , IMPORTACAO E EXPORTACAO LTDA - SAO JOSE DOS PINHAIS/PR - SAO JOSE DOS PINHAIS/PR",
+          "data_hora_posicao": "14/12/2026 20:44:10",
+          "lat": -25.5719184,
+          "lon": -49.2051328
         },
-        "distancia_km": 190.0,
+        "distancia_km": 187.0,
         "proximo": false
       },
       {
@@ -170,12 +145,12 @@
         "frete_rs": 300.55,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.17 km de A.J. FUCHS TRANSPORTES LTDA (MATRIZ) - JF TRANSPORTES - CURITIBA/PR",
-          "data_hora_posicao": "14/12/2026 20:29:07",
-          "lat": -25.526592,
-          "lon": -49.2972832
+          "referencia": "0.44 km de A FAVORITA COMERCIO , IMPORTACAO E EXPORTACAO LTDA - SAO JOSE DOS PINHAIS/PR - SAO JOSE DOS PINHAIS/PR",
+          "data_hora_posicao": "14/12/2026 20:44:10",
+          "lat": -25.5719184,
+          "lon": -49.2051328
         },
-        "distancia_km": 190.0,
+        "distancia_km": 187.0,
         "proximo": false
       },
       {
@@ -190,12 +165,12 @@
         "frete_rs": 6441.85,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.05 km de LANCHONETE E RESTAURANTE VITORIA - JACUPIRANGA/SP",
-          "data_hora_posicao": "14/12/2026 20:27:14",
-          "lat": -24.6779504,
-          "lon": -47.9811296
+          "referencia": "0.75 km de FROMA COMÉRCIO DE MATERIAIS DE CONSTRUÇÃO E TRANSPORTES - JACUPIRANGA/SP",
+          "data_hora_posicao": "14/12/2026 20:43:14",
+          "lat": -24.6913392,
+          "lon": -47.9944544
         },
-        "distancia_km": 326.9,
+        "distancia_km": 324.9,
         "proximo": false
       },
       {
@@ -210,12 +185,12 @@
         "frete_rs": 8649.32,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.65 km de PRE - FARROUPILHA/RS",
-          "data_hora_posicao": "14/12/2026 20:28:44",
-          "lat": -29.2115392,
-          "lon": -51.30024
+          "referencia": "0.57 km de ESTRADA IMPLEMENTOS RODOVIÁRIOS - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "14/12/2026 20:42:44",
+          "lat": -29.1391424,
+          "lon": -51.2178336
         },
-        "distancia_km": 275.5,
+        "distancia_km": 264.2,
         "proximo": false
       }
     ],
@@ -313,9 +288,9 @@
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
           "referencia": "0.03 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "14/12/2026 20:28:31",
-          "lat": -29.9835104,
-          "lon": -51.1866592
+          "data_hora_posicao": "14/12/2026 20:42:31",
+          "lat": -29.983536,
+          "lon": -51.1866464
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -333,9 +308,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.03 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "14/12/2026 20:28:31",
-          "lat": -29.9835104,
-          "lon": -51.1866592
+          "data_hora_posicao": "14/12/2026 20:42:31",
+          "lat": -29.983536,
+          "lon": -51.1866464
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -353,9 +328,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.03 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "14/12/2026 20:28:31",
-          "lat": -29.9835104,
-          "lon": -51.1866592
+          "data_hora_posicao": "14/12/2026 20:42:31",
+          "lat": -29.983536,
+          "lon": -51.1866464
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -388,10 +363,10 @@
         "frete_rs": 1040.92,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.65 km de PRE - FARROUPILHA/RS",
-          "data_hora_posicao": "14/12/2026 20:28:44",
-          "lat": -29.2115392,
-          "lon": -51.30024
+          "referencia": "0.57 km de ESTRADA IMPLEMENTOS RODOVIÁRIOS - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "14/12/2026 20:42:44",
+          "lat": -29.1391424,
+          "lon": -51.2178336
         },
         "distancia_km": null,
         "proximo": false
@@ -405,5 +380,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-14T20:32:25"
+  "_gerado_em": "2026-12-14T20:47:32"
 }
