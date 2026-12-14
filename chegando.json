@@ -14,7 +14,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.02 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "14/12/2026 04:58:07",
+          "data_hora_posicao": "14/12/2026 05:14:07",
           "lat": -27.2058624,
           "lon": -49.6494112
         },
@@ -33,10 +33,10 @@
         "frete_rs": 20631.76,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "14/12/2026 04:58:49",
-          "lat": -27.2060352,
-          "lon": -49.6493888
+          "referencia": "0.02 km de MATRIZ  MIRIN - RIO DO SUL/SC",
+          "data_hora_posicao": "14/12/2026 05:14:49",
+          "lat": -27.2059456,
+          "lon": -49.649408
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -68,12 +68,12 @@
         "frete_rs": 3398.12,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.02 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "14/12/2026 04:57:49",
-          "lat": -27.2059605,
-          "lon": -49.6491951
+          "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
+          "data_hora_posicao": "14/12/2026 05:13:49",
+          "lat": -27.206088,
+          "lon": -49.649243
         },
-        "distancia_km": 0.1,
+        "distancia_km": 0.0,
         "proximo": true
       },
       {
@@ -88,12 +88,12 @@
         "frete_rs": 6963.53,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.02 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "14/12/2026 04:57:49",
-          "lat": -27.2059605,
-          "lon": -49.6491951
+          "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
+          "data_hora_posicao": "14/12/2026 05:13:49",
+          "lat": -27.206088,
+          "lon": -49.649243
         },
-        "distancia_km": 0.1,
+        "distancia_km": 0.0,
         "proximo": true
       }
     ],
@@ -125,7 +125,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.06 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "14/12/2026 04:59:49",
+          "data_hora_posicao": "14/12/2026 05:13:49",
           "lat": -23.470536,
           "lon": -46.46264
         },
@@ -185,7 +185,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "1.08 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
-          "data_hora_posicao": "14/12/2026 04:59:10",
+          "data_hora_posicao": "14/12/2026 05:15:10",
           "lat": -22.8465266666667,
           "lon": -47.12477
         },
@@ -220,12 +220,12 @@
         "frete_rs": 12468.95,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.84 km de PEDAGIO - GARUVA - GARUVA/SC",
-          "data_hora_posicao": "14/12/2026 04:58:52",
-          "lat": -25.9988256,
-          "lon": -48.8780704
+          "referencia": "0.69 km de BRITÂNIA LOGÍSTICA - JOINVILLE/SC",
+          "data_hora_posicao": "14/12/2026 05:14:52",
+          "lat": -26.1694768,
+          "lon": -48.9073344
         },
-        "distancia_km": 100.0,
+        "distancia_km": 82.0,
         "proximo": false
       },
       {
@@ -257,6 +257,26 @@
         "posicao_raster": null,
         "distancia_km": null,
         "proximo": false
+      },
+      {
+        "manif": "RSL044982-2",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "UMG2C94",
+        "motorista": "FELIPE ALVES DOS SANTOS",
+        "peso_real_kg": 5848.2,
+        "frete_rs": 5074.64,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.45 km de CONCESSIONARIA IVECO - RIO DO SUL/SC",
+          "data_hora_posicao": "14/12/2026 05:13:40",
+          "lat": -27.2052256,
+          "lon": -49.6427072
+        },
+        "distancia_km": 97.9,
+        "proximo": false
       }
     ],
     "por_origem": {
@@ -264,6 +284,11 @@
         "peso_kg": 27359.07,
         "frete_rs": 24980.46,
         "qtde": 3
+      },
+      "Rio do Sul": {
+        "peso_kg": 5848.2,
+        "frete_rs": 5074.64,
+        "qtde": 1
       }
     }
   },
@@ -281,12 +306,12 @@
         "frete_rs": 11652.55,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "2.32 km de RESTAURANTE E LANCHONETE BANDEIRA - CAMPINA GRANDE DO SUL/PR",
-          "data_hora_posicao": "14/12/2026 04:59:14",
-          "lat": -25.0832976,
-          "lon": -48.6426912
+          "referencia": "0.19 km de POSTO ALPINO 02 (REDE PELANDA) - CAMPINA GRANDE DO SUL/PR",
+          "data_hora_posicao": "14/12/2026 05:13:14",
+          "lat": -25.1078256,
+          "lon": -48.7921344
         },
-        "distancia_km": 82.1,
+        "distancia_km": 68.8,
         "proximo": false
       },
       {
@@ -302,7 +327,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.07 km de POSTO TIO ZICO VI - SAO JOSE DOS PINHAIS/PR",
-          "data_hora_posicao": "14/12/2026 05:00:10",
+          "data_hora_posicao": "14/12/2026 05:14:10",
           "lat": -25.6576416,
           "lon": -49.1554144
         },
@@ -339,12 +364,37 @@
         "posicao_raster": null,
         "distancia_km": null,
         "proximo": false
+      },
+      {
+        "manif": "RSL044983-1",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "TBO",
+        "dest_city": "TIMBO/SC",
+        "placa": "UMG2C94",
+        "motorista": "FELIPE ALVES DOS SANTOS",
+        "peso_real_kg": 2623.7,
+        "frete_rs": 3674.99,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.45 km de CONCESSIONARIA IVECO - RIO DO SUL/SC",
+          "data_hora_posicao": "14/12/2026 05:13:40",
+          "lat": -27.2052256,
+          "lon": -49.6427072
+        },
+        "distancia_km": null,
+        "proximo": false
       }
     ],
     "por_origem": {
       "Guarulhos": {
         "peso_kg": 4716.43,
         "frete_rs": 7710.67,
+        "qtde": 1
+      },
+      "Rio do Sul": {
+        "peso_kg": 2623.7,
+        "frete_rs": 3674.99,
         "qtde": 1
       }
     }
@@ -363,12 +413,12 @@
         "frete_rs": 16173.78,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.05 km de POSTO 500 REAL DE CAJATI - CAJATI/SP",
-          "data_hora_posicao": "14/12/2026 04:57:22",
-          "lat": -24.7857424,
-          "lon": -48.1751648
+          "referencia": "0.35 km de POSTO RECANTO DA SERRA - JACUPIRANGA/SP",
+          "data_hora_posicao": "14/12/2026 05:13:58",
+          "lat": -24.7118528,
+          "lon": -48.0238944
         },
-        "distancia_km": 227.2,
+        "distancia_km": 210.2,
         "proximo": false
       },
       {
@@ -384,42 +434,12 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.02 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "14/12/2026 04:59:14",
+          "data_hora_posicao": "14/12/2026 05:15:14",
           "lat": -23.4707552,
           "lon": -46.4622144
         },
         "distancia_km": 0.0,
         "proximo": true
-      },
-      {
-        "manif": "RSL044967-9",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "FWF0J53",
-        "motorista": "MARINO JOSE ODORIZZI",
-        "peso_real_kg": 8093.31,
-        "frete_rs": 12267.87,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "RSL044968-7",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "FWF0J53",
-        "motorista": "MARINO JOSE ODORIZZI",
-        "peso_real_kg": 19940.5,
-        "frete_rs": 12714.62,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
       },
       {
         "manif": "RSL044984-9",
@@ -434,7 +454,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.02 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "14/12/2026 04:59:39",
+          "data_hora_posicao": "14/12/2026 05:14:32",
           "lat": -23.4705216,
           "lon": -46.4620384
         },
@@ -479,9 +499,9 @@
         "qtde": 2
       },
       "Rio do Sul": {
-        "peso_kg": 56712.91,
-        "frete_rs": 40641.39,
-        "qtde": 3
+        "peso_kg": 28679.1,
+        "frete_rs": 15658.9,
+        "qtde": 1
       },
       "Timbó": {
         "peso_kg": 16006.06,
@@ -504,12 +524,12 @@
         "frete_rs": 9481.97,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.37 km de ESTACIONAMENTO SANTOS E GIUSSANI LTDA - PORTO ALEGRE/RS",
-          "data_hora_posicao": "14/12/2026 04:59:06",
-          "lat": -29.969712,
-          "lon": -51.17728
+          "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
+          "data_hora_posicao": "14/12/2026 05:14:44",
+          "lat": -29.983872,
+          "lon": -51.18736
         },
-        "distancia_km": 1.8,
+        "distancia_km": 0.1,
         "proximo": true
       },
       {
@@ -524,12 +544,12 @@
         "frete_rs": 6440.16,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.37 km de ESTACIONAMENTO SANTOS E GIUSSANI LTDA - PORTO ALEGRE/RS",
-          "data_hora_posicao": "14/12/2026 04:59:06",
-          "lat": -29.969712,
-          "lon": -51.17728
+          "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
+          "data_hora_posicao": "14/12/2026 05:14:44",
+          "lat": -29.983872,
+          "lon": -51.18736
         },
-        "distancia_km": 1.8,
+        "distancia_km": 0.1,
         "proximo": true
       },
       {
@@ -544,13 +564,53 @@
         "frete_rs": 170.57,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.37 km de ESTACIONAMENTO SANTOS E GIUSSANI LTDA - PORTO ALEGRE/RS",
-          "data_hora_posicao": "14/12/2026 04:59:06",
-          "lat": -29.969712,
-          "lon": -51.17728
+          "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
+          "data_hora_posicao": "14/12/2026 05:14:44",
+          "lat": -29.983872,
+          "lon": -51.18736
         },
-        "distancia_km": 1.8,
+        "distancia_km": 0.1,
         "proximo": true
+      },
+      {
+        "manif": "RSL044978-4",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "POA",
+        "dest_city": "PORTO ALEGRE/RS",
+        "placa": "TPV8F30",
+        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
+        "peso_real_kg": 13626.4,
+        "frete_rs": 11728.15,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.91 km de RESTAURANTE IRELE - AGRONOMICA/SC",
+          "data_hora_posicao": "14/12/2026 05:15:21",
+          "lat": -27.27936,
+          "lon": -49.758224
+        },
+        "distancia_km": 331.4,
+        "proximo": false
+      },
+      {
+        "manif": "RSL044981-4",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "POA",
+        "dest_city": "PORTO ALEGRE/RS",
+        "placa": "TPV8F30",
+        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
+        "peso_real_kg": 364.5,
+        "frete_rs": 192.39,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.91 km de RESTAURANTE IRELE - AGRONOMICA/SC",
+          "data_hora_posicao": "14/12/2026 05:15:21",
+          "lat": -27.27936,
+          "lon": -49.758224
+        },
+        "distancia_km": 331.4,
+        "proximo": false
       }
     ],
     "por_origem": {
@@ -558,8 +618,115 @@
         "peso_kg": 6050.81,
         "frete_rs": 16092.699999999999,
         "qtde": 3
+      },
+      "Rio do Sul": {
+        "peso_kg": 13990.9,
+        "frete_rs": 11920.539999999999,
+        "qtde": 2
       }
     }
   },
-  "_gerado_em": "2026-12-14T05:02:35"
+  "CXS": {
+    "veiculos": [
+      {
+        "manif": "RSL044976-8",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "CXS",
+        "dest_city": "CAXIAS DO SUL/RS",
+        "placa": "TPV8F30",
+        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
+        "peso_real_kg": 998.0,
+        "frete_rs": 724.03,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.91 km de RESTAURANTE IRELE - AGRONOMICA/SC",
+          "data_hora_posicao": "14/12/2026 05:15:21",
+          "lat": -27.27936,
+          "lon": -49.758224
+        },
+        "distancia_km": null,
+        "proximo": false
+      },
+      {
+        "manif": "RSL044979-2",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "CXS",
+        "dest_city": "CAXIAS DO SUL/RS",
+        "placa": "TPV8F30",
+        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
+        "peso_real_kg": 668.0,
+        "frete_rs": 351.52,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.91 km de RESTAURANTE IRELE - AGRONOMICA/SC",
+          "data_hora_posicao": "14/12/2026 05:15:21",
+          "lat": -27.27936,
+          "lon": -49.758224
+        },
+        "distancia_km": null,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Rio do Sul": {
+        "peso_kg": 1666.0,
+        "frete_rs": 1075.55,
+        "qtde": 2
+      }
+    }
+  },
+  "LGS": {
+    "veiculos": [
+      {
+        "manif": "RSL044977-6",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "LGS",
+        "dest_city": "LAGES/SC",
+        "placa": "TPV8F30",
+        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
+        "peso_real_kg": 2137.74,
+        "frete_rs": 1795.07,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.91 km de RESTAURANTE IRELE - AGRONOMICA/SC",
+          "data_hora_posicao": "14/12/2026 05:15:21",
+          "lat": -27.27936,
+          "lon": -49.758224
+        },
+        "distancia_km": null,
+        "proximo": false
+      },
+      {
+        "manif": "RSL044980-6",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "LGS",
+        "dest_city": "LAGES/SC",
+        "placa": "TPV8F30",
+        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
+        "peso_real_kg": 35.7,
+        "frete_rs": 154.55,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.91 km de RESTAURANTE IRELE - AGRONOMICA/SC",
+          "data_hora_posicao": "14/12/2026 05:15:21",
+          "lat": -27.27936,
+          "lon": -49.758224
+        },
+        "distancia_km": null,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Rio do Sul": {
+        "peso_kg": 2173.4399999999996,
+        "frete_rs": 1949.62,
+        "qtde": 2
+      }
+    }
+  },
+  "_gerado_em": "2026-12-14T05:17:30"
 }
