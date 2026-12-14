@@ -1,4 +1,35 @@
 {
+  "GRU": {
+    "veiculos": [
+      {
+        "manif": "CMP010568-6",
+        "origin_unit": "CMP",
+        "origin_city": "CAMPINAS/SP",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "RKW3J80",
+        "motorista": "MATEUS CARDOSO CHAVES",
+        "peso_real_kg": 2640.61,
+        "frete_rs": 5026.5,
+        "grupo_origem": "Campinas",
+        "posicao_raster": {
+          "referencia": "1.06 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
+          "data_hora_posicao": "14/12/2026 18:35:20",
+          "lat": -22.8470133333333,
+          "lon": -47.1248
+        },
+        "distancia_km": 96.9,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Campinas": {
+        "peso_kg": 2640.61,
+        "frete_rs": 5026.5,
+        "qtde": 1
+      }
+    }
+  },
   "TBO": {
     "veiculos": [
       {
@@ -74,12 +105,12 @@
         "frete_rs": 6441.85,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.68 km de AUTO POSTO FEDERAL - JUQUITIBA/SP",
-          "data_hora_posicao": "14/12/2026 18:27:14",
-          "lat": -23.9899648,
-          "lon": -47.1484064
+          "referencia": "7.81 km de POSTO DOM PEDRO MIRACATU NORTE REDE PELANDA - MIRACATU/SP",
+          "data_hora_posicao": "14/12/2026 18:44:28",
+          "lat": -24.103288,
+          "lon": -47.260512
         },
-        "distancia_km": 436.8,
+        "distancia_km": 419.9,
         "proximo": false
       },
       {
@@ -94,12 +125,12 @@
         "frete_rs": 8649.32,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.25 km de FILIAL MIRIN - PORTO ALEGRE/RS",
-          "data_hora_posicao": "14/12/2026 18:28:44",
-          "lat": -29.9772032,
-          "lon": -51.1841248
+          "referencia": "0.13 km de CHIES PRODUTOS LTDA - PORTO ALEGRE/RS",
+          "data_hora_posicao": "14/12/2026 18:42:58",
+          "lat": -29.9765216,
+          "lon": -51.1893376
         },
-        "distancia_km": 342.6,
+        "distancia_km": 342.8,
         "proximo": false
       }
     ],
@@ -131,7 +162,7 @@
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
           "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "14/12/2026 18:28:22",
+          "data_hora_posicao": "14/12/2026 18:44:22",
           "lat": -29.9833824,
           "lon": -51.186608
         },
@@ -151,7 +182,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "14/12/2026 18:28:22",
+          "data_hora_posicao": "14/12/2026 18:44:22",
           "lat": -29.9833824,
           "lon": -51.186608
         },
@@ -171,7 +202,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "14/12/2026 18:28:22",
+          "data_hora_posicao": "14/12/2026 18:44:22",
           "lat": -29.9833824,
           "lon": -51.186608
         },
@@ -206,10 +237,10 @@
         "frete_rs": 1040.92,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.25 km de FILIAL MIRIN - PORTO ALEGRE/RS",
-          "data_hora_posicao": "14/12/2026 18:28:44",
-          "lat": -29.9772032,
-          "lon": -51.1841248
+          "referencia": "0.13 km de CHIES PRODUTOS LTDA - PORTO ALEGRE/RS",
+          "data_hora_posicao": "14/12/2026 18:42:58",
+          "lat": -29.9765216,
+          "lon": -51.1893376
         },
         "distancia_km": null,
         "proximo": false
@@ -238,7 +269,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "14/12/2026 18:27:40",
+          "data_hora_posicao": "14/12/2026 18:43:40",
           "lat": -26.8875488,
           "lon": -48.7207456
         },
@@ -254,36 +285,5 @@
       }
     }
   },
-  "GRU": {
-    "veiculos": [
-      {
-        "manif": "RSL044984-9",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "SXQ8C23",
-        "motorista": "CLAUDIOMIRO TAVARES DA SILVA",
-        "peso_real_kg": 28679.1,
-        "frete_rs": 15658.9,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.03 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "14/12/2026 18:29:22",
-          "lat": -23.4703968,
-          "lon": -46.462256
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      }
-    ],
-    "por_origem": {
-      "Rio do Sul": {
-        "peso_kg": 28679.1,
-        "frete_rs": 15658.9,
-        "qtde": 1
-      }
-    }
-  },
-  "_gerado_em": "2026-12-14T18:32:28"
+  "_gerado_em": "2026-12-14T18:47:38"
 }
