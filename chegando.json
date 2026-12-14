@@ -74,27 +74,32 @@
         "frete_rs": 6441.85,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.36 km de BALANÇA - ITAPECERICA DA SERRA/SP",
-          "data_hora_posicao": "14/12/2026 17:57:14",
-          "lat": -23.7707024,
-          "lon": -46.9113248
+          "referencia": "1.58 km de POSTO SÃO LEOPOLDO 65 - JUQUITIBA/SP",
+          "data_hora_posicao": "14/12/2026 18:13:55",
+          "lat": -23.9310304,
+          "lon": -47.0019424
         },
-        "distancia_km": 470.6,
+        "distancia_km": 450.7,
         "proximo": false
       },
       {
-        "manif": "TBO016709-6",
-        "origin_unit": "TBO",
-        "origin_city": "TIMBO/SC",
+        "manif": "POA016401-1",
+        "origin_unit": "POA",
+        "origin_city": "PORTO ALEGRE/RS",
         "dest_unit": "RSL",
         "dest_city": "RIO DO SUL/SC",
-        "placa": "MBR6B68",
-        "motorista": "VALDINEI PINHEIRO",
-        "peso_real_kg": 2263.32,
-        "frete_rs": 2977.56,
-        "grupo_origem": "Timbó",
-        "posicao_raster": null,
-        "distancia_km": null,
+        "placa": "SXQ3J83",
+        "motorista": "VOLMIR ANTONIO SANDER",
+        "peso_real_kg": 6305.84,
+        "frete_rs": 8649.32,
+        "grupo_origem": "Porto Alegre",
+        "posicao_raster": {
+          "referencia": "0.02 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
+          "data_hora_posicao": "14/12/2026 18:12:44",
+          "lat": -29.983968,
+          "lon": -51.1869024
+        },
+        "distancia_km": 343.4,
         "proximo": false
       }
     ],
@@ -104,9 +109,9 @@
         "frete_rs": 6441.85,
         "qtde": 1
       },
-      "Timbó": {
-        "peso_kg": 2263.32,
-        "frete_rs": 2977.56,
+      "Porto Alegre": {
+        "peso_kg": 6305.84,
+        "frete_rs": 8649.32,
         "qtde": 1
       }
     }
@@ -125,10 +130,10 @@
         "frete_rs": 1120.86,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "14/12/2026 17:58:29",
-          "lat": -29.9834784,
-          "lon": -51.186784
+          "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
+          "data_hora_posicao": "14/12/2026 18:14:22",
+          "lat": -29.9833824,
+          "lon": -51.186608
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -145,10 +150,10 @@
         "frete_rs": 11728.15,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "14/12/2026 17:58:29",
-          "lat": -29.9834784,
-          "lon": -51.186784
+          "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
+          "data_hora_posicao": "14/12/2026 18:14:22",
+          "lat": -29.9833824,
+          "lon": -51.186608
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -165,10 +170,10 @@
         "frete_rs": 192.39,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "14/12/2026 17:58:29",
-          "lat": -29.9834784,
-          "lon": -51.186784
+          "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
+          "data_hora_posicao": "14/12/2026 18:14:22",
+          "lat": -29.9833824,
+          "lon": -51.186608
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -187,6 +192,37 @@
       }
     }
   },
+  "CXS": {
+    "veiculos": [
+      {
+        "manif": "POA016400-3",
+        "origin_unit": "POA",
+        "origin_city": "PORTO ALEGRE/RS",
+        "dest_unit": "CXS",
+        "dest_city": "CAXIAS DO SUL/RS",
+        "placa": "SXQ3J83",
+        "motorista": "VOLMIR ANTONIO SANDER",
+        "peso_real_kg": 828.94,
+        "frete_rs": 1040.92,
+        "grupo_origem": "Porto Alegre",
+        "posicao_raster": {
+          "referencia": "0.02 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
+          "data_hora_posicao": "14/12/2026 18:12:44",
+          "lat": -29.983968,
+          "lon": -51.1869024
+        },
+        "distancia_km": null,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Porto Alegre": {
+        "peso_kg": 828.94,
+        "frete_rs": 1040.92,
+        "qtde": 1
+      }
+    }
+  },
   "ITJ": {
     "veiculos": [
       {
@@ -202,7 +238,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "14/12/2026 17:57:40",
+          "data_hora_posicao": "14/12/2026 18:13:40",
           "lat": -26.8875488,
           "lon": -48.7207456
         },
@@ -233,9 +269,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.03 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "14/12/2026 17:58:32",
-          "lat": -23.4703984,
-          "lon": -46.4622432
+          "data_hora_posicao": "14/12/2026 18:12:32",
+          "lat": -23.4704224,
+          "lon": -46.4622368
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -249,5 +285,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-14T18:02:22"
+  "_gerado_em": "2026-12-14T18:17:25"
 }
