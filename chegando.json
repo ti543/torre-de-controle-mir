@@ -39,12 +39,12 @@
         "frete_rs": 6441.85,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.66 km de GVINAH INDÚSTRIA E COMERCIO DE ALIMENTOS E PANIFICAÇÃO LTDA (CD) - SAO PAULO/SP",
-          "data_hora_posicao": "14/12/2026 16:29:14",
-          "lat": -23.5181152,
-          "lon": -46.6385376
+          "referencia": "0.27 km de CUMMINS VENDAS E SERVIÇOS DE MOTORES E GERADORES LTDA (BC624) - SAO PAULO/SP",
+          "data_hora_posicao": "14/12/2026 16:43:14",
+          "lat": -23.5143104,
+          "lon": -46.66968
         },
-        "distancia_km": 509.6,
+        "distancia_km": 508.1,
         "proximo": false
       }
     ],
@@ -52,37 +52,6 @@
       "Guarulhos": {
         "peso_kg": 4390.09,
         "frete_rs": 6441.85,
-        "qtde": 1
-      }
-    }
-  },
-  "BRQ": {
-    "veiculos": [
-      {
-        "manif": "ITJ024430-9",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "BRQ",
-        "dest_city": "BRUSQUE/SC",
-        "placa": "RDW1H87",
-        "motorista": "RHUAN RODRIGO ROMAN",
-        "peso_real_kg": 3538.09,
-        "frete_rs": 3822.13,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "1.04 km de HIPERMERCADO KOCH - BRUSQUE/SC",
-          "data_hora_posicao": "14/12/2026 16:29:06",
-          "lat": -27.0986245,
-          "lon": -48.9272633
-        },
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Itajaí": {
-        "peso_kg": 3538.09,
-        "frete_rs": 3822.13,
         "qtde": 1
       }
     }
@@ -101,12 +70,12 @@
         "frete_rs": 1120.86,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "0.81 km de PRE - BOM PRINCIPIO/RS",
-          "data_hora_posicao": "14/12/2026 16:28:22",
-          "lat": -29.4841952,
-          "lon": -51.3505472
+          "referencia": "1.35 km de POSTO SIM RETRÔ - SAO SEBASTIAO DO CAI/RS",
+          "data_hora_posicao": "14/12/2026 16:44:29",
+          "lat": -29.6339488,
+          "lon": -51.2999328
         },
-        "distancia_km": 57.7,
+        "distancia_km": 40.4,
         "proximo": false
       },
       {
@@ -121,12 +90,12 @@
         "frete_rs": 11728.15,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.81 km de PRE - BOM PRINCIPIO/RS",
-          "data_hora_posicao": "14/12/2026 16:28:22",
-          "lat": -29.4841952,
-          "lon": -51.3505472
+          "referencia": "1.35 km de POSTO SIM RETRÔ - SAO SEBASTIAO DO CAI/RS",
+          "data_hora_posicao": "14/12/2026 16:44:29",
+          "lat": -29.6339488,
+          "lon": -51.2999328
         },
-        "distancia_km": 57.7,
+        "distancia_km": 40.4,
         "proximo": false
       },
       {
@@ -141,12 +110,12 @@
         "frete_rs": 192.39,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.81 km de PRE - BOM PRINCIPIO/RS",
-          "data_hora_posicao": "14/12/2026 16:28:22",
-          "lat": -29.4841952,
-          "lon": -51.3505472
+          "referencia": "1.35 km de POSTO SIM RETRÔ - SAO SEBASTIAO DO CAI/RS",
+          "data_hora_posicao": "14/12/2026 16:44:29",
+          "lat": -29.6339488,
+          "lon": -51.2999328
         },
-        "distancia_km": 57.7,
+        "distancia_km": 40.4,
         "proximo": false
       }
     ],
@@ -178,7 +147,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "14/12/2026 16:27:40",
+          "data_hora_posicao": "14/12/2026 16:43:40",
           "lat": -26.8875488,
           "lon": -48.7207456
         },
@@ -209,9 +178,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.03 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "14/12/2026 16:28:32",
-          "lat": -23.4703904,
-          "lon": -46.4622496
+          "data_hora_posicao": "14/12/2026 16:44:32",
+          "lat": -23.4704016,
+          "lon": -46.4622688
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -225,5 +194,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-14T16:32:32"
+  "_gerado_em": "2026-12-14T16:47:48"
 }
