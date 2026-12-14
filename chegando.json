@@ -1,115 +1,4 @@
 {
-  "RSL": {
-    "veiculos": [
-      {
-        "manif": "GRU075888-4",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "RXW1A77",
-        "motorista": "FERNANDO DE OLIVEIRA",
-        "peso_real_kg": 14451.88,
-        "frete_rs": 16835.14,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "14/12/2026 08:14:25",
-          "lat": -27.206112,
-          "lon": -49.6493376
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "GRU075895-7",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "SXS3A23",
-        "motorista": "NILSON PORTO",
-        "peso_real_kg": 16685.11,
-        "frete_rs": 20631.76,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "14/12/2026 08:14:49",
-          "lat": -27.2059392,
-          "lon": -49.6489664
-        },
-        "distancia_km": 0.1,
-        "proximo": true
-      },
-      {
-        "manif": "GRU075900-7",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "DCU9H14",
-        "motorista": "ADALBERTO KICH",
-        "peso_real_kg": 17539.83,
-        "frete_rs": 21225.78,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "POA016394-5",
-        "origin_unit": "POA",
-        "origin_city": "PORTO ALEGRE/RS",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "RXT0B60",
-        "motorista": "DENIS VICENTIN",
-        "peso_real_kg": 2175.64,
-        "frete_rs": 3398.12,
-        "grupo_origem": "Porto Alegre",
-        "posicao_raster": {
-          "referencia": "0.06 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "14/12/2026 08:15:22",
-          "lat": -27.2061825,
-          "lon": -49.6496403
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "POA016395-3",
-        "origin_unit": "POA",
-        "origin_city": "PORTO ALEGRE/RS",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "RXT0B60",
-        "motorista": "DENIS VICENTIN",
-        "peso_real_kg": 8318.0,
-        "frete_rs": 6963.53,
-        "grupo_origem": "Porto Alegre",
-        "posicao_raster": {
-          "referencia": "0.06 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "14/12/2026 08:15:22",
-          "lat": -27.2061825,
-          "lon": -49.6496403
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      }
-    ],
-    "por_origem": {
-      "Guarulhos": {
-        "peso_kg": 48676.82,
-        "frete_rs": 58692.67999999999,
-        "qtde": 3
-      },
-      "Porto Alegre": {
-        "peso_kg": 10493.64,
-        "frete_rs": 10361.65,
-        "qtde": 2
-      }
-    }
-  },
   "ITJ": {
     "veiculos": [
       {
@@ -169,12 +58,12 @@
         "frete_rs": 5074.64,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.51 km de CONCESSIONARIA MERCEDES BENZ - INDAIAL/SC",
-          "data_hora_posicao": "14/12/2026 08:13:40",
-          "lat": -26.8724064,
-          "lon": -49.2316032
+          "referencia": "0.56 km de MAGGIOR TEXTIL - INDAIAL/SC",
+          "data_hora_posicao": "14/12/2026 08:27:40",
+          "lat": -26.8704416,
+          "lon": -49.212448
         },
-        "distancia_km": 50.7,
+        "distancia_km": 48.8,
         "proximo": false
       }
     ],
@@ -217,6 +106,32 @@
       }
     }
   },
+  "RSL": {
+    "veiculos": [
+      {
+        "manif": "GRU075900-7",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "DCU9H14",
+        "motorista": "ADALBERTO KICH",
+        "peso_real_kg": 17539.83,
+        "frete_rs": 21225.78,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Guarulhos": {
+        "peso_kg": 17539.83,
+        "frete_rs": 21225.78,
+        "qtde": 1
+      }
+    }
+  },
   "GRU": {
     "veiculos": [
       {
@@ -231,12 +146,12 @@
         "frete_rs": 16173.78,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "1.35 km de POSTO BATALHA - ITAPECERICA DA SERRA/SP",
-          "data_hora_posicao": "14/12/2026 08:13:58",
-          "lat": -23.7228864,
-          "lon": -46.8910336
+          "referencia": "0.16 km de FILIAL TOMASI LOGÍSTICA LTDA - ITAPECERICA DA SERRA/SP",
+          "data_hora_posicao": "14/12/2026 08:27:58",
+          "lat": -23.7107952,
+          "lon": -46.876944
         },
-        "distancia_km": 51.9,
+        "distancia_km": 50.0,
         "proximo": false
       },
       {
@@ -252,7 +167,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.02 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "14/12/2026 08:15:14",
+          "data_hora_posicao": "14/12/2026 08:29:14",
           "lat": -23.4707552,
           "lon": -46.4622144
         },
@@ -272,9 +187,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.02 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "14/12/2026 08:14:32",
+          "data_hora_posicao": "14/12/2026 08:28:32",
           "lat": -23.4705264,
-          "lon": -46.4620448
+          "lon": -46.462016
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -343,7 +258,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "14/12/2026 08:14:44",
+          "data_hora_posicao": "14/12/2026 08:28:44",
           "lat": -29.983392,
           "lon": -51.1866464
         },
@@ -363,7 +278,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "14/12/2026 08:14:44",
+          "data_hora_posicao": "14/12/2026 08:28:44",
           "lat": -29.983392,
           "lon": -51.1866464
         },
@@ -383,7 +298,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "14/12/2026 08:14:44",
+          "data_hora_posicao": "14/12/2026 08:28:44",
           "lat": -29.983392,
           "lon": -51.1866464
         },
@@ -403,9 +318,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "14/12/2026 08:13:34",
-          "lat": -27.823808,
-          "lon": -50.3627968
+          "data_hora_posicao": "14/12/2026 08:29:34",
+          "lat": -27.8238368,
+          "lon": -50.3627584
         },
         "distancia_km": 253.2,
         "proximo": false
@@ -423,9 +338,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "14/12/2026 08:13:34",
-          "lat": -27.823808,
-          "lon": -50.3627968
+          "data_hora_posicao": "14/12/2026 08:29:34",
+          "lat": -27.8238368,
+          "lon": -50.3627584
         },
         "distancia_km": 253.2,
         "proximo": false
@@ -459,9 +374,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "14/12/2026 08:13:34",
-          "lat": -27.823808,
-          "lon": -50.3627968
+          "data_hora_posicao": "14/12/2026 08:29:34",
+          "lat": -27.8238368,
+          "lon": -50.3627584
         },
         "distancia_km": null,
         "proximo": false
@@ -479,9 +394,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "14/12/2026 08:13:34",
-          "lat": -27.823808,
-          "lon": -50.3627968
+          "data_hora_posicao": "14/12/2026 08:29:34",
+          "lat": -27.8238368,
+          "lon": -50.3627584
         },
         "distancia_km": null,
         "proximo": false
@@ -510,9 +425,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "14/12/2026 08:13:34",
-          "lat": -27.823808,
-          "lon": -50.3627968
+          "data_hora_posicao": "14/12/2026 08:29:34",
+          "lat": -27.8238368,
+          "lon": -50.3627584
         },
         "distancia_km": null,
         "proximo": false
@@ -530,9 +445,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "14/12/2026 08:13:34",
-          "lat": -27.823808,
-          "lon": -50.3627968
+          "data_hora_posicao": "14/12/2026 08:29:34",
+          "lat": -27.8238368,
+          "lon": -50.3627584
         },
         "distancia_km": null,
         "proximo": false
@@ -546,5 +461,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-14T08:17:41"
+  "_gerado_em": "2026-12-14T08:32:30"
 }
