@@ -1,85 +1,4 @@
 {
-  "GRU": {
-    "veiculos": [
-      {
-        "manif": "CMP010564-3",
-        "origin_unit": "CMP",
-        "origin_city": "CAMPINAS/SP",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "RXT0A19",
-        "motorista": "VINICIO EWALD",
-        "peso_real_kg": 8204.9,
-        "frete_rs": 6167.27,
-        "grupo_origem": "Campinas",
-        "posicao_raster": {
-          "referencia": "0.06 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "14/12/2026 12:53:32",
-          "lat": -23.4704,
-          "lon": -46.4626666666667
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "ITJ024419-8",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "TPJ0A49",
-        "motorista": "EDMILSON MAGERANT DA SILVA",
-        "peso_real_kg": 13841.15,
-        "frete_rs": 19678.07,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.01 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "14/12/2026 12:59:14",
-          "lat": -23.4706672,
-          "lon": -46.4622368
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "RSL044984-9",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "SXQ8C23",
-        "motorista": "CLAUDIOMIRO TAVARES DA SILVA",
-        "peso_real_kg": 28679.1,
-        "frete_rs": 15658.9,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.03 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "14/12/2026 12:58:32",
-          "lat": -23.4704192,
-          "lon": -46.462272
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      }
-    ],
-    "por_origem": {
-      "Campinas": {
-        "peso_kg": 8204.9,
-        "frete_rs": 6167.27,
-        "qtde": 1
-      },
-      "Itajaí": {
-        "peso_kg": 13841.15,
-        "frete_rs": 19678.07,
-        "qtde": 1
-      },
-      "Rio do Sul": {
-        "peso_kg": 28679.1,
-        "frete_rs": 15658.9,
-        "qtde": 1
-      }
-    }
-  },
   "ITJ": {
     "veiculos": [
       {
@@ -125,7 +44,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "14/12/2026 12:57:40",
+          "data_hora_posicao": "14/12/2026 13:13:40",
           "lat": -26.8875488,
           "lon": -48.7207456
         },
@@ -212,12 +131,12 @@
         "frete_rs": 1120.86,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "0.92 km de RESTAURANTE E LANCHERIA SANDI - IPE/RS",
-          "data_hora_posicao": "14/12/2026 12:46:47",
-          "lat": -28.6675456,
-          "lon": -51.1743488
+          "referencia": "5.78 km de POSTO A B L - IPE/RS",
+          "data_hora_posicao": "14/12/2026 13:06:47",
+          "lat": -28.7172608,
+          "lon": -51.2404224
         },
-        "distancia_km": 146.3,
+        "distancia_km": 140.9,
         "proximo": false
       },
       {
@@ -232,12 +151,12 @@
         "frete_rs": 11728.15,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.92 km de RESTAURANTE E LANCHERIA SANDI - IPE/RS",
-          "data_hora_posicao": "14/12/2026 12:46:47",
-          "lat": -28.6675456,
-          "lon": -51.1743488
+          "referencia": "5.78 km de POSTO A B L - IPE/RS",
+          "data_hora_posicao": "14/12/2026 13:06:47",
+          "lat": -28.7172608,
+          "lon": -51.2404224
         },
-        "distancia_km": 146.3,
+        "distancia_km": 140.9,
         "proximo": false
       },
       {
@@ -252,12 +171,12 @@
         "frete_rs": 192.39,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.92 km de RESTAURANTE E LANCHERIA SANDI - IPE/RS",
-          "data_hora_posicao": "14/12/2026 12:46:47",
-          "lat": -28.6675456,
-          "lon": -51.1743488
+          "referencia": "5.78 km de POSTO A B L - IPE/RS",
+          "data_hora_posicao": "14/12/2026 13:06:47",
+          "lat": -28.7172608,
+          "lon": -51.2404224
         },
-        "distancia_km": 146.3,
+        "distancia_km": 140.9,
         "proximo": false
       }
     ],
@@ -288,10 +207,10 @@
         "frete_rs": 724.03,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.92 km de RESTAURANTE E LANCHERIA SANDI - IPE/RS",
-          "data_hora_posicao": "14/12/2026 12:46:47",
-          "lat": -28.6675456,
-          "lon": -51.1743488
+          "referencia": "5.78 km de POSTO A B L - IPE/RS",
+          "data_hora_posicao": "14/12/2026 13:06:47",
+          "lat": -28.7172608,
+          "lon": -51.2404224
         },
         "distancia_km": null,
         "proximo": false
@@ -308,10 +227,10 @@
         "frete_rs": 351.52,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.92 km de RESTAURANTE E LANCHERIA SANDI - IPE/RS",
-          "data_hora_posicao": "14/12/2026 12:46:47",
-          "lat": -28.6675456,
-          "lon": -51.1743488
+          "referencia": "5.78 km de POSTO A B L - IPE/RS",
+          "data_hora_posicao": "14/12/2026 13:06:47",
+          "lat": -28.7172608,
+          "lon": -51.2404224
         },
         "distancia_km": null,
         "proximo": false
@@ -325,5 +244,36 @@
       }
     }
   },
-  "_gerado_em": "2026-12-14T13:02:38"
+  "GRU": {
+    "veiculos": [
+      {
+        "manif": "RSL044984-9",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "SXQ8C23",
+        "motorista": "CLAUDIOMIRO TAVARES DA SILVA",
+        "peso_real_kg": 28679.1,
+        "frete_rs": 15658.9,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.03 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "14/12/2026 13:14:32",
+          "lat": -23.4704048,
+          "lon": -46.4622528
+        },
+        "distancia_km": 0.0,
+        "proximo": true
+      }
+    ],
+    "por_origem": {
+      "Rio do Sul": {
+        "peso_kg": 28679.1,
+        "frete_rs": 15658.9,
+        "qtde": 1
+      }
+    }
+  },
+  "_gerado_em": "2026-12-14T13:17:30"
 }
