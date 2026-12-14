@@ -44,7 +44,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "14/12/2026 13:43:40",
+          "data_hora_posicao": "14/12/2026 13:57:40",
           "lat": -26.8875488,
           "lon": -48.7207456
         },
@@ -91,32 +91,6 @@
       }
     }
   },
-  "RSL": {
-    "veiculos": [
-      {
-        "manif": "GRU075900-7",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "DCU9H14",
-        "motorista": "ADALBERTO KICH",
-        "peso_real_kg": 17539.83,
-        "frete_rs": 21225.78,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Guarulhos": {
-        "peso_kg": 17539.83,
-        "frete_rs": 21225.78,
-        "qtde": 1
-      }
-    }
-  },
   "POA": {
     "veiculos": [
       {
@@ -131,12 +105,12 @@
         "frete_rs": 1120.86,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "1.45 km de RESTAURANTE NOSTRA CANTINA - ANTONIO PRADO/RS",
-          "data_hora_posicao": "14/12/2026 13:26:56",
-          "lat": -28.8641696,
-          "lon": -51.237392
+          "referencia": "1.18 km de PEDAGIO - FLORES DA CUNHA - FLORES DA CUNHA/RS",
+          "data_hora_posicao": "14/12/2026 13:58:22",
+          "lat": -29.0063456,
+          "lon": -51.1825216
         },
-        "distancia_km": 124.5,
+        "distancia_km": 108.6,
         "proximo": false
       },
       {
@@ -151,12 +125,12 @@
         "frete_rs": 11728.15,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.45 km de RESTAURANTE NOSTRA CANTINA - ANTONIO PRADO/RS",
-          "data_hora_posicao": "14/12/2026 13:26:56",
-          "lat": -28.8641696,
-          "lon": -51.237392
+          "referencia": "1.18 km de PEDAGIO - FLORES DA CUNHA - FLORES DA CUNHA/RS",
+          "data_hora_posicao": "14/12/2026 13:58:22",
+          "lat": -29.0063456,
+          "lon": -51.1825216
         },
-        "distancia_km": 124.5,
+        "distancia_km": 108.6,
         "proximo": false
       },
       {
@@ -171,12 +145,12 @@
         "frete_rs": 192.39,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.45 km de RESTAURANTE NOSTRA CANTINA - ANTONIO PRADO/RS",
-          "data_hora_posicao": "14/12/2026 13:26:56",
-          "lat": -28.8641696,
-          "lon": -51.237392
+          "referencia": "1.18 km de PEDAGIO - FLORES DA CUNHA - FLORES DA CUNHA/RS",
+          "data_hora_posicao": "14/12/2026 13:58:22",
+          "lat": -29.0063456,
+          "lon": -51.1825216
         },
-        "distancia_km": 124.5,
+        "distancia_km": 108.6,
         "proximo": false
       }
     ],
@@ -207,10 +181,10 @@
         "frete_rs": 724.03,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.45 km de RESTAURANTE NOSTRA CANTINA - ANTONIO PRADO/RS",
-          "data_hora_posicao": "14/12/2026 13:26:56",
-          "lat": -28.8641696,
-          "lon": -51.237392
+          "referencia": "1.18 km de PEDAGIO - FLORES DA CUNHA - FLORES DA CUNHA/RS",
+          "data_hora_posicao": "14/12/2026 13:58:22",
+          "lat": -29.0063456,
+          "lon": -51.1825216
         },
         "distancia_km": null,
         "proximo": false
@@ -227,10 +201,10 @@
         "frete_rs": 351.52,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.45 km de RESTAURANTE NOSTRA CANTINA - ANTONIO PRADO/RS",
-          "data_hora_posicao": "14/12/2026 13:26:56",
-          "lat": -28.8641696,
-          "lon": -51.237392
+          "referencia": "1.18 km de PEDAGIO - FLORES DA CUNHA - FLORES DA CUNHA/RS",
+          "data_hora_posicao": "14/12/2026 13:58:22",
+          "lat": -29.0063456,
+          "lon": -51.1825216
         },
         "distancia_km": null,
         "proximo": false
@@ -259,9 +233,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.03 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "14/12/2026 13:42:32",
-          "lat": -23.4703968,
-          "lon": -46.4622432
+          "data_hora_posicao": "14/12/2026 13:58:32",
+          "lat": -23.4703936,
+          "lon": -46.4622944
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -275,5 +249,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-14T13:47:34"
+  "_gerado_em": "2026-12-14T14:02:32"
 }
