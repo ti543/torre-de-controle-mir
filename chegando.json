@@ -15,12 +15,32 @@
         "posicao_raster": null,
         "distancia_km": null,
         "proximo": false
+      },
+      {
+        "manif": "ITJ024431-7",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "TBO",
+        "dest_city": "TIMBO/SC",
+        "placa": "RKX5I33",
+        "motorista": "REGINALDO ALAN ROHWEDER",
+        "peso_real_kg": 2396.59,
+        "frete_rs": 4479.43,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
       }
     ],
     "por_origem": {
       "Guarulhos": {
         "peso_kg": 4716.43,
         "frete_rs": 7710.67,
+        "qtde": 1
+      },
+      "Itajaí": {
+        "peso_kg": 2396.59,
+        "frete_rs": 4479.43,
         "qtde": 1
       }
     }
@@ -39,12 +59,12 @@
         "frete_rs": 6441.85,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.27 km de CUMMINS VENDAS E SERVIÇOS DE MOTORES E GERADORES LTDA (BC624) - SAO PAULO/SP",
-          "data_hora_posicao": "14/12/2026 16:43:14",
-          "lat": -23.5143104,
-          "lon": -46.66968
+          "referencia": "0.19 km de TIETE VEÍCULOS S/A - SAO PAULO/SP",
+          "data_hora_posicao": "14/12/2026 16:57:14",
+          "lat": -23.516936,
+          "lon": -46.7345824
         },
-        "distancia_km": 508.1,
+        "distancia_km": 504.0,
         "proximo": false
       }
     ],
@@ -70,13 +90,13 @@
         "frete_rs": 1120.86,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "1.35 km de POSTO SIM RETRÔ - SAO SEBASTIAO DO CAI/RS",
-          "data_hora_posicao": "14/12/2026 16:44:29",
-          "lat": -29.6339488,
-          "lon": -51.2999328
+          "referencia": "0.23 km de BEPLAST INDÚSTRIA E COMÉRCIO DE PLÁSTICOS LTDA - SAO LEOPOLDO/RS",
+          "data_hora_posicao": "14/12/2026 16:58:22",
+          "lat": -29.7247168,
+          "lon": -51.1679616
         },
-        "distancia_km": 40.4,
-        "proximo": false
+        "distancia_km": 28.8,
+        "proximo": true
       },
       {
         "manif": "RSL044978-4",
@@ -90,13 +110,13 @@
         "frete_rs": 11728.15,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.35 km de POSTO SIM RETRÔ - SAO SEBASTIAO DO CAI/RS",
-          "data_hora_posicao": "14/12/2026 16:44:29",
-          "lat": -29.6339488,
-          "lon": -51.2999328
+          "referencia": "0.23 km de BEPLAST INDÚSTRIA E COMÉRCIO DE PLÁSTICOS LTDA - SAO LEOPOLDO/RS",
+          "data_hora_posicao": "14/12/2026 16:58:22",
+          "lat": -29.7247168,
+          "lon": -51.1679616
         },
-        "distancia_km": 40.4,
-        "proximo": false
+        "distancia_km": 28.8,
+        "proximo": true
       },
       {
         "manif": "RSL044981-4",
@@ -110,13 +130,13 @@
         "frete_rs": 192.39,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.35 km de POSTO SIM RETRÔ - SAO SEBASTIAO DO CAI/RS",
-          "data_hora_posicao": "14/12/2026 16:44:29",
-          "lat": -29.6339488,
-          "lon": -51.2999328
+          "referencia": "0.23 km de BEPLAST INDÚSTRIA E COMÉRCIO DE PLÁSTICOS LTDA - SAO LEOPOLDO/RS",
+          "data_hora_posicao": "14/12/2026 16:58:22",
+          "lat": -29.7247168,
+          "lon": -51.1679616
         },
-        "distancia_km": 40.4,
-        "proximo": false
+        "distancia_km": 28.8,
+        "proximo": true
       }
     ],
     "por_origem": {
@@ -147,7 +167,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "14/12/2026 16:43:40",
+          "data_hora_posicao": "14/12/2026 16:57:40",
           "lat": -26.8875488,
           "lon": -48.7207456
         },
@@ -178,9 +198,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.03 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "14/12/2026 16:44:32",
-          "lat": -23.4704016,
-          "lon": -46.4622688
+          "data_hora_posicao": "14/12/2026 16:58:32",
+          "lat": -23.4704,
+          "lon": -46.4622496
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -194,5 +214,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-14T16:47:48"
+  "_gerado_em": "2026-12-14T17:02:33"
 }
