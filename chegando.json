@@ -14,7 +14,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.02 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "14/12/2026 06:30:07",
+          "data_hora_posicao": "14/12/2026 06:42:07",
           "lat": -27.2058624,
           "lon": -49.6494112
         },
@@ -34,7 +34,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.02 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "14/12/2026 06:28:49",
+          "data_hora_posicao": "14/12/2026 06:44:49",
           "lat": -27.2059456,
           "lon": -49.649408
         },
@@ -69,7 +69,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "14/12/2026 06:29:49",
+          "data_hora_posicao": "14/12/2026 06:41:49",
           "lat": -27.206088,
           "lon": -49.649243
         },
@@ -89,7 +89,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "14/12/2026 06:29:49",
+          "data_hora_posicao": "14/12/2026 06:41:49",
           "lat": -27.206088,
           "lon": -49.649243
         },
@@ -110,102 +110,6 @@
       }
     }
   },
-  "CMP": {
-    "veiculos": [
-      {
-        "manif": "GRU075889-2",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "CMP",
-        "dest_city": "ITUPEVA/SP",
-        "placa": "SXH1H49",
-        "motorista": "ROGERINO DA SILVA",
-        "peso_real_kg": 840.0,
-        "frete_rs": 1966.09,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.06 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "14/12/2026 06:29:49",
-          "lat": -23.470536,
-          "lon": -46.46264
-        },
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "GRU075892-2",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "CMP",
-        "dest_city": "CAMPINAS/SP",
-        "placa": "RKW3J80",
-        "motorista": "MATEUS CARDOSO CHAVES",
-        "peso_real_kg": 8666.58,
-        "frete_rs": 7651.27,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "1.07 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
-          "data_hora_posicao": "14/12/2026 06:04:20",
-          "lat": -22.846785,
-          "lon": -47.12477
-        },
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "GRU075893-1",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "CMP",
-        "dest_city": "CAMPINAS/SP",
-        "placa": "RKW3J80",
-        "motorista": "MATEUS CARDOSO CHAVES",
-        "peso_real_kg": 2108.5,
-        "frete_rs": 1410.8,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "1.07 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
-          "data_hora_posicao": "14/12/2026 06:04:20",
-          "lat": -22.846785,
-          "lon": -47.12477
-        },
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "RSL044985-7",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "CMP",
-        "dest_city": "CAMPINAS/SP",
-        "placa": "RXT0A19",
-        "motorista": "VINICIO EWALD",
-        "peso_real_kg": 28172.0,
-        "frete_rs": 33974.86,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "1.08 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
-          "data_hora_posicao": "14/12/2026 06:29:23",
-          "lat": -22.8465266666667,
-          "lon": -47.12477
-        },
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Guarulhos": {
-        "peso_kg": 11615.08,
-        "frete_rs": 11028.16,
-        "qtde": 3
-      },
-      "Rio do Sul": {
-        "peso_kg": 28172.0,
-        "frete_rs": 33974.86,
-        "qtde": 1
-      }
-    }
-  },
   "ITJ": {
     "veiculos": [
       {
@@ -220,12 +124,12 @@
         "frete_rs": 12468.95,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.26 km de FORT ATACADISTA - FILIAL 335 - BARRA VELHA/SC",
-          "data_hora_posicao": "14/12/2026 06:28:52",
-          "lat": -26.6385856,
-          "lon": -48.6945728
+          "referencia": "0.17 km de MEVEPI SCANIA - BALNEARIO PICARRAS/SC",
+          "data_hora_posicao": "14/12/2026 06:44:52",
+          "lat": -26.7728688,
+          "lon": -48.6859936
         },
-        "distancia_km": 27.8,
+        "distancia_km": 13.2,
         "proximo": true
       },
       {
@@ -270,12 +174,12 @@
         "frete_rs": 5074.64,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.1 km de POSTO AGRICOPEL (MIME 10) - APIUNA/SC",
-          "data_hora_posicao": "14/12/2026 06:29:40",
-          "lat": -27.0366848,
-          "lon": -49.3915712
+          "referencia": "1.81 km de 7ªRPM/GEIN/1ªCIA/3ºPEL/2ºGP – 2º GRUPO - ASCURRA/SC",
+          "data_hora_posicao": "14/12/2026 06:43:40",
+          "lat": -26.9520096,
+          "lon": -49.354096
         },
-        "distancia_km": 68.5,
+        "distancia_km": 63.2,
         "proximo": false
       }
     ],
@@ -288,37 +192,6 @@
       "Rio do Sul": {
         "peso_kg": 5848.2,
         "frete_rs": 5074.64,
-        "qtde": 1
-      }
-    }
-  },
-  "CTB": {
-    "veiculos": [
-      {
-        "manif": "GRU075896-5",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "CTB",
-        "dest_city": "CURITIBA/PR",
-        "placa": "TQM0A99",
-        "motorista": "SAMUEL RAMOS DO NASCIMENTO",
-        "peso_real_kg": 13085.93,
-        "frete_rs": 11652.55,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.18 km de A.J. FUCHS TRANSPORTES LTDA (MATRIZ) - JF TRANSPORTES - CURITIBA/PR",
-          "data_hora_posicao": "14/12/2026 06:29:48",
-          "lat": -25.5269856,
-          "lon": -49.2975008
-        },
-        "distancia_km": 0.2,
-        "proximo": true
-      }
-    ],
-    "por_origem": {
-      "Guarulhos": {
-        "peso_kg": 13085.93,
-        "frete_rs": 11652.55,
         "qtde": 1
       }
     }
@@ -352,10 +225,10 @@
         "frete_rs": 3674.99,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.1 km de POSTO AGRICOPEL (MIME 10) - APIUNA/SC",
-          "data_hora_posicao": "14/12/2026 06:29:40",
-          "lat": -27.0366848,
-          "lon": -49.3915712
+          "referencia": "1.81 km de 7ªRPM/GEIN/1ªCIA/3ºPEL/2ºGP – 2º GRUPO - ASCURRA/SC",
+          "data_hora_posicao": "14/12/2026 06:43:40",
+          "lat": -26.9520096,
+          "lon": -49.354096
         },
         "distancia_km": null,
         "proximo": false
@@ -388,12 +261,12 @@
         "frete_rs": 16173.78,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.06 km de BALANÇA - MIRACATU/SP",
-          "data_hora_posicao": "14/12/2026 06:29:58",
-          "lat": -24.2683968,
-          "lon": -47.3955072
+          "referencia": "0.42 km de BASE OPERACIONAL DA AUTOPISTA RÉGIS BITTENCOURT (BASE 04) - MIRACATU/SP",
+          "data_hora_posicao": "14/12/2026 06:43:58",
+          "lat": -24.1618656,
+          "lon": -47.3284416
         },
-        "distancia_km": 129.9,
+        "distancia_km": 116.9,
         "proximo": false
       },
       {
@@ -409,7 +282,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.02 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "14/12/2026 06:29:14",
+          "data_hora_posicao": "14/12/2026 06:43:14",
           "lat": -23.4707552,
           "lon": -46.4622144
         },
@@ -429,7 +302,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.02 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "14/12/2026 06:28:32",
+          "data_hora_posicao": "14/12/2026 06:44:32",
           "lat": -23.4705216,
           "lon": -46.4620384
         },
@@ -500,7 +373,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "14/12/2026 06:28:44",
+          "data_hora_posicao": "14/12/2026 06:44:44",
           "lat": -29.983872,
           "lon": -51.18736
         },
@@ -520,7 +393,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "14/12/2026 06:28:44",
+          "data_hora_posicao": "14/12/2026 06:44:44",
           "lat": -29.983872,
           "lon": -51.18736
         },
@@ -540,7 +413,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "14/12/2026 06:28:44",
+          "data_hora_posicao": "14/12/2026 06:44:44",
           "lat": -29.983872,
           "lon": -51.18736
         },
@@ -559,12 +432,12 @@
         "frete_rs": 11728.15,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "4.3 km de ESTACIONAMENTO DO POSTO SERRANO (R70) - SAO CRISTOVAO DO SUL/SC",
-          "data_hora_posicao": "14/12/2026 06:28:27",
-          "lat": -27.3185824,
-          "lon": -50.3824544
+          "referencia": "2.08 km de ESTACIONAMENTO DO POSTO SERRANO (R70) - SAO CRISTOVAO DO SUL/SC",
+          "data_hora_posicao": "14/12/2026 06:35:34",
+          "lat": -27.3209216,
+          "lon": -50.4234048
         },
-        "distancia_km": 306.5,
+        "distancia_km": 305.3,
         "proximo": false
       },
       {
@@ -579,12 +452,12 @@
         "frete_rs": 192.39,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "4.3 km de ESTACIONAMENTO DO POSTO SERRANO (R70) - SAO CRISTOVAO DO SUL/SC",
-          "data_hora_posicao": "14/12/2026 06:28:27",
-          "lat": -27.3185824,
-          "lon": -50.3824544
+          "referencia": "2.08 km de ESTACIONAMENTO DO POSTO SERRANO (R70) - SAO CRISTOVAO DO SUL/SC",
+          "data_hora_posicao": "14/12/2026 06:35:34",
+          "lat": -27.3209216,
+          "lon": -50.4234048
         },
-        "distancia_km": 306.5,
+        "distancia_km": 305.3,
         "proximo": false
       }
     ],
@@ -615,10 +488,10 @@
         "frete_rs": 724.03,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "4.3 km de ESTACIONAMENTO DO POSTO SERRANO (R70) - SAO CRISTOVAO DO SUL/SC",
-          "data_hora_posicao": "14/12/2026 06:28:27",
-          "lat": -27.3185824,
-          "lon": -50.3824544
+          "referencia": "2.08 km de ESTACIONAMENTO DO POSTO SERRANO (R70) - SAO CRISTOVAO DO SUL/SC",
+          "data_hora_posicao": "14/12/2026 06:35:34",
+          "lat": -27.3209216,
+          "lon": -50.4234048
         },
         "distancia_km": null,
         "proximo": false
@@ -635,10 +508,10 @@
         "frete_rs": 351.52,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "4.3 km de ESTACIONAMENTO DO POSTO SERRANO (R70) - SAO CRISTOVAO DO SUL/SC",
-          "data_hora_posicao": "14/12/2026 06:28:27",
-          "lat": -27.3185824,
-          "lon": -50.3824544
+          "referencia": "2.08 km de ESTACIONAMENTO DO POSTO SERRANO (R70) - SAO CRISTOVAO DO SUL/SC",
+          "data_hora_posicao": "14/12/2026 06:35:34",
+          "lat": -27.3209216,
+          "lon": -50.4234048
         },
         "distancia_km": null,
         "proximo": false
@@ -666,10 +539,10 @@
         "frete_rs": 1795.07,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "4.3 km de ESTACIONAMENTO DO POSTO SERRANO (R70) - SAO CRISTOVAO DO SUL/SC",
-          "data_hora_posicao": "14/12/2026 06:28:27",
-          "lat": -27.3185824,
-          "lon": -50.3824544
+          "referencia": "2.08 km de ESTACIONAMENTO DO POSTO SERRANO (R70) - SAO CRISTOVAO DO SUL/SC",
+          "data_hora_posicao": "14/12/2026 06:35:34",
+          "lat": -27.3209216,
+          "lon": -50.4234048
         },
         "distancia_km": null,
         "proximo": false
@@ -686,10 +559,10 @@
         "frete_rs": 154.55,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "4.3 km de ESTACIONAMENTO DO POSTO SERRANO (R70) - SAO CRISTOVAO DO SUL/SC",
-          "data_hora_posicao": "14/12/2026 06:28:27",
-          "lat": -27.3185824,
-          "lon": -50.3824544
+          "referencia": "2.08 km de ESTACIONAMENTO DO POSTO SERRANO (R70) - SAO CRISTOVAO DO SUL/SC",
+          "data_hora_posicao": "14/12/2026 06:35:34",
+          "lat": -27.3209216,
+          "lon": -50.4234048
         },
         "distancia_km": null,
         "proximo": false
@@ -703,5 +576,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-14T06:32:27"
+  "_gerado_em": "2026-12-14T06:47:28"
 }
