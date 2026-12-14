@@ -13,13 +13,53 @@
         "frete_rs": 4388.99,
         "grupo_origem": "Brusque",
         "posicao_raster": {
-          "referencia": "0.23 km de BOMI  ITAJAI SC - ITAJAI/SC",
-          "data_hora_posicao": "14/12/2026 20:13:43",
-          "lat": -26.9492503,
-          "lon": -48.7514581
+          "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "14/12/2026 20:29:08",
+          "lat": -26.8873515,
+          "lon": -48.7213538
         },
-        "distancia_km": 7.5,
+        "distancia_km": 0.0,
         "proximo": true
+      },
+      {
+        "manif": "CTB013800-2",
+        "origin_unit": "CTB",
+        "origin_city": "CURITIBA/PR",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "SXM8A25",
+        "motorista": "CLAUDIOMIRO CORREA",
+        "peso_real_kg": 4418.29,
+        "frete_rs": 3457.89,
+        "grupo_origem": "Curitiba",
+        "posicao_raster": {
+          "referencia": "0.17 km de A.J. FUCHS TRANSPORTES LTDA (MATRIZ) - JF TRANSPORTES - CURITIBA/PR",
+          "data_hora_posicao": "14/12/2026 20:29:07",
+          "lat": -25.526592,
+          "lon": -49.2972832
+        },
+        "distancia_km": 161.9,
+        "proximo": false
+      },
+      {
+        "manif": "GRU075954-6",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "TQB5B04",
+        "motorista": "FABIANO FISCHER",
+        "peso_real_kg": 10003.23,
+        "frete_rs": 10764.13,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "0.05 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "14/12/2026 20:28:45",
+          "lat": -23.4702944,
+          "lon": -46.4618592
+        },
+        "distancia_km": 442.8,
+        "proximo": false
       },
       {
         "manif": "RSL044982-2",
@@ -34,7 +74,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "14/12/2026 20:13:40",
+          "data_hora_posicao": "14/12/2026 20:27:40",
           "lat": -26.8875488,
           "lon": -48.7207456
         },
@@ -48,9 +88,151 @@
         "frete_rs": 4388.99,
         "qtde": 1
       },
+      "Curitiba": {
+        "peso_kg": 4418.29,
+        "frete_rs": 3457.89,
+        "qtde": 1
+      },
+      "Guarulhos": {
+        "peso_kg": 10003.23,
+        "frete_rs": 10764.13,
+        "qtde": 1
+      },
       "Rio do Sul": {
         "peso_kg": 5848.2,
         "frete_rs": 5074.64,
+        "qtde": 1
+      }
+    }
+  },
+  "GRU": {
+    "veiculos": [
+      {
+        "manif": "CTB013799-5",
+        "origin_unit": "CTB",
+        "origin_city": "CURITIBA/PR",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "TQM0A99",
+        "motorista": "SAMUEL RAMOS DO NASCIMENTO",
+        "peso_real_kg": 7093.09,
+        "frete_rs": 12307.88,
+        "grupo_origem": "Curitiba",
+        "posicao_raster": {
+          "referencia": "0.02 km de FILIAL MIRIN - CURITIBA/PR",
+          "data_hora_posicao": "14/12/2026 20:27:39",
+          "lat": -25.528048,
+          "lon": -49.2956672
+        },
+        "distancia_km": 366.8,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Curitiba": {
+        "peso_kg": 7093.09,
+        "frete_rs": 12307.88,
+        "qtde": 1
+      }
+    }
+  },
+  "RSL": {
+    "veiculos": [
+      {
+        "manif": "CTB013801-1",
+        "origin_unit": "CTB",
+        "origin_city": "CURITIBA/PR",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "SXM8A25",
+        "motorista": "CLAUDIOMIRO CORREA",
+        "peso_real_kg": 3122.14,
+        "frete_rs": 3448.71,
+        "grupo_origem": "Curitiba",
+        "posicao_raster": {
+          "referencia": "0.17 km de A.J. FUCHS TRANSPORTES LTDA (MATRIZ) - JF TRANSPORTES - CURITIBA/PR",
+          "data_hora_posicao": "14/12/2026 20:29:07",
+          "lat": -25.526592,
+          "lon": -49.2972832
+        },
+        "distancia_km": 190.0,
+        "proximo": false
+      },
+      {
+        "manif": "CTB013802-9",
+        "origin_unit": "CTB",
+        "origin_city": "CURITIBA/PR",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "SXM8A25",
+        "motorista": "CLAUDIOMIRO CORREA",
+        "peso_real_kg": 332.63,
+        "frete_rs": 300.55,
+        "grupo_origem": "Curitiba",
+        "posicao_raster": {
+          "referencia": "0.17 km de A.J. FUCHS TRANSPORTES LTDA (MATRIZ) - JF TRANSPORTES - CURITIBA/PR",
+          "data_hora_posicao": "14/12/2026 20:29:07",
+          "lat": -25.526592,
+          "lon": -49.2972832
+        },
+        "distancia_km": 190.0,
+        "proximo": false
+      },
+      {
+        "manif": "GRU075953-8",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "TPJ0A49",
+        "motorista": "EDMILSON MAGERANT DA SILVA",
+        "peso_real_kg": 4390.09,
+        "frete_rs": 6441.85,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "0.05 km de LANCHONETE E RESTAURANTE VITORIA - JACUPIRANGA/SP",
+          "data_hora_posicao": "14/12/2026 20:27:14",
+          "lat": -24.6779504,
+          "lon": -47.9811296
+        },
+        "distancia_km": 326.9,
+        "proximo": false
+      },
+      {
+        "manif": "POA016401-1",
+        "origin_unit": "POA",
+        "origin_city": "PORTO ALEGRE/RS",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "SXQ3J83",
+        "motorista": "VOLMIR ANTONIO SANDER",
+        "peso_real_kg": 6305.84,
+        "frete_rs": 8649.32,
+        "grupo_origem": "Porto Alegre",
+        "posicao_raster": {
+          "referencia": "0.65 km de PRE - FARROUPILHA/RS",
+          "data_hora_posicao": "14/12/2026 20:28:44",
+          "lat": -29.2115392,
+          "lon": -51.30024
+        },
+        "distancia_km": 275.5,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Curitiba": {
+        "peso_kg": 3454.77,
+        "frete_rs": 3749.26,
+        "qtde": 2
+      },
+      "Guarulhos": {
+        "peso_kg": 4390.09,
+        "frete_rs": 6441.85,
+        "qtde": 1
+      },
+      "Porto Alegre": {
+        "peso_kg": 6305.84,
+        "frete_rs": 8649.32,
         "qtde": 1
       }
     }
@@ -116,62 +298,6 @@
       }
     }
   },
-  "RSL": {
-    "veiculos": [
-      {
-        "manif": "GRU075953-8",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "TPJ0A49",
-        "motorista": "EDMILSON MAGERANT DA SILVA",
-        "peso_real_kg": 4390.09,
-        "frete_rs": 6441.85,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.05 km de LANCHONETE E RESTAURANTE VITORIA - JACUPIRANGA/SP",
-          "data_hora_posicao": "14/12/2026 20:13:14",
-          "lat": -24.6779504,
-          "lon": -47.9811296
-        },
-        "distancia_km": 326.9,
-        "proximo": false
-      },
-      {
-        "manif": "POA016401-1",
-        "origin_unit": "POA",
-        "origin_city": "PORTO ALEGRE/RS",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "SXQ3J83",
-        "motorista": "VOLMIR ANTONIO SANDER",
-        "peso_real_kg": 6305.84,
-        "frete_rs": 8649.32,
-        "grupo_origem": "Porto Alegre",
-        "posicao_raster": {
-          "referencia": "3.54 km de COCA COLA FEMSA - FARROUPILHA/RS",
-          "data_hora_posicao": "14/12/2026 20:14:21",
-          "lat": -29.2977728,
-          "lon": -51.3339872
-        },
-        "distancia_km": 285.1,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Guarulhos": {
-        "peso_kg": 4390.09,
-        "frete_rs": 6441.85,
-        "qtde": 1
-      },
-      "Porto Alegre": {
-        "peso_kg": 6305.84,
-        "frete_rs": 8649.32,
-        "qtde": 1
-      }
-    }
-  },
   "POA": {
     "veiculos": [
       {
@@ -187,9 +313,9 @@
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
           "referencia": "0.03 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "14/12/2026 20:12:31",
-          "lat": -29.9835232,
-          "lon": -51.1866784
+          "data_hora_posicao": "14/12/2026 20:28:31",
+          "lat": -29.9835104,
+          "lon": -51.1866592
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -207,9 +333,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.03 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "14/12/2026 20:12:31",
-          "lat": -29.9835232,
-          "lon": -51.1866784
+          "data_hora_posicao": "14/12/2026 20:28:31",
+          "lat": -29.9835104,
+          "lon": -51.1866592
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -227,9 +353,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.03 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "14/12/2026 20:12:31",
-          "lat": -29.9835232,
-          "lon": -51.1866784
+          "data_hora_posicao": "14/12/2026 20:28:31",
+          "lat": -29.9835104,
+          "lon": -51.1866592
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -262,10 +388,10 @@
         "frete_rs": 1040.92,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "3.54 km de COCA COLA FEMSA - FARROUPILHA/RS",
-          "data_hora_posicao": "14/12/2026 20:14:21",
-          "lat": -29.2977728,
-          "lon": -51.3339872
+          "referencia": "0.65 km de PRE - FARROUPILHA/RS",
+          "data_hora_posicao": "14/12/2026 20:28:44",
+          "lat": -29.2115392,
+          "lon": -51.30024
         },
         "distancia_km": null,
         "proximo": false
@@ -279,5 +405,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-14T20:17:25"
+  "_gerado_em": "2026-12-14T20:32:25"
 }
