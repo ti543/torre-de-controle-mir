@@ -1,4 +1,60 @@
 {
+  "ITJ": {
+    "veiculos": [
+      {
+        "manif": "BRQ000788-9",
+        "origin_unit": "BRQ",
+        "origin_city": "BRUSQUE/SC",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "RDW1H87",
+        "motorista": "RHUAN RODRIGO ROMAN",
+        "peso_real_kg": 4190.17,
+        "frete_rs": 4388.99,
+        "grupo_origem": "Brusque",
+        "posicao_raster": {
+          "referencia": "0.9 km de HOTEL VENEZA - BRUSQUE/SC",
+          "data_hora_posicao": "14/12/2026 19:43:59",
+          "lat": -27.1022251,
+          "lon": -48.9258171
+        },
+        "distancia_km": 31.3,
+        "proximo": false
+      },
+      {
+        "manif": "RSL044982-2",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "UMG2C94",
+        "motorista": "FELIPE ALVES DOS SANTOS",
+        "peso_real_kg": 5848.2,
+        "frete_rs": 5074.64,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "14/12/2026 19:43:40",
+          "lat": -26.8875488,
+          "lon": -48.7207456
+        },
+        "distancia_km": 0.0,
+        "proximo": true
+      }
+    ],
+    "por_origem": {
+      "Brusque": {
+        "peso_kg": 4190.17,
+        "frete_rs": 4388.99,
+        "qtde": 1
+      },
+      "Rio do Sul": {
+        "peso_kg": 5848.2,
+        "frete_rs": 5074.64,
+        "qtde": 1
+      }
+    }
+  },
   "GRU": {
     "veiculos": [
       {
@@ -13,12 +69,12 @@
         "frete_rs": 5026.5,
         "grupo_origem": "Campinas",
         "posicao_raster": {
-          "referencia": "1.98 km de ÁREA DE DESCANSO PARA CAMINHONEIROS - ITATIBA/SP",
-          "data_hora_posicao": "14/12/2026 19:27:01",
-          "lat": -22.93654,
-          "lon": -46.8823483333333
+          "referencia": "2.07 km de MCASSAB (CENTRO DE DISTRIBUIÇÃO) - JARINU/SP",
+          "data_hora_posicao": "14/12/2026 19:43:00",
+          "lat": -23.0360066666667,
+          "lon": -46.7130816666667
         },
-        "distancia_km": 73.3,
+        "distancia_km": 54.7,
         "proximo": false
       }
     ],
@@ -105,12 +161,12 @@
         "frete_rs": 6441.85,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "2.2 km de POSTO FASE QUATTRO - JUQUIA/SP",
-          "data_hora_posicao": "14/12/2026 19:27:14",
-          "lat": -24.3428288,
-          "lon": -47.6470592
+          "referencia": "0.6 km de O BOTICÁRIO - BOTICA COMERCIAL FARMACÊUTICA (CENTRO DE DISTRIBUIÇÃO) - REGISTRO/SP",
+          "data_hora_posicao": "14/12/2026 19:43:14",
+          "lat": -24.4483904,
+          "lon": -47.8061824
         },
-        "distancia_km": 376.2,
+        "distancia_km": 357.9,
         "proximo": false
       },
       {
@@ -125,12 +181,12 @@
         "frete_rs": 8649.32,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.24 km de POSTO IPIRANGA - PORTAO - PORTAO/RS",
-          "data_hora_posicao": "14/12/2026 19:28:44",
-          "lat": -29.664624,
-          "lon": -51.2600672
+          "referencia": "1.07 km de POSTO SIM RETRO - SAO SEBASTIAO DO CAI/RS",
+          "data_hora_posicao": "14/12/2026 19:43:49",
+          "lat": -29.5466336,
+          "lon": -51.360624
         },
-        "distancia_km": 315.5,
+        "distancia_km": 309.4,
         "proximo": false
       }
     ],
@@ -162,9 +218,9 @@
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
           "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "14/12/2026 19:28:31",
-          "lat": -29.9834816,
-          "lon": -51.186656
+          "data_hora_posicao": "14/12/2026 19:42:31",
+          "lat": -29.9834912,
+          "lon": -51.186672
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -182,9 +238,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "14/12/2026 19:28:31",
-          "lat": -29.9834816,
-          "lon": -51.186656
+          "data_hora_posicao": "14/12/2026 19:42:31",
+          "lat": -29.9834912,
+          "lon": -51.186672
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -202,9 +258,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "14/12/2026 19:28:31",
-          "lat": -29.9834816,
-          "lon": -51.186656
+          "data_hora_posicao": "14/12/2026 19:42:31",
+          "lat": -29.9834912,
+          "lon": -51.186672
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -237,10 +293,10 @@
         "frete_rs": 1040.92,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.24 km de POSTO IPIRANGA - PORTAO - PORTAO/RS",
-          "data_hora_posicao": "14/12/2026 19:28:44",
-          "lat": -29.664624,
-          "lon": -51.2600672
+          "referencia": "1.07 km de POSTO SIM RETRO - SAO SEBASTIAO DO CAI/RS",
+          "data_hora_posicao": "14/12/2026 19:43:49",
+          "lat": -29.5466336,
+          "lon": -51.360624
         },
         "distancia_km": null,
         "proximo": false
@@ -254,36 +310,5 @@
       }
     }
   },
-  "ITJ": {
-    "veiculos": [
-      {
-        "manif": "RSL044982-2",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "UMG2C94",
-        "motorista": "FELIPE ALVES DOS SANTOS",
-        "peso_real_kg": 5848.2,
-        "frete_rs": 5074.64,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "14/12/2026 19:27:40",
-          "lat": -26.8875488,
-          "lon": -48.7207456
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      }
-    ],
-    "por_origem": {
-      "Rio do Sul": {
-        "peso_kg": 5848.2,
-        "frete_rs": 5074.64,
-        "qtde": 1
-      }
-    }
-  },
-  "_gerado_em": "2026-12-14T19:32:24"
+  "_gerado_em": "2026-12-14T19:47:21"
 }
