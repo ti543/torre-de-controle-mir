@@ -13,50 +13,10 @@
         "frete_rs": 289.44,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "0.08 km de RESTAURANTE E LANCHERIA DO ZÉCA - ANTONIO PRADO/RS",
-          "data_hora_posicao": "15/12/2026 09:43:10",
-          "lat": -28.9080832,
-          "lon": -51.1929856
-        },
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "RSL045012-0",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "LGS",
-        "dest_city": "LAGES/SC",
-        "placa": "RXW1A77",
-        "motorista": "FERNANDO DE OLIVEIRA",
-        "peso_real_kg": 971.28,
-        "frete_rs": 1401.57,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "1.18 km de JBS FOODS - SEARA ALIMENTOS LTDA - LAGES/SC",
-          "data_hora_posicao": "15/12/2026 09:43:56",
-          "lat": -27.8810016,
-          "lon": -50.409424
-        },
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "RSL045014-6",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "LGS",
-        "dest_city": "LAGES/SC",
-        "placa": "RXW1A77",
-        "motorista": "FERNANDO DE OLIVEIRA",
-        "peso_real_kg": 5138.38,
-        "frete_rs": 4455.87,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "1.18 km de JBS FOODS - SEARA ALIMENTOS LTDA - LAGES/SC",
-          "data_hora_posicao": "15/12/2026 09:43:56",
-          "lat": -27.8810016,
-          "lon": -50.409424
+          "referencia": "1.21 km de POSTO ANDREZZA - IPE/RS",
+          "data_hora_posicao": "15/12/2026 09:58:44",
+          "lat": -28.8143584,
+          "lon": -51.2671968
         },
         "distancia_km": null,
         "proximo": false
@@ -67,11 +27,6 @@
         "peso_kg": 353.0,
         "frete_rs": 289.44,
         "qtde": 1
-      },
-      "Rio do Sul": {
-        "peso_kg": 6109.66,
-        "frete_rs": 5857.44,
-        "qtde": 2
       }
     }
   },
@@ -89,12 +44,12 @@
         "frete_rs": 1421.79,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "0.08 km de RESTAURANTE E LANCHERIA DO ZÉCA - ANTONIO PRADO/RS",
-          "data_hora_posicao": "15/12/2026 09:43:10",
-          "lat": -28.9080832,
-          "lon": -51.1929856
+          "referencia": "1.21 km de POSTO ANDREZZA - IPE/RS",
+          "data_hora_posicao": "15/12/2026 09:58:44",
+          "lat": -28.8143584,
+          "lon": -51.2671968
         },
-        "distancia_km": 242.4,
+        "distancia_km": 239.1,
         "proximo": false
       },
       {
@@ -144,12 +99,12 @@
         "frete_rs": 8649.32,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.08 km de RESTAURANTE E LANCHERIA DO ZÉCA - ANTONIO PRADO/RS",
-          "data_hora_posicao": "15/12/2026 09:43:10",
-          "lat": -28.9080832,
-          "lon": -51.1929856
+          "referencia": "1.21 km de POSTO ANDREZZA - IPE/RS",
+          "data_hora_posicao": "15/12/2026 09:58:44",
+          "lat": -28.8143584,
+          "lon": -51.2671968
         },
-        "distancia_km": 242.4,
+        "distancia_km": 239.1,
         "proximo": false
       }
     ],
@@ -171,52 +126,6 @@
       }
     }
   },
-  "ITJ": {
-    "veiculos": [
-      {
-        "manif": "GRU075954-6",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "TQB5B04",
-        "motorista": "FABIANO FISCHER",
-        "peso_real_kg": 10003.23,
-        "frete_rs": 10764.13,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "15/12/2026 09:43:58",
-          "lat": -26.8873888,
-          "lon": -48.7212704
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "GRU075962-7",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "FTN2J59",
-        "motorista": "JONATHAN PEREIRA MORBACH",
-        "peso_real_kg": 3209.62,
-        "frete_rs": 7352.58,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Guarulhos": {
-        "peso_kg": 13212.849999999999,
-        "frete_rs": 18116.71,
-        "qtde": 2
-      }
-    }
-  },
   "TBO": {
     "veiculos": [
       {
@@ -233,12 +142,32 @@
         "posicao_raster": null,
         "distancia_km": null,
         "proximo": false
+      },
+      {
+        "manif": "RSL045019-7",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "TBO",
+        "dest_city": "TIMBO/SC",
+        "placa": "MBR6B68",
+        "motorista": "VALDINEI PINHEIRO",
+        "peso_real_kg": 3415.82,
+        "frete_rs": 2021.03,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
       }
     ],
     "por_origem": {
       "Guarulhos": {
         "peso_kg": 8647.42,
         "frete_rs": 11708.28,
+        "qtde": 1
+      },
+      "Rio do Sul": {
+        "peso_kg": 3415.82,
+        "frete_rs": 2021.03,
         "qtde": 1
       }
     }
@@ -257,12 +186,12 @@
         "frete_rs": 15595.3,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.34 km de ESTACIONAMENTO TIO NELSON (POSTO RUFF) - MIRACATU/SP",
-          "data_hora_posicao": "15/12/2026 09:42:52",
-          "lat": -24.0358128,
-          "lon": -47.1867136
+          "referencia": "1.2 km de POLICIA MILITAR - JUQUITIBA/SP",
+          "data_hora_posicao": "15/12/2026 09:58:52",
+          "lat": -23.9404336,
+          "lon": -47.0580544
         },
-        "distancia_km": 96.9,
+        "distancia_km": 80.1,
         "proximo": false
       },
       {
@@ -277,12 +206,12 @@
         "frete_rs": 5837.62,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.96 km de BASE OPERACIONAL DA AUTOPISTA RÉGIS BITTENCOURT (BASE 02) - SAO LOURENCO DA SERRA/SP",
-          "data_hora_posicao": "15/12/2026 09:44:31",
-          "lat": -23.7781,
-          "lon": -46.9156566666667
+          "referencia": "0.32 km de CONFECCOES CAEDU LTDA - EMBU DAS ARTES/SP",
+          "data_hora_posicao": "15/12/2026 09:58:30",
+          "lat": -23.6599533333333,
+          "lon": -46.851295
         },
-        "distancia_km": 57.5,
+        "distancia_km": 44.9,
         "proximo": false
       },
       {
@@ -297,12 +226,12 @@
         "frete_rs": 14757.05,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.96 km de BASE OPERACIONAL DA AUTOPISTA RÉGIS BITTENCOURT (BASE 02) - SAO LOURENCO DA SERRA/SP",
-          "data_hora_posicao": "15/12/2026 09:44:31",
-          "lat": -23.7781,
-          "lon": -46.9156566666667
+          "referencia": "0.32 km de CONFECCOES CAEDU LTDA - EMBU DAS ARTES/SP",
+          "data_hora_posicao": "15/12/2026 09:58:30",
+          "lat": -23.6599533333333,
+          "lon": -46.851295
         },
-        "distancia_km": 57.5,
+        "distancia_km": 44.9,
         "proximo": false
       },
       {
@@ -354,6 +283,68 @@
       }
     }
   },
+  "FLN": {
+    "veiculos": [
+      {
+        "manif": "ITJ024443-1",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "FLN",
+        "dest_city": "PALHOCA/SC",
+        "placa": "RDY9A53",
+        "motorista": "ONESIO MARTINS",
+        "peso_real_kg": 1107.6,
+        "frete_rs": 2258.06,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "15/12/2026 09:56:21",
+          "lat": -26.8876968,
+          "lon": -48.7205965
+        },
+        "distancia_km": null,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Itajaí": {
+        "peso_kg": 1107.6,
+        "frete_rs": 2258.06,
+        "qtde": 1
+      }
+    }
+  },
+  "BRQ": {
+    "veiculos": [
+      {
+        "manif": "ITJ024444-9",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "BRQ",
+        "dest_city": "BRUSQUE/SC",
+        "placa": "RDW1H87",
+        "motorista": "RHUAN RODRIGO ROMAN",
+        "peso_real_kg": 2532.0,
+        "frete_rs": 1955.53,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "0.01 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "15/12/2026 09:57:57",
+          "lat": -26.8874198,
+          "lon": -48.7209523
+        },
+        "distancia_km": null,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Itajaí": {
+        "peso_kg": 2532.0,
+        "frete_rs": 1955.53,
+        "qtde": 1
+      }
+    }
+  },
   "CXS": {
     "veiculos": [
       {
@@ -368,10 +359,10 @@
         "frete_rs": 7221.42,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.18 km de JBS FOODS - SEARA ALIMENTOS LTDA - LAGES/SC",
-          "data_hora_posicao": "15/12/2026 09:43:56",
-          "lat": -27.8810016,
-          "lon": -50.409424
+          "referencia": "3.81 km de 1ªCIA/2ºPEL/4ºGP - 4º GRUPO - CAPAO ALTO/SC",
+          "data_hora_posicao": "15/12/2026 09:55:20",
+          "lat": -27.9719936,
+          "lon": -50.5044736
         },
         "distancia_km": null,
         "proximo": false
@@ -399,12 +390,12 @@
         "frete_rs": 2832.85,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.18 km de JBS FOODS - SEARA ALIMENTOS LTDA - LAGES/SC",
-          "data_hora_posicao": "15/12/2026 09:43:56",
-          "lat": -27.8810016,
-          "lon": -50.409424
+          "referencia": "3.81 km de 1ªCIA/2ºPEL/4ºGP - 4º GRUPO - CAPAO ALTO/SC",
+          "data_hora_posicao": "15/12/2026 09:55:20",
+          "lat": -27.9719936,
+          "lon": -50.5044736
         },
-        "distancia_km": 245.7,
+        "distancia_km": 233.3,
         "proximo": false
       }
     ],
@@ -416,5 +407,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-15T09:47:46"
+  "_gerado_em": "2026-12-15T10:02:34"
 }
