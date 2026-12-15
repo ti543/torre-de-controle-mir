@@ -13,12 +13,12 @@
         "frete_rs": 10764.13,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.15 km de BENDINI - OPERADOR LOGÍSTICO - PENHA/SC",
-          "data_hora_posicao": "15/12/2026 07:57:58",
-          "lat": -26.8150496,
-          "lon": -48.6833696
+          "referencia": "0.28 km de POSTO PONTE AÇU - NAVEGANTES/SC",
+          "data_hora_posicao": "15/12/2026 08:13:58",
+          "lat": -26.841248,
+          "lon": -48.7158176
         },
-        "distancia_km": 8.9,
+        "distancia_km": 5.2,
         "proximo": true
       },
       {
@@ -59,12 +59,12 @@
         "frete_rs": 6365.19,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "1.57 km de BALANÇA - GARUVA/SC",
-          "data_hora_posicao": "15/12/2026 07:58:55",
-          "lat": -26.0872464,
-          "lon": -48.8623232
+          "referencia": "0.8 km de FILIAL MIRIN - JOINVILLE/SC",
+          "data_hora_posicao": "15/12/2026 08:14:32",
+          "lat": -26.2390576,
+          "lon": -48.9134944
         },
-        "distancia_km": 147.0,
+        "distancia_km": 130.0,
         "proximo": false
       },
       {
@@ -95,7 +95,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "15/12/2026 07:58:44",
+          "data_hora_posicao": "15/12/2026 08:12:44",
           "lat": -29.1463008,
           "lon": -51.1648864
         },
@@ -156,12 +156,12 @@
         "frete_rs": 15595.3,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "1.01 km de POSTO RECANTO DA SERRA - JACUPIRANGA/SP",
-          "data_hora_posicao": "15/12/2026 07:58:52",
-          "lat": -24.7092144,
-          "lon": -48.0180128
+          "referencia": "3.43 km de POSTO GRAAL PETROPEN - PARIQUERA-ACU/SP",
+          "data_hora_posicao": "15/12/2026 08:13:48",
+          "lat": -24.5980448,
+          "lon": -47.8760384
         },
-        "distancia_km": 209.5,
+        "distancia_km": 190.6,
         "proximo": false
       },
       {
@@ -176,12 +176,12 @@
         "frete_rs": 5837.62,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "1.87 km de PEDAGIO - JUQUIA - JUQUIA/SP",
-          "data_hora_posicao": "15/12/2026 07:58:11",
-          "lat": -24.4004433333333,
-          "lon": -47.7362416666667
+          "referencia": "1.27 km de POSTO 150 - MIRACATU/SP",
+          "data_hora_posicao": "15/12/2026 08:13:38",
+          "lat": -24.3283633333333,
+          "lon": -47.573545
         },
-        "distancia_km": 165.7,
+        "distancia_km": 147.9,
         "proximo": false
       },
       {
@@ -196,12 +196,12 @@
         "frete_rs": 14757.05,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "1.87 km de PEDAGIO - JUQUIA - JUQUIA/SP",
-          "data_hora_posicao": "15/12/2026 07:58:11",
-          "lat": -24.4004433333333,
-          "lon": -47.7362416666667
+          "referencia": "1.27 km de POSTO 150 - MIRACATU/SP",
+          "data_hora_posicao": "15/12/2026 08:13:38",
+          "lat": -24.3283633333333,
+          "lon": -47.573545
         },
-        "distancia_km": 165.7,
+        "distancia_km": 147.9,
         "proximo": false
       },
       {
@@ -253,102 +253,6 @@
       }
     }
   },
-  "POA": {
-    "veiculos": [
-      {
-        "manif": "LGS001630-6",
-        "origin_unit": "LGS",
-        "origin_city": "LAGES/SC",
-        "dest_unit": "POA",
-        "dest_city": "PORTO ALEGRE/RS",
-        "placa": "TPV8F30",
-        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
-        "peso_real_kg": 1920.0,
-        "frete_rs": 1120.86,
-        "grupo_origem": "Caxias do Sul / Lages",
-        "posicao_raster": {
-          "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "15/12/2026 07:58:31",
-          "lat": -29.9833952,
-          "lon": -51.186656
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "RSL044978-4",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "POA",
-        "dest_city": "PORTO ALEGRE/RS",
-        "placa": "TPV8F30",
-        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
-        "peso_real_kg": 13626.4,
-        "frete_rs": 11728.15,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "15/12/2026 07:58:31",
-          "lat": -29.9833952,
-          "lon": -51.186656
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "RSL044981-4",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "POA",
-        "dest_city": "PORTO ALEGRE/RS",
-        "placa": "TPV8F30",
-        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
-        "peso_real_kg": 364.5,
-        "frete_rs": 192.39,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "15/12/2026 07:58:31",
-          "lat": -29.9833952,
-          "lon": -51.186656
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "RSL045013-8",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "POA",
-        "dest_city": "PORTO ALEGRE/RS",
-        "placa": "RXW1A77",
-        "motorista": "FERNANDO DE OLIVEIRA",
-        "peso_real_kg": 2772.05,
-        "frete_rs": 2832.85,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "15/12/2026 07:57:56",
-          "lat": -27.823824,
-          "lon": -50.3629408
-        },
-        "distancia_km": 253.2,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Caxias do Sul / Lages": {
-        "peso_kg": 1920.0,
-        "frete_rs": 1120.86,
-        "qtde": 1
-      },
-      "Rio do Sul": {
-        "peso_kg": 16762.95,
-        "frete_rs": 14753.39,
-        "qtde": 3
-      }
-    }
-  },
   "CXS": {
     "veiculos": [
       {
@@ -364,7 +268,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "15/12/2026 07:58:44",
+          "data_hora_posicao": "15/12/2026 08:12:44",
           "lat": -29.1463008,
           "lon": -51.1648864
         },
@@ -384,7 +288,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "15/12/2026 07:57:56",
+          "data_hora_posicao": "15/12/2026 08:13:56",
           "lat": -27.823824,
           "lon": -50.3629408
         },
@@ -420,7 +324,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "15/12/2026 07:57:56",
+          "data_hora_posicao": "15/12/2026 08:13:56",
           "lat": -27.823824,
           "lon": -50.3629408
         },
@@ -440,7 +344,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "15/12/2026 07:57:56",
+          "data_hora_posicao": "15/12/2026 08:13:56",
           "lat": -27.823824,
           "lon": -50.3629408
         },
@@ -456,5 +360,36 @@
       }
     }
   },
-  "_gerado_em": "2026-12-15T08:02:36"
+  "POA": {
+    "veiculos": [
+      {
+        "manif": "RSL045013-8",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "POA",
+        "dest_city": "PORTO ALEGRE/RS",
+        "placa": "RXW1A77",
+        "motorista": "FERNANDO DE OLIVEIRA",
+        "peso_real_kg": 2772.05,
+        "frete_rs": 2832.85,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
+          "data_hora_posicao": "15/12/2026 08:13:56",
+          "lat": -27.823824,
+          "lon": -50.3629408
+        },
+        "distancia_km": 253.2,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Rio do Sul": {
+        "peso_kg": 2772.05,
+        "frete_rs": 2832.85,
+        "qtde": 1
+      }
+    }
+  },
+  "_gerado_em": "2026-12-15T08:17:49"
 }
