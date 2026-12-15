@@ -1,35 +1,4 @@
 {
-  "LGS": {
-    "veiculos": [
-      {
-        "manif": "CXS002274-8",
-        "origin_unit": "CXS",
-        "origin_city": "CAXIAS DO SUL/RS",
-        "dest_unit": "LGS",
-        "dest_city": "LAGES/SC",
-        "placa": "SXQ3J83",
-        "motorista": "VOLMIR ANTONIO SANDER",
-        "peso_real_kg": 353.0,
-        "frete_rs": 289.44,
-        "grupo_origem": "Caxias do Sul / Lages",
-        "posicao_raster": {
-          "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "15/12/2026 14:12:44",
-          "lat": -27.823792,
-          "lon": -50.3628096
-        },
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Caxias do Sul / Lages": {
-        "peso_kg": 353.0,
-        "frete_rs": 289.44,
-        "qtde": 1
-      }
-    }
-  },
   "RSL": {
     "veiculos": [
       {
@@ -45,7 +14,7 @@
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
           "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "15/12/2026 14:12:44",
+          "data_hora_posicao": "15/12/2026 14:28:44",
           "lat": -27.823792,
           "lon": -50.3628096
         },
@@ -65,7 +34,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "15/12/2026 14:12:44",
+          "data_hora_posicao": "15/12/2026 14:28:44",
           "lat": -27.823792,
           "lon": -50.3628096
         },
@@ -86,72 +55,6 @@
       }
     }
   },
-  "TBO": {
-    "veiculos": [
-      {
-        "manif": "GRU075960-1",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "TBO",
-        "dest_city": "TIMBO/SC",
-        "placa": "FTN2J59",
-        "motorista": "JONATHAN PEREIRA MORBACH",
-        "peso_real_kg": 8647.42,
-        "frete_rs": 11708.28,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "ITJ024448-1",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "TBO",
-        "dest_city": "TIMBO/SC",
-        "placa": "FTN2J59",
-        "motorista": "JONATHAN PEREIRA MORBACH",
-        "peso_real_kg": 1363.68,
-        "frete_rs": 2203.86,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "RSL045019-7",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "TBO",
-        "dest_city": "TIMBO/SC",
-        "placa": "MBR6B68",
-        "motorista": "VALDINEI PINHEIRO",
-        "peso_real_kg": 3415.82,
-        "frete_rs": 2021.03,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Guarulhos": {
-        "peso_kg": 8647.42,
-        "frete_rs": 11708.28,
-        "qtde": 1
-      },
-      "Itajaí": {
-        "peso_kg": 1363.68,
-        "frete_rs": 2203.86,
-        "qtde": 1
-      },
-      "Rio do Sul": {
-        "peso_kg": 3415.82,
-        "frete_rs": 2021.03,
-        "qtde": 1
-      }
-    }
-  },
   "FLN": {
     "veiculos": [
       {
@@ -167,7 +70,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.99 km de MUNDIAL MIX COMERCIO - PALHOCA/SC - PALHOCA/SC",
-          "data_hora_posicao": "15/12/2026 14:13:08",
+          "data_hora_posicao": "15/12/2026 14:25:54",
           "lat": -27.6742751,
           "lon": -48.6981288
         },
@@ -197,10 +100,10 @@
         "frete_rs": 1955.53,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "1.1 km de AUTO POSTO SANTA TEREZINHA - BRUSQUE/SC",
-          "data_hora_posicao": "15/12/2026 14:11:20",
-          "lat": -27.0895565,
-          "lon": -48.8891316
+          "referencia": "0.13 km de RECAP BRUSQUE - BRUSQUE/SC",
+          "data_hora_posicao": "15/12/2026 14:28:56",
+          "lat": -27.0833041,
+          "lon": -48.8960275
         },
         "distancia_km": null,
         "proximo": false
@@ -210,63 +113,6 @@
       "Itajaí": {
         "peso_kg": 2532.0,
         "frete_rs": 1955.53,
-        "qtde": 1
-      }
-    }
-  },
-  "GRU": {
-    "veiculos": [
-      {
-        "manif": "RSL045010-3",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "DCU9H14",
-        "motorista": "ADALBERTO KICH",
-        "peso_real_kg": 27263.97,
-        "frete_rs": 23683.22,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Rio do Sul": {
-        "peso_kg": 27263.97,
-        "frete_rs": 23683.22,
-        "qtde": 1
-      }
-    }
-  },
-  "CXS": {
-    "veiculos": [
-      {
-        "manif": "RSL045011-1",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "CXS",
-        "dest_city": "CAXIAS DO SUL/RS",
-        "placa": "RXW1A77",
-        "motorista": "FERNANDO DE OLIVEIRA",
-        "peso_real_kg": 9419.8,
-        "frete_rs": 7221.42,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "15/12/2026 14:13:56",
-          "lat": -29.1463648,
-          "lon": -51.164848
-        },
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Rio do Sul": {
-        "peso_kg": 9419.8,
-        "frete_rs": 7221.42,
         "qtde": 1
       }
     }
@@ -286,7 +132,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "15/12/2026 14:13:56",
+          "data_hora_posicao": "15/12/2026 14:27:56",
           "lat": -29.1463648,
           "lon": -51.164848
         },
@@ -302,5 +148,31 @@
       }
     }
   },
-  "_gerado_em": "2026-12-15T14:17:47"
+  "TBO": {
+    "veiculos": [
+      {
+        "manif": "RSL045019-7",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "TBO",
+        "dest_city": "TIMBO/SC",
+        "placa": "MBR6B68",
+        "motorista": "VALDINEI PINHEIRO",
+        "peso_real_kg": 3415.82,
+        "frete_rs": 2021.03,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Rio do Sul": {
+        "peso_kg": 3415.82,
+        "frete_rs": 2021.03,
+        "qtde": 1
+      }
+    }
+  },
+  "_gerado_em": "2026-12-15T14:32:31"
 }
