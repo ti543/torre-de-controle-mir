@@ -1,4 +1,80 @@
 {
+  "ITJ": {
+    "veiculos": [
+      {
+        "manif": "BRQ000789-7",
+        "origin_unit": "BRQ",
+        "origin_city": "BRUSQUE/SC",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "RDW1H87",
+        "motorista": "CLOVIS GIRARDI",
+        "peso_real_kg": 3398.43,
+        "frete_rs": 5153.26,
+        "grupo_origem": "Brusque",
+        "posicao_raster": {
+          "referencia": "0.43 km de ZEN S/A INDUSTRIA METALÚRGICA - BRUSQUE/SC",
+          "data_hora_posicao": "15/12/2026 19:13:40",
+          "lat": -27.0803975,
+          "lon": -48.9060541
+        },
+        "distancia_km": 28.2,
+        "proximo": true
+      },
+      {
+        "manif": "BRQ000790-1",
+        "origin_unit": "BRQ",
+        "origin_city": "BRUSQUE/SC",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "RDW1H87",
+        "motorista": "CLOVIS GIRARDI",
+        "peso_real_kg": 522.7,
+        "frete_rs": 1590.84,
+        "grupo_origem": "Brusque",
+        "posicao_raster": {
+          "referencia": "0.43 km de ZEN S/A INDUSTRIA METALÚRGICA - BRUSQUE/SC",
+          "data_hora_posicao": "15/12/2026 19:13:40",
+          "lat": -27.0803975,
+          "lon": -48.9060541
+        },
+        "distancia_km": 28.2,
+        "proximo": true
+      },
+      {
+        "manif": "RSL045028-6",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "SXS3A23",
+        "motorista": "NILSON PORTO",
+        "peso_real_kg": 1605.1,
+        "frete_rs": 3589.51,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.1 km de CAMINHÃO MAIS SEGURO - ITAJAI/SC",
+          "data_hora_posicao": "15/12/2026 19:12:50",
+          "lat": -26.882096,
+          "lon": -48.7247872
+        },
+        "distancia_km": 0.7,
+        "proximo": true
+      }
+    ],
+    "por_origem": {
+      "Brusque": {
+        "peso_kg": 3921.13,
+        "frete_rs": 6744.1,
+        "qtde": 2
+      },
+      "Rio do Sul": {
+        "peso_kg": 1605.1,
+        "frete_rs": 3589.51,
+        "qtde": 1
+      }
+    }
+  },
   "RSL": {
     "veiculos": [
       {
@@ -13,12 +89,12 @@
         "frete_rs": 1421.79,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "3.83 km de BASE OPERACIONAL DA AUTOPISTA PLANALTO SUL (BASE 07) - PONTE ALTA/SC",
-          "data_hora_posicao": "15/12/2026 18:56:24",
-          "lat": -27.3528576,
-          "lon": -50.4347904
+          "referencia": "0.08 km de POSTO SERRANO - SAO CRISTOVAO DO SUL/SC",
+          "data_hora_posicao": "15/12/2026 19:02:49",
+          "lat": -27.3013184,
+          "lon": -50.4247136
         },
-        "distancia_km": 79.3,
+        "distancia_km": 77.3,
         "proximo": false
       },
       {
@@ -33,12 +109,12 @@
         "frete_rs": 3335.27,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "3.83 km de BASE OPERACIONAL DA AUTOPISTA PLANALTO SUL (BASE 07) - PONTE ALTA/SC",
-          "data_hora_posicao": "15/12/2026 18:56:24",
-          "lat": -27.3528576,
-          "lon": -50.4347904
+          "referencia": "0.08 km de POSTO SERRANO - SAO CRISTOVAO DO SUL/SC",
+          "data_hora_posicao": "15/12/2026 19:02:49",
+          "lat": -27.3013184,
+          "lon": -50.4247136
         },
-        "distancia_km": 79.3,
+        "distancia_km": 77.3,
         "proximo": false
       },
       {
@@ -53,12 +129,12 @@
         "frete_rs": 177.11,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "3.83 km de BASE OPERACIONAL DA AUTOPISTA PLANALTO SUL (BASE 07) - PONTE ALTA/SC",
-          "data_hora_posicao": "15/12/2026 18:56:24",
-          "lat": -27.3528576,
-          "lon": -50.4347904
+          "referencia": "0.08 km de POSTO SERRANO - SAO CRISTOVAO DO SUL/SC",
+          "data_hora_posicao": "15/12/2026 19:02:49",
+          "lat": -27.3013184,
+          "lon": -50.4247136
         },
-        "distancia_km": 79.3,
+        "distancia_km": 77.3,
         "proximo": false
       },
       {
@@ -73,12 +149,12 @@
         "frete_rs": 8649.32,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "3.83 km de BASE OPERACIONAL DA AUTOPISTA PLANALTO SUL (BASE 07) - PONTE ALTA/SC",
-          "data_hora_posicao": "15/12/2026 18:56:24",
-          "lat": -27.3528576,
-          "lon": -50.4347904
+          "referencia": "0.08 km de POSTO SERRANO - SAO CRISTOVAO DO SUL/SC",
+          "data_hora_posicao": "15/12/2026 19:02:49",
+          "lat": -27.3013184,
+          "lon": -50.4247136
         },
-        "distancia_km": 79.3,
+        "distancia_km": 77.3,
         "proximo": false
       },
       {
@@ -94,9 +170,9 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "15/12/2026 18:58:31",
-          "lat": -29.983472,
-          "lon": -51.1869824
+          "data_hora_posicao": "15/12/2026 19:12:31",
+          "lat": -29.983408,
+          "lon": -51.1869056
         },
         "distancia_km": 343.4,
         "proximo": false
@@ -114,11 +190,26 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "15/12/2026 18:58:31",
-          "lat": -29.983472,
-          "lon": -51.1869824
+          "data_hora_posicao": "15/12/2026 19:12:31",
+          "lat": -29.983408,
+          "lon": -51.1869056
         },
         "distancia_km": 343.4,
+        "proximo": false
+      },
+      {
+        "manif": "TBO016721-5",
+        "origin_unit": "TBO",
+        "origin_city": "TIMBO/SC",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "MBR6B68",
+        "motorista": "VALDINEI PINHEIRO",
+        "peso_real_kg": 672.6,
+        "frete_rs": 1061.26,
+        "grupo_origem": "Timbó",
+        "posicao_raster": null,
+        "distancia_km": null,
         "proximo": false
       }
     ],
@@ -132,36 +223,10 @@
         "peso_kg": 13010.48,
         "frete_rs": 16905.77,
         "qtde": 3
-      }
-    }
-  },
-  "FLN": {
-    "veiculos": [
-      {
-        "manif": "ITJ024443-1",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "FLN",
-        "dest_city": "PALHOCA/SC",
-        "placa": "RDY9A53",
-        "motorista": "ONESIO MARTINS",
-        "peso_real_kg": 1107.6,
-        "frete_rs": 2258.06,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "15/12/2026 18:58:14",
-          "lat": -26.8875778,
-          "lon": -48.7206201
-        },
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Itajaí": {
-        "peso_kg": 1107.6,
-        "frete_rs": 2258.06,
+      },
+      "Timbó": {
+        "peso_kg": 672.6,
+        "frete_rs": 1061.26,
         "qtde": 1
       }
     }
@@ -181,9 +246,9 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "15/12/2026 18:58:31",
-          "lat": -29.983472,
-          "lon": -51.1869824
+          "data_hora_posicao": "15/12/2026 19:12:31",
+          "lat": -29.983408,
+          "lon": -51.1869056
         },
         "distancia_km": null,
         "proximo": false
@@ -211,10 +276,10 @@
         "frete_rs": 2832.85,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.03 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "15/12/2026 18:58:44",
-          "lat": -29.9835392,
-          "lon": -51.186768
+          "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
+          "data_hora_posicao": "15/12/2026 19:11:56",
+          "lat": -29.9834656,
+          "lon": -51.1866976
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -224,37 +289,6 @@
       "Rio do Sul": {
         "peso_kg": 2772.05,
         "frete_rs": 2832.85,
-        "qtde": 1
-      }
-    }
-  },
-  "ITJ": {
-    "veiculos": [
-      {
-        "manif": "RSL045028-6",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "SXS3A23",
-        "motorista": "NILSON PORTO",
-        "peso_real_kg": 1605.1,
-        "frete_rs": 3589.51,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "1.02 km de PATIO - ARMAZEM NELSON HEUSI 470 - NAVEGANTE - NAVEGANTES/SC",
-          "data_hora_posicao": "15/12/2026 18:58:50",
-          "lat": -26.8391712,
-          "lon": -48.766656
-        },
-        "distancia_km": 7.0,
-        "proximo": true
-      }
-    ],
-    "por_origem": {
-      "Rio do Sul": {
-        "peso_kg": 1605.1,
-        "frete_rs": 3589.51,
         "qtde": 1
       }
     }
@@ -273,12 +307,12 @@
         "frete_rs": 11751.43,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.02 km de PATIO - ARMAZEM NELSON HEUSI 470 - NAVEGANTE - NAVEGANTES/SC",
-          "data_hora_posicao": "15/12/2026 18:58:50",
-          "lat": -26.8391712,
-          "lon": -48.766656
+          "referencia": "0.1 km de CAMINHÃO MAIS SEGURO - ITAJAI/SC",
+          "data_hora_posicao": "15/12/2026 19:12:50",
+          "lat": -26.882096,
+          "lon": -48.7247872
         },
-        "distancia_km": 440.5,
+        "distancia_km": 442.4,
         "proximo": false
       },
       {
@@ -293,12 +327,12 @@
         "frete_rs": 877.83,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.2 km de POSTO PILÃO - LONTRAS/SC",
-          "data_hora_posicao": "15/12/2026 18:59:14",
-          "lat": -27.1137536,
-          "lon": -49.5298944
+          "referencia": "3.8 km de POSTO PILÃO - IBIRAMA - IBIRAMA/SC",
+          "data_hora_posicao": "15/12/2026 19:13:14",
+          "lat": -27.0833632,
+          "lon": -49.4452512
         },
-        "distancia_km": 509.1,
+        "distancia_km": 501.3,
         "proximo": false
       },
       {
@@ -313,12 +347,12 @@
         "frete_rs": 16631.12,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.2 km de POSTO PILÃO - LONTRAS/SC",
-          "data_hora_posicao": "15/12/2026 18:59:14",
-          "lat": -27.1137536,
-          "lon": -49.5298944
+          "referencia": "3.8 km de POSTO PILÃO - IBIRAMA - IBIRAMA/SC",
+          "data_hora_posicao": "15/12/2026 19:13:14",
+          "lat": -27.0833632,
+          "lon": -49.4452512
         },
-        "distancia_km": 509.1,
+        "distancia_km": 501.3,
         "proximo": false
       }
     ],
@@ -330,5 +364,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-15T19:02:28"
+  "_gerado_em": "2026-12-15T19:17:32"
 }
