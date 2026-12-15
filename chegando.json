@@ -1,52 +1,102 @@
 {
-  "ITJ": {
+  "LGS": {
     "veiculos": [
       {
-        "manif": "GRU075954-6",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "TQB5B04",
-        "motorista": "FABIANO FISCHER",
-        "peso_real_kg": 10003.23,
-        "frete_rs": 10764.13,
-        "grupo_origem": "Guarulhos",
+        "manif": "CXS002274-8",
+        "origin_unit": "CXS",
+        "origin_city": "CAXIAS DO SUL/RS",
+        "dest_unit": "LGS",
+        "dest_city": "LAGES/SC",
+        "placa": "SXQ3J83",
+        "motorista": "VOLMIR ANTONIO SANDER",
+        "peso_real_kg": 353.0,
+        "frete_rs": 289.44,
+        "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "15/12/2026 08:27:58",
-          "lat": -26.887344,
-          "lon": -48.7212096
+          "referencia": "0.15 km de CENTRAL DE POLÍCIA CIVIL - CAXIAS DO SUL - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "15/12/2026 08:42:44",
+          "lat": -29.1523936,
+          "lon": -51.1650784
         },
-        "distancia_km": 0.0,
-        "proximo": true
+        "distancia_km": null,
+        "proximo": false
       },
       {
-        "manif": "GRU075962-7",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "FTN2J59",
-        "motorista": "JONATHAN PEREIRA MORBACH",
-        "peso_real_kg": 3209.62,
-        "frete_rs": 7352.58,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": null,
+        "manif": "RSL045012-0",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "LGS",
+        "dest_city": "LAGES/SC",
+        "placa": "RXW1A77",
+        "motorista": "FERNANDO DE OLIVEIRA",
+        "peso_real_kg": 971.28,
+        "frete_rs": 1401.57,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
+          "data_hora_posicao": "15/12/2026 08:43:56",
+          "lat": -27.8238144,
+          "lon": -50.3630176
+        },
+        "distancia_km": null,
+        "proximo": false
+      },
+      {
+        "manif": "RSL045014-6",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "LGS",
+        "dest_city": "LAGES/SC",
+        "placa": "RXW1A77",
+        "motorista": "FERNANDO DE OLIVEIRA",
+        "peso_real_kg": 5138.38,
+        "frete_rs": 4455.87,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
+          "data_hora_posicao": "15/12/2026 08:43:56",
+          "lat": -27.8238144,
+          "lon": -50.3630176
+        },
         "distancia_km": null,
         "proximo": false
       }
     ],
     "por_origem": {
-      "Guarulhos": {
-        "peso_kg": 13212.849999999999,
-        "frete_rs": 18116.71,
+      "Caxias do Sul / Lages": {
+        "peso_kg": 353.0,
+        "frete_rs": 289.44,
+        "qtde": 1
+      },
+      "Rio do Sul": {
+        "peso_kg": 6109.66,
+        "frete_rs": 5857.44,
         "qtde": 2
       }
     }
   },
   "RSL": {
     "veiculos": [
+      {
+        "manif": "CXS002275-6",
+        "origin_unit": "CXS",
+        "origin_city": "CAXIAS DO SUL/RS",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "SXQ3J83",
+        "motorista": "VOLMIR ANTONIO SANDER",
+        "peso_real_kg": 143.2,
+        "frete_rs": 1421.79,
+        "grupo_origem": "Caxias do Sul / Lages",
+        "posicao_raster": {
+          "referencia": "0.15 km de CENTRAL DE POLÍCIA CIVIL - CAXIAS DO SUL - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "15/12/2026 08:42:44",
+          "lat": -29.1523936,
+          "lon": -51.1650784
+        },
+        "distancia_km": 262.5,
+        "proximo": false
+      },
       {
         "manif": "GRU075957-1",
         "origin_unit": "GRU",
@@ -59,12 +109,12 @@
         "frete_rs": 6365.19,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.12 km de CD MERCADO LIVRE JOINVILLE - JOINVILLE/SC",
-          "data_hora_posicao": "15/12/2026 08:28:32",
-          "lat": -26.3634064,
-          "lon": -48.8589888
+          "referencia": "0.04 km de POSTO MAIOCHI TREVO SUL (BRASKEM PARADA PROIBIDA PARA PERNOITE) - ARAQUARI/SC",
+          "data_hora_posicao": "15/12/2026 08:42:32",
+          "lat": -26.4367664,
+          "lon": -48.8142784
         },
-        "distancia_km": 122.2,
+        "distancia_km": 119.1,
         "proximo": false
       },
       {
@@ -94,16 +144,21 @@
         "frete_rs": 8649.32,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "15/12/2026 08:28:44",
-          "lat": -29.1463008,
-          "lon": -51.1648864
+          "referencia": "0.15 km de CENTRAL DE POLÍCIA CIVIL - CAXIAS DO SUL - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "15/12/2026 08:42:44",
+          "lat": -29.1523936,
+          "lon": -51.1650784
         },
-        "distancia_km": 261.9,
+        "distancia_km": 262.5,
         "proximo": false
       }
     ],
     "por_origem": {
+      "Caxias do Sul / Lages": {
+        "peso_kg": 143.2,
+        "frete_rs": 1421.79,
+        "qtde": 1
+      },
       "Guarulhos": {
         "peso_kg": 8471.98,
         "frete_rs": 13447.55,
@@ -113,6 +168,52 @@
         "peso_kg": 6305.84,
         "frete_rs": 8649.32,
         "qtde": 1
+      }
+    }
+  },
+  "ITJ": {
+    "veiculos": [
+      {
+        "manif": "GRU075954-6",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "TQB5B04",
+        "motorista": "FABIANO FISCHER",
+        "peso_real_kg": 10003.23,
+        "frete_rs": 10764.13,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "15/12/2026 08:43:58",
+          "lat": -26.8876928,
+          "lon": -48.7206624
+        },
+        "distancia_km": 0.0,
+        "proximo": true
+      },
+      {
+        "manif": "GRU075962-7",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "FTN2J59",
+        "motorista": "JONATHAN PEREIRA MORBACH",
+        "peso_real_kg": 3209.62,
+        "frete_rs": 7352.58,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Guarulhos": {
+        "peso_kg": 13212.849999999999,
+        "frete_rs": 18116.71,
+        "qtde": 2
       }
     }
   },
@@ -156,12 +257,12 @@
         "frete_rs": 15595.3,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.16 km de O BOTICÁRIO - BOTICA COMERCIAL FARMACÊUTICA (CENTRO DE DISTRIBUIÇÃO) - REGISTRO/SP",
-          "data_hora_posicao": "15/12/2026 08:28:52",
-          "lat": -24.4452976,
-          "lon": -47.8025248
+          "referencia": "0.33 km de POSTO ESTRELA AZUL - JUQUIA/SP",
+          "data_hora_posicao": "15/12/2026 08:40:52",
+          "lat": -24.360128,
+          "lon": -47.687984
         },
-        "distancia_km": 174.1,
+        "distancia_km": 159.1,
         "proximo": false
       },
       {
@@ -176,12 +277,12 @@
         "frete_rs": 5837.62,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.06 km de POSTO MORADA DO SOL - MIRACATU - MIRACATU/SP",
-          "data_hora_posicao": "15/12/2026 08:27:38",
-          "lat": -24.2731183333333,
-          "lon": -47.4071066666667
+          "referencia": "0.18 km de POSTO LAMBARI - MIRACATU/SP",
+          "data_hora_posicao": "15/12/2026 08:36:06",
+          "lat": -24.1965466666667,
+          "lon": -47.3648316666667
         },
-        "distancia_km": 131.1,
+        "distancia_km": 122.2,
         "proximo": false
       },
       {
@@ -196,12 +297,12 @@
         "frete_rs": 14757.05,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.06 km de POSTO MORADA DO SOL - MIRACATU - MIRACATU/SP",
-          "data_hora_posicao": "15/12/2026 08:27:38",
-          "lat": -24.2731183333333,
-          "lon": -47.4071066666667
+          "referencia": "0.18 km de POSTO LAMBARI - MIRACATU/SP",
+          "data_hora_posicao": "15/12/2026 08:36:06",
+          "lat": -24.1965466666667,
+          "lon": -47.3648316666667
         },
-        "distancia_km": 131.1,
+        "distancia_km": 122.2,
         "proximo": false
       },
       {
@@ -256,26 +357,6 @@
   "CXS": {
     "veiculos": [
       {
-        "manif": "POA016400-3",
-        "origin_unit": "POA",
-        "origin_city": "PORTO ALEGRE/RS",
-        "dest_unit": "CXS",
-        "dest_city": "CAXIAS DO SUL/RS",
-        "placa": "SXQ3J83",
-        "motorista": "VOLMIR ANTONIO SANDER",
-        "peso_real_kg": 828.94,
-        "frete_rs": 1040.92,
-        "grupo_origem": "Porto Alegre",
-        "posicao_raster": {
-          "referencia": "0 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "15/12/2026 08:28:44",
-          "lat": -29.1463008,
-          "lon": -51.1648864
-        },
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
         "manif": "RSL045011-1",
         "origin_unit": "RSL",
         "origin_city": "RIO DO SUL/SC",
@@ -288,7 +369,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "15/12/2026 08:27:56",
+          "data_hora_posicao": "15/12/2026 08:43:56",
           "lat": -27.8238144,
           "lon": -50.3630176
         },
@@ -297,66 +378,10 @@
       }
     ],
     "por_origem": {
-      "Porto Alegre": {
-        "peso_kg": 828.94,
-        "frete_rs": 1040.92,
-        "qtde": 1
-      },
       "Rio do Sul": {
         "peso_kg": 9419.8,
         "frete_rs": 7221.42,
         "qtde": 1
-      }
-    }
-  },
-  "LGS": {
-    "veiculos": [
-      {
-        "manif": "RSL045012-0",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "LGS",
-        "dest_city": "LAGES/SC",
-        "placa": "RXW1A77",
-        "motorista": "FERNANDO DE OLIVEIRA",
-        "peso_real_kg": 971.28,
-        "frete_rs": 1401.57,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "15/12/2026 08:27:56",
-          "lat": -27.8238144,
-          "lon": -50.3630176
-        },
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "RSL045014-6",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "LGS",
-        "dest_city": "LAGES/SC",
-        "placa": "RXW1A77",
-        "motorista": "FERNANDO DE OLIVEIRA",
-        "peso_real_kg": 5138.38,
-        "frete_rs": 4455.87,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "15/12/2026 08:27:56",
-          "lat": -27.8238144,
-          "lon": -50.3630176
-        },
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Rio do Sul": {
-        "peso_kg": 6109.66,
-        "frete_rs": 5857.44,
-        "qtde": 2
       }
     }
   },
@@ -375,7 +400,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "15/12/2026 08:27:56",
+          "data_hora_posicao": "15/12/2026 08:43:56",
           "lat": -27.8238144,
           "lon": -50.3630176
         },
@@ -391,5 +416,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-15T08:32:35"
+  "_gerado_em": "2026-12-15T08:47:53"
 }
