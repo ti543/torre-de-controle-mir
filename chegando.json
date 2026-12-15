@@ -13,10 +13,30 @@
         "frete_rs": 1421.79,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "15/12/2026 17:44:44",
-          "lat": -27.8238112,
-          "lon": -50.3627104
+          "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
+          "data_hora_posicao": "15/12/2026 17:58:44",
+          "lat": -27.8238272,
+          "lon": -50.362976
+        },
+        "distancia_km": 98.3,
+        "proximo": false
+      },
+      {
+        "manif": "LGS001631-4",
+        "origin_unit": "LGS",
+        "origin_city": "LAGES/SC",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "SXQ3J83",
+        "motorista": "VOLMIR ANTONIO SANDER",
+        "peso_real_kg": 3154.1,
+        "frete_rs": 3335.27,
+        "grupo_origem": "Caxias do Sul / Lages",
+        "posicao_raster": {
+          "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
+          "data_hora_posicao": "15/12/2026 17:58:44",
+          "lat": -27.8238272,
+          "lon": -50.362976
         },
         "distancia_km": 98.3,
         "proximo": false
@@ -33,10 +53,10 @@
         "frete_rs": 8649.32,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "15/12/2026 17:44:44",
-          "lat": -27.8238112,
-          "lon": -50.3627104
+          "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
+          "data_hora_posicao": "15/12/2026 17:58:44",
+          "lat": -27.8238272,
+          "lon": -50.362976
         },
         "distancia_km": 98.3,
         "proximo": false
@@ -44,64 +64,13 @@
     ],
     "por_origem": {
       "Caxias do Sul / Lages": {
-        "peso_kg": 143.2,
-        "frete_rs": 1421.79,
-        "qtde": 1
+        "peso_kg": 3297.2999999999997,
+        "frete_rs": 4757.0599999999995,
+        "qtde": 2
       },
       "Porto Alegre": {
         "peso_kg": 6305.84,
         "frete_rs": 8649.32,
-        "qtde": 1
-      }
-    }
-  },
-  "GRU": {
-    "veiculos": [
-      {
-        "manif": "GRU076013-7",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "FYA9F12",
-        "motorista": "FREDERICO FAVA NETO",
-        "peso_real_kg": 278.6,
-        "frete_rs": 1267.14,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "RSL045029-4",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "SXS3A23",
-        "motorista": "NILSON PORTO",
-        "peso_real_kg": 17328.12,
-        "frete_rs": 11751.43,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.65 km de MAGGIOR TEXTIL - INDAIAL/SC",
-          "data_hora_posicao": "15/12/2026 17:44:50",
-          "lat": -26.8702912,
-          "lon": -49.2005952
-        },
-        "distancia_km": 467.8,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Guarulhos": {
-        "peso_kg": 278.6,
-        "frete_rs": 1267.14,
-        "qtde": 1
-      },
-      "Rio do Sul": {
-        "peso_kg": 17328.12,
-        "frete_rs": 11751.43,
         "qtde": 1
       }
     }
@@ -120,10 +89,10 @@
         "frete_rs": 2258.06,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.27 km de RECH IMPORTADORA E DISTRIBUIDORA - ITAJAI/SC",
-          "data_hora_posicao": "15/12/2026 17:44:24",
-          "lat": -26.9187006,
-          "lon": -48.7092186
+          "referencia": "0.27 km de CONCESSIONARIA IVECO - ITAJAI/SC",
+          "data_hora_posicao": "15/12/2026 17:57:57",
+          "lat": -26.914024,
+          "lon": -48.7111595
         },
         "distancia_km": null,
         "proximo": false
@@ -151,13 +120,13 @@
         "frete_rs": 2832.85,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.46 km de POSTO HOFF - PORTAO/RS",
-          "data_hora_posicao": "15/12/2026 17:43:56",
-          "lat": -29.6752864,
-          "lon": -51.2495264
+          "referencia": "0.26 km de EURODIESEL OFICINA MECÂNICA E AUTO PEÇAS LTDA - SAO LEOPOLDO/RS",
+          "data_hora_posicao": "15/12/2026 17:58:15",
+          "lat": -29.7310176,
+          "lon": -51.1496736
         },
-        "distancia_km": 34.8,
-        "proximo": false
+        "distancia_km": 28.3,
+        "proximo": true
       }
     ],
     "por_origem": {
@@ -182,12 +151,12 @@
         "frete_rs": 3589.51,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.65 km de MAGGIOR TEXTIL - INDAIAL/SC",
-          "data_hora_posicao": "15/12/2026 17:44:50",
-          "lat": -26.8702912,
-          "lon": -49.2005952
+          "referencia": "0.12 km de POSTO RUSSI INDAIAL - INDAIAL/SC",
+          "data_hora_posicao": "15/12/2026 17:58:50",
+          "lat": -26.8744384,
+          "lon": -49.1851008
         },
-        "distancia_km": 47.6,
+        "distancia_km": 46.0,
         "proximo": false
       }
     ],
@@ -199,5 +168,36 @@
       }
     }
   },
-  "_gerado_em": "2026-12-15T17:47:38"
+  "GRU": {
+    "veiculos": [
+      {
+        "manif": "RSL045029-4",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "SXS3A23",
+        "motorista": "NILSON PORTO",
+        "peso_real_kg": 17328.12,
+        "frete_rs": 11751.43,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.12 km de POSTO RUSSI INDAIAL - INDAIAL/SC",
+          "data_hora_posicao": "15/12/2026 17:58:50",
+          "lat": -26.8744384,
+          "lon": -49.1851008
+        },
+        "distancia_km": 467.2,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Rio do Sul": {
+        "peso_kg": 17328.12,
+        "frete_rs": 11751.43,
+        "qtde": 1
+      }
+    }
+  },
+  "_gerado_em": "2026-12-15T18:02:36"
 }
