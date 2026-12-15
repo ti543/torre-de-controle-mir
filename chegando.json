@@ -13,10 +13,10 @@
         "frete_rs": 289.44,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "0.11 km de POSTO ANDREAZZA 01 - VACARIA/RS",
-          "data_hora_posicao": "15/12/2026 11:00:44",
-          "lat": -28.5354048,
-          "lon": -50.9626112
+          "referencia": "2.29 km de RASIP AGRO PASTORIL S/A - VACARIA/RS",
+          "data_hora_posicao": "15/12/2026 11:14:44",
+          "lat": -28.4508224,
+          "lon": -50.8823328
         },
         "distancia_km": null,
         "proximo": false
@@ -44,12 +44,12 @@
         "frete_rs": 1421.79,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "0.11 km de POSTO ANDREAZZA 01 - VACARIA/RS",
-          "data_hora_posicao": "15/12/2026 11:00:44",
-          "lat": -28.5354048,
-          "lon": -50.9626112
+          "referencia": "2.29 km de RASIP AGRO PASTORIL S/A - VACARIA/RS",
+          "data_hora_posicao": "15/12/2026 11:14:44",
+          "lat": -28.4508224,
+          "lon": -50.8823328
         },
-        "distancia_km": 196.2,
+        "distancia_km": 184.0,
         "proximo": false
       },
       {
@@ -64,12 +64,12 @@
         "frete_rs": 6365.19,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.34 km de ALBANY INTERNATIONAL - INDAIAL/SC",
-          "data_hora_posicao": "15/12/2026 11:00:32",
-          "lat": -26.8704768,
-          "lon": -49.221008
+          "referencia": "2.83 km de BORRACHARIA SOCORRO 24 H - RODEIO/SC",
+          "data_hora_posicao": "15/12/2026 11:10:32",
+          "lat": -26.9406752,
+          "lon": -49.2928352
         },
-        "distancia_km": 56.5,
+        "distancia_km": 46.0,
         "proximo": false
       },
       {
@@ -99,12 +99,12 @@
         "frete_rs": 8649.32,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.11 km de POSTO ANDREAZZA 01 - VACARIA/RS",
-          "data_hora_posicao": "15/12/2026 11:00:44",
-          "lat": -28.5354048,
-          "lon": -50.9626112
+          "referencia": "2.29 km de RASIP AGRO PASTORIL S/A - VACARIA/RS",
+          "data_hora_posicao": "15/12/2026 11:14:44",
+          "lat": -28.4508224,
+          "lon": -50.8823328
         },
-        "distancia_km": 196.2,
+        "distancia_km": 184.0,
         "proximo": false
       }
     ],
@@ -144,6 +144,21 @@
         "proximo": false
       },
       {
+        "manif": "ITJ024448-1",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "TBO",
+        "dest_city": "TIMBO/SC",
+        "placa": "FTN2J59",
+        "motorista": "JONATHAN PEREIRA MORBACH",
+        "peso_real_kg": 1363.68,
+        "frete_rs": 2203.86,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
+      },
+      {
         "manif": "RSL045019-7",
         "origin_unit": "RSL",
         "origin_city": "RIO DO SUL/SC",
@@ -163,6 +178,11 @@
       "Guarulhos": {
         "peso_kg": 8647.42,
         "frete_rs": 11708.28,
+        "qtde": 1
+      },
+      "Itajaí": {
+        "peso_kg": 1363.68,
+        "frete_rs": 2203.86,
         "qtde": 1
       },
       "Rio do Sul": {
@@ -186,12 +206,12 @@
         "frete_rs": 15595.3,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.68 km de BASE DA POLICIA MILITAR - OSASCO/SP",
-          "data_hora_posicao": "15/12/2026 11:00:12",
-          "lat": -23.5815552,
-          "lon": -46.8082624
+          "referencia": "0.21 km de PATIO RODOGARCIA - OSASCO/SP",
+          "data_hora_posicao": "15/12/2026 11:14:52",
+          "lat": -23.5220944,
+          "lon": -46.7661056
         },
-        "distancia_km": 37.4,
+        "distancia_km": 31.5,
         "proximo": false
       },
       {
@@ -206,12 +226,12 @@
         "frete_rs": 5837.62,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.59 km de GVINAH INDÚSTRIA E COMERCIO DE ALIMENTOS E PANIFICAÇÃO LTDA (CD) - SAO PAULO/SP",
-          "data_hora_posicao": "15/12/2026 11:00:25",
-          "lat": -23.5189933333333,
-          "lon": -46.6374733333333
+          "referencia": "0.14 km de TIETE VEÍCULOS S/A - GUARULHOS/SP",
+          "data_hora_posicao": "15/12/2026 11:14:07",
+          "lat": -23.4923566666667,
+          "lon": -46.5509166666667
         },
-        "distancia_km": 18.7,
+        "distancia_km": 9.4,
         "proximo": true
       },
       {
@@ -226,12 +246,12 @@
         "frete_rs": 14757.05,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.59 km de GVINAH INDÚSTRIA E COMERCIO DE ALIMENTOS E PANIFICAÇÃO LTDA (CD) - SAO PAULO/SP",
-          "data_hora_posicao": "15/12/2026 11:00:25",
-          "lat": -23.5189933333333,
-          "lon": -46.6374733333333
+          "referencia": "0.14 km de TIETE VEÍCULOS S/A - GUARULHOS/SP",
+          "data_hora_posicao": "15/12/2026 11:14:07",
+          "lat": -23.4923566666667,
+          "lon": -46.5509166666667
         },
-        "distancia_km": 18.7,
+        "distancia_km": 9.4,
         "proximo": true
       },
       {
@@ -297,10 +317,10 @@
         "frete_rs": 2258.06,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.55 km de AUTO POSTO DINHO - TIJUCAS/SC",
-          "data_hora_posicao": "15/12/2026 10:59:34",
-          "lat": -27.2483706,
-          "lon": -48.6458066
+          "referencia": "1.51 km de 3°PEL/1°GP – 1° GRUPO - CANELINHA/SC",
+          "data_hora_posicao": "15/12/2026 11:14:48",
+          "lat": -27.2652931,
+          "lon": -48.7514281
         },
         "distancia_km": null,
         "proximo": false
@@ -328,10 +348,10 @@
         "frete_rs": 1955.53,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.14 km de HOTEL VENEZA - BRUSQUE/SC",
-          "data_hora_posicao": "15/12/2026 11:00:09",
-          "lat": -27.1012576,
-          "lon": -48.9177175
+          "referencia": "0.73 km de HIPERMERCADO KOCH - BRUSQUE/SC",
+          "data_hora_posicao": "15/12/2026 11:13:48",
+          "lat": -27.0963338,
+          "lon": -48.9307681
         },
         "distancia_km": null,
         "proximo": false
@@ -359,10 +379,10 @@
         "frete_rs": 7221.42,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "5.14 km de RASIP AGRO PASTORIL S/A - VACARIA/RS",
-          "data_hora_posicao": "15/12/2026 10:59:56",
-          "lat": -28.427888,
-          "lon": -50.8690272
+          "referencia": "0.1 km de CAMPAGNARO PECAS E ACESSORIOS LTDA - VACARIA/RS",
+          "data_hora_posicao": "15/12/2026 11:13:56",
+          "lat": -28.5219008,
+          "lon": -50.9434368
         },
         "distancia_km": null,
         "proximo": false
@@ -390,12 +410,12 @@
         "frete_rs": 2832.85,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "5.14 km de RASIP AGRO PASTORIL S/A - VACARIA/RS",
-          "data_hora_posicao": "15/12/2026 10:59:56",
-          "lat": -28.427888,
-          "lon": -50.8690272
+          "referencia": "0.1 km de CAMPAGNARO PECAS E ACESSORIOS LTDA - VACARIA/RS",
+          "data_hora_posicao": "15/12/2026 11:13:56",
+          "lat": -28.5219008,
+          "lon": -50.9434368
         },
-        "distancia_km": 175.7,
+        "distancia_km": 164.2,
         "proximo": false
       }
     ],
@@ -407,5 +427,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-15T11:03:44"
+  "_gerado_em": "2026-12-15T11:18:01"
 }
