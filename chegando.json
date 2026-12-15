@@ -14,7 +14,7 @@
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
           "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "15/12/2026 12:58:44",
+          "data_hora_posicao": "15/12/2026 13:12:44",
           "lat": -27.823792,
           "lon": -50.3628096
         },
@@ -45,7 +45,7 @@
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
           "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "15/12/2026 12:58:44",
+          "data_hora_posicao": "15/12/2026 13:12:44",
           "lat": -27.823792,
           "lon": -50.3628096
         },
@@ -64,12 +64,12 @@
         "frete_rs": 6365.19,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.07 km de CONCESSIONARIA MERCEDES BENZ - RIO DO SUL/SC",
-          "data_hora_posicao": "15/12/2026 12:58:32",
-          "lat": -27.206768,
-          "lon": -49.6479456
+          "referencia": "0.05 km de MATRIZ  MIRIN - RIO DO SUL/SC",
+          "data_hora_posicao": "15/12/2026 13:14:09",
+          "lat": -27.2061952,
+          "lon": -49.6494176
         },
-        "distancia_km": 0.2,
+        "distancia_km": 0.0,
         "proximo": true
       },
       {
@@ -100,7 +100,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "15/12/2026 12:58:44",
+          "data_hora_posicao": "15/12/2026 13:12:44",
           "lat": -27.823792,
           "lon": -50.3628096
         },
@@ -192,112 +192,6 @@
       }
     }
   },
-  "GRU": {
-    "veiculos": [
-      {
-        "manif": "ITJ024433-3",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "TQB5A94",
-        "motorista": "NILTON ABEL DA SILVA",
-        "peso_real_kg": 16025.37,
-        "frete_rs": 15595.3,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "ITJ024434-1",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "RXT2B48",
-        "motorista": "ALEX DO PRADO",
-        "peso_real_kg": 3499.5,
-        "frete_rs": 5837.62,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.01 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "15/12/2026 12:58:06",
-          "lat": -23.4707016666667,
-          "lon": -46.46221
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "ITJ024435-0",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "RXT2B48",
-        "motorista": "ALEX DO PRADO",
-        "peso_real_kg": 10321.11,
-        "frete_rs": 14757.05,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.01 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "15/12/2026 12:58:06",
-          "lat": -23.4707016666667,
-          "lon": -46.46221
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "RSL045010-3",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "DCU9H14",
-        "motorista": "ADALBERTO KICH",
-        "peso_real_kg": 27263.97,
-        "frete_rs": 23683.22,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "TBO016710-0",
-        "origin_unit": "TBO",
-        "origin_city": "TIMBO/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "RKX5I33",
-        "motorista": "REGINALDO ALAN ROHWEDER",
-        "peso_real_kg": 12197.12,
-        "frete_rs": 15830.5,
-        "grupo_origem": "Timbó",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Itajaí": {
-        "peso_kg": 29845.980000000003,
-        "frete_rs": 36189.97,
-        "qtde": 3
-      },
-      "Rio do Sul": {
-        "peso_kg": 27263.97,
-        "frete_rs": 23683.22,
-        "qtde": 1
-      },
-      "Timbó": {
-        "peso_kg": 12197.12,
-        "frete_rs": 15830.5,
-        "qtde": 1
-      }
-    }
-  },
   "FLN": {
     "veiculos": [
       {
@@ -312,10 +206,10 @@
         "frete_rs": 2258.06,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "3.2 km de POSTO SHELL - PALHOCA - PALHOCA/SC",
-          "data_hora_posicao": "15/12/2026 12:58:20",
-          "lat": -27.6597588,
-          "lon": -48.720024
+          "referencia": "0.93 km de POSTOS GALO ARIRIÚ - PALHOCA/SC",
+          "data_hora_posicao": "15/12/2026 13:14:04",
+          "lat": -27.6746231,
+          "lon": -48.6979101
         },
         "distancia_km": null,
         "proximo": false
@@ -344,7 +238,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.73 km de HIPERMERCADO KOCH - BRUSQUE/SC",
-          "data_hora_posicao": "15/12/2026 12:56:14",
+          "data_hora_posicao": "15/12/2026 13:12:39",
           "lat": -27.0963338,
           "lon": -48.9307681
         },
@@ -356,6 +250,32 @@
       "Itajaí": {
         "peso_kg": 2532.0,
         "frete_rs": 1955.53,
+        "qtde": 1
+      }
+    }
+  },
+  "GRU": {
+    "veiculos": [
+      {
+        "manif": "RSL045010-3",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "DCU9H14",
+        "motorista": "ADALBERTO KICH",
+        "peso_real_kg": 27263.97,
+        "frete_rs": 23683.22,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Rio do Sul": {
+        "peso_kg": 27263.97,
+        "frete_rs": 23683.22,
         "qtde": 1
       }
     }
@@ -374,10 +294,10 @@
         "frete_rs": 7221.42,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.06 km de RESTAURANTE E LANCHERIA DO ZÉCA - ANTONIO PRADO/RS",
-          "data_hora_posicao": "15/12/2026 12:57:56",
-          "lat": -28.908048,
-          "lon": -51.1933056
+          "referencia": "0.92 km de RESTAURANTE E LANCHERIA DO ZÉCA - ANTONIO PRADO/RS",
+          "data_hora_posicao": "15/12/2026 13:04:54",
+          "lat": -28.9161824,
+          "lon": -51.1906176
         },
         "distancia_km": null,
         "proximo": false
@@ -405,12 +325,12 @@
         "frete_rs": 2832.85,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.06 km de RESTAURANTE E LANCHERIA DO ZÉCA - ANTONIO PRADO/RS",
-          "data_hora_posicao": "15/12/2026 12:57:56",
-          "lat": -28.908048,
-          "lon": -51.1933056
+          "referencia": "0.92 km de RESTAURANTE E LANCHERIA DO ZÉCA - ANTONIO PRADO/RS",
+          "data_hora_posicao": "15/12/2026 13:04:54",
+          "lat": -28.9161824,
+          "lon": -51.1906176
         },
-        "distancia_km": 119.6,
+        "distancia_km": 118.7,
         "proximo": false
       }
     ],
@@ -422,5 +342,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-15T13:02:31"
+  "_gerado_em": "2026-12-15T13:17:33"
 }
