@@ -14,7 +14,7 @@
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
           "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "15/12/2026 15:12:44",
+          "data_hora_posicao": "15/12/2026 15:28:44",
           "lat": -27.823792,
           "lon": -50.3628096
         },
@@ -34,7 +34,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "15/12/2026 15:12:44",
+          "data_hora_posicao": "15/12/2026 15:28:44",
           "lat": -27.823792,
           "lon": -50.3628096
         },
@@ -69,10 +69,10 @@
         "frete_rs": 2258.06,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "1.39 km de POSTINHO BR - TIJUCAS/SC",
-          "data_hora_posicao": "15/12/2026 15:14:05",
-          "lat": -27.333211,
-          "lon": -48.6269025
+          "referencia": "0.17 km de AUTO POSTO MODESTO - TIJUCAS/SC",
+          "data_hora_posicao": "15/12/2026 15:27:47",
+          "lat": -27.2307451,
+          "lon": -48.6293413
         },
         "distancia_km": null,
         "proximo": false
@@ -101,7 +101,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.26 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "15/12/2026 15:13:56",
+          "data_hora_posicao": "15/12/2026 15:27:56",
           "lat": -29.1485536,
           "lon": -51.1657056
         },
@@ -143,5 +143,67 @@
       }
     }
   },
-  "_gerado_em": "2026-12-15T15:17:39"
+  "ITJ": {
+    "veiculos": [
+      {
+        "manif": "RSL045028-6",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "SXS3A23",
+        "motorista": "NILSON PORTO",
+        "peso_real_kg": 1605.1,
+        "frete_rs": 3589.51,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
+          "data_hora_posicao": "15/12/2026 15:28:50",
+          "lat": -27.2060544,
+          "lon": -49.64936
+        },
+        "distancia_km": 98.5,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Rio do Sul": {
+        "peso_kg": 1605.1,
+        "frete_rs": 3589.51,
+        "qtde": 1
+      }
+    }
+  },
+  "GRU": {
+    "veiculos": [
+      {
+        "manif": "RSL045029-4",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "SXS3A23",
+        "motorista": "NILSON PORTO",
+        "peso_real_kg": 17328.12,
+        "frete_rs": 11751.43,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
+          "data_hora_posicao": "15/12/2026 15:28:50",
+          "lat": -27.2060544,
+          "lon": -49.64936
+        },
+        "distancia_km": 524.5,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Rio do Sul": {
+        "peso_kg": 17328.12,
+        "frete_rs": 11751.43,
+        "qtde": 1
+      }
+    }
+  },
+  "_gerado_em": "2026-12-15T15:32:27"
 }
