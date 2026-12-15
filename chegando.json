@@ -14,7 +14,7 @@
         "grupo_origem": "Curitiba",
         "posicao_raster": {
           "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "15/12/2026 06:14:10",
+          "data_hora_posicao": "15/12/2026 06:28:10",
           "lat": -27.2059584,
           "lon": -49.6488768
         },
@@ -34,7 +34,7 @@
         "grupo_origem": "Curitiba",
         "posicao_raster": {
           "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "15/12/2026 06:14:10",
+          "data_hora_posicao": "15/12/2026 06:28:10",
           "lat": -27.2059584,
           "lon": -49.6488768
         },
@@ -54,9 +54,9 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "15/12/2026 06:13:14",
-          "lat": -27.2059872,
-          "lon": -49.6493984
+          "data_hora_posicao": "15/12/2026 06:27:14",
+          "lat": -27.2060672,
+          "lon": -49.6493568
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -73,12 +73,12 @@
         "frete_rs": 6365.19,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "2.66 km de POSTO COSTA BRAVA - QUATRO BARRAS - QUATRO BARRAS/PR",
-          "data_hora_posicao": "15/12/2026 06:13:16",
-          "lat": -25.3060416,
-          "lon": -48.9942592
+          "referencia": "1.68 km de CONNECT VENDAS ATACADO - PIRAQUARA/PR",
+          "data_hora_posicao": "15/12/2026 06:28:42",
+          "lat": -25.4474528,
+          "lon": -49.0911648
         },
-        "distancia_km": 221.1,
+        "distancia_km": 203.3,
         "proximo": false
       },
       {
@@ -109,7 +109,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "15/12/2026 06:14:10",
+          "data_hora_posicao": "15/12/2026 06:28:10",
           "lat": -27.2059584,
           "lon": -49.6488768
         },
@@ -129,7 +129,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "15/12/2026 06:14:10",
+          "data_hora_posicao": "15/12/2026 06:28:10",
           "lat": -27.2059584,
           "lon": -49.6488768
         },
@@ -149,7 +149,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "15/12/2026 06:12:44",
+          "data_hora_posicao": "15/12/2026 06:28:44",
           "lat": -29.1465152,
           "lon": -51.1648064
         },
@@ -194,12 +194,12 @@
         "frete_rs": 10764.13,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "2.33 km de ESTACIONAMENTO BR-101 - JOINVILLE/SC",
-          "data_hora_posicao": "15/12/2026 06:13:58",
-          "lat": -26.4187056,
-          "lon": -48.832432
+          "referencia": "0.1 km de POSTO MIME  ARAQUARI - ARAQUARI/SC",
+          "data_hora_posicao": "15/12/2026 06:27:58",
+          "lat": -26.5281312,
+          "lon": -48.7152224
         },
-        "distancia_km": 53.3,
+        "distancia_km": 40.0,
         "proximo": false
       },
       {
@@ -230,7 +230,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "15/12/2026 06:13:40",
+          "data_hora_posicao": "15/12/2026 06:27:40",
           "lat": -26.8875744,
           "lon": -48.7206944
         },
@@ -248,127 +248,6 @@
         "peso_kg": 5848.2,
         "frete_rs": 5074.64,
         "qtde": 1
-      }
-    }
-  },
-  "CTB": {
-    "veiculos": [
-      {
-        "manif": "GRU075956-2",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "CTB",
-        "dest_city": "CURITIBA/PR",
-        "placa": "TQM0A22",
-        "motorista": "DANIEL QUINA",
-        "peso_real_kg": 1474.81,
-        "frete_rs": 1990.25,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.04 km de FILIAL MIRIN - CURITIBA/PR",
-          "data_hora_posicao": "15/12/2026 06:12:39",
-          "lat": -25.5276624,
-          "lon": -49.2953216
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "GRU075958-9",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "CTB",
-        "dest_city": "CURITIBA/PR",
-        "placa": "TQM0A22",
-        "motorista": "DANIEL QUINA",
-        "peso_real_kg": 8920.0,
-        "frete_rs": 6959.45,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.04 km de FILIAL MIRIN - CURITIBA/PR",
-          "data_hora_posicao": "15/12/2026 06:12:39",
-          "lat": -25.5276624,
-          "lon": -49.2953216
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "ITJ024437-6",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "CTB",
-        "dest_city": "CURITIBA/PR",
-        "placa": "UMG2D54",
-        "motorista": "DANIEL DE LIMA EUFRAZIO",
-        "peso_real_kg": 2104.52,
-        "frete_rs": 1220.88,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.05 km de FILIAL MIRIN - CURITIBA/PR",
-          "data_hora_posicao": "15/12/2026 06:13:23",
-          "lat": -25.5277296,
-          "lon": -49.2951136
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "RSL045005-7",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "CTB",
-        "dest_city": "CURITIBA/PR",
-        "placa": "UMG2D54",
-        "motorista": "DANIEL DE LIMA EUFRAZIO",
-        "peso_real_kg": 8066.65,
-        "frete_rs": 5014.3,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.05 km de FILIAL MIRIN - CURITIBA/PR",
-          "data_hora_posicao": "15/12/2026 06:13:23",
-          "lat": -25.5277296,
-          "lon": -49.2951136
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "RSL045007-3",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "CTB",
-        "dest_city": "CURITIBA/PR",
-        "placa": "UMG2D54",
-        "motorista": "DANIEL DE LIMA EUFRAZIO",
-        "peso_real_kg": 68.0,
-        "frete_rs": 95.0,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.05 km de FILIAL MIRIN - CURITIBA/PR",
-          "data_hora_posicao": "15/12/2026 06:13:23",
-          "lat": -25.5277296,
-          "lon": -49.2951136
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      }
-    ],
-    "por_origem": {
-      "Guarulhos": {
-        "peso_kg": 10394.81,
-        "frete_rs": 8949.7,
-        "qtde": 2
-      },
-      "Itajaí": {
-        "peso_kg": 2104.52,
-        "frete_rs": 1220.88,
-        "qtde": 1
-      },
-      "Rio do Sul": {
-        "peso_kg": 8134.65,
-        "frete_rs": 5109.3,
-        "qtde": 2
       }
     }
   },
@@ -413,7 +292,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "1.07 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
-          "data_hora_posicao": "15/12/2026 06:10:14",
+          "data_hora_posicao": "15/12/2026 06:20:02",
           "lat": -22.8467466666667,
           "lon": -47.1247466666667
         },
@@ -443,12 +322,12 @@
         "frete_rs": 15595.3,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.36 km de RESTAURANTE E LANCHONETE BANDEIRA - CAMPINA GRANDE DO SUL/PR",
-          "data_hora_posicao": "15/12/2026 06:12:52",
-          "lat": -25.0977936,
-          "lon": -48.6639104
+          "referencia": "0.97 km de B&B AUTO SOCORRO E MECANICA - CAMPINA GRANDE DO SUL/PR",
+          "data_hora_posicao": "15/12/2026 06:23:19",
+          "lat": -25.055184,
+          "lon": -48.5536512
         },
-        "distancia_km": 287.3,
+        "distancia_km": 275.7,
         "proximo": false
       },
       {
@@ -463,12 +342,12 @@
         "frete_rs": 5837.62,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "2.39 km de B&B AUTO SOCORRO E MECANICA - CAMPINA GRANDE DO SUL/PR",
-          "data_hora_posicao": "15/12/2026 06:02:13",
-          "lat": -25.0464716666667,
-          "lon": -48.54329
+          "referencia": "4.47 km de POSTO GIOVANELA - BARRA DO TURVO/SP",
+          "data_hora_posicao": "15/12/2026 06:14:36",
+          "lat": -24.9659383333333,
+          "lon": -48.4626283333333
         },
-        "distancia_km": 274.2,
+        "distancia_km": 262.3,
         "proximo": false
       },
       {
@@ -483,12 +362,12 @@
         "frete_rs": 14757.05,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "2.39 km de B&B AUTO SOCORRO E MECANICA - CAMPINA GRANDE DO SUL/PR",
-          "data_hora_posicao": "15/12/2026 06:02:13",
-          "lat": -25.0464716666667,
-          "lon": -48.54329
+          "referencia": "4.47 km de POSTO GIOVANELA - BARRA DO TURVO/SP",
+          "data_hora_posicao": "15/12/2026 06:14:36",
+          "lat": -24.9659383333333,
+          "lon": -48.4626283333333
         },
-        "distancia_km": 274.2,
+        "distancia_km": 262.3,
         "proximo": false
       },
       {
@@ -554,10 +433,10 @@
         "frete_rs": 1120.86,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "15/12/2026 06:12:31",
-          "lat": -29.9834016,
-          "lon": -51.1866496
+          "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
+          "data_hora_posicao": "15/12/2026 06:28:31",
+          "lat": -29.9834208,
+          "lon": -51.1866464
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -574,10 +453,10 @@
         "frete_rs": 11728.15,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "15/12/2026 06:12:31",
-          "lat": -29.9834016,
-          "lon": -51.1866496
+          "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
+          "data_hora_posicao": "15/12/2026 06:28:31",
+          "lat": -29.9834208,
+          "lon": -51.1866464
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -594,10 +473,10 @@
         "frete_rs": 192.39,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "15/12/2026 06:12:31",
-          "lat": -29.9834016,
-          "lon": -51.1866496
+          "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
+          "data_hora_posicao": "15/12/2026 06:28:31",
+          "lat": -29.9834208,
+          "lon": -51.1866464
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -614,12 +493,12 @@
         "frete_rs": 2832.85,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "11.33 km de POSTO AGRICOPEL (MIME 14) - POUSO REDONDO/SC",
-          "data_hora_posicao": "15/12/2026 06:12:17",
-          "lat": -27.3029632,
-          "lon": -50.0865024
+          "referencia": "5.84 km de SABOR DA SERRA - SAO CRISTOVAO DO SUL/SC",
+          "data_hora_posicao": "15/12/2026 06:22:17",
+          "lat": -27.2929536,
+          "lon": -50.1768192
         },
-        "distancia_km": 316.8,
+        "distancia_km": 315.0,
         "proximo": false
       }
     ],
@@ -651,7 +530,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "15/12/2026 06:12:44",
+          "data_hora_posicao": "15/12/2026 06:28:44",
           "lat": -29.1465152,
           "lon": -51.1648064
         },
@@ -670,10 +549,10 @@
         "frete_rs": 7221.42,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "11.33 km de POSTO AGRICOPEL (MIME 14) - POUSO REDONDO/SC",
-          "data_hora_posicao": "15/12/2026 06:12:17",
-          "lat": -27.3029632,
-          "lon": -50.0865024
+          "referencia": "5.84 km de SABOR DA SERRA - SAO CRISTOVAO DO SUL/SC",
+          "data_hora_posicao": "15/12/2026 06:22:17",
+          "lat": -27.2929536,
+          "lon": -50.1768192
         },
         "distancia_km": null,
         "proximo": false
@@ -706,10 +585,10 @@
         "frete_rs": 1401.57,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "11.33 km de POSTO AGRICOPEL (MIME 14) - POUSO REDONDO/SC",
-          "data_hora_posicao": "15/12/2026 06:12:17",
-          "lat": -27.3029632,
-          "lon": -50.0865024
+          "referencia": "5.84 km de SABOR DA SERRA - SAO CRISTOVAO DO SUL/SC",
+          "data_hora_posicao": "15/12/2026 06:22:17",
+          "lat": -27.2929536,
+          "lon": -50.1768192
         },
         "distancia_km": null,
         "proximo": false
@@ -726,10 +605,10 @@
         "frete_rs": 4455.87,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "11.33 km de POSTO AGRICOPEL (MIME 14) - POUSO REDONDO/SC",
-          "data_hora_posicao": "15/12/2026 06:12:17",
-          "lat": -27.3029632,
-          "lon": -50.0865024
+          "referencia": "5.84 km de SABOR DA SERRA - SAO CRISTOVAO DO SUL/SC",
+          "data_hora_posicao": "15/12/2026 06:22:17",
+          "lat": -27.2929536,
+          "lon": -50.1768192
         },
         "distancia_km": null,
         "proximo": false
@@ -743,5 +622,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-15T06:17:33"
+  "_gerado_em": "2026-12-15T06:32:25"
 }
