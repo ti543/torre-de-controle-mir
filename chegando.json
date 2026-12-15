@@ -14,7 +14,7 @@
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
           "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "15/12/2026 17:28:44",
+          "data_hora_posicao": "15/12/2026 17:44:44",
           "lat": -27.8238112,
           "lon": -50.3627104
         },
@@ -34,7 +34,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "15/12/2026 17:28:44",
+          "data_hora_posicao": "15/12/2026 17:44:44",
           "lat": -27.8238112,
           "lon": -50.3627104
         },
@@ -55,6 +55,57 @@
       }
     }
   },
+  "GRU": {
+    "veiculos": [
+      {
+        "manif": "GRU076013-7",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "FYA9F12",
+        "motorista": "FREDERICO FAVA NETO",
+        "peso_real_kg": 278.6,
+        "frete_rs": 1267.14,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
+      },
+      {
+        "manif": "RSL045029-4",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "SXS3A23",
+        "motorista": "NILSON PORTO",
+        "peso_real_kg": 17328.12,
+        "frete_rs": 11751.43,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.65 km de MAGGIOR TEXTIL - INDAIAL/SC",
+          "data_hora_posicao": "15/12/2026 17:44:50",
+          "lat": -26.8702912,
+          "lon": -49.2005952
+        },
+        "distancia_km": 467.8,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Guarulhos": {
+        "peso_kg": 278.6,
+        "frete_rs": 1267.14,
+        "qtde": 1
+      },
+      "Rio do Sul": {
+        "peso_kg": 17328.12,
+        "frete_rs": 11751.43,
+        "qtde": 1
+      }
+    }
+  },
   "FLN": {
     "veiculos": [
       {
@@ -69,10 +120,10 @@
         "frete_rs": 2258.06,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.27 km de BAUER EXPRESS - ITAJAI/SC",
-          "data_hora_posicao": "15/12/2026 17:28:39",
-          "lat": -26.9295176,
-          "lon": -48.7047831
+          "referencia": "0.27 km de RECH IMPORTADORA E DISTRIBUIDORA - ITAJAI/SC",
+          "data_hora_posicao": "15/12/2026 17:44:24",
+          "lat": -26.9187006,
+          "lon": -48.7092186
         },
         "distancia_km": null,
         "proximo": false
@@ -100,12 +151,12 @@
         "frete_rs": 2832.85,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.67 km de POSTO SIM RETRO - SAO SEBASTIAO DO CAI/RS",
-          "data_hora_posicao": "15/12/2026 17:27:56",
-          "lat": -29.5502688,
-          "lon": -51.3609344
+          "referencia": "0.46 km de POSTO HOFF - PORTAO/RS",
+          "data_hora_posicao": "15/12/2026 17:43:56",
+          "lat": -29.6752864,
+          "lon": -51.2495264
         },
-        "distancia_km": 51.0,
+        "distancia_km": 34.8,
         "proximo": false
       }
     ],
@@ -113,32 +164,6 @@
       "Rio do Sul": {
         "peso_kg": 2772.05,
         "frete_rs": 2832.85,
-        "qtde": 1
-      }
-    }
-  },
-  "TBO": {
-    "veiculos": [
-      {
-        "manif": "RSL045019-7",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "TBO",
-        "dest_city": "TIMBO/SC",
-        "placa": "MBR6B68",
-        "motorista": "VALDINEI PINHEIRO",
-        "peso_real_kg": 3415.82,
-        "frete_rs": 2021.03,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Rio do Sul": {
-        "peso_kg": 3415.82,
-        "frete_rs": 2021.03,
         "qtde": 1
       }
     }
@@ -157,12 +182,12 @@
         "frete_rs": 3589.51,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "2.39 km de BORRACHARIA SOCORRO 24 H - RODEIO/SC",
-          "data_hora_posicao": "15/12/2026 17:28:50",
-          "lat": -26.9472768,
-          "lon": -49.295872
+          "referencia": "0.65 km de MAGGIOR TEXTIL - INDAIAL/SC",
+          "data_hora_posicao": "15/12/2026 17:44:50",
+          "lat": -26.8702912,
+          "lon": -49.2005952
         },
-        "distancia_km": 57.4,
+        "distancia_km": 47.6,
         "proximo": false
       }
     ],
@@ -174,36 +199,5 @@
       }
     }
   },
-  "GRU": {
-    "veiculos": [
-      {
-        "manif": "RSL045029-4",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "SXS3A23",
-        "motorista": "NILSON PORTO",
-        "peso_real_kg": 17328.12,
-        "frete_rs": 11751.43,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "2.39 km de BORRACHARIA SOCORRO 24 H - RODEIO/SC",
-          "data_hora_posicao": "15/12/2026 17:28:50",
-          "lat": -26.9472768,
-          "lon": -49.295872
-        },
-        "distancia_km": 480.3,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Rio do Sul": {
-        "peso_kg": 17328.12,
-        "frete_rs": 11751.43,
-        "qtde": 1
-      }
-    }
-  },
-  "_gerado_em": "2026-12-15T17:32:38"
+  "_gerado_em": "2026-12-15T17:47:38"
 }
