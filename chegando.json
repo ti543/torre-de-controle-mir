@@ -13,12 +13,12 @@
         "frete_rs": 4226.63,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.83 km de AUTO POSTO AVIZ - BARRA VELHA/SC",
-          "data_hora_posicao": "15/12/2026 22:59:21",
-          "lat": -26.6559808,
-          "lon": -48.6878304
+          "referencia": "0.85 km de BENDINI - OPERADOR LOGÍSTICO - PENHA/SC",
+          "data_hora_posicao": "15/12/2026 23:13:36",
+          "lat": -26.8081552,
+          "lon": -48.6816
         },
-        "distancia_km": 26.0,
+        "distancia_km": 9.7,
         "proximo": true
       },
       {
@@ -33,12 +33,12 @@
         "frete_rs": 12907.93,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.35 km de POSTO SÃO LEOPOLDO 65 - JUQUITIBA/SP",
-          "data_hora_posicao": "15/12/2026 22:57:57",
-          "lat": -23.9339983333333,
-          "lon": -47.0136916666667
+          "referencia": "1.8 km de AUTO POSTO FEDERAL - JUQUITIBA/SP",
+          "data_hora_posicao": "15/12/2026 23:11:57",
+          "lat": -23.9998916666667,
+          "lon": -47.15059
         },
-        "distancia_km": 370.5,
+        "distancia_km": 357.7,
         "proximo": false
       },
       {
@@ -53,12 +53,12 @@
         "frete_rs": 1121.87,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.62 km de POSTO FERRARI - ASCURRA/SC",
-          "data_hora_posicao": "15/12/2026 22:59:27",
-          "lat": -26.970528,
-          "lon": -49.3672128
+          "referencia": "1.08 km de WANKE S/A - MATRIZ - INDAIAL/SC",
+          "data_hora_posicao": "15/12/2026 23:14:05",
+          "lat": -26.9038528,
+          "lon": -49.270416
         },
-        "distancia_km": 64.7,
+        "distancia_km": 54.5,
         "proximo": false
       }
     ],
@@ -94,12 +94,47 @@
         "frete_rs": 4119.85,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.83 km de AUTO POSTO AVIZ - BARRA VELHA/SC",
-          "data_hora_posicao": "15/12/2026 22:59:21",
-          "lat": -26.6559808,
-          "lon": -48.6878304
+          "referencia": "0.85 km de BENDINI - OPERADOR LOGÍSTICO - PENHA/SC",
+          "data_hora_posicao": "15/12/2026 23:13:36",
+          "lat": -26.8081552,
+          "lon": -48.6816
         },
-        "distancia_km": 113.3,
+        "distancia_km": 105.6,
+        "proximo": false
+      },
+      {
+        "manif": "GRU076020-0",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "DCU9H14",
+        "motorista": "ADALBERTO KICH",
+        "peso_real_kg": 7906.52,
+        "frete_rs": 14061.92,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
+      },
+      {
+        "manif": "GRU076021-8",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "RXT0A19",
+        "motorista": "VINICIO EWALD",
+        "peso_real_kg": 15583.66,
+        "frete_rs": 17716.12,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "0.03 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "15/12/2026 23:13:04",
+          "lat": -23.470415,
+          "lon": -46.4623183333333
+        },
+        "distancia_km": 524.5,
         "proximo": false
       },
       {
@@ -115,7 +150,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "15/12/2026 22:58:31",
+          "data_hora_posicao": "15/12/2026 23:12:31",
           "lat": -29.98344,
           "lon": -51.1870112
         },
@@ -135,7 +170,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "15/12/2026 22:58:31",
+          "data_hora_posicao": "15/12/2026 23:12:31",
           "lat": -29.98344,
           "lon": -51.1870112
         },
@@ -148,6 +183,11 @@
         "peso_kg": 3835.07,
         "frete_rs": 4119.85,
         "qtde": 1
+      },
+      "Guarulhos": {
+        "peso_kg": 23490.18,
+        "frete_rs": 31778.04,
+        "qtde": 2
       },
       "Porto Alegre": {
         "peso_kg": 6704.64,
@@ -170,12 +210,12 @@
         "frete_rs": 10431.36,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "1.85 km de B&B AUTO SOCORRO E MECANICA - CAMPINA GRANDE DO SUL/PR",
-          "data_hora_posicao": "15/12/2026 22:55:50",
-          "lat": -25.0489344,
-          "lon": -48.5480384
+          "referencia": "0.42 km de POSTO GIOVANELA - BARRA DO TURVO/SP",
+          "data_hora_posicao": "15/12/2026 23:08:23",
+          "lat": -24.98496,
+          "lon": -48.5051392
         },
-        "distancia_km": 274.8,
+        "distancia_km": 267.0,
         "proximo": false
       },
       {
@@ -191,7 +231,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "15/12/2026 22:57:58",
+          "data_hora_posicao": "15/12/2026 23:13:58",
           "lat": -26.8874368,
           "lon": -48.7212608
         },
@@ -211,7 +251,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "15/12/2026 22:57:58",
+          "data_hora_posicao": "15/12/2026 23:13:58",
           "lat": -26.8874368,
           "lon": -48.7212608
         },
@@ -231,7 +271,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "15/12/2026 22:57:58",
+          "data_hora_posicao": "15/12/2026 23:13:58",
           "lat": -26.8874368,
           "lon": -48.7212608
         },
@@ -250,12 +290,12 @@
         "frete_rs": 16355.91,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.59 km de BASE OPERACIONAL DA AUTOPISTA LITORAL SUL (BASE 05) - ARAQUARI/SC",
-          "data_hora_posicao": "15/12/2026 22:59:04",
-          "lat": -26.5857216,
-          "lon": -48.7217408
+          "referencia": "0.03 km de POSTO RUSSI ARAQUARI - ARAQUARI/SC",
+          "data_hora_posicao": "15/12/2026 23:12:50",
+          "lat": -26.5540592,
+          "lon": -48.7196544
         },
-        "distancia_km": 414.5,
+        "distancia_km": 411.4,
         "proximo": false
       },
       {
@@ -270,12 +310,12 @@
         "frete_rs": 375.29,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.59 km de BASE OPERACIONAL DA AUTOPISTA LITORAL SUL (BASE 05) - ARAQUARI/SC",
-          "data_hora_posicao": "15/12/2026 22:59:04",
-          "lat": -26.5857216,
-          "lon": -48.7217408
+          "referencia": "0.03 km de POSTO RUSSI ARAQUARI - ARAQUARI/SC",
+          "data_hora_posicao": "15/12/2026 23:12:50",
+          "lat": -26.5540592,
+          "lon": -48.7196544
         },
-        "distancia_km": 414.5,
+        "distancia_km": 411.4,
         "proximo": false
       },
       {
@@ -290,12 +330,12 @@
         "frete_rs": 11751.43,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.59 km de BASE OPERACIONAL DA AUTOPISTA LITORAL SUL (BASE 05) - ARAQUARI/SC",
-          "data_hora_posicao": "15/12/2026 22:59:04",
-          "lat": -26.5857216,
-          "lon": -48.7217408
+          "referencia": "0.03 km de POSTO RUSSI ARAQUARI - ARAQUARI/SC",
+          "data_hora_posicao": "15/12/2026 23:12:50",
+          "lat": -26.5540592,
+          "lon": -48.7196544
         },
-        "distancia_km": 414.5,
+        "distancia_km": 411.4,
         "proximo": false
       },
       {
@@ -311,7 +351,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.1 km de POSTO TIO ZICO VI - SAO JOSE DOS PINHAIS/PR",
-          "data_hora_posicao": "15/12/2026 22:59:37",
+          "data_hora_posicao": "15/12/2026 23:13:14",
           "lat": -25.6591136,
           "lon": -49.1551168
         },
@@ -331,7 +371,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.1 km de POSTO TIO ZICO VI - SAO JOSE DOS PINHAIS/PR",
-          "data_hora_posicao": "15/12/2026 22:59:37",
+          "data_hora_posicao": "15/12/2026 23:13:14",
           "lat": -25.6591136,
           "lon": -49.1551168
         },
@@ -407,6 +447,62 @@
       }
     }
   },
+  "CTB": {
+    "veiculos": [
+      {
+        "manif": "GRU076017-0",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "CTB",
+        "dest_city": "CURITIBA/PR",
+        "placa": "TQM0A99",
+        "motorista": "SAMUEL RAMOS DO NASCIMENTO",
+        "peso_real_kg": 11585.77,
+        "frete_rs": 10840.55,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "0.08 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "15/12/2026 23:13:14",
+          "lat": -23.4709936,
+          "lon": -46.4614176
+        },
+        "distancia_km": 366.8,
+        "proximo": false
+      },
+      {
+        "manif": "RSL045035-9",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "CTB",
+        "dest_city": "CURITIBA/PR",
+        "placa": "RYD5B26",
+        "motorista": "CELIO PEREIRA",
+        "peso_real_kg": 11195.78,
+        "frete_rs": 5357.92,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "1.08 km de WANKE S/A - MATRIZ - INDAIAL/SC",
+          "data_hora_posicao": "15/12/2026 23:14:05",
+          "lat": -26.9038528,
+          "lon": -49.270416
+        },
+        "distancia_km": 153.0,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Guarulhos": {
+        "peso_kg": 11585.77,
+        "frete_rs": 10840.55,
+        "qtde": 1
+      },
+      "Rio do Sul": {
+        "peso_kg": 11195.78,
+        "frete_rs": 5357.92,
+        "qtde": 1
+      }
+    }
+  },
   "LGS": {
     "veiculos": [
       {
@@ -422,7 +518,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "15/12/2026 22:58:31",
+          "data_hora_posicao": "15/12/2026 23:12:31",
           "lat": -29.98344,
           "lon": -51.1870112
         },
@@ -453,7 +549,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "15/12/2026 22:57:56",
+          "data_hora_posicao": "15/12/2026 23:13:56",
           "lat": -29.983456,
           "lon": -51.1866048
         },
@@ -465,37 +561,6 @@
       "Rio do Sul": {
         "peso_kg": 2772.05,
         "frete_rs": 2832.85,
-        "qtde": 1
-      }
-    }
-  },
-  "CTB": {
-    "veiculos": [
-      {
-        "manif": "RSL045035-9",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "CTB",
-        "dest_city": "CURITIBA/PR",
-        "placa": "RYD5B26",
-        "motorista": "CELIO PEREIRA",
-        "peso_real_kg": 11195.78,
-        "frete_rs": 5357.92,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.62 km de POSTO FERRARI - ASCURRA/SC",
-          "data_hora_posicao": "15/12/2026 22:59:27",
-          "lat": -26.970528,
-          "lon": -49.3672128
-        },
-        "distancia_km": 160.6,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Rio do Sul": {
-        "peso_kg": 11195.78,
-        "frete_rs": 5357.92,
         "qtde": 1
       }
     }
@@ -514,10 +579,10 @@
         "frete_rs": 78.09,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.62 km de POSTO FERRARI - ASCURRA/SC",
-          "data_hora_posicao": "15/12/2026 22:59:27",
-          "lat": -26.970528,
-          "lon": -49.3672128
+          "referencia": "1.08 km de WANKE S/A - MATRIZ - INDAIAL/SC",
+          "data_hora_posicao": "15/12/2026 23:14:05",
+          "lat": -26.9038528,
+          "lon": -49.270416
         },
         "distancia_km": null,
         "proximo": false
@@ -531,5 +596,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-15T23:02:32"
+  "_gerado_em": "2026-12-15T23:17:44"
 }
