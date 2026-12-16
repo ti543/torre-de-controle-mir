@@ -1,145 +1,4 @@
 {
-  "RSL": {
-    "veiculos": [
-      {
-        "manif": "CTB013810-0",
-        "origin_unit": "CTB",
-        "origin_city": "CURITIBA/PR",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "UMG2D54",
-        "motorista": "DANIEL DE LIMA EUFRAZIO",
-        "peso_real_kg": 3835.07,
-        "frete_rs": 4119.85,
-        "grupo_origem": "Curitiba",
-        "posicao_raster": {
-          "referencia": "0.02 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "16/12/2026 07:27:21",
-          "lat": -27.2059616,
-          "lon": -49.6493184
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "GRU076020-0",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "DCU9H14",
-        "motorista": "ADALBERTO KICH",
-        "peso_real_kg": 7906.52,
-        "frete_rs": 14061.92,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "GRU076021-8",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "RXT0A19",
-        "motorista": "VINICIO EWALD",
-        "peso_real_kg": 15583.66,
-        "frete_rs": 17716.12,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.1 km de TRANS LOVATO - SAO JOSE DOS PINHAIS/PR",
-          "data_hora_posicao": "16/12/2026 07:27:50",
-          "lat": -25.5166416666667,
-          "lon": -49.13191
-        },
-        "distancia_km": 194.8,
-        "proximo": false
-      },
-      {
-        "manif": "ITJ024458-9",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "UMG2D54",
-        "motorista": "DANIEL DE LIMA EUFRAZIO",
-        "peso_real_kg": 996.17,
-        "frete_rs": 1383.35,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.02 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "16/12/2026 07:27:21",
-          "lat": -27.2059616,
-          "lon": -49.6493184
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "POA016407-1",
-        "origin_unit": "POA",
-        "origin_city": "PORTO ALEGRE/RS",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "TPV8F30",
-        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
-        "peso_real_kg": 6696.64,
-        "frete_rs": 8096.12,
-        "grupo_origem": "Porto Alegre",
-        "posicao_raster": {
-          "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "16/12/2026 07:28:31",
-          "lat": -29.146384,
-          "lon": -51.1648448
-        },
-        "distancia_km": 261.9,
-        "proximo": false
-      },
-      {
-        "manif": "POA016408-9",
-        "origin_unit": "POA",
-        "origin_city": "PORTO ALEGRE/RS",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "TPV8F30",
-        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
-        "peso_real_kg": 8.0,
-        "frete_rs": 160.33,
-        "grupo_origem": "Porto Alegre",
-        "posicao_raster": {
-          "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "16/12/2026 07:28:31",
-          "lat": -29.146384,
-          "lon": -51.1648448
-        },
-        "distancia_km": 261.9,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Curitiba": {
-        "peso_kg": 3835.07,
-        "frete_rs": 4119.85,
-        "qtde": 1
-      },
-      "Guarulhos": {
-        "peso_kg": 23490.18,
-        "frete_rs": 31778.04,
-        "qtde": 2
-      },
-      "Itajaí": {
-        "peso_kg": 996.17,
-        "frete_rs": 1383.35,
-        "qtde": 1
-      },
-      "Porto Alegre": {
-        "peso_kg": 6704.64,
-        "frete_rs": 8256.45,
-        "qtde": 2
-      }
-    }
-  },
   "GRU": {
     "veiculos": [
       {
@@ -154,12 +13,12 @@
         "frete_rs": 10431.36,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.89 km de 8º BATALHÃO DA POLÍCIA MILITAR - ITAPECERICA DA SERRA/SP",
-          "data_hora_posicao": "16/12/2026 07:27:50",
-          "lat": -23.7497408,
-          "lon": -46.805632
+          "referencia": "4.52 km de BASE SAU 02 - SERVIÇO DE AJUDA AO USUÁRIO SPMAR - SAO BERNARDO DO CAMPO/SP",
+          "data_hora_posicao": "16/12/2026 07:43:50",
+          "lat": -23.7916416,
+          "lon": -46.6547936
         },
-        "distancia_km": 46.8,
+        "distancia_km": 40.7,
         "proximo": false
       },
       {
@@ -175,7 +34,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.95 km de RESTAURANTE E LANCHONETE BANDEIRA - CAMPINA GRANDE DO SUL/PR",
-          "data_hora_posicao": "16/12/2026 07:27:58",
+          "data_hora_posicao": "16/12/2026 07:43:58",
           "lat": -25.0947072,
           "lon": -48.6514048
         },
@@ -195,7 +54,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.95 km de RESTAURANTE E LANCHONETE BANDEIRA - CAMPINA GRANDE DO SUL/PR",
-          "data_hora_posicao": "16/12/2026 07:27:58",
+          "data_hora_posicao": "16/12/2026 07:43:58",
           "lat": -25.0947072,
           "lon": -48.6514048
         },
@@ -215,7 +74,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.95 km de RESTAURANTE E LANCHONETE BANDEIRA - CAMPINA GRANDE DO SUL/PR",
-          "data_hora_posicao": "16/12/2026 07:27:58",
+          "data_hora_posicao": "16/12/2026 07:43:58",
           "lat": -25.0947072,
           "lon": -48.6514048
         },
@@ -235,7 +94,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "1.43 km de B&B AUTO SOCORRO E MECANICA - CAMPINA GRANDE DO SUL/PR",
-          "data_hora_posicao": "16/12/2026 07:21:13",
+          "data_hora_posicao": "16/12/2026 07:41:13",
           "lat": -25.0522112,
           "lon": -48.5504768
         },
@@ -255,7 +114,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "1.43 km de B&B AUTO SOCORRO E MECANICA - CAMPINA GRANDE DO SUL/PR",
-          "data_hora_posicao": "16/12/2026 07:21:13",
+          "data_hora_posicao": "16/12/2026 07:41:13",
           "lat": -25.0522112,
           "lon": -48.5504768
         },
@@ -290,7 +149,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "1.43 km de B&B AUTO SOCORRO E MECANICA - CAMPINA GRANDE DO SUL/PR",
-          "data_hora_posicao": "16/12/2026 07:21:13",
+          "data_hora_posicao": "16/12/2026 07:41:13",
           "lat": -25.0522112,
           "lon": -48.5504768
         },
@@ -309,12 +168,12 @@
         "frete_rs": 877.83,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "2.87 km de RESTAURANTE GRAAL JAPONÊS - MIRACATU/SP",
-          "data_hora_posicao": "16/12/2026 07:29:14",
-          "lat": -24.0633264,
-          "lon": -47.2327168
+          "referencia": "0.73 km de AUTO POSTO FEDERAL - JUQUITIBA/SP",
+          "data_hora_posicao": "16/12/2026 07:43:51",
+          "lat": -23.99052,
+          "lon": -47.148048
         },
-        "distancia_km": 102.4,
+        "distancia_km": 90.6,
         "proximo": false
       },
       {
@@ -329,12 +188,12 @@
         "frete_rs": 16631.12,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "2.87 km de RESTAURANTE GRAAL JAPONÊS - MIRACATU/SP",
-          "data_hora_posicao": "16/12/2026 07:29:14",
-          "lat": -24.0633264,
-          "lon": -47.2327168
+          "referencia": "0.73 km de AUTO POSTO FEDERAL - JUQUITIBA/SP",
+          "data_hora_posicao": "16/12/2026 07:43:51",
+          "lat": -23.99052,
+          "lon": -47.148048
         },
-        "distancia_km": 102.4,
+        "distancia_km": 90.6,
         "proximo": false
       },
       {
@@ -420,12 +279,12 @@
         "frete_rs": 12907.93,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.91 km de FORTLEV - ARAQUARI/SC",
-          "data_hora_posicao": "16/12/2026 07:27:50",
-          "lat": -26.47467,
-          "lon": -48.7418116666667
+          "referencia": "0.01 km de POSTO RUSSI ARAQUARI - ARAQUARI/SC",
+          "data_hora_posicao": "16/12/2026 07:43:20",
+          "lat": -26.5538733333333,
+          "lon": -48.71987
         },
-        "distancia_km": 45.9,
+        "distancia_km": 37.1,
         "proximo": false
       },
       {
@@ -466,10 +325,10 @@
         "frete_rs": 10840.55,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.05 km de FILIAL MIRIN - CURITIBA/PR",
-          "data_hora_posicao": "16/12/2026 07:29:14",
-          "lat": -25.5275936,
-          "lon": -49.2954048
+          "referencia": "0.02 km de FILIAL MIRIN - CURITIBA/PR",
+          "data_hora_posicao": "16/12/2026 07:43:14",
+          "lat": -25.5278496,
+          "lon": -49.295504
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -480,6 +339,97 @@
         "peso_kg": 11585.77,
         "frete_rs": 10840.55,
         "qtde": 1
+      }
+    }
+  },
+  "RSL": {
+    "veiculos": [
+      {
+        "manif": "GRU076020-0",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "DCU9H14",
+        "motorista": "ADALBERTO KICH",
+        "peso_real_kg": 7906.52,
+        "frete_rs": 14061.92,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
+      },
+      {
+        "manif": "GRU076021-8",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "RXT0A19",
+        "motorista": "VINICIO EWALD",
+        "peso_real_kg": 15583.66,
+        "frete_rs": 17716.12,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "0.26 km de MECÂNICA SUL DIESEL - CURITIBA/PR",
+          "data_hora_posicao": "16/12/2026 07:42:52",
+          "lat": -25.5604016666667,
+          "lon": -49.2641733333333
+        },
+        "distancia_km": 187.0,
+        "proximo": false
+      },
+      {
+        "manif": "POA016407-1",
+        "origin_unit": "POA",
+        "origin_city": "PORTO ALEGRE/RS",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "TPV8F30",
+        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
+        "peso_real_kg": 6696.64,
+        "frete_rs": 8096.12,
+        "grupo_origem": "Porto Alegre",
+        "posicao_raster": {
+          "referencia": "0 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "16/12/2026 07:42:31",
+          "lat": -29.1462944,
+          "lon": -51.1648544
+        },
+        "distancia_km": 261.9,
+        "proximo": false
+      },
+      {
+        "manif": "POA016408-9",
+        "origin_unit": "POA",
+        "origin_city": "PORTO ALEGRE/RS",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "TPV8F30",
+        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
+        "peso_real_kg": 8.0,
+        "frete_rs": 160.33,
+        "grupo_origem": "Porto Alegre",
+        "posicao_raster": {
+          "referencia": "0 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "16/12/2026 07:42:31",
+          "lat": -29.1462944,
+          "lon": -51.1648544
+        },
+        "distancia_km": 261.9,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Guarulhos": {
+        "peso_kg": 23490.18,
+        "frete_rs": 31778.04,
+        "qtde": 2
+      },
+      "Porto Alegre": {
+        "peso_kg": 6704.64,
+        "frete_rs": 8256.45,
+        "qtde": 2
       }
     }
   },
@@ -524,7 +474,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.32 km de POSTO IRMÃO DA ESTRADA (SIMON) - ARARANGUA/SC",
-          "data_hora_posicao": "16/12/2026 07:27:25",
+          "data_hora_posicao": "16/12/2026 07:43:19",
           "lat": -28.9753558,
           "lon": -49.5331695
         },
@@ -555,7 +505,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.32 km de POSTO IRMÃO DA ESTRADA (SIMON) - ARARANGUA/SC",
-          "data_hora_posicao": "16/12/2026 07:27:25",
+          "data_hora_posicao": "16/12/2026 07:43:19",
           "lat": -28.9753558,
           "lon": -49.5331695
         },
@@ -585,10 +535,10 @@
         "frete_rs": 315.94,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "16/12/2026 07:28:31",
-          "lat": -29.146384,
-          "lon": -51.1648448
+          "referencia": "0 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "16/12/2026 07:42:31",
+          "lat": -29.1462944,
+          "lon": -51.1648544
         },
         "distancia_km": null,
         "proximo": false
@@ -605,10 +555,10 @@
         "frete_rs": 2466.82,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.33 km de POLÍCIA MILITAR - CORREIA PINTO/SC",
-          "data_hora_posicao": "16/12/2026 07:18:07",
-          "lat": -27.6004351,
-          "lon": -50.355985
+          "referencia": "0.24 km de POSTO PALMEIRAS - LAGES/SC",
+          "data_hora_posicao": "16/12/2026 07:43:31",
+          "lat": -27.818202,
+          "lon": -50.3722236
         },
         "distancia_km": null,
         "proximo": false
@@ -642,7 +592,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "16/12/2026 07:26:01",
+          "data_hora_posicao": "16/12/2026 07:42:01",
           "lat": -29.9834656,
           "lon": -51.1866144
         },
@@ -661,12 +611,12 @@
         "frete_rs": 2950.59,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.33 km de POLÍCIA MILITAR - CORREIA PINTO/SC",
-          "data_hora_posicao": "16/12/2026 07:18:07",
-          "lat": -27.6004351,
-          "lon": -50.355985
+          "referencia": "0.24 km de POSTO PALMEIRAS - LAGES/SC",
+          "data_hora_posicao": "16/12/2026 07:43:31",
+          "lat": -27.818202,
+          "lon": -50.3722236
         },
-        "distancia_km": 277.1,
+        "distancia_km": 253.5,
         "proximo": false
       }
     ],
@@ -693,9 +643,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIN - CURITIBA/PR",
-          "data_hora_posicao": "16/12/2026 07:28:05",
-          "lat": -25.5277312,
-          "lon": -49.2955552
+          "data_hora_posicao": "16/12/2026 07:44:05",
+          "lat": -25.5277136,
+          "lon": -49.2955136
         },
         "distancia_km": null,
         "proximo": false
@@ -723,10 +673,10 @@
         "frete_rs": 2659.93,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.33 km de POLÍCIA MILITAR - CORREIA PINTO/SC",
-          "data_hora_posicao": "16/12/2026 07:18:07",
-          "lat": -27.6004351,
-          "lon": -50.355985
+          "referencia": "0.24 km de POSTO PALMEIRAS - LAGES/SC",
+          "data_hora_posicao": "16/12/2026 07:43:31",
+          "lat": -27.818202,
+          "lon": -50.3722236
         },
         "distancia_km": null,
         "proximo": false
@@ -740,5 +690,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-16T07:32:38"
+  "_gerado_em": "2026-12-16T07:47:34"
 }
