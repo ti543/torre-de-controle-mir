@@ -1,4 +1,85 @@
 {
+  "ITJ": {
+    "veiculos": [
+      {
+        "manif": "BRQ000791-9",
+        "origin_unit": "BRQ",
+        "origin_city": "BRUSQUE/SC",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "RDW1H87",
+        "motorista": "CLOVIS GIRARDI",
+        "peso_real_kg": 6060.74,
+        "frete_rs": 8844.45,
+        "grupo_origem": "Brusque",
+        "posicao_raster": {
+          "referencia": "0.54 km de HOTEL VENEZA - BRUSQUE/SC",
+          "data_hora_posicao": "16/12/2026 20:12:08",
+          "lat": -27.1032456,
+          "lon": -48.9220775
+        },
+        "distancia_km": 31.2,
+        "proximo": false
+      },
+      {
+        "manif": "CTB013817-7",
+        "origin_unit": "CTB",
+        "origin_city": "CURITIBA/PR",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "RYD5B26",
+        "motorista": "CELIO PEREIRA",
+        "peso_real_kg": 3001.94,
+        "frete_rs": 2540.91,
+        "grupo_origem": "Curitiba",
+        "posicao_raster": {
+          "referencia": "0.31 km de MERCADO PARAISO DA SERRA - TIJUCAS DO SUL/PR",
+          "data_hora_posicao": "16/12/2026 20:10:07",
+          "lat": -25.8539888,
+          "lon": -49.0225248
+        },
+        "distancia_km": 118.8,
+        "proximo": false
+      },
+      {
+        "manif": "TUB000435-9",
+        "origin_unit": "TUB",
+        "origin_city": "TUBARAO/SC",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "RDY9A53",
+        "motorista": "ONESIO MARTINS",
+        "peso_real_kg": 6657.0,
+        "frete_rs": 9613.23,
+        "grupo_origem": "TUB",
+        "posicao_raster": {
+          "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "16/12/2026 20:12:03",
+          "lat": -26.8875836,
+          "lon": -48.7207066
+        },
+        "distancia_km": 0.0,
+        "proximo": true
+      }
+    ],
+    "por_origem": {
+      "Brusque": {
+        "peso_kg": 6060.74,
+        "frete_rs": 8844.45,
+        "qtde": 1
+      },
+      "Curitiba": {
+        "peso_kg": 3001.94,
+        "frete_rs": 2540.91,
+        "qtde": 1
+      },
+      "TUB": {
+        "peso_kg": 6657.0,
+        "frete_rs": 9613.23,
+        "qtde": 1
+      }
+    }
+  },
   "GRU": {
     "veiculos": [
       {
@@ -13,12 +94,12 @@
         "frete_rs": 5758.84,
         "grupo_origem": "Campinas",
         "posicao_raster": {
-          "referencia": "0.22 km de THR INDUSTRIA E COMERCIO DE EMBALAGENS LTDA - ITATIBA/SP",
-          "data_hora_posicao": "16/12/2026 19:58:15",
-          "lat": -23.020585,
-          "lon": -46.7541866666667
+          "referencia": "0.2 km de POSTO GRAAL MIRANTE - ATIBAIA/SP",
+          "data_hora_posicao": "16/12/2026 20:04:09",
+          "lat": -23.0375133333333,
+          "lon": -46.690335
         },
-        "distancia_km": 58.2,
+        "distancia_km": 53.5,
         "proximo": false
       },
       {
@@ -33,12 +114,12 @@
         "frete_rs": 3939.78,
         "grupo_origem": "Campinas",
         "posicao_raster": {
-          "referencia": "0.22 km de THR INDUSTRIA E COMERCIO DE EMBALAGENS LTDA - ITATIBA/SP",
-          "data_hora_posicao": "16/12/2026 19:58:15",
-          "lat": -23.020585,
-          "lon": -46.7541866666667
+          "referencia": "0.2 km de POSTO GRAAL MIRANTE - ATIBAIA/SP",
+          "data_hora_posicao": "16/12/2026 20:04:09",
+          "lat": -23.0375133333333,
+          "lon": -46.690335
         },
-        "distancia_km": 58.2,
+        "distancia_km": 53.5,
         "proximo": false
       },
       {
@@ -53,12 +134,12 @@
         "frete_rs": 9622.86,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.22 km de ATACADAO S/A (ATUBA) - CURITIBA/PR",
-          "data_hora_posicao": "16/12/2026 19:57:14",
-          "lat": -25.396648,
-          "lon": -49.2131776
+          "referencia": "0.08 km de POSTO TULIO 03 (CARAGUATÁ) - CAMPINA GRANDE DO SUL/PR",
+          "data_hora_posicao": "16/12/2026 20:13:14",
+          "lat": -25.3283984,
+          "lon": -49.0290912
         },
-        "distancia_km": 351.3,
+        "distancia_km": 332.0,
         "proximo": false
       },
       {
@@ -73,12 +154,12 @@
         "frete_rs": 242.66,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.22 km de ATACADAO S/A (ATUBA) - CURITIBA/PR",
-          "data_hora_posicao": "16/12/2026 19:57:14",
-          "lat": -25.396648,
-          "lon": -49.2131776
+          "referencia": "0.08 km de POSTO TULIO 03 (CARAGUATÁ) - CAMPINA GRANDE DO SUL/PR",
+          "data_hora_posicao": "16/12/2026 20:13:14",
+          "lat": -25.3283984,
+          "lon": -49.0290912
         },
-        "distancia_km": 351.3,
+        "distancia_km": 332.0,
         "proximo": false
       },
       {
@@ -93,12 +174,12 @@
         "frete_rs": 7065.64,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.22 km de POSTO DE SERVIÇOS APOLO & - SAO PAULO/SP",
-          "data_hora_posicao": "16/12/2026 19:57:58",
-          "lat": -23.5237632,
-          "lon": -46.6103328
+          "referencia": "0.12 km de POSTO SINGULAR - SAO PAULO/SP",
+          "data_hora_posicao": "16/12/2026 20:11:58",
+          "lat": -23.5233312,
+          "lon": -46.605536
         },
-        "distancia_km": 16.2,
+        "distancia_km": 15.7,
         "proximo": true
       },
       {
@@ -113,12 +194,12 @@
         "frete_rs": 12591.82,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.22 km de POSTO DE SERVIÇOS APOLO & - SAO PAULO/SP",
-          "data_hora_posicao": "16/12/2026 19:57:58",
-          "lat": -23.5237632,
-          "lon": -46.6103328
+          "referencia": "0.12 km de POSTO SINGULAR - SAO PAULO/SP",
+          "data_hora_posicao": "16/12/2026 20:11:58",
+          "lat": -23.5233312,
+          "lon": -46.605536
         },
-        "distancia_km": 16.2,
+        "distancia_km": 15.7,
         "proximo": true
       },
       {
@@ -133,12 +214,12 @@
         "frete_rs": 153.14,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.22 km de POSTO DE SERVIÇOS APOLO & - SAO PAULO/SP",
-          "data_hora_posicao": "16/12/2026 19:57:58",
-          "lat": -23.5237632,
-          "lon": -46.6103328
+          "referencia": "0.12 km de POSTO SINGULAR - SAO PAULO/SP",
+          "data_hora_posicao": "16/12/2026 20:11:58",
+          "lat": -23.5233312,
+          "lon": -46.605536
         },
-        "distancia_km": 16.2,
+        "distancia_km": 15.7,
         "proximo": true
       },
       {
@@ -154,9 +235,9 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.02 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "16/12/2026 19:58:50",
-          "lat": -23.4706848,
-          "lon": -46.462336
+          "data_hora_posicao": "16/12/2026 20:12:50",
+          "lat": -23.4707248,
+          "lon": -46.4622656
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -174,9 +255,9 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.02 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "16/12/2026 19:58:50",
-          "lat": -23.4706848,
-          "lon": -46.462336
+          "data_hora_posicao": "16/12/2026 20:12:50",
+          "lat": -23.4707248,
+          "lon": -46.4622656
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -194,9 +275,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.02 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "16/12/2026 19:58:50",
-          "lat": -23.4706848,
-          "lon": -46.462336
+          "data_hora_posicao": "16/12/2026 20:12:50",
+          "lat": -23.4707248,
+          "lon": -46.4622656
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -213,12 +294,12 @@
         "frete_rs": 17536.7,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.23 km de MEVEPI - CONCESSIONARIA SCANIA - BALNEARIO PICARRAS/SC",
-          "data_hora_posicao": "16/12/2026 19:58:10",
-          "lat": -26.7601888,
-          "lon": -48.6870272
+          "referencia": "0.13 km de PATIO TR EMANUEL TRANSPORTES LTDA - BARRA VELHA/SC",
+          "data_hora_posicao": "16/12/2026 20:12:10",
+          "lat": -26.6265584,
+          "lon": -48.7103776
         },
-        "distancia_km": 428.9,
+        "distancia_km": 417.6,
         "proximo": false
       }
     ],
@@ -245,62 +326,6 @@
       }
     }
   },
-  "ITJ": {
-    "veiculos": [
-      {
-        "manif": "CTB013817-7",
-        "origin_unit": "CTB",
-        "origin_city": "CURITIBA/PR",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "RYD5B26",
-        "motorista": "CELIO PEREIRA",
-        "peso_real_kg": 3001.94,
-        "frete_rs": 2540.91,
-        "grupo_origem": "Curitiba",
-        "posicao_raster": {
-          "referencia": "2.23 km de POSTO BOGO 02 - TIJUCAS DO SUL/PR",
-          "data_hora_posicao": "16/12/2026 19:58:05",
-          "lat": -25.8068144,
-          "lon": -49.1350784
-        },
-        "distancia_km": 127.0,
-        "proximo": false
-      },
-      {
-        "manif": "TUB000435-9",
-        "origin_unit": "TUB",
-        "origin_city": "TUBARAO/SC",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "RDY9A53",
-        "motorista": "ONESIO MARTINS",
-        "peso_real_kg": 6657.0,
-        "frete_rs": 9613.23,
-        "grupo_origem": "TUB",
-        "posicao_raster": {
-          "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "16/12/2026 19:56:01",
-          "lat": -26.8876348,
-          "lon": -48.7206708
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      }
-    ],
-    "por_origem": {
-      "Curitiba": {
-        "peso_kg": 3001.94,
-        "frete_rs": 2540.91,
-        "qtde": 1
-      },
-      "TUB": {
-        "peso_kg": 6657.0,
-        "frete_rs": 9613.23,
-        "qtde": 1
-      }
-    }
-  },
   "RSL": {
     "veiculos": [
       {
@@ -315,12 +340,12 @@
         "frete_rs": 4723.84,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "2.23 km de POSTO BOGO 02 - TIJUCAS DO SUL/PR",
-          "data_hora_posicao": "16/12/2026 19:58:05",
-          "lat": -25.8068144,
-          "lon": -49.1350784
+          "referencia": "0.31 km de MERCADO PARAISO DA SERRA - TIJUCAS DO SUL/PR",
+          "data_hora_posicao": "16/12/2026 20:10:07",
+          "lat": -25.8539888,
+          "lon": -49.0225248
         },
-        "distancia_km": 163.8,
+        "distancia_km": 162.8,
         "proximo": false
       },
       {
@@ -335,12 +360,12 @@
         "frete_rs": 1119.07,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.35 km de EURODIESEL OFICINA MECÂNICA E AUTO PEÇAS LTDA - SAO LEOPOLDO/RS",
-          "data_hora_posicao": "16/12/2026 19:58:26",
-          "lat": -29.7289664,
-          "lon": -51.1522624
+          "referencia": "2.46 km de MATRIZ UNIDÃO - PORTAO/RS",
+          "data_hora_posicao": "16/12/2026 20:12:26",
+          "lat": -29.6469472,
+          "lon": -51.281536
         },
-        "distancia_km": 316.6,
+        "distancia_km": 314.8,
         "proximo": false
       }
     ],
@@ -371,10 +396,10 @@
         "frete_rs": 232.92,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.35 km de EURODIESEL OFICINA MECÂNICA E AUTO PEÇAS LTDA - SAO LEOPOLDO/RS",
-          "data_hora_posicao": "16/12/2026 19:58:26",
-          "lat": -29.7289664,
-          "lon": -51.1522624
+          "referencia": "2.46 km de MATRIZ UNIDÃO - PORTAO/RS",
+          "data_hora_posicao": "16/12/2026 20:12:26",
+          "lat": -29.6469472,
+          "lon": -51.281536
         },
         "distancia_km": null,
         "proximo": false
@@ -402,10 +427,10 @@
         "frete_rs": 78.09,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "2.23 km de POSTO BOGO 02 - TIJUCAS DO SUL/PR",
-          "data_hora_posicao": "16/12/2026 19:58:05",
-          "lat": -25.8068144,
-          "lon": -49.1350784
+          "referencia": "0.31 km de MERCADO PARAISO DA SERRA - TIJUCAS DO SUL/PR",
+          "data_hora_posicao": "16/12/2026 20:10:07",
+          "lat": -25.8539888,
+          "lon": -49.0225248
         },
         "distancia_km": null,
         "proximo": false
@@ -433,10 +458,10 @@
         "frete_rs": 2950.59,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "16/12/2026 19:58:37",
-          "lat": -29.983393,
-          "lon": -51.1865898
+          "referencia": "0.03 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
+          "data_hora_posicao": "16/12/2026 20:10:41",
+          "lat": -29.9835223,
+          "lon": -51.1866298
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -481,5 +506,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-16T20:02:33"
+  "_gerado_em": "2026-12-16T20:17:30"
 }
