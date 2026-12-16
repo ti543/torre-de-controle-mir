@@ -1,85 +1,4 @@
 {
-  "ITJ": {
-    "veiculos": [
-      {
-        "manif": "CTB013809-6",
-        "origin_unit": "CTB",
-        "origin_city": "CURITIBA/PR",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "UMG2D54",
-        "motorista": "DANIEL DE LIMA EUFRAZIO",
-        "peso_real_kg": 4957.32,
-        "frete_rs": 4226.63,
-        "grupo_origem": "Curitiba",
-        "posicao_raster": {
-          "referencia": "0.85 km de BENDINI - OPERADOR LOGÍSTICO - PENHA/SC",
-          "data_hora_posicao": "15/12/2026 23:13:36",
-          "lat": -26.8081552,
-          "lon": -48.6816
-        },
-        "distancia_km": 9.7,
-        "proximo": true
-      },
-      {
-        "manif": "GRU076016-1",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "RXT2B48",
-        "motorista": "ALEX DO PRADO",
-        "peso_real_kg": 7767.54,
-        "frete_rs": 12907.93,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "1.8 km de AUTO POSTO FEDERAL - JUQUITIBA/SP",
-          "data_hora_posicao": "15/12/2026 23:11:57",
-          "lat": -23.9998916666667,
-          "lon": -47.15059
-        },
-        "distancia_km": 357.7,
-        "proximo": false
-      },
-      {
-        "manif": "RSL045036-7",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "RYD5B26",
-        "motorista": "CELIO PEREIRA",
-        "peso_real_kg": 2380.57,
-        "frete_rs": 1121.87,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "1.08 km de WANKE S/A - MATRIZ - INDAIAL/SC",
-          "data_hora_posicao": "15/12/2026 23:14:05",
-          "lat": -26.9038528,
-          "lon": -49.270416
-        },
-        "distancia_km": 54.5,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Curitiba": {
-        "peso_kg": 4957.32,
-        "frete_rs": 4226.63,
-        "qtde": 1
-      },
-      "Guarulhos": {
-        "peso_kg": 7767.54,
-        "frete_rs": 12907.93,
-        "qtde": 1
-      },
-      "Rio do Sul": {
-        "peso_kg": 2380.57,
-        "frete_rs": 1121.87,
-        "qtde": 1
-      }
-    }
-  },
   "RSL": {
     "veiculos": [
       {
@@ -94,12 +13,12 @@
         "frete_rs": 4119.85,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.85 km de BENDINI - OPERADOR LOGÍSTICO - PENHA/SC",
-          "data_hora_posicao": "15/12/2026 23:13:36",
-          "lat": -26.8081552,
-          "lon": -48.6816
+          "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "15/12/2026 23:29:21",
+          "lat": -26.8874368,
+          "lon": -48.7211808
         },
-        "distancia_km": 105.6,
+        "distancia_km": 98.5,
         "proximo": false
       },
       {
@@ -129,10 +48,10 @@
         "frete_rs": 17716.12,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.03 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "15/12/2026 23:13:04",
-          "lat": -23.470415,
-          "lon": -46.4623183333333
+          "referencia": "0.02 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "15/12/2026 23:29:05",
+          "lat": -23.470505,
+          "lon": -46.4620266666667
         },
         "distancia_km": 524.5,
         "proximo": false
@@ -150,7 +69,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "15/12/2026 23:12:31",
+          "data_hora_posicao": "15/12/2026 23:28:31",
           "lat": -29.98344,
           "lon": -51.1870112
         },
@@ -170,7 +89,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "15/12/2026 23:12:31",
+          "data_hora_posicao": "15/12/2026 23:28:31",
           "lat": -29.98344,
           "lon": -51.1870112
         },
@@ -210,12 +129,12 @@
         "frete_rs": 10431.36,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.42 km de POSTO GIOVANELA - BARRA DO TURVO/SP",
-          "data_hora_posicao": "15/12/2026 23:08:23",
-          "lat": -24.98496,
-          "lon": -48.5051392
+          "referencia": "2.97 km de PEDAGIO BARRA DO TURVO - BARRA DO TURVO/SP",
+          "data_hora_posicao": "15/12/2026 23:28:23",
+          "lat": -24.9692672,
+          "lon": -48.3830528
         },
-        "distancia_km": 267.0,
+        "distancia_km": 256.3,
         "proximo": false
       },
       {
@@ -231,7 +150,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "15/12/2026 23:13:58",
+          "data_hora_posicao": "15/12/2026 23:27:58",
           "lat": -26.8874368,
           "lon": -48.7212608
         },
@@ -251,7 +170,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "15/12/2026 23:13:58",
+          "data_hora_posicao": "15/12/2026 23:27:58",
           "lat": -26.8874368,
           "lon": -48.7212608
         },
@@ -271,7 +190,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "15/12/2026 23:13:58",
+          "data_hora_posicao": "15/12/2026 23:27:58",
           "lat": -26.8874368,
           "lon": -48.7212608
         },
@@ -291,7 +210,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.03 km de POSTO RUSSI ARAQUARI - ARAQUARI/SC",
-          "data_hora_posicao": "15/12/2026 23:12:50",
+          "data_hora_posicao": "15/12/2026 23:28:50",
           "lat": -26.5540592,
           "lon": -48.7196544
         },
@@ -311,7 +230,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.03 km de POSTO RUSSI ARAQUARI - ARAQUARI/SC",
-          "data_hora_posicao": "15/12/2026 23:12:50",
+          "data_hora_posicao": "15/12/2026 23:28:50",
           "lat": -26.5540592,
           "lon": -48.7196544
         },
@@ -331,7 +250,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.03 km de POSTO RUSSI ARAQUARI - ARAQUARI/SC",
-          "data_hora_posicao": "15/12/2026 23:12:50",
+          "data_hora_posicao": "15/12/2026 23:28:50",
           "lat": -26.5540592,
           "lon": -48.7196544
         },
@@ -351,11 +270,11 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.1 km de POSTO TIO ZICO VI - SAO JOSE DOS PINHAIS/PR",
-          "data_hora_posicao": "15/12/2026 23:13:14",
-          "lat": -25.6591136,
-          "lon": -49.1551168
+          "data_hora_posicao": "15/12/2026 23:29:14",
+          "lat": -25.6575296,
+          "lon": -49.1556928
         },
-        "distancia_km": 365.2,
+        "distancia_km": 365.1,
         "proximo": false
       },
       {
@@ -371,11 +290,11 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.1 km de POSTO TIO ZICO VI - SAO JOSE DOS PINHAIS/PR",
-          "data_hora_posicao": "15/12/2026 23:13:14",
-          "lat": -25.6591136,
-          "lon": -49.1551168
+          "data_hora_posicao": "15/12/2026 23:29:14",
+          "lat": -25.6575296,
+          "lon": -49.1556928
         },
-        "distancia_km": 365.2,
+        "distancia_km": 365.1,
         "proximo": false
       },
       {
@@ -447,6 +366,62 @@
       }
     }
   },
+  "ITJ": {
+    "veiculos": [
+      {
+        "manif": "GRU076016-1",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "RXT2B48",
+        "motorista": "ALEX DO PRADO",
+        "peso_real_kg": 7767.54,
+        "frete_rs": 12907.93,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "0.92 km de RESTAURANTE GRAAL JAPONÊS - MIRACATU/SP",
+          "data_hora_posicao": "15/12/2026 23:19:14",
+          "lat": -24.0490083333333,
+          "lon": -47.1993166666667
+        },
+        "distancia_km": 350.6,
+        "proximo": false
+      },
+      {
+        "manif": "RSL045036-7",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "RYD5B26",
+        "motorista": "CELIO PEREIRA",
+        "peso_real_kg": 2380.57,
+        "frete_rs": 1121.87,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.45 km de COMERCIAL GERDAU LTDA - BLUMENAU/SC",
+          "data_hora_posicao": "15/12/2026 23:28:50",
+          "lat": -26.8736416,
+          "lon": -49.1139232
+        },
+        "distancia_km": 39.0,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Guarulhos": {
+        "peso_kg": 7767.54,
+        "frete_rs": 12907.93,
+        "qtde": 1
+      },
+      "Rio do Sul": {
+        "peso_kg": 2380.57,
+        "frete_rs": 1121.87,
+        "qtde": 1
+      }
+    }
+  },
   "CTB": {
     "veiculos": [
       {
@@ -461,12 +436,12 @@
         "frete_rs": 10840.55,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.08 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "15/12/2026 23:13:14",
-          "lat": -23.4709936,
-          "lon": -46.4614176
+          "referencia": "0.03 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "15/12/2026 23:29:14",
+          "lat": -23.4708832,
+          "lon": -46.462112
         },
-        "distancia_km": 366.8,
+        "distancia_km": 366.7,
         "proximo": false
       },
       {
@@ -481,12 +456,12 @@
         "frete_rs": 5357.92,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.08 km de WANKE S/A - MATRIZ - INDAIAL/SC",
-          "data_hora_posicao": "15/12/2026 23:14:05",
-          "lat": -26.9038528,
-          "lon": -49.270416
+          "referencia": "0.45 km de COMERCIAL GERDAU LTDA - BLUMENAU/SC",
+          "data_hora_posicao": "15/12/2026 23:28:50",
+          "lat": -26.8736416,
+          "lon": -49.1139232
         },
-        "distancia_km": 153.0,
+        "distancia_km": 150.8,
         "proximo": false
       }
     ],
@@ -518,7 +493,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "15/12/2026 23:12:31",
+          "data_hora_posicao": "15/12/2026 23:28:31",
           "lat": -29.98344,
           "lon": -51.1870112
         },
@@ -549,7 +524,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "15/12/2026 23:13:56",
+          "data_hora_posicao": "15/12/2026 23:27:56",
           "lat": -29.983456,
           "lon": -51.1866048
         },
@@ -579,10 +554,10 @@
         "frete_rs": 78.09,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.08 km de WANKE S/A - MATRIZ - INDAIAL/SC",
-          "data_hora_posicao": "15/12/2026 23:14:05",
-          "lat": -26.9038528,
-          "lon": -49.270416
+          "referencia": "0.45 km de COMERCIAL GERDAU LTDA - BLUMENAU/SC",
+          "data_hora_posicao": "15/12/2026 23:28:50",
+          "lat": -26.8736416,
+          "lon": -49.1139232
         },
         "distancia_km": null,
         "proximo": false
@@ -596,5 +571,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-15T23:17:44"
+  "_gerado_em": "2026-12-15T23:32:34"
 }
