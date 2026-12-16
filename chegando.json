@@ -1,270 +1,4 @@
 {
-  "GRU": {
-    "veiculos": [
-      {
-        "manif": "CTB013811-8",
-        "origin_unit": "CTB",
-        "origin_city": "CURITIBA/PR",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "TQM0A22",
-        "motorista": "DANIEL QUINA",
-        "peso_real_kg": 9364.68,
-        "frete_rs": 10431.36,
-        "grupo_origem": "Curitiba",
-        "posicao_raster": {
-          "referencia": "0.02 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "16/12/2026 12:57:50",
-          "lat": -23.4705088,
-          "lon": -46.462064
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "ITJ024450-3",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "TQB5B04",
-        "motorista": "FABIANO FISCHER",
-        "peso_real_kg": 6760.8,
-        "frete_rs": 7065.64,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.57 km de POSTO DOM PEDRO MIRACATU SUL REDE PELANDA - MIRACATU/SP",
-          "data_hora_posicao": "16/12/2026 12:57:58",
-          "lat": -24.2653312,
-          "lon": -47.3877792
-        },
-        "distancia_km": 129.1,
-        "proximo": false
-      },
-      {
-        "manif": "ITJ024451-1",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "TQB5B04",
-        "motorista": "FABIANO FISCHER",
-        "peso_real_kg": 9843.02,
-        "frete_rs": 12591.82,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.57 km de POSTO DOM PEDRO MIRACATU SUL REDE PELANDA - MIRACATU/SP",
-          "data_hora_posicao": "16/12/2026 12:57:58",
-          "lat": -24.2653312,
-          "lon": -47.3877792
-        },
-        "distancia_km": 129.1,
-        "proximo": false
-      },
-      {
-        "manif": "ITJ024452-0",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "TQB5B04",
-        "motorista": "FABIANO FISCHER",
-        "peso_real_kg": 2106.49,
-        "frete_rs": 153.14,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.57 km de POSTO DOM PEDRO MIRACATU SUL REDE PELANDA - MIRACATU/SP",
-          "data_hora_posicao": "16/12/2026 12:57:58",
-          "lat": -24.2653312,
-          "lon": -47.3877792
-        },
-        "distancia_km": 129.1,
-        "proximo": false
-      },
-      {
-        "manif": "ITJ024456-2",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "SXS3A23",
-        "motorista": "NILSON PORTO",
-        "peso_real_kg": 11056.54,
-        "frete_rs": 16355.91,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.89 km de TSG- TRANSPORTES SILVEIRA GOMES LTDA - ITAPECERICA DA SERRA/SP",
-          "data_hora_posicao": "16/12/2026 12:58:50",
-          "lat": -23.7382128,
-          "lon": -46.8967328
-        },
-        "distancia_km": 53.3,
-        "proximo": false
-      },
-      {
-        "manif": "ITJ024457-1",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "SXS3A23",
-        "motorista": "NILSON PORTO",
-        "peso_real_kg": 119.2,
-        "frete_rs": 375.29,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.89 km de TSG- TRANSPORTES SILVEIRA GOMES LTDA - ITAPECERICA DA SERRA/SP",
-          "data_hora_posicao": "16/12/2026 12:58:50",
-          "lat": -23.7382128,
-          "lon": -46.8967328
-        },
-        "distancia_km": 53.3,
-        "proximo": false
-      },
-      {
-        "manif": "ITJ024459-7",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "FTN2J59",
-        "motorista": "JONATHAN PEREIRA MORBACH",
-        "peso_real_kg": 5667.28,
-        "frete_rs": 10558.67,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "RSL045029-4",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "SXS3A23",
-        "motorista": "NILSON PORTO",
-        "peso_real_kg": 17328.12,
-        "frete_rs": 11751.43,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.89 km de TSG- TRANSPORTES SILVEIRA GOMES LTDA - ITAPECERICA DA SERRA/SP",
-          "data_hora_posicao": "16/12/2026 12:58:50",
-          "lat": -23.7382128,
-          "lon": -46.8967328
-        },
-        "distancia_km": 53.3,
-        "proximo": false
-      },
-      {
-        "manif": "RSL045031-6",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "TPJ0A49",
-        "motorista": "EDMILSON MAGERANT DA SILVA",
-        "peso_real_kg": 513.32,
-        "frete_rs": 877.83,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.01 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "16/12/2026 12:57:14",
-          "lat": -23.4707296,
-          "lon": -46.4621824
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "RSL045032-4",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "TPJ0A49",
-        "motorista": "EDMILSON MAGERANT DA SILVA",
-        "peso_real_kg": 18681.78,
-        "frete_rs": 16631.12,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.01 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "16/12/2026 12:57:14",
-          "lat": -23.4707296,
-          "lon": -46.4621824
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "RSL045040-5",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "FWF0J53",
-        "motorista": "MARINO JOSE ODORIZZI",
-        "peso_real_kg": 10795.9,
-        "frete_rs": 15016.47,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "RSL045041-3",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "FWF0J53",
-        "motorista": "MARINO JOSE ODORIZZI",
-        "peso_real_kg": 17379.7,
-        "frete_rs": 12236.39,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "TBO016722-3",
-        "origin_unit": "TBO",
-        "origin_city": "TIMBO/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "FTN2J59",
-        "motorista": "JONATHAN PEREIRA MORBACH",
-        "peso_real_kg": 14059.0,
-        "frete_rs": 19284.79,
-        "grupo_origem": "Timbó",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Curitiba": {
-        "peso_kg": 9364.68,
-        "frete_rs": 10431.36,
-        "qtde": 1
-      },
-      "Itajaí": {
-        "peso_kg": 35553.33,
-        "frete_rs": 47100.469999999994,
-        "qtde": 6
-      },
-      "Rio do Sul": {
-        "peso_kg": 64698.82000000001,
-        "frete_rs": 56513.24,
-        "qtde": 5
-      },
-      "Timbó": {
-        "peso_kg": 14059.0,
-        "frete_rs": 19284.79,
-        "qtde": 1
-      }
-    }
-  },
   "LGS": {
     "veiculos": [
       {
@@ -279,10 +13,10 @@
         "frete_rs": 349.71,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "16/12/2026 12:58:31",
-          "lat": -27.8238688,
-          "lon": -50.3629088
+          "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
+          "data_hora_posicao": "16/12/2026 13:12:31",
+          "lat": -27.8238144,
+          "lon": -50.3627808
         },
         "distancia_km": null,
         "proximo": false
@@ -299,10 +33,10 @@
         "frete_rs": 315.94,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "16/12/2026 12:58:31",
-          "lat": -27.8238688,
-          "lon": -50.3629088
+          "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
+          "data_hora_posicao": "16/12/2026 13:12:31",
+          "lat": -27.8238144,
+          "lon": -50.3627808
         },
         "distancia_km": null,
         "proximo": false
@@ -335,10 +69,10 @@
         "frete_rs": 8340.8,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "16/12/2026 12:58:31",
-          "lat": -27.8238688,
-          "lon": -50.3629088
+          "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
+          "data_hora_posicao": "16/12/2026 13:12:31",
+          "lat": -27.8238144,
+          "lon": -50.3627808
         },
         "distancia_km": 98.3,
         "proximo": false
@@ -370,13 +104,13 @@
         "frete_rs": 17716.12,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.06 km de RESTAURANTE E LANCHONETE CENTRAL - APIUNA/SC",
-          "data_hora_posicao": "16/12/2026 12:58:58",
-          "lat": -27.034335,
-          "lon": -49.3882366666667
+          "referencia": "1.18 km de RESTAURANTE PARADA BEIJA FLOR - APIUNA/SC",
+          "data_hora_posicao": "16/12/2026 13:12:08",
+          "lat": -27.0636433333333,
+          "lon": -49.3972233333333
         },
-        "distancia_km": 32.2,
-        "proximo": false
+        "distancia_km": 29.6,
+        "proximo": true
       },
       {
         "manif": "POA016407-1",
@@ -390,10 +124,10 @@
         "frete_rs": 8096.12,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "16/12/2026 12:58:31",
-          "lat": -27.8238688,
-          "lon": -50.3629088
+          "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
+          "data_hora_posicao": "16/12/2026 13:12:31",
+          "lat": -27.8238144,
+          "lon": -50.3627808
         },
         "distancia_km": 98.3,
         "proximo": false
@@ -410,10 +144,10 @@
         "frete_rs": 160.33,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "16/12/2026 12:58:31",
-          "lat": -27.8238688,
-          "lon": -50.3629088
+          "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
+          "data_hora_posicao": "16/12/2026 13:12:31",
+          "lat": -27.8238144,
+          "lon": -50.3627808
         },
         "distancia_km": 98.3,
         "proximo": false
@@ -452,9 +186,9 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "16/12/2026 12:57:45",
-          "lat": -26.8876116666667,
-          "lon": -48.720645
+          "data_hora_posicao": "16/12/2026 13:12:26",
+          "lat": -26.8875783333333,
+          "lon": -48.7206283333333
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -471,12 +205,12 @@
         "frete_rs": 9613.23,
         "grupo_origem": "TUB",
         "posicao_raster": {
-          "referencia": "0.02 km de POSTO PETROBRAS - SIM REDE DE POSTOS - LAGUNA/SC",
-          "data_hora_posicao": "16/12/2026 12:58:54",
-          "lat": -28.4230371,
-          "lon": -48.7978845
+          "referencia": "0.37 km de POSTO ROSSO - LAGUNA/SC",
+          "data_hora_posicao": "16/12/2026 13:13:42",
+          "lat": -28.3431638,
+          "lon": -48.7332021
         },
-        "distancia_km": 170.9,
+        "distancia_km": 161.9,
         "proximo": false
       }
     ],
@@ -539,6 +273,207 @@
       }
     }
   },
+  "GRU": {
+    "veiculos": [
+      {
+        "manif": "ITJ024450-3",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "TQB5B04",
+        "motorista": "FABIANO FISCHER",
+        "peso_real_kg": 6760.8,
+        "frete_rs": 7065.64,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "0.23 km de POSTO DOM PEDRO MIRACATU NORTE REDE PELANDA - MIRACATU/SP",
+          "data_hora_posicao": "16/12/2026 13:11:58",
+          "lat": -24.151688,
+          "lon": -47.3185344
+        },
+        "distancia_km": 115.4,
+        "proximo": false
+      },
+      {
+        "manif": "ITJ024451-1",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "TQB5B04",
+        "motorista": "FABIANO FISCHER",
+        "peso_real_kg": 9843.02,
+        "frete_rs": 12591.82,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "0.23 km de POSTO DOM PEDRO MIRACATU NORTE REDE PELANDA - MIRACATU/SP",
+          "data_hora_posicao": "16/12/2026 13:11:58",
+          "lat": -24.151688,
+          "lon": -47.3185344
+        },
+        "distancia_km": 115.4,
+        "proximo": false
+      },
+      {
+        "manif": "ITJ024452-0",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "TQB5B04",
+        "motorista": "FABIANO FISCHER",
+        "peso_real_kg": 2106.49,
+        "frete_rs": 153.14,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "0.23 km de POSTO DOM PEDRO MIRACATU NORTE REDE PELANDA - MIRACATU/SP",
+          "data_hora_posicao": "16/12/2026 13:11:58",
+          "lat": -24.151688,
+          "lon": -47.3185344
+        },
+        "distancia_km": 115.4,
+        "proximo": false
+      },
+      {
+        "manif": "ITJ024456-2",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "SXS3A23",
+        "motorista": "NILSON PORTO",
+        "peso_real_kg": 11056.54,
+        "frete_rs": 16355.91,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "1.3 km de POSTO BATALHA - ITAPECERICA DA SERRA/SP",
+          "data_hora_posicao": "16/12/2026 13:12:50",
+          "lat": -23.7226928,
+          "lon": -46.8906048
+        },
+        "distancia_km": 51.9,
+        "proximo": false
+      },
+      {
+        "manif": "ITJ024457-1",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "SXS3A23",
+        "motorista": "NILSON PORTO",
+        "peso_real_kg": 119.2,
+        "frete_rs": 375.29,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "1.3 km de POSTO BATALHA - ITAPECERICA DA SERRA/SP",
+          "data_hora_posicao": "16/12/2026 13:12:50",
+          "lat": -23.7226928,
+          "lon": -46.8906048
+        },
+        "distancia_km": 51.9,
+        "proximo": false
+      },
+      {
+        "manif": "ITJ024459-7",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "FTN2J59",
+        "motorista": "JONATHAN PEREIRA MORBACH",
+        "peso_real_kg": 5667.28,
+        "frete_rs": 10558.67,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
+      },
+      {
+        "manif": "RSL045029-4",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "SXS3A23",
+        "motorista": "NILSON PORTO",
+        "peso_real_kg": 17328.12,
+        "frete_rs": 11751.43,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "1.3 km de POSTO BATALHA - ITAPECERICA DA SERRA/SP",
+          "data_hora_posicao": "16/12/2026 13:12:50",
+          "lat": -23.7226928,
+          "lon": -46.8906048
+        },
+        "distancia_km": 51.9,
+        "proximo": false
+      },
+      {
+        "manif": "RSL045040-5",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "FWF0J53",
+        "motorista": "MARINO JOSE ODORIZZI",
+        "peso_real_kg": 10795.9,
+        "frete_rs": 15016.47,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
+      },
+      {
+        "manif": "RSL045041-3",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "FWF0J53",
+        "motorista": "MARINO JOSE ODORIZZI",
+        "peso_real_kg": 17379.7,
+        "frete_rs": 12236.39,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
+      },
+      {
+        "manif": "TBO016722-3",
+        "origin_unit": "TBO",
+        "origin_city": "TIMBO/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "FTN2J59",
+        "motorista": "JONATHAN PEREIRA MORBACH",
+        "peso_real_kg": 14059.0,
+        "frete_rs": 19284.79,
+        "grupo_origem": "Timbó",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Itajaí": {
+        "peso_kg": 35553.33,
+        "frete_rs": 47100.469999999994,
+        "qtde": 6
+      },
+      "Rio do Sul": {
+        "peso_kg": 45503.72,
+        "frete_rs": 39004.29,
+        "qtde": 3
+      },
+      "Timbó": {
+        "peso_kg": 14059.0,
+        "frete_rs": 19284.79,
+        "qtde": 1
+      }
+    }
+  },
   "ARR": {
     "veiculos": [
       {
@@ -553,10 +488,10 @@
         "frete_rs": 760.88,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.02 km de POSTO PETROBRAS - SIM REDE DE POSTOS - LAGUNA/SC",
-          "data_hora_posicao": "16/12/2026 12:58:54",
-          "lat": -28.4230371,
-          "lon": -48.7978845
+          "referencia": "0.37 km de POSTO ROSSO - LAGUNA/SC",
+          "data_hora_posicao": "16/12/2026 13:13:42",
+          "lat": -28.3431638,
+          "lon": -48.7332021
         },
         "distancia_km": null,
         "proximo": false
@@ -585,9 +520,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.04 km de FILIAL MIRIN - CURITIBA/PR",
-          "data_hora_posicao": "16/12/2026 12:58:05",
-          "lat": -25.5276736,
-          "lon": -49.2954688
+          "data_hora_posicao": "16/12/2026 13:12:05",
+          "lat": -25.5276672,
+          "lon": -49.295456
         },
         "distancia_km": null,
         "proximo": false
@@ -615,10 +550,10 @@
         "frete_rs": 2659.93,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.03 km de POSTO FLORES APARECIDA - FLORES DA CUNHA/RS",
-          "data_hora_posicao": "16/12/2026 12:57:56",
-          "lat": -29.0208026,
-          "lon": -51.1934493
+          "referencia": "0.86 km de EATON LTDA - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "16/12/2026 13:12:26",
+          "lat": -29.1042748,
+          "lon": -51.1884513
         },
         "distancia_km": null,
         "proximo": false
@@ -646,12 +581,12 @@
         "frete_rs": 2950.59,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.03 km de POSTO FLORES APARECIDA - FLORES DA CUNHA/RS",
-          "data_hora_posicao": "16/12/2026 12:57:56",
-          "lat": -29.0208026,
-          "lon": -51.1934493
+          "referencia": "0.86 km de EATON LTDA - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "16/12/2026 13:12:26",
+          "lat": -29.1042748,
+          "lon": -51.1884513
         },
-        "distancia_km": 107.0,
+        "distancia_km": 97.7,
         "proximo": false
       }
     ],
@@ -677,10 +612,10 @@
         "frete_rs": 9928.51,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.1 km de FAZENDA CERRO VERDE - SAO CRISTOVAO DO SUL/SC",
-          "data_hora_posicao": "16/12/2026 12:59:15",
-          "lat": -27.3029426,
-          "lon": -50.3031005
+          "referencia": "1.17 km de SETTI PAPELARIA PERSONALIZADA - SAO CRISTOVAO DO SUL/SC",
+          "data_hora_posicao": "16/12/2026 13:04:53",
+          "lat": -27.321767,
+          "lon": -50.3379575
         },
         "distancia_km": null,
         "proximo": false
@@ -694,5 +629,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-16T13:02:37"
+  "_gerado_em": "2026-12-16T13:17:43"
 }
