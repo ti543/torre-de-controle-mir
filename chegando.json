@@ -1,60 +1,4 @@
 {
-  "LGS": {
-    "veiculos": [
-      {
-        "manif": "CXS002276-4",
-        "origin_unit": "CXS",
-        "origin_city": "CAXIAS DO SUL/RS",
-        "dest_unit": "LGS",
-        "dest_city": "LAGES/SC",
-        "placa": "TPV8F30",
-        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
-        "peso_real_kg": 452.0,
-        "frete_rs": 349.71,
-        "grupo_origem": "Caxias do Sul / Lages",
-        "posicao_raster": {
-          "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "16/12/2026 14:58:31",
-          "lat": -27.823808,
-          "lon": -50.3629408
-        },
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "POA016406-2",
-        "origin_unit": "POA",
-        "origin_city": "PORTO ALEGRE/RS",
-        "dest_unit": "LGS",
-        "dest_city": "LAGES/SC",
-        "placa": "TPV8F30",
-        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
-        "peso_real_kg": 175.18,
-        "frete_rs": 315.94,
-        "grupo_origem": "Porto Alegre",
-        "posicao_raster": {
-          "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "16/12/2026 14:58:31",
-          "lat": -27.823808,
-          "lon": -50.3629408
-        },
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Caxias do Sul / Lages": {
-        "peso_kg": 452.0,
-        "frete_rs": 349.71,
-        "qtde": 1
-      },
-      "Porto Alegre": {
-        "peso_kg": 175.18,
-        "frete_rs": 315.94,
-        "qtde": 1
-      }
-    }
-  },
   "RSL": {
     "veiculos": [
       {
@@ -70,7 +14,27 @@
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
           "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "16/12/2026 14:58:31",
+          "data_hora_posicao": "16/12/2026 15:12:31",
+          "lat": -27.823808,
+          "lon": -50.3629408
+        },
+        "distancia_km": 98.3,
+        "proximo": false
+      },
+      {
+        "manif": "LGS001633-1",
+        "origin_unit": "LGS",
+        "origin_city": "LAGES/SC",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "TPV8F30",
+        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
+        "peso_real_kg": 691.9,
+        "frete_rs": 1162.32,
+        "grupo_origem": "Caxias do Sul / Lages",
+        "posicao_raster": {
+          "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
+          "data_hora_posicao": "16/12/2026 15:12:31",
           "lat": -27.823808,
           "lon": -50.3629408
         },
@@ -90,7 +54,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "16/12/2026 14:58:31",
+          "data_hora_posicao": "16/12/2026 15:12:31",
           "lat": -27.823808,
           "lon": -50.3629408
         },
@@ -110,7 +74,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "16/12/2026 14:58:31",
+          "data_hora_posicao": "16/12/2026 15:12:31",
           "lat": -27.823808,
           "lon": -50.3629408
         },
@@ -120,9 +84,9 @@
     ],
     "por_origem": {
       "Caxias do Sul / Lages": {
-        "peso_kg": 4695.63,
-        "frete_rs": 8340.8,
-        "qtde": 1
+        "peso_kg": 5387.53,
+        "frete_rs": 9503.119999999999,
+        "qtde": 2
       },
       "Porto Alegre": {
         "peso_kg": 6704.64,
@@ -146,9 +110,9 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.79 km de PATIO - ARMAZEM NELSON HEUSI 470 - NAVEGANTE - NAVEGANTES/SC",
-          "data_hora_posicao": "16/12/2026 14:57:52",
-          "lat": -26.83827,
-          "lon": -48.7493266666667
+          "data_hora_posicao": "16/12/2026 15:13:43",
+          "lat": -26.83829,
+          "lon": -48.7493616666667
         },
         "distancia_km": 6.1,
         "proximo": true
@@ -165,12 +129,12 @@
         "frete_rs": 9613.23,
         "grupo_origem": "TUB",
         "posicao_raster": {
-          "referencia": "1.07 km de POSTINHO BR - TIJUCAS/SC",
-          "data_hora_posicao": "16/12/2026 14:57:53",
-          "lat": -27.3303261,
-          "lon": -48.6267508
+          "referencia": "0.49 km de POSTO JUNINHO - PORTO BELO OUTLET - PORTO BELO/SC",
+          "data_hora_posicao": "16/12/2026 15:13:54",
+          "lat": -27.2031238,
+          "lon": -48.6168623
         },
-        "distancia_km": 50.1,
+        "distancia_km": 36.6,
         "proximo": false
       }
     ],
@@ -247,12 +211,12 @@
         "frete_rs": 7065.64,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.05 km de BASE OPERACIONAL DA AUTOPISTA RÉGIS BITTENCOURT (BASE 01) - ITAPECERICA DA SERRA/SP",
-          "data_hora_posicao": "16/12/2026 14:57:58",
-          "lat": -23.7004784,
-          "lon": -46.8685024
+          "referencia": "0.38 km de CLE - CENTRO LOGÍSTICO EMBU - EMBU DAS ARTES/SP",
+          "data_hora_posicao": "16/12/2026 15:13:58",
+          "lat": -23.6807136,
+          "lon": -46.8585984
         },
-        "distancia_km": 48.7,
+        "distancia_km": 46.7,
         "proximo": false
       },
       {
@@ -267,12 +231,12 @@
         "frete_rs": 12591.82,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.05 km de BASE OPERACIONAL DA AUTOPISTA RÉGIS BITTENCOURT (BASE 01) - ITAPECERICA DA SERRA/SP",
-          "data_hora_posicao": "16/12/2026 14:57:58",
-          "lat": -23.7004784,
-          "lon": -46.8685024
+          "referencia": "0.38 km de CLE - CENTRO LOGÍSTICO EMBU - EMBU DAS ARTES/SP",
+          "data_hora_posicao": "16/12/2026 15:13:58",
+          "lat": -23.6807136,
+          "lon": -46.8585984
         },
-        "distancia_km": 48.7,
+        "distancia_km": 46.7,
         "proximo": false
       },
       {
@@ -287,12 +251,12 @@
         "frete_rs": 153.14,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.05 km de BASE OPERACIONAL DA AUTOPISTA RÉGIS BITTENCOURT (BASE 01) - ITAPECERICA DA SERRA/SP",
-          "data_hora_posicao": "16/12/2026 14:57:58",
-          "lat": -23.7004784,
-          "lon": -46.8685024
+          "referencia": "0.38 km de CLE - CENTRO LOGÍSTICO EMBU - EMBU DAS ARTES/SP",
+          "data_hora_posicao": "16/12/2026 15:13:58",
+          "lat": -23.6807136,
+          "lon": -46.8585984
         },
-        "distancia_km": 48.7,
+        "distancia_km": 46.7,
         "proximo": false
       },
       {
@@ -307,12 +271,12 @@
         "frete_rs": 16355.91,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.19 km de CAMIL ALIMENTOS VILA ANASTÁCIO - SAO PAULO/SP",
-          "data_hora_posicao": "16/12/2026 14:58:50",
-          "lat": -23.5139344,
-          "lon": -46.7241216
+          "referencia": "0.29 km de A.T.I. BRASIL ARTIGOS TECNICOS INDUSTRIAIS LTDA - SAO PAULO/SP",
+          "data_hora_posicao": "16/12/2026 15:12:50",
+          "lat": -23.5154112,
+          "lon": -46.6699264
         },
-        "distancia_km": 27.1,
+        "distancia_km": 21.8,
         "proximo": true
       },
       {
@@ -327,12 +291,12 @@
         "frete_rs": 375.29,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.19 km de CAMIL ALIMENTOS VILA ANASTÁCIO - SAO PAULO/SP",
-          "data_hora_posicao": "16/12/2026 14:58:50",
-          "lat": -23.5139344,
-          "lon": -46.7241216
+          "referencia": "0.29 km de A.T.I. BRASIL ARTIGOS TECNICOS INDUSTRIAIS LTDA - SAO PAULO/SP",
+          "data_hora_posicao": "16/12/2026 15:12:50",
+          "lat": -23.5154112,
+          "lon": -46.6699264
         },
-        "distancia_km": 27.1,
+        "distancia_km": 21.8,
         "proximo": true
       },
       {
@@ -362,12 +326,12 @@
         "frete_rs": 11751.43,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.19 km de CAMIL ALIMENTOS VILA ANASTÁCIO - SAO PAULO/SP",
-          "data_hora_posicao": "16/12/2026 14:58:50",
-          "lat": -23.5139344,
-          "lon": -46.7241216
+          "referencia": "0.29 km de A.T.I. BRASIL ARTIGOS TECNICOS INDUSTRIAIS LTDA - SAO PAULO/SP",
+          "data_hora_posicao": "16/12/2026 15:12:50",
+          "lat": -23.5154112,
+          "lon": -46.6699264
         },
-        "distancia_km": 27.1,
+        "distancia_km": 21.8,
         "proximo": true
       },
       {
@@ -418,10 +382,10 @@
         "frete_rs": 760.88,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "1.07 km de POSTINHO BR - TIJUCAS/SC",
-          "data_hora_posicao": "16/12/2026 14:57:53",
-          "lat": -27.3303261,
-          "lon": -48.6267508
+          "referencia": "0.49 km de POSTO JUNINHO - PORTO BELO OUTLET - PORTO BELO/SC",
+          "data_hora_posicao": "16/12/2026 15:13:54",
+          "lat": -27.2031238,
+          "lon": -48.6168623
         },
         "distancia_km": null,
         "proximo": false
@@ -431,6 +395,37 @@
       "Itajaí": {
         "peso_kg": 554.59,
         "frete_rs": 760.88,
+        "qtde": 1
+      }
+    }
+  },
+  "BRQ": {
+    "veiculos": [
+      {
+        "manif": "ITJ024466-0",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "BRQ",
+        "dest_city": "BRUSQUE/SC",
+        "placa": "RDW1H87",
+        "motorista": "RHUAN RODRIGO ROMAN",
+        "peso_real_kg": 3798.19,
+        "frete_rs": 4242.77,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "0.13 km de LR TRANSPORTES DE CARGAS LTDA - ITAJAI/SC",
+          "data_hora_posicao": "16/12/2026 15:13:12",
+          "lat": -26.8906965,
+          "lon": -48.721543
+        },
+        "distancia_km": null,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Itajaí": {
+        "peso_kg": 3798.19,
+        "frete_rs": 4242.77,
         "qtde": 1
       }
     }
@@ -449,10 +444,10 @@
         "frete_rs": 78.09,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.04 km de FILIAL MIRIN - CURITIBA/PR",
-          "data_hora_posicao": "16/12/2026 14:58:05",
-          "lat": -25.5276768,
-          "lon": -49.295456
+          "referencia": "0.03 km de FILIAL MIRIN - CURITIBA/PR",
+          "data_hora_posicao": "16/12/2026 15:14:05",
+          "lat": -25.5277152,
+          "lon": -49.2954368
         },
         "distancia_km": null,
         "proximo": false
@@ -480,12 +475,12 @@
         "frete_rs": 2950.59,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "2.12 km de COCA COLA FEMSA - FARROUPILHA/RS",
-          "data_hora_posicao": "16/12/2026 14:58:45",
-          "lat": -29.2833125,
-          "lon": -51.329517
+          "referencia": "4.7 km de POSTO CHARRUA - SAO VENDELINO/RS",
+          "data_hora_posicao": "16/12/2026 15:13:43",
+          "lat": -29.3300841,
+          "lon": -51.3558326
         },
-        "distancia_km": 79.1,
+        "distancia_km": 74.5,
         "proximo": false
       }
     ],
@@ -511,10 +506,10 @@
         "frete_rs": 9928.51,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "5.44 km de NDUSTRIA DE CARTAO SBRAVATI LTD B. - CURITIBANOS/SC - CURITIBANOS/SC",
-          "data_hora_posicao": "16/12/2026 14:08:00",
-          "lat": -27.1492096,
-          "lon": -50.634624
+          "referencia": "3.1 km de NDUSTRIA DE CARTAO SBRAVATI LTD B. - CURITIBANOS/SC - CURITIBANOS/SC",
+          "data_hora_posicao": "16/12/2026 15:12:02",
+          "lat": -27.1709952,
+          "lon": -50.639616
         },
         "distancia_km": null,
         "proximo": false
@@ -528,5 +523,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-16T15:02:23"
+  "_gerado_em": "2026-12-16T15:17:36"
 }
