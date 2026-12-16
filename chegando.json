@@ -13,12 +13,12 @@
         "frete_rs": 4226.63,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.71 km de RESTAURANTE COSTELÃO DO GAUCHO - GUARATUBA/PR",
-          "data_hora_posicao": "15/12/2026 21:28:29",
-          "lat": -25.8867104,
-          "lon": -48.9349376
+          "referencia": "0.19 km de RESTAURANTE RODA DÁGUA - GUARATUBA/PR",
+          "data_hora_posicao": "15/12/2026 21:37:21",
+          "lat": -25.9701632,
+          "lon": -48.8930272
         },
-        "distancia_km": 113.3,
+        "distancia_km": 103.4,
         "proximo": false
       },
       {
@@ -33,12 +33,27 @@
         "frete_rs": 12907.93,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.11 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "15/12/2026 21:25:19",
-          "lat": -23.47152,
-          "lon": -46.4616
+          "referencia": "0.21 km de MULTIEIXO MANUTNEÇÃO - GUARULHOS/SP",
+          "data_hora_posicao": "15/12/2026 21:36:08",
+          "lat": -23.4803983333333,
+          "lon": -46.5221233333333
         },
-        "distancia_km": 442.7,
+        "distancia_km": 438.7,
+        "proximo": false
+      },
+      {
+        "manif": "TBO016723-1",
+        "origin_unit": "TBO",
+        "origin_city": "TIMBO/SC",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "FTN2J59",
+        "motorista": "JONATHAN PEREIRA MORBACH",
+        "peso_real_kg": 864.28,
+        "frete_rs": 1304.76,
+        "grupo_origem": "Timbó",
+        "posicao_raster": null,
+        "distancia_km": null,
         "proximo": false
       }
     ],
@@ -51,6 +66,11 @@
       "Guarulhos": {
         "peso_kg": 7767.54,
         "frete_rs": 12907.93,
+        "qtde": 1
+      },
+      "Timbó": {
+        "peso_kg": 864.28,
+        "frete_rs": 1304.76,
         "qtde": 1
       }
     }
@@ -69,12 +89,12 @@
         "frete_rs": 4119.85,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.71 km de RESTAURANTE COSTELÃO DO GAUCHO - GUARATUBA/PR",
-          "data_hora_posicao": "15/12/2026 21:28:29",
-          "lat": -25.8867104,
-          "lon": -48.9349376
+          "referencia": "0.19 km de RESTAURANTE RODA DÁGUA - GUARATUBA/PR",
+          "data_hora_posicao": "15/12/2026 21:37:21",
+          "lat": -25.9701632,
+          "lon": -48.8930272
         },
-        "distancia_km": 163.0,
+        "distancia_km": 156.7,
         "proximo": false
       },
       {
@@ -90,7 +110,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.03 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "15/12/2026 21:28:31",
+          "data_hora_posicao": "15/12/2026 21:42:31",
           "lat": -29.9835008,
           "lon": -51.1869344
         },
@@ -110,7 +130,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.03 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "15/12/2026 21:28:31",
+          "data_hora_posicao": "15/12/2026 21:42:31",
           "lat": -29.9835008,
           "lon": -51.1869344
         },
@@ -145,12 +165,12 @@
         "frete_rs": 10431.36,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.49 km de POSTO ROTA SUL - PINHAIS/PR",
-          "data_hora_posicao": "15/12/2026 21:27:50",
-          "lat": -25.4115664,
-          "lon": -49.220768
+          "referencia": "0.44 km de DIESELTRONIC AUTO ELÉTRICA - QUATRO BARRAS/PR",
+          "data_hora_posicao": "15/12/2026 21:43:50",
+          "lat": -25.357944,
+          "lon": -49.0713248
         },
-        "distancia_km": 352.9,
+        "distancia_km": 337.4,
         "proximo": false
       },
       {
@@ -166,7 +186,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "15/12/2026 21:27:58",
+          "data_hora_posicao": "15/12/2026 21:43:58",
           "lat": -26.8873664,
           "lon": -48.721232
         },
@@ -186,7 +206,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "15/12/2026 21:27:58",
+          "data_hora_posicao": "15/12/2026 21:43:58",
           "lat": -26.8873664,
           "lon": -48.721232
         },
@@ -206,9 +226,49 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "15/12/2026 21:27:58",
+          "data_hora_posicao": "15/12/2026 21:43:58",
           "lat": -26.8873664,
           "lon": -48.721232
+        },
+        "distancia_km": 442.7,
+        "proximo": false
+      },
+      {
+        "manif": "ITJ024456-2",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "SXS3A23",
+        "motorista": "NILSON PORTO",
+        "peso_real_kg": 11056.54,
+        "frete_rs": 16355.91,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "15/12/2026 21:42:50",
+          "lat": -26.8876544,
+          "lon": -48.7206336
+        },
+        "distancia_km": 442.7,
+        "proximo": false
+      },
+      {
+        "manif": "ITJ024457-1",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "SXS3A23",
+        "motorista": "NILSON PORTO",
+        "peso_real_kg": 119.2,
+        "frete_rs": 375.29,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "15/12/2026 21:42:50",
+          "lat": -26.8876544,
+          "lon": -48.7206336
         },
         "distancia_km": 442.7,
         "proximo": false
@@ -226,7 +286,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "15/12/2026 21:28:50",
+          "data_hora_posicao": "15/12/2026 21:42:50",
           "lat": -26.8876544,
           "lon": -48.7206336
         },
@@ -245,12 +305,12 @@
         "frete_rs": 877.83,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.42 km de CORDAVILLE - INDUSTRIA DE CORDAS JOINVILLE LTDA - JOINVILLE/SC",
-          "data_hora_posicao": "15/12/2026 21:29:14",
-          "lat": -26.3502672,
-          "lon": -48.8575968
+          "referencia": "0.28 km de COLETA PICHAU CADEIRA - JOINVILLE/SC",
+          "data_hora_posicao": "15/12/2026 21:43:14",
+          "lat": -26.1935584,
+          "lon": -48.9120192
         },
-        "distancia_km": 401.1,
+        "distancia_km": 390.9,
         "proximo": false
       },
       {
@@ -265,12 +325,27 @@
         "frete_rs": 16631.12,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.42 km de CORDAVILLE - INDUSTRIA DE CORDAS JOINVILLE LTDA - JOINVILLE/SC",
-          "data_hora_posicao": "15/12/2026 21:29:14",
-          "lat": -26.3502672,
-          "lon": -48.8575968
+          "referencia": "0.28 km de COLETA PICHAU CADEIRA - JOINVILLE/SC",
+          "data_hora_posicao": "15/12/2026 21:43:14",
+          "lat": -26.1935584,
+          "lon": -48.9120192
         },
-        "distancia_km": 401.1,
+        "distancia_km": 390.9,
+        "proximo": false
+      },
+      {
+        "manif": "TBO016722-3",
+        "origin_unit": "TBO",
+        "origin_city": "TIMBO/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "FTN2J59",
+        "motorista": "JONATHAN PEREIRA MORBACH",
+        "peso_real_kg": 14059.0,
+        "frete_rs": 19284.79,
+        "grupo_origem": "Timbó",
+        "posicao_raster": null,
+        "distancia_km": null,
         "proximo": false
       }
     ],
@@ -281,14 +356,19 @@
         "qtde": 1
       },
       "Itajaí": {
-        "peso_kg": 18710.309999999998,
-        "frete_rs": 19810.6,
-        "qtde": 3
+        "peso_kg": 29886.05,
+        "frete_rs": 36541.799999999996,
+        "qtde": 5
       },
       "Rio do Sul": {
         "peso_kg": 36523.22,
         "frete_rs": 29260.379999999997,
         "qtde": 3
+      },
+      "Timbó": {
+        "peso_kg": 14059.0,
+        "frete_rs": 19284.79,
+        "qtde": 1
       }
     }
   },
@@ -307,7 +387,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.03 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "15/12/2026 21:28:31",
+          "data_hora_posicao": "15/12/2026 21:42:31",
           "lat": -29.9835008,
           "lon": -51.1869344
         },
@@ -338,7 +418,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "15/12/2026 21:27:56",
+          "data_hora_posicao": "15/12/2026 21:43:56",
           "lat": -29.9834624,
           "lon": -51.186624
         },
@@ -354,5 +434,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-15T21:32:36"
+  "_gerado_em": "2026-12-15T21:47:26"
 }
