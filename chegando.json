@@ -13,12 +13,12 @@
         "frete_rs": 4226.63,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.19 km de RESTAURANTE RODA DÁGUA - GUARATUBA/PR",
-          "data_hora_posicao": "15/12/2026 21:37:21",
-          "lat": -25.9701632,
-          "lon": -48.8930272
+          "referencia": "0.2 km de BRITÂNIA LOGÍSTICA - JOINVILLE/SC",
+          "data_hora_posicao": "15/12/2026 21:57:21",
+          "lat": -26.1618464,
+          "lon": -48.907504
         },
-        "distancia_km": 103.4,
+        "distancia_km": 82.8,
         "proximo": false
       },
       {
@@ -33,12 +33,32 @@
         "frete_rs": 12907.93,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.21 km de MULTIEIXO MANUTNEÇÃO - GUARULHOS/SP",
-          "data_hora_posicao": "15/12/2026 21:36:08",
-          "lat": -23.4803983333333,
-          "lon": -46.5221233333333
+          "referencia": "0.29 km de BCV CARREFOUR CASA VERDE - SAO PAULO/SP",
+          "data_hora_posicao": "15/12/2026 21:52:18",
+          "lat": -23.5161833333333,
+          "lon": -46.6551183333333
         },
-        "distancia_km": 438.7,
+        "distancia_km": 428.6,
+        "proximo": false
+      },
+      {
+        "manif": "RSL045036-7",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "RYD5B26",
+        "motorista": "CELIO PEREIRA",
+        "peso_real_kg": 2380.57,
+        "frete_rs": 1121.87,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
+          "data_hora_posicao": "15/12/2026 21:58:05",
+          "lat": -27.206144,
+          "lon": -49.6493984
+        },
+        "distancia_km": 98.5,
         "proximo": false
       },
       {
@@ -68,6 +88,11 @@
         "frete_rs": 12907.93,
         "qtde": 1
       },
+      "Rio do Sul": {
+        "peso_kg": 2380.57,
+        "frete_rs": 1121.87,
+        "qtde": 1
+      },
       "Timbó": {
         "peso_kg": 864.28,
         "frete_rs": 1304.76,
@@ -89,12 +114,12 @@
         "frete_rs": 4119.85,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.19 km de RESTAURANTE RODA DÁGUA - GUARATUBA/PR",
-          "data_hora_posicao": "15/12/2026 21:37:21",
-          "lat": -25.9701632,
-          "lon": -48.8930272
+          "referencia": "0.2 km de BRITÂNIA LOGÍSTICA - JOINVILLE/SC",
+          "data_hora_posicao": "15/12/2026 21:57:21",
+          "lat": -26.1618464,
+          "lon": -48.907504
         },
-        "distancia_km": 156.7,
+        "distancia_km": 137.5,
         "proximo": false
       },
       {
@@ -110,7 +135,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.03 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "15/12/2026 21:42:31",
+          "data_hora_posicao": "15/12/2026 21:58:31",
           "lat": -29.9835008,
           "lon": -51.1869344
         },
@@ -130,7 +155,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.03 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "15/12/2026 21:42:31",
+          "data_hora_posicao": "15/12/2026 21:58:31",
           "lat": -29.9835008,
           "lon": -51.1869344
         },
@@ -165,12 +190,12 @@
         "frete_rs": 10431.36,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.44 km de DIESELTRONIC AUTO ELÉTRICA - QUATRO BARRAS/PR",
-          "data_hora_posicao": "15/12/2026 21:43:50",
-          "lat": -25.357944,
-          "lon": -49.0713248
+          "referencia": "0.74 km de PEDAGIO - CAMPINA GRANDE DO SUL - CAMPINA GRANDE DO SUL/PR",
+          "data_hora_posicao": "15/12/2026 21:57:50",
+          "lat": -25.2954224,
+          "lon": -48.9366752
         },
-        "distancia_km": 337.4,
+        "distancia_km": 322.4,
         "proximo": false
       },
       {
@@ -186,7 +211,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "15/12/2026 21:43:58",
+          "data_hora_posicao": "15/12/2026 21:57:58",
           "lat": -26.8873664,
           "lon": -48.721232
         },
@@ -206,7 +231,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "15/12/2026 21:43:58",
+          "data_hora_posicao": "15/12/2026 21:57:58",
           "lat": -26.8873664,
           "lon": -48.721232
         },
@@ -226,7 +251,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "15/12/2026 21:43:58",
+          "data_hora_posicao": "15/12/2026 21:57:58",
           "lat": -26.8873664,
           "lon": -48.721232
         },
@@ -246,7 +271,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "15/12/2026 21:42:50",
+          "data_hora_posicao": "15/12/2026 21:58:50",
           "lat": -26.8876544,
           "lon": -48.7206336
         },
@@ -266,7 +291,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "15/12/2026 21:42:50",
+          "data_hora_posicao": "15/12/2026 21:58:50",
           "lat": -26.8876544,
           "lon": -48.7206336
         },
@@ -286,7 +311,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "15/12/2026 21:42:50",
+          "data_hora_posicao": "15/12/2026 21:58:50",
           "lat": -26.8876544,
           "lon": -48.7206336
         },
@@ -305,12 +330,12 @@
         "frete_rs": 877.83,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.28 km de COLETA PICHAU CADEIRA - JOINVILLE/SC",
-          "data_hora_posicao": "15/12/2026 21:43:14",
-          "lat": -26.1935584,
-          "lon": -48.9120192
+          "referencia": "0.3 km de AUTO POSTO THEODORO - GARUVA/SC",
+          "data_hora_posicao": "15/12/2026 21:59:14",
+          "lat": -26.0271488,
+          "lon": -48.8611552
         },
-        "distancia_km": 390.9,
+        "distancia_km": 373.5,
         "proximo": false
       },
       {
@@ -325,12 +350,12 @@
         "frete_rs": 16631.12,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.28 km de COLETA PICHAU CADEIRA - JOINVILLE/SC",
-          "data_hora_posicao": "15/12/2026 21:43:14",
-          "lat": -26.1935584,
-          "lon": -48.9120192
+          "referencia": "0.3 km de AUTO POSTO THEODORO - GARUVA/SC",
+          "data_hora_posicao": "15/12/2026 21:59:14",
+          "lat": -26.0271488,
+          "lon": -48.8611552
         },
-        "distancia_km": 390.9,
+        "distancia_km": 373.5,
         "proximo": false
       },
       {
@@ -387,7 +412,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.03 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "15/12/2026 21:42:31",
+          "data_hora_posicao": "15/12/2026 21:58:31",
           "lat": -29.9835008,
           "lon": -51.1869344
         },
@@ -418,7 +443,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "15/12/2026 21:43:56",
+          "data_hora_posicao": "15/12/2026 21:57:56",
           "lat": -29.9834624,
           "lon": -51.186624
         },
@@ -434,5 +459,67 @@
       }
     }
   },
-  "_gerado_em": "2026-12-15T21:47:26"
+  "CTB": {
+    "veiculos": [
+      {
+        "manif": "RSL045035-9",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "CTB",
+        "dest_city": "CURITIBA/PR",
+        "placa": "RYD5B26",
+        "motorista": "CELIO PEREIRA",
+        "peso_real_kg": 11195.78,
+        "frete_rs": 5357.92,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
+          "data_hora_posicao": "15/12/2026 21:58:05",
+          "lat": -27.206144,
+          "lon": -49.6493984
+        },
+        "distancia_km": 189.9,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Rio do Sul": {
+        "peso_kg": 11195.78,
+        "frete_rs": 5357.92,
+        "qtde": 1
+      }
+    }
+  },
+  "JVL": {
+    "veiculos": [
+      {
+        "manif": "RSL045037-5",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "JVL",
+        "dest_city": "JOINVILLE/SC",
+        "placa": "RYD5B26",
+        "motorista": "CELIO PEREIRA",
+        "peso_real_kg": 3.0,
+        "frete_rs": 78.09,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
+          "data_hora_posicao": "15/12/2026 21:58:05",
+          "lat": -27.206144,
+          "lon": -49.6493984
+        },
+        "distancia_km": null,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Rio do Sul": {
+        "peso_kg": 3.0,
+        "frete_rs": 78.09,
+        "qtde": 1
+      }
+    }
+  },
+  "_gerado_em": "2026-12-15T22:03:00"
 }
