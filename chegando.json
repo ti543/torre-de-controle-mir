@@ -14,7 +14,7 @@
         "grupo_origem": "Curitiba",
         "posicao_raster": {
           "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "16/12/2026 00:43:21",
+          "data_hora_posicao": "16/12/2026 00:57:21",
           "lat": -26.8874368,
           "lon": -48.7211808
         },
@@ -48,12 +48,32 @@
         "frete_rs": 17716.12,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.22 km de PETRODUTRA (POSTO SHELL) - GUARULHOS/SP",
-          "data_hora_posicao": "16/12/2026 00:43:46",
-          "lat": -23.4186966666667,
-          "lon": -46.3804433333333
+          "referencia": "2.67 km de 32º BATALHAO DA POLICIA MILITAR - SUZANO/SP",
+          "data_hora_posicao": "16/12/2026 00:58:19",
+          "lat": -23.5497566666667,
+          "lon": -46.34057
         },
-        "distancia_km": 534.1,
+        "distancia_km": 525.1,
+        "proximo": false
+      },
+      {
+        "manif": "ITJ024458-9",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "UMG2D54",
+        "motorista": "DANIEL DE LIMA EUFRAZIO",
+        "peso_real_kg": 996.17,
+        "frete_rs": 1383.35,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "16/12/2026 00:57:21",
+          "lat": -26.8874368,
+          "lon": -48.7211808
+        },
+        "distancia_km": 98.5,
         "proximo": false
       },
       {
@@ -68,10 +88,10 @@
         "frete_rs": 8096.12,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "16/12/2026 00:42:31",
-          "lat": -29.9834144,
-          "lon": -51.1869952
+          "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
+          "data_hora_posicao": "16/12/2026 00:58:31",
+          "lat": -29.9835104,
+          "lon": -51.1869888
         },
         "distancia_km": 343.4,
         "proximo": false
@@ -88,10 +108,10 @@
         "frete_rs": 160.33,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "16/12/2026 00:42:31",
-          "lat": -29.9834144,
-          "lon": -51.1869952
+          "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
+          "data_hora_posicao": "16/12/2026 00:58:31",
+          "lat": -29.9835104,
+          "lon": -51.1869888
         },
         "distancia_km": 343.4,
         "proximo": false
@@ -107,6 +127,11 @@
         "peso_kg": 23490.18,
         "frete_rs": 31778.04,
         "qtde": 2
+      },
+      "Itajaí": {
+        "peso_kg": 996.17,
+        "frete_rs": 1383.35,
+        "qtde": 1
       },
       "Porto Alegre": {
         "peso_kg": 6704.64,
@@ -130,7 +155,7 @@
         "grupo_origem": "Curitiba",
         "posicao_raster": {
           "referencia": "2.97 km de PEDAGIO BARRA DO TURVO - BARRA DO TURVO/SP",
-          "data_hora_posicao": "16/12/2026 00:38:23",
+          "data_hora_posicao": "16/12/2026 00:48:23",
           "lat": -24.9692672,
           "lon": -48.3830528
         },
@@ -149,10 +174,10 @@
         "frete_rs": 7065.64,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "16/12/2026 00:43:58",
-          "lat": -26.8873824,
-          "lon": -48.7212864
+          "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "16/12/2026 00:57:58",
+          "lat": -26.8873952,
+          "lon": -48.721184
         },
         "distancia_km": 442.7,
         "proximo": false
@@ -169,10 +194,10 @@
         "frete_rs": 12591.82,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "16/12/2026 00:43:58",
-          "lat": -26.8873824,
-          "lon": -48.7212864
+          "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "16/12/2026 00:57:58",
+          "lat": -26.8873952,
+          "lon": -48.721184
         },
         "distancia_km": 442.7,
         "proximo": false
@@ -189,10 +214,10 @@
         "frete_rs": 153.14,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "16/12/2026 00:43:58",
-          "lat": -26.8873824,
-          "lon": -48.7212864
+          "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "16/12/2026 00:57:58",
+          "lat": -26.8873952,
+          "lon": -48.721184
         },
         "distancia_km": 442.7,
         "proximo": false
@@ -209,12 +234,12 @@
         "frete_rs": 16355.91,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.88 km de BALANÇA - GARUVA/SC",
-          "data_hora_posicao": "16/12/2026 00:42:50",
-          "lat": -26.1073072,
-          "lon": -48.8724416
+          "referencia": "1.88 km de RESTAURANTE RODA DÁGUA - GUARATUBA/PR",
+          "data_hora_posicao": "16/12/2026 00:59:01",
+          "lat": -25.9566384,
+          "lon": -48.9008416
         },
-        "distancia_km": 381.0,
+        "distancia_km": 370.2,
         "proximo": false
       },
       {
@@ -229,12 +254,12 @@
         "frete_rs": 375.29,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.88 km de BALANÇA - GARUVA/SC",
-          "data_hora_posicao": "16/12/2026 00:42:50",
-          "lat": -26.1073072,
-          "lon": -48.8724416
+          "referencia": "1.88 km de RESTAURANTE RODA DÁGUA - GUARATUBA/PR",
+          "data_hora_posicao": "16/12/2026 00:59:01",
+          "lat": -25.9566384,
+          "lon": -48.9008416
         },
-        "distancia_km": 381.0,
+        "distancia_km": 370.2,
         "proximo": false
       },
       {
@@ -249,12 +274,12 @@
         "frete_rs": 11751.43,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.88 km de BALANÇA - GARUVA/SC",
-          "data_hora_posicao": "16/12/2026 00:42:50",
-          "lat": -26.1073072,
-          "lon": -48.8724416
+          "referencia": "1.88 km de RESTAURANTE RODA DÁGUA - GUARATUBA/PR",
+          "data_hora_posicao": "16/12/2026 00:59:01",
+          "lat": -25.9566384,
+          "lon": -48.9008416
         },
-        "distancia_km": 381.0,
+        "distancia_km": 370.2,
         "proximo": false
       },
       {
@@ -269,12 +294,12 @@
         "frete_rs": 877.83,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.25 km de POSTO DINOSSAURO - ANTONINA/PR",
-          "data_hora_posicao": "16/12/2026 00:43:14",
-          "lat": -25.1131856,
-          "lon": -48.7582432
+          "referencia": "0.97 km de RESTAURANTE & LANCHONETE MELHOR PARADA - CAMPINA GRANDE DO SUL/PR",
+          "data_hora_posicao": "16/12/2026 00:57:14",
+          "lat": -25.0845936,
+          "lon": -48.6107968
         },
-        "distancia_km": 295.8,
+        "distancia_km": 282.2,
         "proximo": false
       },
       {
@@ -289,12 +314,12 @@
         "frete_rs": 16631.12,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.25 km de POSTO DINOSSAURO - ANTONINA/PR",
-          "data_hora_posicao": "16/12/2026 00:43:14",
-          "lat": -25.1131856,
-          "lon": -48.7582432
+          "referencia": "0.97 km de RESTAURANTE & LANCHONETE MELHOR PARADA - CAMPINA GRANDE DO SUL/PR",
+          "data_hora_posicao": "16/12/2026 00:57:14",
+          "lat": -25.0845936,
+          "lon": -48.6107968
         },
-        "distancia_km": 295.8,
+        "distancia_km": 282.2,
         "proximo": false
       },
       {
@@ -380,12 +405,12 @@
         "frete_rs": 12907.93,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.89 km de CONCESSIONARIA SCANIA - REGISTRO/SP",
-          "data_hora_posicao": "16/12/2026 00:43:19",
-          "lat": -24.5386183333333,
-          "lon": -47.85973
+          "referencia": "0.42 km de POSTO 04 IRMÃOS SUL - JACUPIRANGA/SP",
+          "data_hora_posicao": "16/12/2026 00:57:19",
+          "lat": -24.65221,
+          "lon": -47.9499183333333
         },
-        "distancia_km": 275.1,
+        "distancia_km": 260.3,
         "proximo": false
       },
       {
@@ -426,12 +451,12 @@
         "frete_rs": 10840.55,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.7 km de POSTO 41 - ITAPECERICA DA SERRA/SP",
-          "data_hora_posicao": "16/12/2026 00:43:14",
-          "lat": -23.7585456,
-          "lon": -46.9030624
+          "referencia": "0.17 km de POSTO 58 SHELL - SAO LOURENCO DA SERRA/SP",
+          "data_hora_posicao": "16/12/2026 00:57:14",
+          "lat": -23.8910832,
+          "lon": -46.9827776
         },
-        "distancia_km": 311.7,
+        "distancia_km": 296.1,
         "proximo": false
       },
       {
@@ -447,9 +472,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "16/12/2026 00:44:05",
-          "lat": -26.8873856,
-          "lon": -48.7211488
+          "data_hora_posicao": "16/12/2026 00:58:05",
+          "lat": -26.887376,
+          "lon": -48.7211808
         },
         "distancia_km": 161.7,
         "proximo": false
@@ -508,10 +533,10 @@
         "frete_rs": 9274.31,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.27 km de AUTO POSTO LIDER - SAO PAULO/SP",
-          "data_hora_posicao": "16/12/2026 00:44:25",
-          "lat": -23.5187766666667,
-          "lon": -46.625535
+          "referencia": "1.03 km de POSTO PIRITUBANO - SAO PAULO/SP",
+          "data_hora_posicao": "16/12/2026 00:58:17",
+          "lat": -23.484035,
+          "lon": -46.7374633333333
         },
         "distancia_km": null,
         "proximo": false
@@ -528,10 +553,10 @@
         "frete_rs": 3857.95,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.27 km de AUTO POSTO LIDER - SAO PAULO/SP",
-          "data_hora_posicao": "16/12/2026 00:44:25",
-          "lat": -23.5187766666667,
-          "lon": -46.625535
+          "referencia": "1.03 km de POSTO PIRITUBANO - SAO PAULO/SP",
+          "data_hora_posicao": "16/12/2026 00:58:17",
+          "lat": -23.484035,
+          "lon": -46.7374633333333
         },
         "distancia_km": null,
         "proximo": false
@@ -559,10 +584,10 @@
         "frete_rs": 315.94,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "16/12/2026 00:42:31",
-          "lat": -29.9834144,
-          "lon": -51.1869952
+          "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
+          "data_hora_posicao": "16/12/2026 00:58:31",
+          "lat": -29.9835104,
+          "lon": -51.1869888
         },
         "distancia_km": null,
         "proximo": false
@@ -591,7 +616,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.03 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "16/12/2026 00:42:01",
+          "data_hora_posicao": "16/12/2026 00:58:01",
           "lat": -29.9835296,
           "lon": -51.1866688
         },
@@ -622,9 +647,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "16/12/2026 00:44:05",
-          "lat": -26.8873856,
-          "lon": -48.7211488
+          "data_hora_posicao": "16/12/2026 00:58:05",
+          "lat": -26.887376,
+          "lon": -48.7211808
         },
         "distancia_km": null,
         "proximo": false
@@ -638,5 +663,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-16T00:47:34"
+  "_gerado_em": "2026-12-16T01:02:35"
 }
