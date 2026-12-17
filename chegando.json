@@ -14,7 +14,7 @@
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "17/12/2026 08:57:30",
+          "data_hora_posicao": "17/12/2026 09:13:30",
           "lat": -29.146352,
           "lon": -51.1648512
         },
@@ -34,49 +34,9 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "17/12/2026 08:57:30",
+          "data_hora_posicao": "17/12/2026 09:13:30",
           "lat": -29.146352,
           "lon": -51.1648512
-        },
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "RSL045070-7",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "LGS",
-        "dest_city": "LAGES/SC",
-        "placa": "UMG2D54",
-        "motorista": "DANIEL DE LIMA EUFRAZIO",
-        "peso_real_kg": 40.0,
-        "frete_rs": 157.93,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "1.59 km de MULTI EXPRESS - LAGES/SC",
-          "data_hora_posicao": "17/12/2026 08:57:49",
-          "lat": -27.8353312,
-          "lon": -50.3807072
-        },
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "RSL045072-3",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "LGS",
-        "dest_city": "LAGES/SC",
-        "placa": "UMG2D54",
-        "motorista": "DANIEL DE LIMA EUFRAZIO",
-        "peso_real_kg": 2478.75,
-        "frete_rs": 3755.07,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "1.59 km de MULTI EXPRESS - LAGES/SC",
-          "data_hora_posicao": "17/12/2026 08:57:49",
-          "lat": -27.8353312,
-          "lon": -50.3807072
         },
         "distancia_km": null,
         "proximo": false
@@ -92,11 +52,6 @@
         "peso_kg": 100.0,
         "frete_rs": 232.92,
         "qtde": 1
-      },
-      "Rio do Sul": {
-        "peso_kg": 2518.75,
-        "frete_rs": 3913.0,
-        "qtde": 2
       }
     }
   },
@@ -115,7 +70,7 @@
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "17/12/2026 08:57:30",
+          "data_hora_posicao": "17/12/2026 09:13:30",
           "lat": -29.146352,
           "lon": -51.1648512
         },
@@ -134,12 +89,12 @@
         "frete_rs": 6319.32,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.33 km de COOPERATIVA CENTRAL AURORA ALIMENTOS - FILIAL DE VENDAS - SAO JOSE DOS PINHAIS/PR",
-          "data_hora_posicao": "17/12/2026 08:58:52",
-          "lat": -25.6045888,
-          "lon": -49.1729056
+          "referencia": "0.1 km de BASE OPERACIONAL DA AUTOPISTA LITORAL SUL (BASE 02) - SAO JOSE DOS PINHAIS/PR",
+          "data_hora_posicao": "17/12/2026 09:12:52",
+          "lat": -25.7499216,
+          "lon": -49.1290016
         },
-        "distancia_km": 184.3,
+        "distancia_km": 170.0,
         "proximo": false
       },
       {
@@ -170,7 +125,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "17/12/2026 08:57:30",
+          "data_hora_posicao": "17/12/2026 09:13:30",
           "lat": -29.146352,
           "lon": -51.1648512
         },
@@ -199,46 +154,6 @@
   "ITJ": {
     "veiculos": [
       {
-        "manif": "GRU076068-4",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "TPJ0A49",
-        "motorista": "EDMILSON MAGERANT DA SILVA",
-        "peso_real_kg": 10549.25,
-        "frete_rs": 8868.54,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "17/12/2026 08:57:15",
-          "lat": -26.8876928,
-          "lon": -48.7206848
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "GRU076069-2",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "TPJ0A49",
-        "motorista": "EDMILSON MAGERANT DA SILVA",
-        "peso_real_kg": 232.5,
-        "frete_rs": 342.49,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "17/12/2026 08:57:15",
-          "lat": -26.8876928,
-          "lon": -48.7206848
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
         "manif": "GRU076071-4",
         "origin_unit": "GRU",
         "origin_city": "GUARULHOS/SP",
@@ -265,20 +180,20 @@
         "frete_rs": 9613.23,
         "grupo_origem": "TUB",
         "posicao_raster": {
-          "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "17/12/2026 08:55:18",
-          "lat": -26.887498,
-          "lon": -48.7212971
+          "referencia": "0.06 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "17/12/2026 09:12:14",
+          "lat": -26.8877316,
+          "lon": -48.7206108
         },
-        "distancia_km": 0.0,
+        "distancia_km": 0.1,
         "proximo": true
       }
     ],
     "por_origem": {
       "Guarulhos": {
-        "peso_kg": 15487.939999999999,
-        "frete_rs": 18378.04,
-        "qtde": 3
+        "peso_kg": 4706.19,
+        "frete_rs": 9167.01,
+        "qtde": 1
       },
       "TUB": {
         "peso_kg": 6657.0,
@@ -316,10 +231,10 @@
         "frete_rs": 1425.55,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.6 km de POSTO FERRARI - ASCURRA/SC",
-          "data_hora_posicao": "17/12/2026 08:59:07",
-          "lat": -26.9703232,
-          "lon": -49.3673088
+          "referencia": "4.15 km de WANKE S/A - MATRIZ - INDAIAL/SC",
+          "data_hora_posicao": "17/12/2026 09:12:32",
+          "lat": -26.9280544,
+          "lon": -49.2853248
         },
         "distancia_km": null,
         "proximo": false
@@ -397,12 +312,12 @@
         "frete_rs": 8317.65,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "1.73 km de POSTO GRAAL PETROPEN - PARIQUERA-ACU/SP",
-          "data_hora_posicao": "17/12/2026 08:57:36",
-          "lat": -24.6116566666667,
-          "lon": -47.8840433333333
+          "referencia": "0.23 km de PRF - REGISTRO/SP",
+          "data_hora_posicao": "17/12/2026 09:13:28",
+          "lat": -24.45504,
+          "lon": -47.8125333333333
         },
-        "distancia_km": 192.2,
+        "distancia_km": 175.5,
         "proximo": false
       },
       {
@@ -417,12 +332,12 @@
         "frete_rs": 9095.27,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "1.73 km de POSTO GRAAL PETROPEN - PARIQUERA-ACU/SP",
-          "data_hora_posicao": "17/12/2026 08:57:36",
-          "lat": -24.6116566666667,
-          "lon": -47.8840433333333
+          "referencia": "0.23 km de PRF - REGISTRO/SP",
+          "data_hora_posicao": "17/12/2026 09:13:28",
+          "lat": -24.45504,
+          "lon": -47.8125333333333
         },
-        "distancia_km": 192.2,
+        "distancia_km": 175.5,
         "proximo": false
       },
       {
@@ -467,12 +382,12 @@
         "frete_rs": 17536.7,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.65 km de TSG- TRANSPORTES SILVEIRA GOMES LTDA - ITAPECERICA DA SERRA/SP",
-          "data_hora_posicao": "17/12/2026 08:58:10",
-          "lat": -23.731608,
-          "lon": -46.8946336
+          "referencia": "1 km de POSTO BATALHA - ITAPECERICA DA SERRA/SP",
+          "data_hora_posicao": "17/12/2026 09:14:10",
+          "lat": -23.7218272,
+          "lon": -46.8874016
         },
-        "distancia_km": 52.8,
+        "distancia_km": 51.6,
         "proximo": false
       },
       {
@@ -553,10 +468,10 @@
         "frete_rs": 15727.29,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "17/12/2026 08:59:07",
-          "lat": -29.9834272,
-          "lon": -51.186736
+          "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
+          "data_hora_posicao": "17/12/2026 09:13:40",
+          "lat": -29.983392,
+          "lon": -51.1866432
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -629,10 +544,10 @@
         "frete_rs": 78.09,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "17/12/2026 08:58:05",
-          "lat": -27.2060768,
-          "lon": -49.6494208
+          "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
+          "data_hora_posicao": "17/12/2026 09:14:05",
+          "lat": -27.2060608,
+          "lon": -49.6494176
         },
         "distancia_km": null,
         "proximo": false
@@ -661,7 +576,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.06 km de REUNIDAS TURISMO S/A - JB1 - JOACABA/SC",
-          "data_hora_posicao": "17/12/2026 08:57:17",
+          "data_hora_posicao": "17/12/2026 09:13:17",
           "lat": -27.1846148,
           "lon": -51.5197778
         },
@@ -691,10 +606,10 @@
         "frete_rs": 19097.57,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.6 km de POSTO FERRARI - ASCURRA/SC",
-          "data_hora_posicao": "17/12/2026 08:59:07",
-          "lat": -26.9703232,
-          "lon": -49.3673088
+          "referencia": "4.15 km de WANKE S/A - MATRIZ - INDAIAL/SC",
+          "data_hora_posicao": "17/12/2026 09:12:32",
+          "lat": -26.9280544,
+          "lon": -49.2853248
         },
         "distancia_km": null,
         "proximo": false
@@ -739,5 +654,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-17T09:02:39"
+  "_gerado_em": "2026-12-17T09:17:39"
 }
