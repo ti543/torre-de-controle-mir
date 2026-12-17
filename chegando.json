@@ -1,60 +1,4 @@
 {
-  "LGS": {
-    "veiculos": [
-      {
-        "manif": "CXS002278-1",
-        "origin_unit": "CXS",
-        "origin_city": "CAXIAS DO SUL/RS",
-        "dest_unit": "LGS",
-        "dest_city": "LAGES/SC",
-        "placa": "RXW1A77",
-        "motorista": "FERNANDO DE OLIVEIRA",
-        "peso_real_kg": 325.0,
-        "frete_rs": 386.34,
-        "grupo_origem": "Caxias do Sul / Lages",
-        "posicao_raster": {
-          "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "17/12/2026 14:58:25",
-          "lat": -27.823808,
-          "lon": -50.3628
-        },
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "POA016418-6",
-        "origin_unit": "POA",
-        "origin_city": "PORTO ALEGRE/RS",
-        "dest_unit": "LGS",
-        "dest_city": "LAGES/SC",
-        "placa": "RXW1A77",
-        "motorista": "FERNANDO DE OLIVEIRA",
-        "peso_real_kg": 100.0,
-        "frete_rs": 232.92,
-        "grupo_origem": "Porto Alegre",
-        "posicao_raster": {
-          "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "17/12/2026 14:58:25",
-          "lat": -27.823808,
-          "lon": -50.3628
-        },
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Caxias do Sul / Lages": {
-        "peso_kg": 325.0,
-        "frete_rs": 386.34,
-        "qtde": 1
-      },
-      "Porto Alegre": {
-        "peso_kg": 100.0,
-        "frete_rs": 232.92,
-        "qtde": 1
-      }
-    }
-  },
   "RSL": {
     "veiculos": [
       {
@@ -70,9 +14,9 @@
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
           "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "17/12/2026 14:58:25",
-          "lat": -27.823808,
-          "lon": -50.3628
+          "data_hora_posicao": "17/12/2026 15:10:25",
+          "lat": -27.8238144,
+          "lon": -50.3628096
         },
         "distancia_km": 98.3,
         "proximo": false
@@ -105,9 +49,9 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "17/12/2026 14:58:25",
-          "lat": -27.823808,
-          "lon": -50.3628
+          "data_hora_posicao": "17/12/2026 15:10:25",
+          "lat": -27.8238144,
+          "lon": -50.3628096
         },
         "distancia_km": 98.3,
         "proximo": false
@@ -197,12 +141,12 @@
         "frete_rs": 8317.65,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.13 km de POSTO DE SERVIÇO ANEL VIÁRIO - SAO PAULO/SP",
-          "data_hora_posicao": "17/12/2026 14:57:49",
-          "lat": -23.5174266666667,
-          "lon": -46.7300833333333
+          "referencia": "0.5 km de BCV CARREFOUR CASA VERDE - SAO PAULO/SP",
+          "data_hora_posicao": "17/12/2026 15:13:23",
+          "lat": -23.5168733333333,
+          "lon": -46.6584716666667
         },
-        "distancia_km": 27.8,
+        "distancia_km": 20.7,
         "proximo": true
       },
       {
@@ -217,12 +161,12 @@
         "frete_rs": 9095.27,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.13 km de POSTO DE SERVIÇO ANEL VIÁRIO - SAO PAULO/SP",
-          "data_hora_posicao": "17/12/2026 14:57:49",
-          "lat": -23.5174266666667,
-          "lon": -46.7300833333333
+          "referencia": "0.5 km de BCV CARREFOUR CASA VERDE - SAO PAULO/SP",
+          "data_hora_posicao": "17/12/2026 15:13:23",
+          "lat": -23.5168733333333,
+          "lon": -46.6584716666667
         },
-        "distancia_km": 27.8,
+        "distancia_km": 20.7,
         "proximo": true
       },
       {
@@ -237,12 +181,12 @@
         "frete_rs": 19306.8,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.25 km de POSTO MIME  ARAQUARI - ARAQUARI/SC",
-          "data_hora_posicao": "17/12/2026 14:58:44",
-          "lat": -26.5264496,
-          "lon": -48.715472
+          "referencia": "0.85 km de CONCESSIONARIA VOLVO - ARAQUARI/SC",
+          "data_hora_posicao": "17/12/2026 15:12:44",
+          "lat": -26.439104,
+          "lon": -48.80232
         },
-        "distancia_km": 408.7,
+        "distancia_km": 405.7,
         "proximo": false
       }
     ],
@@ -273,10 +217,10 @@
         "frete_rs": 702.7,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.9 km de MEVEPI - CONCESSIONARIA SCANIA - BALNEARIO PICARRAS/SC",
-          "data_hora_posicao": "17/12/2026 14:58:32",
-          "lat": -26.7546832,
-          "lon": -48.6898496
+          "referencia": "1.03 km de PEDAGIO - ARAQUARI - ARAQUARI/SC",
+          "data_hora_posicao": "17/12/2026 15:13:31",
+          "lat": -26.600456,
+          "lon": -48.7250912
         },
         "distancia_km": null,
         "proximo": false
@@ -293,10 +237,10 @@
         "frete_rs": 19097.57,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.9 km de MEVEPI - CONCESSIONARIA SCANIA - BALNEARIO PICARRAS/SC",
-          "data_hora_posicao": "17/12/2026 14:58:32",
-          "lat": -26.7546832,
-          "lon": -48.6898496
+          "referencia": "1.03 km de PEDAGIO - ARAQUARI - ARAQUARI/SC",
+          "data_hora_posicao": "17/12/2026 15:13:31",
+          "lat": -26.600456,
+          "lon": -48.7250912
         },
         "distancia_km": null,
         "proximo": false
@@ -313,10 +257,10 @@
         "frete_rs": 5477.67,
         "grupo_origem": "Timbó",
         "posicao_raster": {
-          "referencia": "0.9 km de MEVEPI - CONCESSIONARIA SCANIA - BALNEARIO PICARRAS/SC",
-          "data_hora_posicao": "17/12/2026 14:58:32",
-          "lat": -26.7546832,
-          "lon": -48.6898496
+          "referencia": "1.03 km de PEDAGIO - ARAQUARI - ARAQUARI/SC",
+          "data_hora_posicao": "17/12/2026 15:13:31",
+          "lat": -26.600456,
+          "lon": -48.7250912
         },
         "distancia_km": null,
         "proximo": false
@@ -355,9 +299,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.2 km de METALBO 5,0·2 CO - TROMBUDO CENTRAL/SC",
-          "data_hora_posicao": "17/12/2026 14:58:05",
-          "lat": -27.2882912,
-          "lon": -49.7844864
+          "data_hora_posicao": "17/12/2026 15:14:05",
+          "lat": -27.2883232,
+          "lon": -49.784496
         },
         "distancia_km": null,
         "proximo": false
@@ -385,12 +329,12 @@
         "frete_rs": 5912.02,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "4.84 km de POSTO CHARRUA - SAO VENDELINO/RS",
-          "data_hora_posicao": "17/12/2026 14:59:42",
-          "lat": -29.3288416,
-          "lon": -51.355488
+          "referencia": "0.45 km de POSTO CHARRUA - SAO VENDELINO/RS",
+          "data_hora_posicao": "17/12/2026 15:13:21",
+          "lat": -29.3656032,
+          "lon": -51.372416
         },
-        "distancia_km": 74.6,
+        "distancia_km": 71.0,
         "proximo": false
       },
       {
@@ -405,12 +349,12 @@
         "frete_rs": 194.7,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "4.84 km de POSTO CHARRUA - SAO VENDELINO/RS",
-          "data_hora_posicao": "17/12/2026 14:59:42",
-          "lat": -29.3288416,
-          "lon": -51.355488
+          "referencia": "0.45 km de POSTO CHARRUA - SAO VENDELINO/RS",
+          "data_hora_posicao": "17/12/2026 15:13:21",
+          "lat": -29.3656032,
+          "lon": -51.372416
         },
-        "distancia_km": 74.6,
+        "distancia_km": 71.0,
         "proximo": false
       }
     ],
@@ -422,5 +366,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-17T15:02:40"
+  "_gerado_em": "2026-12-17T15:17:50"
 }
