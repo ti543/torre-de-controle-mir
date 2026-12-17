@@ -2,26 +2,6 @@
   "RSL": {
     "veiculos": [
       {
-        "manif": "CTB013818-5",
-        "origin_unit": "CTB",
-        "origin_city": "CURITIBA/PR",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "RYD5B26",
-        "motorista": "CELIO PEREIRA",
-        "peso_real_kg": 3621.3,
-        "frete_rs": 4723.84,
-        "grupo_origem": "Curitiba",
-        "posicao_raster": {
-          "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "17/12/2026 07:58:05",
-          "lat": -27.20608,
-          "lon": -49.6494496
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
         "manif": "GRU076067-6",
         "origin_unit": "GRU",
         "origin_city": "GUARULHOS/SP",
@@ -33,33 +13,13 @@
         "frete_rs": 6319.32,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.4 km de PRF - BASE BR 116 - SAO JOSE DOS PINHAIS/PR",
-          "data_hora_posicao": "17/12/2026 07:58:52",
-          "lat": -25.5296464,
-          "lon": -49.1428384
+          "referencia": "0.12 km de SEGATTI ALIMENTOS E LOGISTICA LTDA - SAO JOSE DOS PINHAIS/PR",
+          "data_hora_posicao": "17/12/2026 08:12:52",
+          "lat": -25.5386816,
+          "lon": -49.1502112
         },
-        "distancia_km": 193.1,
+        "distancia_km": 192.0,
         "proximo": false
-      },
-      {
-        "manif": "ITJ024471-6",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "RYD5B26",
-        "motorista": "CELIO PEREIRA",
-        "peso_real_kg": 1547.15,
-        "frete_rs": 1093.32,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "17/12/2026 07:58:05",
-          "lat": -27.20608,
-          "lon": -49.6494496
-        },
-        "distancia_km": 0.0,
-        "proximo": true
       },
       {
         "manif": "POA016419-4",
@@ -74,28 +34,18 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "17/12/2026 07:59:29",
-          "lat": -29.1463744,
-          "lon": -51.1648128
+          "data_hora_posicao": "17/12/2026 08:13:29",
+          "lat": -29.1464,
+          "lon": -51.1649184
         },
         "distancia_km": 261.9,
         "proximo": false
       }
     ],
     "por_origem": {
-      "Curitiba": {
-        "peso_kg": 3621.3,
-        "frete_rs": 4723.84,
-        "qtde": 1
-      },
       "Guarulhos": {
         "peso_kg": 2718.05,
         "frete_rs": 6319.32,
-        "qtde": 1
-      },
-      "Itajaí": {
-        "peso_kg": 1547.15,
-        "frete_rs": 1093.32,
         "qtde": 1
       },
       "Porto Alegre": {
@@ -119,12 +69,12 @@
         "frete_rs": 8868.54,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.07 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "17/12/2026 07:59:15",
-          "lat": -26.8872992,
-          "lon": -48.7217056
+          "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "17/12/2026 08:13:15",
+          "lat": -26.8876928,
+          "lon": -48.7206848
         },
-        "distancia_km": 0.1,
+        "distancia_km": 0.0,
         "proximo": true
       },
       {
@@ -139,12 +89,12 @@
         "frete_rs": 342.49,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.07 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "17/12/2026 07:59:15",
-          "lat": -26.8872992,
-          "lon": -48.7217056
+          "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "17/12/2026 08:13:15",
+          "lat": -26.8876928,
+          "lon": -48.7206848
         },
-        "distancia_km": 0.1,
+        "distancia_km": 0.0,
         "proximo": true
       },
       {
@@ -160,7 +110,7 @@
         "grupo_origem": "TUB",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "17/12/2026 07:59:18",
+          "data_hora_posicao": "17/12/2026 08:11:18",
           "lat": -26.887498,
           "lon": -48.7212971
         },
@@ -195,12 +145,12 @@
         "frete_rs": 9073.93,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.14 km de 17º BPM - COSTEIRA - CURITIBA/PR",
-          "data_hora_posicao": "17/12/2026 07:57:50",
-          "lat": -25.5651104,
-          "lon": -49.1607808
+          "referencia": "0.08 km de POSTO MAXSUL - SAO JOSE DOS PINHAIS/PR",
+          "data_hora_posicao": "17/12/2026 08:13:50",
+          "lat": -25.5664752,
+          "lon": -49.1687328
         },
-        "distancia_km": 14.1,
+        "distancia_km": 13.4,
         "proximo": true
       }
     ],
@@ -271,12 +221,12 @@
         "frete_rs": 8317.65,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.66 km de LAVADOR 500 - CAJATI/SP",
-          "data_hora_posicao": "17/12/2026 07:58:39",
-          "lat": -24.7863533333333,
-          "lon": -48.1855266666667
+          "referencia": "0.08 km de POSTO 500 REAL DE CAJATI - CAJATI/SP",
+          "data_hora_posicao": "17/12/2026 08:13:29",
+          "lat": -24.7855816666667,
+          "lon": -48.1748683333333
         },
-        "distancia_km": 228.0,
+        "distancia_km": 227.1,
         "proximo": false
       },
       {
@@ -291,12 +241,12 @@
         "frete_rs": 9095.27,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.66 km de LAVADOR 500 - CAJATI/SP",
-          "data_hora_posicao": "17/12/2026 07:58:39",
-          "lat": -24.7863533333333,
-          "lon": -48.1855266666667
+          "referencia": "0.08 km de POSTO 500 REAL DE CAJATI - CAJATI/SP",
+          "data_hora_posicao": "17/12/2026 08:13:29",
+          "lat": -24.7855816666667,
+          "lon": -48.1748683333333
         },
-        "distancia_km": 228.0,
+        "distancia_km": 227.1,
         "proximo": false
       },
       {
@@ -341,12 +291,12 @@
         "frete_rs": 17536.7,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.1 km de PEDAGIO - SAO LOURENCO DA SERRA - SAO LOURENCO DA SERRA/SP",
-          "data_hora_posicao": "17/12/2026 07:58:10",
-          "lat": -23.7868704,
-          "lon": -46.9134368
+          "referencia": "0.61 km de BALANÇA - ITAPECERICA DA SERRA/SP",
+          "data_hora_posicao": "17/12/2026 08:12:10",
+          "lat": -23.7725728,
+          "lon": -46.9127264
         },
-        "distancia_km": 57.9,
+        "distancia_km": 56.9,
         "proximo": false
       },
       {
@@ -427,33 +377,13 @@
         "frete_rs": 15727.29,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "1.08 km de PEDAGIO - S. A. DA PATRULHA (BR 290 SENTIDO LITORAL) - SANTO ANTONIO DA PATRULHA/RS",
-          "data_hora_posicao": "17/12/2026 07:57:40",
-          "lat": -29.8889344,
-          "lon": -50.4596288
+          "referencia": "9.08 km de DACOLÔNIA ALIMENTOS NATURAIS - FÁBRICA - SANTO ANTONIO DA PATRULHA/RS",
+          "data_hora_posicao": "17/12/2026 08:13:40",
+          "lat": -29.8893888,
+          "lon": -50.6845056
         },
-        "distancia_km": 70.8,
+        "distancia_km": 49.5,
         "proximo": false
-      },
-      {
-        "manif": "RSL045044-8",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "POA",
-        "dest_city": "PORTO ALEGRE/RS",
-        "placa": "RXT0B60",
-        "motorista": "DENIS VICENTIN",
-        "peso_real_kg": 3849.91,
-        "frete_rs": 2950.59,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "17/12/2026 07:58:41",
-          "lat": -29.98339,
-          "lon": -51.1866351
-        },
-        "distancia_km": 0.0,
-        "proximo": true
       },
       {
         "manif": "RSL045069-3",
@@ -467,12 +397,12 @@
         "frete_rs": 5912.02,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.21 km de CONCESSIONARIA VOLVO - LAGES/SC",
-          "data_hora_posicao": "17/12/2026 07:59:21",
-          "lat": -27.8113408,
-          "lon": -50.3680384
+          "referencia": "0.53 km de COMERCIAL GERDAU LTDA - LAGES/SC",
+          "data_hora_posicao": "17/12/2026 08:13:46",
+          "lat": -27.8237952,
+          "lon": -50.36272
         },
-        "distancia_km": 254.3,
+        "distancia_km": 253.2,
         "proximo": false
       },
       {
@@ -487,12 +417,12 @@
         "frete_rs": 194.7,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.21 km de CONCESSIONARIA VOLVO - LAGES/SC",
-          "data_hora_posicao": "17/12/2026 07:59:21",
-          "lat": -27.8113408,
-          "lon": -50.3680384
+          "referencia": "0.53 km de COMERCIAL GERDAU LTDA - LAGES/SC",
+          "data_hora_posicao": "17/12/2026 08:13:46",
+          "lat": -27.8237952,
+          "lon": -50.36272
         },
-        "distancia_km": 254.3,
+        "distancia_km": 253.2,
         "proximo": false
       }
     ],
@@ -503,9 +433,9 @@
         "qtde": 1
       },
       "Rio do Sul": {
-        "peso_kg": 12167.5,
-        "frete_rs": 9057.310000000001,
-        "qtde": 3
+        "peso_kg": 8317.59,
+        "frete_rs": 6106.72,
+        "qtde": 2
       }
     }
   },
@@ -524,9 +454,9 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "17/12/2026 07:59:29",
-          "lat": -29.1463744,
-          "lon": -51.1648128
+          "data_hora_posicao": "17/12/2026 08:13:29",
+          "lat": -29.1464,
+          "lon": -51.1649184
         },
         "distancia_km": null,
         "proximo": false
@@ -543,10 +473,10 @@
         "frete_rs": 157.93,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.21 km de CONCESSIONARIA VOLVO - LAGES/SC",
-          "data_hora_posicao": "17/12/2026 07:59:21",
-          "lat": -27.8113408,
-          "lon": -50.3680384
+          "referencia": "0.53 km de COMERCIAL GERDAU LTDA - LAGES/SC",
+          "data_hora_posicao": "17/12/2026 08:13:46",
+          "lat": -27.8237952,
+          "lon": -50.36272
         },
         "distancia_km": null,
         "proximo": false
@@ -563,10 +493,10 @@
         "frete_rs": 3755.07,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.21 km de CONCESSIONARIA VOLVO - LAGES/SC",
-          "data_hora_posicao": "17/12/2026 07:59:21",
-          "lat": -27.8113408,
-          "lon": -50.3680384
+          "referencia": "0.53 km de COMERCIAL GERDAU LTDA - LAGES/SC",
+          "data_hora_posicao": "17/12/2026 08:13:46",
+          "lat": -27.8237952,
+          "lon": -50.36272
         },
         "distancia_km": null,
         "proximo": false
@@ -600,8 +530,8 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "17/12/2026 07:58:05",
-          "lat": -27.20608,
+          "data_hora_posicao": "17/12/2026 08:12:05",
+          "lat": -27.206064,
           "lon": -49.6494496
         },
         "distancia_km": null,
@@ -630,10 +560,10 @@
         "frete_rs": 9928.51,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.55 km de XPT JOAÇABA - HERVAL D OESTE/SC",
-          "data_hora_posicao": "17/12/2026 07:58:52",
-          "lat": -27.2149833,
-          "lon": -51.4754803
+          "referencia": "0.02 km de REUNIDAS TURISMO S/A - JB1 - JOACABA/SC",
+          "data_hora_posicao": "17/12/2026 08:12:13",
+          "lat": -27.1840806,
+          "lon": -51.5199528
         },
         "distancia_km": null,
         "proximo": false
@@ -661,10 +591,10 @@
         "frete_rs": 19097.57,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.09 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "17/12/2026 07:58:32",
-          "lat": -27.206592,
-          "lon": -49.6494976
+          "referencia": "0.21 km de PREMIUM TABACOS DO BRASIL LTDA - RIO DO SUL/SC",
+          "data_hora_posicao": "17/12/2026 08:14:08",
+          "lat": -27.1730432,
+          "lon": -49.5847936
         },
         "distancia_km": null,
         "proximo": false
@@ -692,10 +622,10 @@
         "frete_rs": 1425.55,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.09 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "17/12/2026 07:58:32",
-          "lat": -27.206592,
-          "lon": -49.6494976
+          "referencia": "0.21 km de PREMIUM TABACOS DO BRASIL LTDA - RIO DO SUL/SC",
+          "data_hora_posicao": "17/12/2026 08:14:08",
+          "lat": -27.1730432,
+          "lon": -49.5847936
         },
         "distancia_km": null,
         "proximo": false
@@ -723,10 +653,10 @@
         "frete_rs": 1754.73,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.21 km de CONCESSIONARIA VOLVO - LAGES/SC",
-          "data_hora_posicao": "17/12/2026 07:59:21",
-          "lat": -27.8113408,
-          "lon": -50.3680384
+          "referencia": "0.53 km de COMERCIAL GERDAU LTDA - LAGES/SC",
+          "data_hora_posicao": "17/12/2026 08:13:46",
+          "lat": -27.8237952,
+          "lon": -50.36272
         },
         "distancia_km": null,
         "proximo": false
@@ -740,5 +670,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-17T08:02:42"
+  "_gerado_em": "2026-12-17T08:17:39"
 }
