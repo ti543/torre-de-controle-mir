@@ -1,19 +1,210 @@
 {
+  "GRU": {
+    "veiculos": [
+      {
+        "manif": "CMP010590-2",
+        "origin_unit": "CMP",
+        "origin_city": "CAMPINAS/SP",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "RKW3J80",
+        "motorista": "MATEUS CARDOSO CHAVES",
+        "peso_real_kg": 1916.05,
+        "frete_rs": 3934.58,
+        "grupo_origem": "Campinas",
+        "posicao_raster": {
+          "referencia": "0.41 km de ATACADÃO DISTRIBUIÇÃO COMÉRCIO E INDÚSTRIA LTDA - ATIBAIA/SP",
+          "data_hora_posicao": "17/12/2026 19:43:54",
+          "lat": -23.11748,
+          "lon": -46.5732566666667
+        },
+        "distancia_km": 40.9,
+        "proximo": false
+      },
+      {
+        "manif": "CMP010591-1",
+        "origin_unit": "CMP",
+        "origin_city": "CAMPINAS/SP",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "RKW3J80",
+        "motorista": "MATEUS CARDOSO CHAVES",
+        "peso_real_kg": 54.36,
+        "frete_rs": 362.9,
+        "grupo_origem": "Campinas",
+        "posicao_raster": {
+          "referencia": "0.41 km de ATACADÃO DISTRIBUIÇÃO COMÉRCIO E INDÚSTRIA LTDA - ATIBAIA/SP",
+          "data_hora_posicao": "17/12/2026 19:43:54",
+          "lat": -23.11748,
+          "lon": -46.5732566666667
+        },
+        "distancia_km": 40.9,
+        "proximo": false
+      },
+      {
+        "manif": "CTB013827-4",
+        "origin_unit": "CTB",
+        "origin_city": "CURITIBA/PR",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "TQM0A22",
+        "motorista": "DANIEL QUINA",
+        "peso_real_kg": 5833.85,
+        "frete_rs": 8309.22,
+        "grupo_origem": "Curitiba",
+        "posicao_raster": {
+          "referencia": "0.18 km de TOTALSAT COMÉRCIO DE EQUIPAMENTOS ELETRÔNICO - CURITIBA/PR",
+          "data_hora_posicao": "17/12/2026 19:41:50",
+          "lat": -25.5255856,
+          "lon": -49.29672
+        },
+        "distancia_km": 366.7,
+        "proximo": false
+      },
+      {
+        "manif": "ITJ024468-6",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "RXT2B48",
+        "motorista": "ALEX DO PRADO",
+        "peso_real_kg": 6224.67,
+        "frete_rs": 8317.65,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "0.06 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "17/12/2026 19:43:37",
+          "lat": -23.4703216666667,
+          "lon": -46.4625216666667
+        },
+        "distancia_km": 0.0,
+        "proximo": true
+      },
+      {
+        "manif": "ITJ024469-4",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "RXT2B48",
+        "motorista": "ALEX DO PRADO",
+        "peso_real_kg": 8095.01,
+        "frete_rs": 9095.27,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "0.06 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "17/12/2026 19:43:37",
+          "lat": -23.4703216666667,
+          "lon": -46.4625216666667
+        },
+        "distancia_km": 0.0,
+        "proximo": true
+      },
+      {
+        "manif": "ITJ024478-3",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "TPJ0A49",
+        "motorista": "EDMILSON MAGERANT DA SILVA",
+        "peso_real_kg": 20009.44,
+        "frete_rs": 19691.02,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "0.16 km de TECHSAT - AUTORIZADA AUTOTRAC - ITAJAI/SC",
+          "data_hora_posicao": "17/12/2026 19:43:15",
+          "lat": -26.880528,
+          "lon": -48.7250944
+        },
+        "distancia_km": 442.3,
+        "proximo": false
+      },
+      {
+        "manif": "ITJ024479-1",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "TPJ0A49",
+        "motorista": "EDMILSON MAGERANT DA SILVA",
+        "peso_real_kg": 2390.43,
+        "frete_rs": 3198.18,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "0.16 km de TECHSAT - AUTORIZADA AUTOTRAC - ITAJAI/SC",
+          "data_hora_posicao": "17/12/2026 19:43:15",
+          "lat": -26.880528,
+          "lon": -48.7250944
+        },
+        "distancia_km": 442.3,
+        "proximo": false
+      },
+      {
+        "manif": "RSL045079-1",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "SXQ3J83",
+        "motorista": "VOLMIR ANTONIO SANDER",
+        "peso_real_kg": 32248.1,
+        "frete_rs": 19306.8,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "1.75 km de POSTO DINOSSAURO - ANTONINA/PR",
+          "data_hora_posicao": "17/12/2026 19:34:33",
+          "lat": -25.1123968,
+          "lon": -48.7639296
+        },
+        "distancia_km": 296.2,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Campinas": {
+        "peso_kg": 1970.4099999999999,
+        "frete_rs": 4297.48,
+        "qtde": 2
+      },
+      "Curitiba": {
+        "peso_kg": 5833.85,
+        "frete_rs": 8309.22,
+        "qtde": 1
+      },
+      "Itajaí": {
+        "peso_kg": 36719.549999999996,
+        "frete_rs": 40302.12,
+        "qtde": 4
+      },
+      "Rio do Sul": {
+        "peso_kg": 32248.1,
+        "frete_rs": 19306.8,
+        "qtde": 1
+      }
+    }
+  },
   "ITJ": {
     "veiculos": [
       {
-        "manif": "BRQ000792-7",
-        "origin_unit": "BRQ",
-        "origin_city": "BRUSQUE/SC",
+        "manif": "CTB013828-2",
+        "origin_unit": "CTB",
+        "origin_city": "CURITIBA/PR",
         "dest_unit": "ITJ",
         "dest_city": "ITAJAI/SC",
-        "placa": "OKD7820",
-        "motorista": "DANIEL BANHOLINE",
-        "peso_real_kg": 1983.01,
-        "frete_rs": 2510.03,
-        "grupo_origem": "Brusque",
-        "posicao_raster": null,
-        "distancia_km": null,
+        "placa": "RXT0A19",
+        "motorista": "VINICIO EWALD",
+        "peso_real_kg": 4585.44,
+        "frete_rs": 4997.08,
+        "grupo_origem": "Curitiba",
+        "posicao_raster": {
+          "referencia": "0.28 km de FILIAL MIRIN - CURITIBA/PR",
+          "data_hora_posicao": "17/12/2026 19:42:48",
+          "lat": -25.52715,
+          "lon": -49.2928533333333
+        },
+        "distancia_km": 161.7,
         "proximo": false
       },
       {
@@ -44,7 +235,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.02 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "17/12/2026 19:27:40",
+          "data_hora_posicao": "17/12/2026 19:43:40",
           "lat": -29.9837376,
           "lon": -51.186992
         },
@@ -53,9 +244,9 @@
       }
     ],
     "por_origem": {
-      "Brusque": {
-        "peso_kg": 1983.01,
-        "frete_rs": 2510.03,
+      "Curitiba": {
+        "peso_kg": 4585.44,
+        "frete_rs": 4997.08,
         "qtde": 1
       },
       "Guarulhos": {
@@ -70,129 +261,28 @@
       }
     }
   },
-  "GRU": {
-    "veiculos": [
-      {
-        "manif": "CMP010590-2",
-        "origin_unit": "CMP",
-        "origin_city": "CAMPINAS/SP",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "RKW3J80",
-        "motorista": "MATEUS CARDOSO CHAVES",
-        "peso_real_kg": 1916.05,
-        "frete_rs": 3934.58,
-        "grupo_origem": "Campinas",
-        "posicao_raster": {
-          "referencia": "1.69 km de POSTO MORRO AZUL - ITATIBA/SP",
-          "data_hora_posicao": "17/12/2026 19:25:12",
-          "lat": -23.032905,
-          "lon": -46.7323583333333
-        },
-        "distancia_km": 55.9,
-        "proximo": false
-      },
-      {
-        "manif": "CMP010591-1",
-        "origin_unit": "CMP",
-        "origin_city": "CAMPINAS/SP",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "RKW3J80",
-        "motorista": "MATEUS CARDOSO CHAVES",
-        "peso_real_kg": 54.36,
-        "frete_rs": 362.9,
-        "grupo_origem": "Campinas",
-        "posicao_raster": {
-          "referencia": "1.69 km de POSTO MORRO AZUL - ITATIBA/SP",
-          "data_hora_posicao": "17/12/2026 19:25:12",
-          "lat": -23.032905,
-          "lon": -46.7323583333333
-        },
-        "distancia_km": 55.9,
-        "proximo": false
-      },
-      {
-        "manif": "ITJ024468-6",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "RXT2B48",
-        "motorista": "ALEX DO PRADO",
-        "peso_real_kg": 6224.67,
-        "frete_rs": 8317.65,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.06 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "17/12/2026 19:27:37",
-          "lat": -23.4703216666667,
-          "lon": -46.4625216666667
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "ITJ024469-4",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "RXT2B48",
-        "motorista": "ALEX DO PRADO",
-        "peso_real_kg": 8095.01,
-        "frete_rs": 9095.27,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.06 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "17/12/2026 19:27:37",
-          "lat": -23.4703216666667,
-          "lon": -46.4625216666667
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "RSL045079-1",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "SXQ3J83",
-        "motorista": "VOLMIR ANTONIO SANDER",
-        "peso_real_kg": 32248.1,
-        "frete_rs": 19306.8,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "1.39 km de POSTO JUNINHO BR 116 SUL - CAMPINA GRANDE DO SUL/PR",
-          "data_hora_posicao": "17/12/2026 19:23:36",
-          "lat": -25.1117216,
-          "lon": -48.8466144
-        },
-        "distancia_km": 302.8,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Campinas": {
-        "peso_kg": 1970.4099999999999,
-        "frete_rs": 4297.48,
-        "qtde": 2
-      },
-      "Itajaí": {
-        "peso_kg": 14319.68,
-        "frete_rs": 17412.92,
-        "qtde": 2
-      },
-      "Rio do Sul": {
-        "peso_kg": 32248.1,
-        "frete_rs": 19306.8,
-        "qtde": 1
-      }
-    }
-  },
   "RSL": {
     "veiculos": [
+      {
+        "manif": "CTB013829-1",
+        "origin_unit": "CTB",
+        "origin_city": "CURITIBA/PR",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "RXT0A19",
+        "motorista": "VINICIO EWALD",
+        "peso_real_kg": 890.25,
+        "frete_rs": 1910.03,
+        "grupo_origem": "Curitiba",
+        "posicao_raster": {
+          "referencia": "0.28 km de FILIAL MIRIN - CURITIBA/PR",
+          "data_hora_posicao": "17/12/2026 19:42:48",
+          "lat": -25.52715,
+          "lon": -49.2928533333333
+        },
+        "distancia_km": 190.0,
+        "proximo": false
+      },
       {
         "manif": "GRU076070-6",
         "origin_unit": "GRU",
@@ -221,7 +311,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.05 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "17/12/2026 19:28:50",
+          "data_hora_posicao": "17/12/2026 19:42:50",
           "lat": -23.4702256,
           "lon": -46.4619328
         },
@@ -241,7 +331,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.02 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "17/12/2026 19:29:03",
+          "data_hora_posicao": "17/12/2026 19:41:03",
           "lat": -29.9837271,
           "lon": -51.1869698
         },
@@ -265,6 +355,11 @@
       }
     ],
     "por_origem": {
+      "Curitiba": {
+        "peso_kg": 890.25,
+        "frete_rs": 1910.03,
+        "qtde": 1
+      },
       "Guarulhos": {
         "peso_kg": 8919.17,
         "frete_rs": 13680.050000000001,
@@ -337,10 +432,10 @@
         "frete_rs": 702.7,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.84 km de POSTO ESTRELA DA SERRA - CAMPINA GRANDE DO SUL/PR",
-          "data_hora_posicao": "17/12/2026 19:28:33",
-          "lat": -25.1047744,
-          "lon": -48.7135968
+          "referencia": "0.97 km de B&B AUTO SOCORRO E MECANICA - CAMPINA GRANDE DO SUL/PR",
+          "data_hora_posicao": "17/12/2026 19:43:55",
+          "lat": -25.0551536,
+          "lon": -48.5536768
         },
         "distancia_km": null,
         "proximo": false
@@ -357,10 +452,10 @@
         "frete_rs": 19097.57,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.84 km de POSTO ESTRELA DA SERRA - CAMPINA GRANDE DO SUL/PR",
-          "data_hora_posicao": "17/12/2026 19:28:33",
-          "lat": -25.1047744,
-          "lon": -48.7135968
+          "referencia": "0.97 km de B&B AUTO SOCORRO E MECANICA - CAMPINA GRANDE DO SUL/PR",
+          "data_hora_posicao": "17/12/2026 19:43:55",
+          "lat": -25.0551536,
+          "lon": -48.5536768
         },
         "distancia_km": null,
         "proximo": false
@@ -377,10 +472,10 @@
         "frete_rs": 5477.67,
         "grupo_origem": "Timbó",
         "posicao_raster": {
-          "referencia": "0.84 km de POSTO ESTRELA DA SERRA - CAMPINA GRANDE DO SUL/PR",
-          "data_hora_posicao": "17/12/2026 19:28:33",
-          "lat": -25.1047744,
-          "lon": -48.7135968
+          "referencia": "0.97 km de B&B AUTO SOCORRO E MECANICA - CAMPINA GRANDE DO SUL/PR",
+          "data_hora_posicao": "17/12/2026 19:43:55",
+          "lat": -25.0551536,
+          "lon": -48.5536768
         },
         "distancia_km": null,
         "proximo": false
@@ -424,7 +519,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.02 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "17/12/2026 19:29:03",
+          "data_hora_posicao": "17/12/2026 19:41:03",
           "lat": -29.9837271,
           "lon": -51.1869698
         },
@@ -455,9 +550,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "17/12/2026 19:28:05",
-          "lat": -27.206064,
-          "lon": -49.6494112
+          "data_hora_posicao": "17/12/2026 19:42:05",
+          "lat": -27.2060384,
+          "lon": -49.649392
         },
         "distancia_km": null,
         "proximo": false
@@ -471,5 +566,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-17T19:32:47"
+  "_gerado_em": "2026-12-17T19:47:28"
 }
