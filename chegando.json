@@ -44,7 +44,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.02 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "17/12/2026 18:13:40",
+          "data_hora_posicao": "17/12/2026 18:27:40",
           "lat": -29.9838976,
           "lon": -51.1869856
         },
@@ -70,28 +70,129 @@
       }
     }
   },
-  "RSL": {
+  "GRU": {
     "veiculos": [
       {
-        "manif": "CXS002279-9",
-        "origin_unit": "CXS",
-        "origin_city": "CAXIAS DO SUL/RS",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "RXW1A77",
-        "motorista": "FERNANDO DE OLIVEIRA",
-        "peso_real_kg": 598.44,
-        "frete_rs": 2007.37,
-        "grupo_origem": "Caxias do Sul / Lages",
+        "manif": "CMP010590-2",
+        "origin_unit": "CMP",
+        "origin_city": "CAMPINAS/SP",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "RKW3J80",
+        "motorista": "MATEUS CARDOSO CHAVES",
+        "peso_real_kg": 1916.05,
+        "frete_rs": 3934.58,
+        "grupo_origem": "Campinas",
         "posicao_raster": {
-          "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "17/12/2026 18:12:36",
-          "lat": -27.2059456,
-          "lon": -49.648944
+          "referencia": "1.06 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
+          "data_hora_posicao": "17/12/2026 18:20:39",
+          "lat": -22.8469066666667,
+          "lon": -47.1247466666667
         },
-        "distancia_km": 0.1,
+        "distancia_km": 96.9,
+        "proximo": false
+      },
+      {
+        "manif": "CMP010591-1",
+        "origin_unit": "CMP",
+        "origin_city": "CAMPINAS/SP",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "RKW3J80",
+        "motorista": "MATEUS CARDOSO CHAVES",
+        "peso_real_kg": 54.36,
+        "frete_rs": 362.9,
+        "grupo_origem": "Campinas",
+        "posicao_raster": {
+          "referencia": "1.06 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
+          "data_hora_posicao": "17/12/2026 18:20:39",
+          "lat": -22.8469066666667,
+          "lon": -47.1247466666667
+        },
+        "distancia_km": 96.9,
+        "proximo": false
+      },
+      {
+        "manif": "ITJ024468-6",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "RXT2B48",
+        "motorista": "ALEX DO PRADO",
+        "peso_real_kg": 6224.67,
+        "frete_rs": 8317.65,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "0 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "17/12/2026 18:29:20",
+          "lat": -23.4706433333333,
+          "lon": -46.462125
+        },
+        "distancia_km": 0.0,
         "proximo": true
       },
+      {
+        "manif": "ITJ024469-4",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "RXT2B48",
+        "motorista": "ALEX DO PRADO",
+        "peso_real_kg": 8095.01,
+        "frete_rs": 9095.27,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "0 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "17/12/2026 18:29:20",
+          "lat": -23.4706433333333,
+          "lon": -46.462125
+        },
+        "distancia_km": 0.0,
+        "proximo": true
+      },
+      {
+        "manif": "RSL045079-1",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "SXQ3J83",
+        "motorista": "VOLMIR ANTONIO SANDER",
+        "peso_real_kg": 32248.1,
+        "frete_rs": 19306.8,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.2 km de BASE OPERACIONAL DA AUTOPISTA LITORAL SUL (BASE 01) - SAO JOSE DOS PINHAIS/PR",
+          "data_hora_posicao": "17/12/2026 18:28:44",
+          "lat": -25.4940096,
+          "lon": -49.1149568
+        },
+        "distancia_km": 350.2,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Campinas": {
+        "peso_kg": 1970.4099999999999,
+        "frete_rs": 4297.48,
+        "qtde": 2
+      },
+      "Itajaí": {
+        "peso_kg": 14319.68,
+        "frete_rs": 17412.92,
+        "qtde": 2
+      },
+      "Rio do Sul": {
+        "peso_kg": 32248.1,
+        "frete_rs": 19306.8,
+        "qtde": 1
+      }
+    }
+  },
+  "RSL": {
+    "veiculos": [
       {
         "manif": "GRU076070-6",
         "origin_unit": "GRU",
@@ -108,66 +209,6 @@
         "proximo": false
       },
       {
-        "manif": "LGS001634-9",
-        "origin_unit": "LGS",
-        "origin_city": "LAGES/SC",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "RXW1A77",
-        "motorista": "FERNANDO DE OLIVEIRA",
-        "peso_real_kg": 3429.3,
-        "frete_rs": 3273.84,
-        "grupo_origem": "Caxias do Sul / Lages",
-        "posicao_raster": {
-          "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "17/12/2026 18:12:36",
-          "lat": -27.2059456,
-          "lon": -49.648944
-        },
-        "distancia_km": 0.1,
-        "proximo": true
-      },
-      {
-        "manif": "LGS001635-7",
-        "origin_unit": "LGS",
-        "origin_city": "LAGES/SC",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "RXW1A77",
-        "motorista": "FERNANDO DE OLIVEIRA",
-        "peso_real_kg": 129.9,
-        "frete_rs": 184.95,
-        "grupo_origem": "Caxias do Sul / Lages",
-        "posicao_raster": {
-          "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "17/12/2026 18:12:36",
-          "lat": -27.2059456,
-          "lon": -49.648944
-        },
-        "distancia_km": 0.1,
-        "proximo": true
-      },
-      {
-        "manif": "POA016419-4",
-        "origin_unit": "POA",
-        "origin_city": "PORTO ALEGRE/RS",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "RXW1A77",
-        "motorista": "FERNANDO DE OLIVEIRA",
-        "peso_real_kg": 1229.8,
-        "frete_rs": 1119.07,
-        "grupo_origem": "Porto Alegre",
-        "posicao_raster": {
-          "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "17/12/2026 18:12:36",
-          "lat": -27.2059456,
-          "lon": -49.648944
-        },
-        "distancia_km": 0.1,
-        "proximo": true
-      },
-      {
         "manif": "POA016428-3",
         "origin_unit": "POA",
         "origin_city": "PORTO ALEGRE/RS",
@@ -179,10 +220,10 @@
         "frete_rs": 1459.73,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.03 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "17/12/2026 18:11:03",
-          "lat": -29.983698,
-          "lon": -51.1870675
+          "referencia": "0.01 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
+          "data_hora_posicao": "17/12/2026 18:29:03",
+          "lat": -29.9837281,
+          "lon": -51.1868421
         },
         "distancia_km": 343.4,
         "proximo": false
@@ -204,20 +245,15 @@
       }
     ],
     "por_origem": {
-      "Caxias do Sul / Lages": {
-        "peso_kg": 4157.64,
-        "frete_rs": 5466.16,
-        "qtde": 3
-      },
       "Guarulhos": {
         "peso_kg": 1094.05,
         "frete_rs": 2913.36,
         "qtde": 1
       },
       "Porto Alegre": {
-        "peso_kg": 2406.5699999999997,
-        "frete_rs": 2578.8,
-        "qtde": 2
+        "peso_kg": 1176.77,
+        "frete_rs": 1459.73,
+        "qtde": 1
       },
       "Timbó": {
         "peso_kg": 2342.11,
@@ -252,84 +288,23 @@
       }
     }
   },
-  "GRU": {
-    "veiculos": [
-      {
-        "manif": "ITJ024468-6",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "RXT2B48",
-        "motorista": "ALEX DO PRADO",
-        "peso_real_kg": 6224.67,
-        "frete_rs": 8317.65,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "17/12/2026 18:13:20",
-          "lat": -23.4706433333333,
-          "lon": -46.462125
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "ITJ024469-4",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "RXT2B48",
-        "motorista": "ALEX DO PRADO",
-        "peso_real_kg": 8095.01,
-        "frete_rs": 9095.27,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "17/12/2026 18:13:20",
-          "lat": -23.4706433333333,
-          "lon": -46.462125
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "RSL045079-1",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "SXQ3J83",
-        "motorista": "VOLMIR ANTONIO SANDER",
-        "peso_real_kg": 32248.1,
-        "frete_rs": 19306.8,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.15 km de CDD S J PINHAIS DC - SAO JOSE DOS PINHAIS/PR",
-          "data_hora_posicao": "17/12/2026 18:12:44",
-          "lat": -25.5505168,
-          "lon": -49.1499872
-        },
-        "distancia_km": 357.0,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Itajaí": {
-        "peso_kg": 14319.68,
-        "frete_rs": 17412.92,
-        "qtde": 2
-      },
-      "Rio do Sul": {
-        "peso_kg": 32248.1,
-        "frete_rs": 19306.8,
-        "qtde": 1
-      }
-    }
-  },
   "CMP": {
     "veiculos": [
+      {
+        "manif": "GRU076112-5",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "CMP",
+        "dest_city": "ITUPEVA/SP",
+        "placa": "KND6049",
+        "motorista": "JAIME ROBERTO DE MOURA",
+        "peso_real_kg": 501.0,
+        "frete_rs": 1530.38,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
+      },
       {
         "manif": "ITJ024477-5",
         "origin_unit": "ITJ",
@@ -342,10 +317,10 @@
         "frete_rs": 702.7,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.18 km de CDD S J PINHAIS DC - SAO JOSE DOS PINHAIS/PR",
-          "data_hora_posicao": "17/12/2026 18:14:33",
-          "lat": -25.549728,
-          "lon": -49.1500992
+          "referencia": "0.38 km de FILIAL DA SULISTA - PIRAQUARA/PR",
+          "data_hora_posicao": "17/12/2026 18:28:33",
+          "lat": -25.4845872,
+          "lon": -49.1081056
         },
         "distancia_km": null,
         "proximo": false
@@ -362,10 +337,10 @@
         "frete_rs": 19097.57,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.18 km de CDD S J PINHAIS DC - SAO JOSE DOS PINHAIS/PR",
-          "data_hora_posicao": "17/12/2026 18:14:33",
-          "lat": -25.549728,
-          "lon": -49.1500992
+          "referencia": "0.38 km de FILIAL DA SULISTA - PIRAQUARA/PR",
+          "data_hora_posicao": "17/12/2026 18:28:33",
+          "lat": -25.4845872,
+          "lon": -49.1081056
         },
         "distancia_km": null,
         "proximo": false
@@ -382,16 +357,21 @@
         "frete_rs": 5477.67,
         "grupo_origem": "Timbó",
         "posicao_raster": {
-          "referencia": "0.18 km de CDD S J PINHAIS DC - SAO JOSE DOS PINHAIS/PR",
-          "data_hora_posicao": "17/12/2026 18:14:33",
-          "lat": -25.549728,
-          "lon": -49.1500992
+          "referencia": "0.38 km de FILIAL DA SULISTA - PIRAQUARA/PR",
+          "data_hora_posicao": "17/12/2026 18:28:33",
+          "lat": -25.4845872,
+          "lon": -49.1081056
         },
         "distancia_km": null,
         "proximo": false
       }
     ],
     "por_origem": {
+      "Guarulhos": {
+        "peso_kg": 501.0,
+        "frete_rs": 1530.38,
+        "qtde": 1
+      },
       "Itajaí": {
         "peso_kg": 82.88,
         "frete_rs": 702.7,
@@ -423,10 +403,10 @@
         "frete_rs": 561.71,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.03 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "17/12/2026 18:11:03",
-          "lat": -29.983698,
-          "lon": -51.1870675
+          "referencia": "0.01 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
+          "data_hora_posicao": "17/12/2026 18:29:03",
+          "lat": -29.9837281,
+          "lon": -51.1868421
         },
         "distancia_km": null,
         "proximo": false
@@ -455,9 +435,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "17/12/2026 18:14:05",
-          "lat": -27.2061056,
-          "lon": -49.649408
+          "data_hora_posicao": "17/12/2026 18:28:05",
+          "lat": -27.2060928,
+          "lon": -49.649424
         },
         "distancia_km": null,
         "proximo": false
@@ -471,5 +451,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-17T18:17:37"
+  "_gerado_em": "2026-12-17T18:32:35"
 }
