@@ -30,6 +30,26 @@
         "posicao_raster": null,
         "distancia_km": null,
         "proximo": false
+      },
+      {
+        "manif": "POA016426-7",
+        "origin_unit": "POA",
+        "origin_city": "PORTO ALEGRE/RS",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "UMG2C94",
+        "motorista": "FELIPE ALVES DOS SANTOS",
+        "peso_real_kg": 98.0,
+        "frete_rs": 122.5,
+        "grupo_origem": "Porto Alegre",
+        "posicao_raster": {
+          "referencia": "0.02 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
+          "data_hora_posicao": "17/12/2026 18:13:40",
+          "lat": -29.9838976,
+          "lon": -51.1869856
+        },
+        "distancia_km": 420.3,
+        "proximo": false
       }
     ],
     "por_origem": {
@@ -41,6 +61,11 @@
       "Guarulhos": {
         "peso_kg": 4706.19,
         "frete_rs": 9167.01,
+        "qtde": 1
+      },
+      "Porto Alegre": {
+        "peso_kg": 98.0,
+        "frete_rs": 122.5,
         "qtde": 1
       }
     }
@@ -59,12 +84,12 @@
         "frete_rs": 2007.37,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "0.62 km de POSTO PILAO PINHEIRO - RIO DO SUL/SC",
-          "data_hora_posicao": "17/12/2026 17:58:36",
-          "lat": -27.2347392,
-          "lon": -49.6765824
+          "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
+          "data_hora_posicao": "17/12/2026 18:12:36",
+          "lat": -27.2059456,
+          "lon": -49.648944
         },
-        "distancia_km": 4.2,
+        "distancia_km": 0.1,
         "proximo": true
       },
       {
@@ -94,12 +119,12 @@
         "frete_rs": 3273.84,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "0.62 km de POSTO PILAO PINHEIRO - RIO DO SUL/SC",
-          "data_hora_posicao": "17/12/2026 17:58:36",
-          "lat": -27.2347392,
-          "lon": -49.6765824
+          "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
+          "data_hora_posicao": "17/12/2026 18:12:36",
+          "lat": -27.2059456,
+          "lon": -49.648944
         },
-        "distancia_km": 4.2,
+        "distancia_km": 0.1,
         "proximo": true
       },
       {
@@ -114,12 +139,12 @@
         "frete_rs": 184.95,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "0.62 km de POSTO PILAO PINHEIRO - RIO DO SUL/SC",
-          "data_hora_posicao": "17/12/2026 17:58:36",
-          "lat": -27.2347392,
-          "lon": -49.6765824
+          "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
+          "data_hora_posicao": "17/12/2026 18:12:36",
+          "lat": -27.2059456,
+          "lon": -49.648944
         },
-        "distancia_km": 4.2,
+        "distancia_km": 0.1,
         "proximo": true
       },
       {
@@ -134,13 +159,48 @@
         "frete_rs": 1119.07,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.62 km de POSTO PILAO PINHEIRO - RIO DO SUL/SC",
-          "data_hora_posicao": "17/12/2026 17:58:36",
-          "lat": -27.2347392,
-          "lon": -49.6765824
+          "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
+          "data_hora_posicao": "17/12/2026 18:12:36",
+          "lat": -27.2059456,
+          "lon": -49.648944
         },
-        "distancia_km": 4.2,
+        "distancia_km": 0.1,
         "proximo": true
+      },
+      {
+        "manif": "POA016428-3",
+        "origin_unit": "POA",
+        "origin_city": "PORTO ALEGRE/RS",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "RXT0B60",
+        "motorista": "DENIS VICENTIN",
+        "peso_real_kg": 1176.77,
+        "frete_rs": 1459.73,
+        "grupo_origem": "Porto Alegre",
+        "posicao_raster": {
+          "referencia": "0.03 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
+          "data_hora_posicao": "17/12/2026 18:11:03",
+          "lat": -29.983698,
+          "lon": -51.1870675
+        },
+        "distancia_km": 343.4,
+        "proximo": false
+      },
+      {
+        "manif": "TBO016741-0",
+        "origin_unit": "TBO",
+        "origin_city": "TIMBO/SC",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "MBR6B68",
+        "motorista": "VALDINEI PINHEIRO",
+        "peso_real_kg": 2342.11,
+        "frete_rs": 4362.98,
+        "grupo_origem": "Timbó",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
       }
     ],
     "por_origem": {
@@ -155,8 +215,13 @@
         "qtde": 1
       },
       "Porto Alegre": {
-        "peso_kg": 1229.8,
-        "frete_rs": 1119.07,
+        "peso_kg": 2406.5699999999997,
+        "frete_rs": 2578.8,
+        "qtde": 2
+      },
+      "Timbó": {
+        "peso_kg": 2342.11,
+        "frete_rs": 4362.98,
         "qtde": 1
       }
     }
@@ -202,7 +267,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "17/12/2026 17:59:21",
+          "data_hora_posicao": "17/12/2026 18:13:20",
           "lat": -23.4706433333333,
           "lon": -46.462125
         },
@@ -222,7 +287,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "17/12/2026 17:59:21",
+          "data_hora_posicao": "17/12/2026 18:13:20",
           "lat": -23.4706433333333,
           "lon": -46.462125
         },
@@ -241,12 +306,12 @@
         "frete_rs": 19306.8,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.6 km de INTERPRINT DO BRASIL INDÚSTRIA DE PAPÉIS DECORATIVOS - SAO JOSE DOS PINHAIS/PR",
-          "data_hora_posicao": "17/12/2026 17:58:44",
-          "lat": -25.6289296,
-          "lon": -49.1640736
+          "referencia": "0.15 km de CDD S J PINHAIS DC - SAO JOSE DOS PINHAIS/PR",
+          "data_hora_posicao": "17/12/2026 18:12:44",
+          "lat": -25.5505168,
+          "lon": -49.1499872
         },
-        "distancia_km": 363.7,
+        "distancia_km": 357.0,
         "proximo": false
       }
     ],
@@ -277,10 +342,10 @@
         "frete_rs": 702.7,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "1.11 km de POSTO POTENCIAL - SAO JOSE DOS PINHAIS/PR",
-          "data_hora_posicao": "17/12/2026 17:58:33",
-          "lat": -25.6345024,
-          "lon": -49.1616416
+          "referencia": "0.18 km de CDD S J PINHAIS DC - SAO JOSE DOS PINHAIS/PR",
+          "data_hora_posicao": "17/12/2026 18:14:33",
+          "lat": -25.549728,
+          "lon": -49.1500992
         },
         "distancia_km": null,
         "proximo": false
@@ -297,10 +362,10 @@
         "frete_rs": 19097.57,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.11 km de POSTO POTENCIAL - SAO JOSE DOS PINHAIS/PR",
-          "data_hora_posicao": "17/12/2026 17:58:33",
-          "lat": -25.6345024,
-          "lon": -49.1616416
+          "referencia": "0.18 km de CDD S J PINHAIS DC - SAO JOSE DOS PINHAIS/PR",
+          "data_hora_posicao": "17/12/2026 18:14:33",
+          "lat": -25.549728,
+          "lon": -49.1500992
         },
         "distancia_km": null,
         "proximo": false
@@ -317,10 +382,10 @@
         "frete_rs": 5477.67,
         "grupo_origem": "Timbó",
         "posicao_raster": {
-          "referencia": "1.11 km de POSTO POTENCIAL - SAO JOSE DOS PINHAIS/PR",
-          "data_hora_posicao": "17/12/2026 17:58:33",
-          "lat": -25.6345024,
-          "lon": -49.1616416
+          "referencia": "0.18 km de CDD S J PINHAIS DC - SAO JOSE DOS PINHAIS/PR",
+          "data_hora_posicao": "17/12/2026 18:14:33",
+          "lat": -25.549728,
+          "lon": -49.1500992
         },
         "distancia_km": null,
         "proximo": false
@@ -344,6 +409,37 @@
       }
     }
   },
+  "CXS": {
+    "veiculos": [
+      {
+        "manif": "POA016427-5",
+        "origin_unit": "POA",
+        "origin_city": "PORTO ALEGRE/RS",
+        "dest_unit": "CXS",
+        "dest_city": "CAXIAS DO SUL/RS",
+        "placa": "RXT0B60",
+        "motorista": "DENIS VICENTIN",
+        "peso_real_kg": 195.03,
+        "frete_rs": 561.71,
+        "grupo_origem": "Porto Alegre",
+        "posicao_raster": {
+          "referencia": "0.03 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
+          "data_hora_posicao": "17/12/2026 18:11:03",
+          "lat": -29.983698,
+          "lon": -51.1870675
+        },
+        "distancia_km": null,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Porto Alegre": {
+        "peso_kg": 195.03,
+        "frete_rs": 561.71,
+        "qtde": 1
+      }
+    }
+  },
   "JVL": {
     "veiculos": [
       {
@@ -359,9 +455,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "17/12/2026 17:58:05",
-          "lat": -27.2061216,
-          "lon": -49.6493984
+          "data_hora_posicao": "17/12/2026 18:14:05",
+          "lat": -27.2061056,
+          "lon": -49.649408
         },
         "distancia_km": null,
         "proximo": false
@@ -375,5 +471,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-17T18:02:35"
+  "_gerado_em": "2026-12-17T18:17:37"
 }
