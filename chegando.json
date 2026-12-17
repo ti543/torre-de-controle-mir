@@ -13,12 +13,27 @@
         "frete_rs": 6319.32,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.12 km de SEGATTI ALIMENTOS E LOGISTICA LTDA - SAO JOSE DOS PINHAIS/PR",
-          "data_hora_posicao": "17/12/2026 08:12:52",
-          "lat": -25.5386816,
-          "lon": -49.1502112
+          "referencia": "0.14 km de SAVANA - CONCESSIONÁRIA DE CAMINHÕES MERCEDES-BENZ - SAO JOSE DOS PINHAIS/PR",
+          "data_hora_posicao": "17/12/2026 08:28:52",
+          "lat": -25.5438368,
+          "lon": -49.1508256
         },
-        "distancia_km": 192.0,
+        "distancia_km": 191.4,
+        "proximo": false
+      },
+      {
+        "manif": "GRU076070-6",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "FWF0J53",
+        "motorista": "MARINO JOSE ODORIZZI",
+        "peso_real_kg": 1094.05,
+        "frete_rs": 2913.36,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": null,
+        "distancia_km": null,
         "proximo": false
       },
       {
@@ -33,10 +48,10 @@
         "frete_rs": 1119.07,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "17/12/2026 08:13:29",
-          "lat": -29.1464,
-          "lon": -51.1649184
+          "referencia": "0.03 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "17/12/2026 08:29:30",
+          "lat": -29.146512,
+          "lon": -51.1647808
         },
         "distancia_km": 261.9,
         "proximo": false
@@ -44,9 +59,9 @@
     ],
     "por_origem": {
       "Guarulhos": {
-        "peso_kg": 2718.05,
-        "frete_rs": 6319.32,
-        "qtde": 1
+        "peso_kg": 3812.1000000000004,
+        "frete_rs": 9232.68,
+        "qtde": 2
       },
       "Porto Alegre": {
         "peso_kg": 1229.8,
@@ -70,7 +85,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "17/12/2026 08:13:15",
+          "data_hora_posicao": "17/12/2026 08:27:46",
           "lat": -26.8876928,
           "lon": -48.7206848
         },
@@ -90,12 +105,27 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "17/12/2026 08:13:15",
+          "data_hora_posicao": "17/12/2026 08:27:46",
           "lat": -26.8876928,
           "lon": -48.7206848
         },
         "distancia_km": 0.0,
         "proximo": true
+      },
+      {
+        "manif": "GRU076071-4",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "FTN2J59",
+        "motorista": "JONATHAN PEREIRA MORBACH",
+        "peso_real_kg": 4706.19,
+        "frete_rs": 9167.01,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
       },
       {
         "manif": "TUB000435-9",
@@ -110,7 +140,7 @@
         "grupo_origem": "TUB",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "17/12/2026 08:11:18",
+          "data_hora_posicao": "17/12/2026 08:27:18",
           "lat": -26.887498,
           "lon": -48.7212971
         },
@@ -120,13 +150,64 @@
     ],
     "por_origem": {
       "Guarulhos": {
-        "peso_kg": 10781.75,
-        "frete_rs": 9211.03,
-        "qtde": 2
+        "peso_kg": 15487.939999999999,
+        "frete_rs": 18378.04,
+        "qtde": 3
       },
       "TUB": {
         "peso_kg": 6657.0,
         "frete_rs": 9613.23,
+        "qtde": 1
+      }
+    }
+  },
+  "TBO": {
+    "veiculos": [
+      {
+        "manif": "GRU076072-2",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "TBO",
+        "dest_city": "TIMBO/SC",
+        "placa": "FTN2J59",
+        "motorista": "JONATHAN PEREIRA MORBACH",
+        "peso_real_kg": 2944.68,
+        "frete_rs": 5559.88,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
+      },
+      {
+        "manif": "RSL045066-9",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "TBO",
+        "dest_city": "TIMBO/SC",
+        "placa": "TPV8F30",
+        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
+        "peso_real_kg": 402.38,
+        "frete_rs": 1425.55,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "3.06 km de POSTO MARCHETTI - IBIRAMA/SC",
+          "data_hora_posicao": "17/12/2026 08:29:09",
+          "lat": -27.0869536,
+          "lon": -49.5188832
+        },
+        "distancia_km": null,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Guarulhos": {
+        "peso_kg": 2944.68,
+        "frete_rs": 5559.88,
+        "qtde": 1
+      },
+      "Rio do Sul": {
+        "peso_kg": 402.38,
+        "frete_rs": 1425.55,
         "qtde": 1
       }
     }
@@ -145,12 +226,12 @@
         "frete_rs": 9073.93,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.08 km de POSTO MAXSUL - SAO JOSE DOS PINHAIS/PR",
-          "data_hora_posicao": "17/12/2026 08:13:50",
-          "lat": -25.5664752,
-          "lon": -49.1687328
+          "referencia": "0.81 km de FILIAL TRANSPORTES RODOVIARIO DE CARGAS ZAPPELLINI LTDA - SAO JOSE DOS PINHAIS/PR",
+          "data_hora_posicao": "17/12/2026 08:27:50",
+          "lat": -25.5689664,
+          "lon": -49.2265728
         },
-        "distancia_km": 13.4,
+        "distancia_km": 8.3,
         "proximo": true
       }
     ],
@@ -222,9 +303,9 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.08 km de POSTO 500 REAL DE CAJATI - CAJATI/SP",
-          "data_hora_posicao": "17/12/2026 08:13:29",
-          "lat": -24.7855816666667,
-          "lon": -48.1748683333333
+          "data_hora_posicao": "17/12/2026 08:26:59",
+          "lat": -24.7855483333333,
+          "lon": -48.1750216666667
         },
         "distancia_km": 227.1,
         "proximo": false
@@ -242,9 +323,9 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.08 km de POSTO 500 REAL DE CAJATI - CAJATI/SP",
-          "data_hora_posicao": "17/12/2026 08:13:29",
-          "lat": -24.7855816666667,
-          "lon": -48.1748683333333
+          "data_hora_posicao": "17/12/2026 08:26:59",
+          "lat": -24.7855483333333,
+          "lon": -48.1750216666667
         },
         "distancia_km": 227.1,
         "proximo": false
@@ -291,12 +372,12 @@
         "frete_rs": 17536.7,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.61 km de BALANÇA - ITAPECERICA DA SERRA/SP",
-          "data_hora_posicao": "17/12/2026 08:12:10",
-          "lat": -23.7725728,
-          "lon": -46.9127264
+          "referencia": "0.08 km de POSTO 41 - ITAPECERICA DA SERRA/SP",
+          "data_hora_posicao": "17/12/2026 08:28:10",
+          "lat": -23.7635552,
+          "lon": -46.9062816
         },
-        "distancia_km": 56.9,
+        "distancia_km": 55.8,
         "proximo": false
       },
       {
@@ -377,12 +458,12 @@
         "frete_rs": 15727.29,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "9.08 km de DACOLÔNIA ALIMENTOS NATURAIS - FÁBRICA - SANTO ANTONIO DA PATRULHA/RS",
-          "data_hora_posicao": "17/12/2026 08:13:40",
-          "lat": -29.8893888,
-          "lon": -50.6845056
+          "referencia": "0.92 km de PEDÁGIO DE GRAVATAÍ - GRAVATAI/RS",
+          "data_hora_posicao": "17/12/2026 08:27:40",
+          "lat": -29.9279712,
+          "lon": -50.8681216
         },
-        "distancia_km": 49.5,
+        "distancia_km": 31.3,
         "proximo": false
       },
       {
@@ -398,7 +479,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.53 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "17/12/2026 08:13:46",
+          "data_hora_posicao": "17/12/2026 08:29:21",
           "lat": -27.8237952,
           "lon": -50.36272
         },
@@ -418,7 +499,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.53 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "17/12/2026 08:13:46",
+          "data_hora_posicao": "17/12/2026 08:29:21",
           "lat": -27.8237952,
           "lon": -50.36272
         },
@@ -453,10 +534,10 @@
         "frete_rs": 232.92,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "17/12/2026 08:13:29",
-          "lat": -29.1464,
-          "lon": -51.1649184
+          "referencia": "0.03 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "17/12/2026 08:29:30",
+          "lat": -29.146512,
+          "lon": -51.1647808
         },
         "distancia_km": null,
         "proximo": false
@@ -474,7 +555,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.53 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "17/12/2026 08:13:46",
+          "data_hora_posicao": "17/12/2026 08:29:21",
           "lat": -27.8237952,
           "lon": -50.36272
         },
@@ -494,7 +575,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.53 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "17/12/2026 08:13:46",
+          "data_hora_posicao": "17/12/2026 08:29:21",
           "lat": -27.8237952,
           "lon": -50.36272
         },
@@ -530,9 +611,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "17/12/2026 08:12:05",
-          "lat": -27.206064,
-          "lon": -49.6494496
+          "data_hora_posicao": "17/12/2026 08:28:05",
+          "lat": -27.20608,
+          "lon": -49.6494176
         },
         "distancia_km": null,
         "proximo": false
@@ -561,7 +642,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.02 km de REUNIDAS TURISMO S/A - JB1 - JOACABA/SC",
-          "data_hora_posicao": "17/12/2026 08:12:13",
+          "data_hora_posicao": "17/12/2026 08:28:09",
           "lat": -27.1840806,
           "lon": -51.5199528
         },
@@ -591,10 +672,10 @@
         "frete_rs": 19097.57,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.21 km de PREMIUM TABACOS DO BRASIL LTDA - RIO DO SUL/SC",
-          "data_hora_posicao": "17/12/2026 08:14:08",
-          "lat": -27.1730432,
-          "lon": -49.5847936
+          "referencia": "3.06 km de POSTO MARCHETTI - IBIRAMA/SC",
+          "data_hora_posicao": "17/12/2026 08:29:09",
+          "lat": -27.0869536,
+          "lon": -49.5188832
         },
         "distancia_km": null,
         "proximo": false
@@ -604,37 +685,6 @@
       "Rio do Sul": {
         "peso_kg": 25184.11,
         "frete_rs": 19097.57,
-        "qtde": 1
-      }
-    }
-  },
-  "TBO": {
-    "veiculos": [
-      {
-        "manif": "RSL045066-9",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "TBO",
-        "dest_city": "TIMBO/SC",
-        "placa": "TPV8F30",
-        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
-        "peso_real_kg": 402.38,
-        "frete_rs": 1425.55,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.21 km de PREMIUM TABACOS DO BRASIL LTDA - RIO DO SUL/SC",
-          "data_hora_posicao": "17/12/2026 08:14:08",
-          "lat": -27.1730432,
-          "lon": -49.5847936
-        },
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Rio do Sul": {
-        "peso_kg": 402.38,
-        "frete_rs": 1425.55,
         "qtde": 1
       }
     }
@@ -654,7 +704,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.53 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "17/12/2026 08:13:46",
+          "data_hora_posicao": "17/12/2026 08:29:21",
           "lat": -27.8237952,
           "lon": -50.36272
         },
@@ -670,5 +720,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-17T08:17:39"
+  "_gerado_em": "2026-12-17T08:32:59"
 }
