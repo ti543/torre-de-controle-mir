@@ -1,150 +1,4 @@
 {
-  "ITJ": {
-    "veiculos": [
-      {
-        "manif": "CTB013817-7",
-        "origin_unit": "CTB",
-        "origin_city": "CURITIBA/PR",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "RYD5B26",
-        "motorista": "CELIO PEREIRA",
-        "peso_real_kg": 3001.94,
-        "frete_rs": 2540.91,
-        "grupo_origem": "Curitiba",
-        "posicao_raster": {
-          "referencia": "0.19 km de POSTO SHELL - NAVEGANTES - NAVEGANTES/SC",
-          "data_hora_posicao": "16/12/2026 22:28:05",
-          "lat": -26.837992,
-          "lon": -48.7127136
-        },
-        "distancia_km": 5.6,
-        "proximo": true
-      },
-      {
-        "manif": "GRU076068-4",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "TPJ0A49",
-        "motorista": "EDMILSON MAGERANT DA SILVA",
-        "peso_real_kg": 10549.25,
-        "frete_rs": 8868.54,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "1.19 km de PEDAGIO - P6 (MAUA) - RIBEIRAO PIRES/SP",
-          "data_hora_posicao": "16/12/2026 22:29:14",
-          "lat": -23.7197712,
-          "lon": -46.4753024
-        },
-        "distancia_km": 418.3,
-        "proximo": false
-      },
-      {
-        "manif": "GRU076069-2",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "TPJ0A49",
-        "motorista": "EDMILSON MAGERANT DA SILVA",
-        "peso_real_kg": 232.5,
-        "frete_rs": 342.49,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "1.19 km de PEDAGIO - P6 (MAUA) - RIBEIRAO PIRES/SP",
-          "data_hora_posicao": "16/12/2026 22:29:14",
-          "lat": -23.7197712,
-          "lon": -46.4753024
-        },
-        "distancia_km": 418.3,
-        "proximo": false
-      },
-      {
-        "manif": "RSL045062-6",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "RXT0A19",
-        "motorista": "VINICIO EWALD",
-        "peso_real_kg": 3550.34,
-        "frete_rs": 2178.06,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.62 km de POSTO PILÃO - LONTRAS/SC",
-          "data_hora_posicao": "16/12/2026 22:27:43",
-          "lat": -27.1283566666667,
-          "lon": -49.53821
-        },
-        "distancia_km": 85.3,
-        "proximo": false
-      },
-      {
-        "manif": "TBO016735-5",
-        "origin_unit": "TBO",
-        "origin_city": "TIMBO/SC",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "RKX5I33",
-        "motorista": "REGINALDO ALAN ROHWEDER",
-        "peso_real_kg": 349.0,
-        "frete_rs": 536.95,
-        "grupo_origem": "Timbó",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "TUB000435-9",
-        "origin_unit": "TUB",
-        "origin_city": "TUBARAO/SC",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "RDY9A53",
-        "motorista": "ONESIO MARTINS",
-        "peso_real_kg": 6657.0,
-        "frete_rs": 9613.23,
-        "grupo_origem": "TUB",
-        "posicao_raster": {
-          "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "16/12/2026 22:27:34",
-          "lat": -26.8874486,
-          "lon": -48.7214213
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      }
-    ],
-    "por_origem": {
-      "Curitiba": {
-        "peso_kg": 3001.94,
-        "frete_rs": 2540.91,
-        "qtde": 1
-      },
-      "Guarulhos": {
-        "peso_kg": 10781.75,
-        "frete_rs": 9211.03,
-        "qtde": 2
-      },
-      "Rio do Sul": {
-        "peso_kg": 3550.34,
-        "frete_rs": 2178.06,
-        "qtde": 1
-      },
-      "Timbó": {
-        "peso_kg": 349.0,
-        "frete_rs": 536.95,
-        "qtde": 1
-      },
-      "TUB": {
-        "peso_kg": 6657.0,
-        "frete_rs": 9613.23,
-        "qtde": 1
-      }
-    }
-  },
   "RSL": {
     "veiculos": [
       {
@@ -159,12 +13,12 @@
         "frete_rs": 4723.84,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.19 km de POSTO SHELL - NAVEGANTES - NAVEGANTES/SC",
-          "data_hora_posicao": "16/12/2026 22:28:05",
-          "lat": -26.837992,
-          "lon": -48.7127136
+          "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "16/12/2026 22:42:57",
+          "lat": -26.8873056,
+          "lon": -48.721184
         },
-        "distancia_km": 101.4,
+        "distancia_km": 98.5,
         "proximo": false
       },
       {
@@ -179,10 +33,10 @@
         "frete_rs": 6319.32,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.38 km de PRE - BASE 02 - GUARULHOS/SP",
-          "data_hora_posicao": "16/12/2026 22:28:52",
-          "lat": -23.4738944,
-          "lon": -46.4859168
+          "referencia": "0.25 km de PRE - BASE 02 - GUARULHOS/SP",
+          "data_hora_posicao": "16/12/2026 22:42:52",
+          "lat": -23.4739424,
+          "lon": -46.4871904
         },
         "distancia_km": 522.7,
         "proximo": false
@@ -200,7 +54,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "16/12/2026 22:28:26",
+          "data_hora_posicao": "16/12/2026 22:42:26",
           "lat": -29.1463904,
           "lon": -51.1649056
         },
@@ -240,12 +94,12 @@
         "frete_rs": 9622.86,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.64 km de PRF - UOP BARRA DO TURVO - BARRA DO TURVO/SP",
-          "data_hora_posicao": "16/12/2026 22:23:14",
-          "lat": -24.9264912,
-          "lon": -48.2674624
+          "referencia": "0.69 km de LANCHONETE KM 513 - CAJATI/SP",
+          "data_hora_posicao": "16/12/2026 22:35:47",
+          "lat": -24.860544,
+          "lon": -48.2126336
         },
-        "distancia_km": 244.4,
+        "distancia_km": 235.4,
         "proximo": false
       },
       {
@@ -260,12 +114,12 @@
         "frete_rs": 242.66,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.64 km de PRF - UOP BARRA DO TURVO - BARRA DO TURVO/SP",
-          "data_hora_posicao": "16/12/2026 22:23:14",
-          "lat": -24.9264912,
-          "lon": -48.2674624
+          "referencia": "0.69 km de LANCHONETE KM 513 - CAJATI/SP",
+          "data_hora_posicao": "16/12/2026 22:35:47",
+          "lat": -24.860544,
+          "lon": -48.2126336
         },
-        "distancia_km": 244.4,
+        "distancia_km": 235.4,
         "proximo": false
       },
       {
@@ -325,12 +179,12 @@
         "frete_rs": 17536.7,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.39 km de POSTO PETROBRAS - CONTENDA - CONTENDA/PR",
-          "data_hora_posicao": "16/12/2026 22:29:00",
-          "lat": -25.7216896,
-          "lon": -49.1364288
+          "referencia": "0.07 km de POSTO TIO ZICO VI - SAO JOSE DOS PINHAIS/PR",
+          "data_hora_posicao": "16/12/2026 22:42:10",
+          "lat": -25.6576144,
+          "lon": -49.1554176
         },
-        "distancia_km": 368.4,
+        "distancia_km": 365.1,
         "proximo": false
       },
       {
@@ -402,6 +256,107 @@
       }
     }
   },
+  "ITJ": {
+    "veiculos": [
+      {
+        "manif": "GRU076068-4",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "TPJ0A49",
+        "motorista": "EDMILSON MAGERANT DA SILVA",
+        "peso_real_kg": 10549.25,
+        "frete_rs": 8868.54,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "2.14 km de BASE SAU 02 - SERVIÇO DE AJUDA AO USUÁRIO SPMAR - SAO BERNARDO DO CAMPO/SP",
+          "data_hora_posicao": "16/12/2026 22:43:57",
+          "lat": -23.7853776,
+          "lon": -46.6321024
+        },
+        "distancia_km": 403.8,
+        "proximo": false
+      },
+      {
+        "manif": "GRU076069-2",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "TPJ0A49",
+        "motorista": "EDMILSON MAGERANT DA SILVA",
+        "peso_real_kg": 232.5,
+        "frete_rs": 342.49,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "2.14 km de BASE SAU 02 - SERVIÇO DE AJUDA AO USUÁRIO SPMAR - SAO BERNARDO DO CAMPO/SP",
+          "data_hora_posicao": "16/12/2026 22:43:57",
+          "lat": -23.7853776,
+          "lon": -46.6321024
+        },
+        "distancia_km": 403.8,
+        "proximo": false
+      },
+      {
+        "manif": "RSL045062-6",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "RXT0A19",
+        "motorista": "VINICIO EWALD",
+        "peso_real_kg": 3550.34,
+        "frete_rs": 2178.06,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.22 km de POSTO PILÃO - IBIRAMA - IBIRAMA/SC",
+          "data_hora_posicao": "16/12/2026 22:42:33",
+          "lat": -27.0830616666667,
+          "lon": -49.4824783333333
+        },
+        "distancia_km": 78.5,
+        "proximo": false
+      },
+      {
+        "manif": "TUB000435-9",
+        "origin_unit": "TUB",
+        "origin_city": "TUBARAO/SC",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "RDY9A53",
+        "motorista": "ONESIO MARTINS",
+        "peso_real_kg": 6657.0,
+        "frete_rs": 9613.23,
+        "grupo_origem": "TUB",
+        "posicao_raster": {
+          "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "16/12/2026 22:39:34",
+          "lat": -26.8874486,
+          "lon": -48.7214213
+        },
+        "distancia_km": 0.0,
+        "proximo": true
+      }
+    ],
+    "por_origem": {
+      "Guarulhos": {
+        "peso_kg": 10781.75,
+        "frete_rs": 9211.03,
+        "qtde": 2
+      },
+      "Rio do Sul": {
+        "peso_kg": 3550.34,
+        "frete_rs": 2178.06,
+        "qtde": 1
+      },
+      "TUB": {
+        "peso_kg": 6657.0,
+        "frete_rs": 9613.23,
+        "qtde": 1
+      }
+    }
+  },
   "LGS": {
     "veiculos": [
       {
@@ -417,7 +372,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "16/12/2026 22:28:26",
+          "data_hora_posicao": "16/12/2026 22:42:26",
           "lat": -29.1463904,
           "lon": -51.1649056
         },
@@ -447,10 +402,10 @@
         "frete_rs": 78.09,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.19 km de POSTO SHELL - NAVEGANTES - NAVEGANTES/SC",
-          "data_hora_posicao": "16/12/2026 22:28:05",
-          "lat": -26.837992,
-          "lon": -48.7127136
+          "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "16/12/2026 22:42:57",
+          "lat": -26.8873056,
+          "lon": -48.721184
         },
         "distancia_km": null,
         "proximo": false
@@ -479,7 +434,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "16/12/2026 22:26:41",
+          "data_hora_posicao": "16/12/2026 22:42:41",
           "lat": -29.98339,
           "lon": -51.1866351
         },
@@ -540,12 +495,12 @@
         "frete_rs": 9922.63,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.62 km de POSTO PILÃO - LONTRAS/SC",
-          "data_hora_posicao": "16/12/2026 22:27:43",
-          "lat": -27.1283566666667,
-          "lon": -49.53821
+          "referencia": "0.22 km de POSTO PILÃO - IBIRAMA - IBIRAMA/SC",
+          "data_hora_posicao": "16/12/2026 22:42:33",
+          "lat": -27.0830616666667,
+          "lon": -49.4824783333333
         },
-        "distancia_km": 179.6,
+        "distancia_km": 174.0,
         "proximo": false
       }
     ],
@@ -557,5 +512,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-16T22:32:43"
+  "_gerado_em": "2026-12-16T22:47:32"
 }
