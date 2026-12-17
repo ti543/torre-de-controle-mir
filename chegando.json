@@ -1,6 +1,127 @@
 {
+  "LGS": {
+    "veiculos": [
+      {
+        "manif": "CXS002278-1",
+        "origin_unit": "CXS",
+        "origin_city": "CAXIAS DO SUL/RS",
+        "dest_unit": "LGS",
+        "dest_city": "LAGES/SC",
+        "placa": "RXW1A77",
+        "motorista": "FERNANDO DE OLIVEIRA",
+        "peso_real_kg": 325.0,
+        "frete_rs": 386.34,
+        "grupo_origem": "Caxias do Sul / Lages",
+        "posicao_raster": {
+          "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "17/12/2026 08:57:30",
+          "lat": -29.146352,
+          "lon": -51.1648512
+        },
+        "distancia_km": null,
+        "proximo": false
+      },
+      {
+        "manif": "POA016418-6",
+        "origin_unit": "POA",
+        "origin_city": "PORTO ALEGRE/RS",
+        "dest_unit": "LGS",
+        "dest_city": "LAGES/SC",
+        "placa": "RXW1A77",
+        "motorista": "FERNANDO DE OLIVEIRA",
+        "peso_real_kg": 100.0,
+        "frete_rs": 232.92,
+        "grupo_origem": "Porto Alegre",
+        "posicao_raster": {
+          "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "17/12/2026 08:57:30",
+          "lat": -29.146352,
+          "lon": -51.1648512
+        },
+        "distancia_km": null,
+        "proximo": false
+      },
+      {
+        "manif": "RSL045070-7",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "LGS",
+        "dest_city": "LAGES/SC",
+        "placa": "UMG2D54",
+        "motorista": "DANIEL DE LIMA EUFRAZIO",
+        "peso_real_kg": 40.0,
+        "frete_rs": 157.93,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "1.59 km de MULTI EXPRESS - LAGES/SC",
+          "data_hora_posicao": "17/12/2026 08:57:49",
+          "lat": -27.8353312,
+          "lon": -50.3807072
+        },
+        "distancia_km": null,
+        "proximo": false
+      },
+      {
+        "manif": "RSL045072-3",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "LGS",
+        "dest_city": "LAGES/SC",
+        "placa": "UMG2D54",
+        "motorista": "DANIEL DE LIMA EUFRAZIO",
+        "peso_real_kg": 2478.75,
+        "frete_rs": 3755.07,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "1.59 km de MULTI EXPRESS - LAGES/SC",
+          "data_hora_posicao": "17/12/2026 08:57:49",
+          "lat": -27.8353312,
+          "lon": -50.3807072
+        },
+        "distancia_km": null,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Caxias do Sul / Lages": {
+        "peso_kg": 325.0,
+        "frete_rs": 386.34,
+        "qtde": 1
+      },
+      "Porto Alegre": {
+        "peso_kg": 100.0,
+        "frete_rs": 232.92,
+        "qtde": 1
+      },
+      "Rio do Sul": {
+        "peso_kg": 2518.75,
+        "frete_rs": 3913.0,
+        "qtde": 2
+      }
+    }
+  },
   "RSL": {
     "veiculos": [
+      {
+        "manif": "CXS002279-9",
+        "origin_unit": "CXS",
+        "origin_city": "CAXIAS DO SUL/RS",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "RXW1A77",
+        "motorista": "FERNANDO DE OLIVEIRA",
+        "peso_real_kg": 598.44,
+        "frete_rs": 2007.37,
+        "grupo_origem": "Caxias do Sul / Lages",
+        "posicao_raster": {
+          "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "17/12/2026 08:57:30",
+          "lat": -29.146352,
+          "lon": -51.1648512
+        },
+        "distancia_km": 261.9,
+        "proximo": false
+      },
       {
         "manif": "GRU076067-6",
         "origin_unit": "GRU",
@@ -13,12 +134,12 @@
         "frete_rs": 6319.32,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.23 km de ADORNO - MATRIZ - SAO JOSE DOS PINHAIS/PR",
-          "data_hora_posicao": "17/12/2026 08:42:52",
-          "lat": -25.5659024,
-          "lon": -49.1663136
+          "referencia": "0.33 km de COOPERATIVA CENTRAL AURORA ALIMENTOS - FILIAL DE VENDAS - SAO JOSE DOS PINHAIS/PR",
+          "data_hora_posicao": "17/12/2026 08:58:52",
+          "lat": -25.6045888,
+          "lon": -49.1729056
         },
-        "distancia_km": 188.6,
+        "distancia_km": 184.3,
         "proximo": false
       },
       {
@@ -49,7 +170,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "17/12/2026 08:43:30",
+          "data_hora_posicao": "17/12/2026 08:57:30",
           "lat": -29.146352,
           "lon": -51.1648512
         },
@@ -58,6 +179,11 @@
       }
     ],
     "por_origem": {
+      "Caxias do Sul / Lages": {
+        "peso_kg": 598.44,
+        "frete_rs": 2007.37,
+        "qtde": 1
+      },
       "Guarulhos": {
         "peso_kg": 3812.1000000000004,
         "frete_rs": 9232.68,
@@ -85,7 +211,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "17/12/2026 08:43:15",
+          "data_hora_posicao": "17/12/2026 08:57:15",
           "lat": -26.8876928,
           "lon": -48.7206848
         },
@@ -105,7 +231,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "17/12/2026 08:43:15",
+          "data_hora_posicao": "17/12/2026 08:57:15",
           "lat": -26.8876928,
           "lon": -48.7206848
         },
@@ -140,7 +266,7 @@
         "grupo_origem": "TUB",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "17/12/2026 08:43:18",
+          "data_hora_posicao": "17/12/2026 08:55:18",
           "lat": -26.887498,
           "lon": -48.7212971
         },
@@ -190,10 +316,10 @@
         "frete_rs": 1425.55,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "4.56 km de RESTAURANTE PARADA BEIJA FLOR - APIUNA/SC",
-          "data_hora_posicao": "17/12/2026 08:42:32",
-          "lat": -27.0768992,
-          "lon": -49.429328
+          "referencia": "0.6 km de POSTO FERRARI - ASCURRA/SC",
+          "data_hora_posicao": "17/12/2026 08:59:07",
+          "lat": -26.9703232,
+          "lon": -49.3673088
         },
         "distancia_km": null,
         "proximo": false
@@ -208,37 +334,6 @@
       "Rio do Sul": {
         "peso_kg": 402.38,
         "frete_rs": 1425.55,
-        "qtde": 1
-      }
-    }
-  },
-  "CTB": {
-    "veiculos": [
-      {
-        "manif": "GRU076073-1",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "CTB",
-        "dest_city": "CURITIBA/PR",
-        "placa": "TQM0A22",
-        "motorista": "DANIEL QUINA",
-        "peso_real_kg": 9518.06,
-        "frete_rs": 9073.93,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.22 km de SERVOPA CAMINHÕES - CURITIBA/PR",
-          "data_hora_posicao": "17/12/2026 08:43:50",
-          "lat": -25.5342256,
-          "lon": -49.30072
-        },
-        "distancia_km": 0.9,
-        "proximo": true
-      }
-    ],
-    "por_origem": {
-      "Guarulhos": {
-        "peso_kg": 9518.06,
-        "frete_rs": 9073.93,
         "qtde": 1
       }
     }
@@ -302,12 +397,12 @@
         "frete_rs": 8317.65,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.99 km de DELEGACIA SECCIONAL DE POLÍCIA - JACUPIRANGA/SP",
-          "data_hora_posicao": "17/12/2026 08:43:36",
-          "lat": -24.7070466666667,
-          "lon": -48.0150433333333
+          "referencia": "1.73 km de POSTO GRAAL PETROPEN - PARIQUERA-ACU/SP",
+          "data_hora_posicao": "17/12/2026 08:57:36",
+          "lat": -24.6116566666667,
+          "lon": -47.8840433333333
         },
-        "distancia_km": 209.2,
+        "distancia_km": 192.2,
         "proximo": false
       },
       {
@@ -322,12 +417,12 @@
         "frete_rs": 9095.27,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.99 km de DELEGACIA SECCIONAL DE POLÍCIA - JACUPIRANGA/SP",
-          "data_hora_posicao": "17/12/2026 08:43:36",
-          "lat": -24.7070466666667,
-          "lon": -48.0150433333333
+          "referencia": "1.73 km de POSTO GRAAL PETROPEN - PARIQUERA-ACU/SP",
+          "data_hora_posicao": "17/12/2026 08:57:36",
+          "lat": -24.6116566666667,
+          "lon": -47.8840433333333
         },
-        "distancia_km": 209.2,
+        "distancia_km": 192.2,
         "proximo": false
       },
       {
@@ -372,12 +467,12 @@
         "frete_rs": 17536.7,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.14 km de POSTO 40 (SÃO LEOPOLDO) - ITAPECERICA DA SERRA/SP",
-          "data_hora_posicao": "17/12/2026 08:44:10",
-          "lat": -23.7498352,
-          "lon": -46.9008864
+          "referencia": "1.65 km de TSG- TRANSPORTES SILVEIRA GOMES LTDA - ITAPECERICA DA SERRA/SP",
+          "data_hora_posicao": "17/12/2026 08:58:10",
+          "lat": -23.731608,
+          "lon": -46.8946336
         },
-        "distancia_km": 54.4,
+        "distancia_km": 52.8,
         "proximo": false
       },
       {
@@ -458,12 +553,12 @@
         "frete_rs": 15727.29,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "2.2 km de POSTO DE COMBUSTÍVEIS LOS ANDES - GNV - CACHOEIRINHA/RS",
-          "data_hora_posicao": "17/12/2026 08:43:40",
-          "lat": -29.9567168,
-          "lon": -51.0823392
+          "referencia": "0.04 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
+          "data_hora_posicao": "17/12/2026 08:59:07",
+          "lat": -29.9834272,
+          "lon": -51.186736
         },
-        "distancia_km": 10.5,
+        "distancia_km": 0.0,
         "proximo": true
       },
       {
@@ -478,12 +573,12 @@
         "frete_rs": 5912.02,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "17/12/2026 08:43:21",
-          "lat": -27.8238656,
-          "lon": -50.3629024
+          "referencia": "1.59 km de MULTI EXPRESS - LAGES/SC",
+          "data_hora_posicao": "17/12/2026 08:57:49",
+          "lat": -27.8353312,
+          "lon": -50.3807072
         },
-        "distancia_km": 253.2,
+        "distancia_km": 251.4,
         "proximo": false
       },
       {
@@ -498,12 +593,12 @@
         "frete_rs": 194.7,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "17/12/2026 08:43:21",
-          "lat": -27.8238656,
-          "lon": -50.3629024
+          "referencia": "1.59 km de MULTI EXPRESS - LAGES/SC",
+          "data_hora_posicao": "17/12/2026 08:57:49",
+          "lat": -27.8353312,
+          "lon": -50.3807072
         },
-        "distancia_km": 253.2,
+        "distancia_km": 251.4,
         "proximo": false
       }
     ],
@@ -516,82 +611,6 @@
       "Rio do Sul": {
         "peso_kg": 8317.59,
         "frete_rs": 6106.72,
-        "qtde": 2
-      }
-    }
-  },
-  "LGS": {
-    "veiculos": [
-      {
-        "manif": "POA016418-6",
-        "origin_unit": "POA",
-        "origin_city": "PORTO ALEGRE/RS",
-        "dest_unit": "LGS",
-        "dest_city": "LAGES/SC",
-        "placa": "RXW1A77",
-        "motorista": "FERNANDO DE OLIVEIRA",
-        "peso_real_kg": 100.0,
-        "frete_rs": 232.92,
-        "grupo_origem": "Porto Alegre",
-        "posicao_raster": {
-          "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "17/12/2026 08:43:30",
-          "lat": -29.146352,
-          "lon": -51.1648512
-        },
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "RSL045070-7",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "LGS",
-        "dest_city": "LAGES/SC",
-        "placa": "UMG2D54",
-        "motorista": "DANIEL DE LIMA EUFRAZIO",
-        "peso_real_kg": 40.0,
-        "frete_rs": 157.93,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "17/12/2026 08:43:21",
-          "lat": -27.8238656,
-          "lon": -50.3629024
-        },
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "RSL045072-3",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "LGS",
-        "dest_city": "LAGES/SC",
-        "placa": "UMG2D54",
-        "motorista": "DANIEL DE LIMA EUFRAZIO",
-        "peso_real_kg": 2478.75,
-        "frete_rs": 3755.07,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "17/12/2026 08:43:21",
-          "lat": -27.8238656,
-          "lon": -50.3629024
-        },
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Porto Alegre": {
-        "peso_kg": 100.0,
-        "frete_rs": 232.92,
-        "qtde": 1
-      },
-      "Rio do Sul": {
-        "peso_kg": 2518.75,
-        "frete_rs": 3913.0,
         "qtde": 2
       }
     }
@@ -610,9 +629,9 @@
         "frete_rs": 78.09,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "17/12/2026 08:44:05",
-          "lat": -27.2060512,
+          "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
+          "data_hora_posicao": "17/12/2026 08:58:05",
+          "lat": -27.2060768,
           "lon": -49.6494208
         },
         "distancia_km": null,
@@ -642,7 +661,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.06 km de REUNIDAS TURISMO S/A - JB1 - JOACABA/SC",
-          "data_hora_posicao": "17/12/2026 08:41:16",
+          "data_hora_posicao": "17/12/2026 08:57:17",
           "lat": -27.1846148,
           "lon": -51.5197778
         },
@@ -672,10 +691,10 @@
         "frete_rs": 19097.57,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "4.56 km de RESTAURANTE PARADA BEIJA FLOR - APIUNA/SC",
-          "data_hora_posicao": "17/12/2026 08:42:32",
-          "lat": -27.0768992,
-          "lon": -49.429328
+          "referencia": "0.6 km de POSTO FERRARI - ASCURRA/SC",
+          "data_hora_posicao": "17/12/2026 08:59:07",
+          "lat": -26.9703232,
+          "lon": -49.3673088
         },
         "distancia_km": null,
         "proximo": false
@@ -703,10 +722,10 @@
         "frete_rs": 1754.73,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "17/12/2026 08:43:21",
-          "lat": -27.8238656,
-          "lon": -50.3629024
+          "referencia": "1.59 km de MULTI EXPRESS - LAGES/SC",
+          "data_hora_posicao": "17/12/2026 08:57:49",
+          "lat": -27.8353312,
+          "lon": -50.3807072
         },
         "distancia_km": null,
         "proximo": false
@@ -720,5 +739,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-17T08:47:52"
+  "_gerado_em": "2026-12-17T09:02:39"
 }
