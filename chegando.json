@@ -1,4 +1,50 @@
 {
+  "ITJ": {
+    "veiculos": [
+      {
+        "manif": "BRQ000792-7",
+        "origin_unit": "BRQ",
+        "origin_city": "BRUSQUE/SC",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "OKD7820",
+        "motorista": "DANIEL BANHOLINE",
+        "peso_real_kg": 1983.01,
+        "frete_rs": 2510.03,
+        "grupo_origem": "Brusque",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
+      },
+      {
+        "manif": "GRU076071-4",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "FTN2J59",
+        "motorista": "JONATHAN PEREIRA MORBACH",
+        "peso_real_kg": 4706.19,
+        "frete_rs": 9167.01,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Brusque": {
+        "peso_kg": 1983.01,
+        "frete_rs": 2510.03,
+        "qtde": 1
+      },
+      "Guarulhos": {
+        "peso_kg": 4706.19,
+        "frete_rs": 9167.01,
+        "qtde": 1
+      }
+    }
+  },
   "RSL": {
     "veiculos": [
       {
@@ -13,12 +59,12 @@
         "frete_rs": 2007.37,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "7.53 km de SABOR DA SERRA - SAO CRISTOVAO DO SUL/SC",
-          "data_hora_posicao": "17/12/2026 16:57:11",
-          "lat": -27.2869632,
-          "lon": -50.1609728
+          "referencia": "10.22 km de POSTO AGRICOPEL (MIME 14) - POUSO REDONDO/SC",
+          "data_hora_posicao": "17/12/2026 17:07:11",
+          "lat": -27.2989952,
+          "lon": -50.076032
         },
-        "distancia_km": 51.3,
+        "distancia_km": 43.4,
         "proximo": false
       },
       {
@@ -48,12 +94,12 @@
         "frete_rs": 3273.84,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "7.53 km de SABOR DA SERRA - SAO CRISTOVAO DO SUL/SC",
-          "data_hora_posicao": "17/12/2026 16:57:11",
-          "lat": -27.2869632,
-          "lon": -50.1609728
+          "referencia": "10.22 km de POSTO AGRICOPEL (MIME 14) - POUSO REDONDO/SC",
+          "data_hora_posicao": "17/12/2026 17:07:11",
+          "lat": -27.2989952,
+          "lon": -50.076032
         },
-        "distancia_km": 51.3,
+        "distancia_km": 43.4,
         "proximo": false
       },
       {
@@ -68,12 +114,12 @@
         "frete_rs": 184.95,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "7.53 km de SABOR DA SERRA - SAO CRISTOVAO DO SUL/SC",
-          "data_hora_posicao": "17/12/2026 16:57:11",
-          "lat": -27.2869632,
-          "lon": -50.1609728
+          "referencia": "10.22 km de POSTO AGRICOPEL (MIME 14) - POUSO REDONDO/SC",
+          "data_hora_posicao": "17/12/2026 17:07:11",
+          "lat": -27.2989952,
+          "lon": -50.076032
         },
-        "distancia_km": 51.3,
+        "distancia_km": 43.4,
         "proximo": false
       },
       {
@@ -88,12 +134,12 @@
         "frete_rs": 1119.07,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "7.53 km de SABOR DA SERRA - SAO CRISTOVAO DO SUL/SC",
-          "data_hora_posicao": "17/12/2026 16:57:11",
-          "lat": -27.2869632,
-          "lon": -50.1609728
+          "referencia": "10.22 km de POSTO AGRICOPEL (MIME 14) - POUSO REDONDO/SC",
+          "data_hora_posicao": "17/12/2026 17:07:11",
+          "lat": -27.2989952,
+          "lon": -50.076032
         },
-        "distancia_km": 51.3,
+        "distancia_km": 43.4,
         "proximo": false
       }
     ],
@@ -111,32 +157,6 @@
       "Porto Alegre": {
         "peso_kg": 1229.8,
         "frete_rs": 1119.07,
-        "qtde": 1
-      }
-    }
-  },
-  "ITJ": {
-    "veiculos": [
-      {
-        "manif": "GRU076071-4",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "FTN2J59",
-        "motorista": "JONATHAN PEREIRA MORBACH",
-        "peso_real_kg": 4706.19,
-        "frete_rs": 9167.01,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Guarulhos": {
-        "peso_kg": 4706.19,
-        "frete_rs": 9167.01,
         "qtde": 1
       }
     }
@@ -182,7 +202,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "17/12/2026 16:58:42",
+          "data_hora_posicao": "17/12/2026 17:13:21",
           "lat": -23.4706433333333,
           "lon": -46.462125
         },
@@ -202,7 +222,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "17/12/2026 16:58:42",
+          "data_hora_posicao": "17/12/2026 17:13:21",
           "lat": -23.4706433333333,
           "lon": -46.462125
         },
@@ -221,12 +241,12 @@
         "frete_rs": 19306.8,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.65 km de POSTO MONTE CARLO 01 - TIJUCAS DO SUL/PR",
-          "data_hora_posicao": "17/12/2026 16:56:44",
-          "lat": -25.8451168,
-          "lon": -49.0722016
+          "referencia": "0.03 km de BASE OPERACIONAL DA AUTOPISTA LITORAL SUL (BASE 02) - SAO JOSE DOS PINHAIS/PR",
+          "data_hora_posicao": "17/12/2026 17:12:44",
+          "lat": -25.7500016,
+          "lon": -49.1281696
         },
-        "distancia_km": 373.2,
+        "distancia_km": 369.9,
         "proximo": false
       }
     ],
@@ -257,10 +277,10 @@
         "frete_rs": 702.7,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.64 km de POSTO MONTE CARLO 01 - TIJUCAS DO SUL/PR",
-          "data_hora_posicao": "17/12/2026 16:58:32",
-          "lat": -25.8434336,
-          "lon": -49.0599872
+          "referencia": "1.35 km de BASE OPERACIONAL DA AUTOPISTA LITORAL SUL (BASE 02) - SAO JOSE DOS PINHAIS/PR",
+          "data_hora_posicao": "17/12/2026 17:12:32",
+          "lat": -25.7616832,
+          "lon": -49.1249568
         },
         "distancia_km": null,
         "proximo": false
@@ -277,10 +297,10 @@
         "frete_rs": 19097.57,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.64 km de POSTO MONTE CARLO 01 - TIJUCAS DO SUL/PR",
-          "data_hora_posicao": "17/12/2026 16:58:32",
-          "lat": -25.8434336,
-          "lon": -49.0599872
+          "referencia": "1.35 km de BASE OPERACIONAL DA AUTOPISTA LITORAL SUL (BASE 02) - SAO JOSE DOS PINHAIS/PR",
+          "data_hora_posicao": "17/12/2026 17:12:32",
+          "lat": -25.7616832,
+          "lon": -49.1249568
         },
         "distancia_km": null,
         "proximo": false
@@ -297,10 +317,10 @@
         "frete_rs": 5477.67,
         "grupo_origem": "Timbó",
         "posicao_raster": {
-          "referencia": "0.64 km de POSTO MONTE CARLO 01 - TIJUCAS DO SUL/PR",
-          "data_hora_posicao": "17/12/2026 16:58:32",
-          "lat": -25.8434336,
-          "lon": -49.0599872
+          "referencia": "1.35 km de BASE OPERACIONAL DA AUTOPISTA LITORAL SUL (BASE 02) - SAO JOSE DOS PINHAIS/PR",
+          "data_hora_posicao": "17/12/2026 17:12:32",
+          "lat": -25.7616832,
+          "lon": -49.1249568
         },
         "distancia_km": null,
         "proximo": false
@@ -338,10 +358,10 @@
         "frete_rs": 78.09,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.07 km de REUNIDAS TRANSP. ROD. DE CARGAS S/A - RIO DO SUL/SC",
-          "data_hora_posicao": "17/12/2026 16:58:05",
-          "lat": -27.2203936,
-          "lon": -49.659248
+          "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
+          "data_hora_posicao": "17/12/2026 17:12:05",
+          "lat": -27.2060768,
+          "lon": -49.6491264
         },
         "distancia_km": null,
         "proximo": false
@@ -370,7 +390,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "17/12/2026 16:57:21",
+          "data_hora_posicao": "17/12/2026 17:13:21",
           "lat": -29.983376,
           "lon": -51.1866336
         },
@@ -390,7 +410,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "17/12/2026 16:57:21",
+          "data_hora_posicao": "17/12/2026 17:13:21",
           "lat": -29.983376,
           "lon": -51.1866336
         },
@@ -406,5 +426,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-17T17:02:57"
+  "_gerado_em": "2026-12-17T17:17:34"
 }
