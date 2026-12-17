@@ -14,9 +14,9 @@
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
           "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "17/12/2026 14:13:28",
-          "lat": -27.8238336,
-          "lon": -50.3627776
+          "data_hora_posicao": "17/12/2026 14:29:28",
+          "lat": -27.823808,
+          "lon": -50.3628
         },
         "distancia_km": null,
         "proximo": false
@@ -34,9 +34,9 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "17/12/2026 14:13:28",
-          "lat": -27.8238336,
-          "lon": -50.3627776
+          "data_hora_posicao": "17/12/2026 14:29:28",
+          "lat": -27.823808,
+          "lon": -50.3628
         },
         "distancia_km": null,
         "proximo": false
@@ -70,9 +70,9 @@
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
           "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "17/12/2026 14:13:28",
-          "lat": -27.8238336,
-          "lon": -50.3627776
+          "data_hora_posicao": "17/12/2026 14:29:28",
+          "lat": -27.823808,
+          "lon": -50.3628
         },
         "distancia_km": 98.3,
         "proximo": false
@@ -105,9 +105,9 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "17/12/2026 14:13:28",
-          "lat": -27.8238336,
-          "lon": -50.3627776
+          "data_hora_posicao": "17/12/2026 14:29:28",
+          "lat": -27.823808,
+          "lon": -50.3628
         },
         "distancia_km": 98.3,
         "proximo": false
@@ -147,37 +147,12 @@
         "posicao_raster": null,
         "distancia_km": null,
         "proximo": false
-      },
-      {
-        "manif": "TUB000435-9",
-        "origin_unit": "TUB",
-        "origin_city": "TUBARAO/SC",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "RDY9A53",
-        "motorista": "ONESIO MARTINS",
-        "peso_real_kg": 6657.0,
-        "frete_rs": 9613.23,
-        "grupo_origem": "TUB",
-        "posicao_raster": {
-          "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "17/12/2026 14:12:26",
-          "lat": -26.8876138,
-          "lon": -48.7207108
-        },
-        "distancia_km": 0.0,
-        "proximo": true
       }
     ],
     "por_origem": {
       "Guarulhos": {
         "peso_kg": 4706.19,
         "frete_rs": 9167.01,
-        "qtde": 1
-      },
-      "TUB": {
-        "peso_kg": 6657.0,
-        "frete_rs": 9613.23,
         "qtde": 1
       }
     }
@@ -222,12 +197,12 @@
         "frete_rs": 8317.65,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.3 km de CLE - CENTRO LOGÍSTICO EMBU - EMBU DAS ARTES/SP",
-          "data_hora_posicao": "17/12/2026 14:13:24",
-          "lat": -23.67995,
-          "lon": -46.8584533333333
+          "referencia": "0.24 km de FILIAL TIC TRANSPORTES - EMBU DAS ARTES/SP",
+          "data_hora_posicao": "17/12/2026 14:27:38",
+          "lat": -23.639655,
+          "lon": -46.8353266666667
         },
-        "distancia_km": 46.6,
+        "distancia_km": 42.4,
         "proximo": false
       },
       {
@@ -242,12 +217,12 @@
         "frete_rs": 9095.27,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.3 km de CLE - CENTRO LOGÍSTICO EMBU - EMBU DAS ARTES/SP",
-          "data_hora_posicao": "17/12/2026 14:13:24",
-          "lat": -23.67995,
-          "lon": -46.8584533333333
+          "referencia": "0.24 km de FILIAL TIC TRANSPORTES - EMBU DAS ARTES/SP",
+          "data_hora_posicao": "17/12/2026 14:27:38",
+          "lat": -23.639655,
+          "lon": -46.8353266666667
         },
-        "distancia_km": 46.6,
+        "distancia_km": 42.4,
         "proximo": false
       },
       {
@@ -262,12 +237,12 @@
         "frete_rs": 19306.8,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.78 km de CAPIM BRANCO TRANSPORTE - ILHOTA/SC",
-          "data_hora_posicao": "17/12/2026 14:12:44",
-          "lat": -26.8798432,
-          "lon": -48.8335904
+          "referencia": "0.75 km de CRISTIANO FERRO VELHO E AUTO PEÇAS - PENHA/SC",
+          "data_hora_posicao": "17/12/2026 14:28:44",
+          "lat": -26.8265776,
+          "lon": -48.6907968
         },
-        "distancia_km": 447.9,
+        "distancia_km": 435.4,
         "proximo": false
       }
     ],
@@ -280,6 +255,87 @@
       "Rio do Sul": {
         "peso_kg": 32248.1,
         "frete_rs": 19306.8,
+        "qtde": 1
+      }
+    }
+  },
+  "CMP": {
+    "veiculos": [
+      {
+        "manif": "ITJ024477-5",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "CMP",
+        "dest_city": "CAMPINAS/SP",
+        "placa": "TPV8F30",
+        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
+        "peso_real_kg": 82.88,
+        "frete_rs": 702.7,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "17/12/2026 14:28:32",
+          "lat": -26.8875136,
+          "lon": -48.7206624
+        },
+        "distancia_km": null,
+        "proximo": false
+      },
+      {
+        "manif": "RSL045065-1",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "CMP",
+        "dest_city": "CAMPINAS/SP",
+        "placa": "TPV8F30",
+        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
+        "peso_real_kg": 25184.11,
+        "frete_rs": 19097.57,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "17/12/2026 14:28:32",
+          "lat": -26.8875136,
+          "lon": -48.7206624
+        },
+        "distancia_km": null,
+        "proximo": false
+      },
+      {
+        "manif": "TBO016739-8",
+        "origin_unit": "TBO",
+        "origin_city": "TIMBO/SC",
+        "dest_unit": "CMP",
+        "dest_city": "CAMPINAS/SP",
+        "placa": "TPV8F30",
+        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
+        "peso_real_kg": 2649.55,
+        "frete_rs": 5477.67,
+        "grupo_origem": "Timbó",
+        "posicao_raster": {
+          "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "17/12/2026 14:28:32",
+          "lat": -26.8875136,
+          "lon": -48.7206624
+        },
+        "distancia_km": null,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Itajaí": {
+        "peso_kg": 82.88,
+        "frete_rs": 702.7,
+        "qtde": 1
+      },
+      "Rio do Sul": {
+        "peso_kg": 25184.11,
+        "frete_rs": 19097.57,
+        "qtde": 1
+      },
+      "Timbó": {
+        "peso_kg": 2649.55,
+        "frete_rs": 5477.67,
         "qtde": 1
       }
     }
@@ -298,10 +354,10 @@
         "frete_rs": 78.09,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.09 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "17/12/2026 14:14:20",
-          "lat": -27.2064928,
-          "lon": -49.6496768
+          "referencia": "1.15 km de RESTAURANTE IRELE - AGRONOMICA/SC",
+          "data_hora_posicao": "17/12/2026 14:28:17",
+          "lat": -27.281056,
+          "lon": -49.759904
         },
         "distancia_km": null,
         "proximo": false
@@ -311,62 +367,6 @@
       "Rio do Sul": {
         "peso_kg": 3.0,
         "frete_rs": 78.09,
-        "qtde": 1
-      }
-    }
-  },
-  "CMP": {
-    "veiculos": [
-      {
-        "manif": "RSL045065-1",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "CMP",
-        "dest_city": "CAMPINAS/SP",
-        "placa": "TPV8F30",
-        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
-        "peso_real_kg": 25184.11,
-        "frete_rs": 19097.57,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "17/12/2026 14:12:32",
-          "lat": -26.8875328,
-          "lon": -48.720704
-        },
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "TBO016739-8",
-        "origin_unit": "TBO",
-        "origin_city": "TIMBO/SC",
-        "dest_unit": "CMP",
-        "dest_city": "CAMPINAS/SP",
-        "placa": "TPV8F30",
-        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
-        "peso_real_kg": 2649.55,
-        "frete_rs": 5477.67,
-        "grupo_origem": "Timbó",
-        "posicao_raster": {
-          "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "17/12/2026 14:12:32",
-          "lat": -26.8875328,
-          "lon": -48.720704
-        },
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Rio do Sul": {
-        "peso_kg": 25184.11,
-        "frete_rs": 19097.57,
-        "qtde": 1
-      },
-      "Timbó": {
-        "peso_kg": 2649.55,
-        "frete_rs": 5477.67,
         "qtde": 1
       }
     }
@@ -385,12 +385,12 @@
         "frete_rs": 5912.02,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.18 km de CONCESSIONARIA MERCEDES BENZ - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "17/12/2026 14:13:21",
-          "lat": -29.1997856,
-          "lon": -51.2636672
+          "referencia": "0.23 km de CD ALIBEM - FARROUPILHA/RS",
+          "data_hora_posicao": "17/12/2026 14:29:21",
+          "lat": -29.2511776,
+          "lon": -51.3446464
         },
-        "distancia_km": 87.4,
+        "distancia_km": 82.8,
         "proximo": false
       },
       {
@@ -405,12 +405,12 @@
         "frete_rs": 194.7,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.18 km de CONCESSIONARIA MERCEDES BENZ - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "17/12/2026 14:13:21",
-          "lat": -29.1997856,
-          "lon": -51.2636672
+          "referencia": "0.23 km de CD ALIBEM - FARROUPILHA/RS",
+          "data_hora_posicao": "17/12/2026 14:29:21",
+          "lat": -29.2511776,
+          "lon": -51.3446464
         },
-        "distancia_km": 87.4,
+        "distancia_km": 82.8,
         "proximo": false
       }
     ],
@@ -422,5 +422,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-17T14:17:37"
+  "_gerado_em": "2026-12-17T14:32:51"
 }
