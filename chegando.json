@@ -1,4 +1,85 @@
 {
+  "GRU": {
+    "veiculos": [
+      {
+        "manif": "CMP010600-3",
+        "origin_unit": "CMP",
+        "origin_city": "CAMPINAS/SP",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "RKW3J80",
+        "motorista": "MATEUS CARDOSO CHAVES",
+        "peso_real_kg": 543.54,
+        "frete_rs": 2109.31,
+        "grupo_origem": "Campinas",
+        "posicao_raster": {
+          "referencia": "1.06 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
+          "data_hora_posicao": "18/12/2026 17:59:06",
+          "lat": -22.8469366666667,
+          "lon": -47.1247666666667
+        },
+        "distancia_km": 96.9,
+        "proximo": false
+      },
+      {
+        "manif": "RSL045103-7",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "TQB5A94",
+        "motorista": "NILTON ABEL DA SILVA",
+        "peso_real_kg": 29200.7,
+        "frete_rs": 15502.36,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.18 km de POSTO RUSSI 4 PAMPLONA RIO DO SUL - RIO DO SUL/SC",
+          "data_hora_posicao": "18/12/2026 17:58:07",
+          "lat": -27.2443456,
+          "lon": -49.6887136
+        },
+        "distancia_km": 530.2,
+        "proximo": false
+      },
+      {
+        "manif": "TBO016745-2",
+        "origin_unit": "TBO",
+        "origin_city": "TIMBO/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "SXQ8C23",
+        "motorista": "CLAUDIOMIRO TAVARES DA SILVA",
+        "peso_real_kg": 12126.88,
+        "frete_rs": 15636.35,
+        "grupo_origem": "Timbó",
+        "posicao_raster": {
+          "referencia": "0.07 km de FILIAL MIRIN - TIMBO/SC",
+          "data_hora_posicao": "18/12/2026 17:58:44",
+          "lat": -26.8423616,
+          "lon": -49.2725344
+        },
+        "distancia_km": 469.6,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Campinas": {
+        "peso_kg": 543.54,
+        "frete_rs": 2109.31,
+        "qtde": 1
+      },
+      "Rio do Sul": {
+        "peso_kg": 29200.7,
+        "frete_rs": 15502.36,
+        "qtde": 1
+      },
+      "Timbó": {
+        "peso_kg": 12126.88,
+        "frete_rs": 15636.35,
+        "qtde": 1
+      }
+    }
+  },
   "ITJ": {
     "veiculos": [
       {
@@ -14,7 +95,7 @@
         "grupo_origem": "CRC",
         "posicao_raster": {
           "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "18/12/2026 17:40:27",
+          "data_hora_posicao": "18/12/2026 17:56:27",
           "lat": -26.887556,
           "lon": -48.720978
         },
@@ -33,12 +114,12 @@
         "frete_rs": 12522.17,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.19 km de COMAVIX ARMAZÉNS GERAIS - ITAJAI/SC",
-          "data_hora_posicao": "18/12/2026 17:44:10",
-          "lat": -26.8658112,
-          "lon": -48.7299744
+          "referencia": "0.1 km de CARBONI IVECO - ITAJAI/SC",
+          "data_hora_posicao": "18/12/2026 17:58:10",
+          "lat": -26.8765408,
+          "lon": -48.727088
         },
-        "distancia_km": 2.6,
+        "distancia_km": 1.4,
         "proximo": true
       },
       {
@@ -54,7 +135,7 @@
         "grupo_origem": "TUB",
         "posicao_raster": {
           "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "18/12/2026 17:40:27",
+          "data_hora_posicao": "18/12/2026 17:56:27",
           "lat": -26.887556,
           "lon": -48.720978
         },
@@ -83,6 +164,26 @@
   "RSL": {
     "veiculos": [
       {
+        "manif": "CXS002280-2",
+        "origin_unit": "CXS",
+        "origin_city": "CAXIAS DO SUL/RS",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "RXW1A77",
+        "motorista": "FERNANDO DE OLIVEIRA",
+        "peso_real_kg": 2957.96,
+        "frete_rs": 5157.63,
+        "grupo_origem": "Caxias do Sul / Lages",
+        "posicao_raster": {
+          "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "18/12/2026 17:58:52",
+          "lat": -29.146304,
+          "lon": -51.1648384
+        },
+        "distancia_km": 261.9,
+        "proximo": false
+      },
+      {
         "manif": "GRU076114-1",
         "origin_unit": "GRU",
         "origin_city": "GUARULHOS/SP",
@@ -94,12 +195,52 @@
         "frete_rs": 15748.06,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.27 km de POSTO ZANDONÁ 12 - BLUMENAU/SC",
-          "data_hora_posicao": "18/12/2026 17:43:58",
-          "lat": -26.85016,
-          "lon": -49.0879296
+          "referencia": "0.39 km de POSTO IPIRANGA BR470 - BLUMENAU/SC",
+          "data_hora_posicao": "18/12/2026 17:57:58",
+          "lat": -26.8833184,
+          "lon": -49.1437504
         },
-        "distancia_km": 68.3,
+        "distancia_km": 61.6,
+        "proximo": false
+      },
+      {
+        "manif": "ITJ024498-8",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "UMG2C94",
+        "motorista": "FELIPE ALVES DOS SANTOS",
+        "peso_real_kg": 4223.61,
+        "frete_rs": 7359.07,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "18/12/2026 17:58:43",
+          "lat": -26.8876064,
+          "lon": -48.7207168
+        },
+        "distancia_km": 98.6,
+        "proximo": false
+      },
+      {
+        "manif": "ITJ024499-6",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "UMG2C94",
+        "motorista": "FELIPE ALVES DOS SANTOS",
+        "peso_real_kg": 30.0,
+        "frete_rs": 129.8,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "18/12/2026 17:58:43",
+          "lat": -26.8876064,
+          "lon": -48.7207168
+        },
+        "distancia_km": 98.6,
         "proximo": false
       },
       {
@@ -114,12 +255,12 @@
         "frete_rs": 210.02,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "0.56 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "18/12/2026 17:42:54",
-          "lat": -27.8239841,
-          "lon": -50.3628051
+          "referencia": "0.45 km de TRANSPORTES RODOVIARIO DE CARGAS ZAPPELLINI LTDA - LAGES/SC",
+          "data_hora_posicao": "18/12/2026 17:53:21",
+          "lat": -27.7922001,
+          "lon": -50.3585515
         },
-        "distancia_km": 98.3,
+        "distancia_km": 95.6,
         "proximo": false
       },
       {
@@ -134,30 +275,55 @@
         "frete_rs": 1459.73,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.56 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "18/12/2026 17:42:54",
-          "lat": -27.8239841,
-          "lon": -50.3628051
+          "referencia": "0.45 km de TRANSPORTES RODOVIARIO DE CARGAS ZAPPELLINI LTDA - LAGES/SC",
+          "data_hora_posicao": "18/12/2026 17:53:21",
+          "lat": -27.7922001,
+          "lon": -50.3585515
         },
-        "distancia_km": 98.3,
+        "distancia_km": 95.6,
+        "proximo": false
+      },
+      {
+        "manif": "POA016433-0",
+        "origin_unit": "POA",
+        "origin_city": "PORTO ALEGRE/RS",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "UMG2D54",
+        "motorista": "DANIEL DE LIMA EUFRAZIO",
+        "peso_real_kg": 3961.32,
+        "frete_rs": 5129.84,
+        "grupo_origem": "Porto Alegre",
+        "posicao_raster": {
+          "referencia": "0.02 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
+          "data_hora_posicao": "18/12/2026 17:57:21",
+          "lat": -29.9839296,
+          "lon": -51.1869856
+        },
+        "distancia_km": 343.4,
         "proximo": false
       }
     ],
     "por_origem": {
+      "Caxias do Sul / Lages": {
+        "peso_kg": 3146.96,
+        "frete_rs": 5367.650000000001,
+        "qtde": 2
+      },
       "Guarulhos": {
         "peso_kg": 14316.79,
         "frete_rs": 15748.06,
         "qtde": 1
       },
-      "Caxias do Sul / Lages": {
-        "peso_kg": 189.0,
-        "frete_rs": 210.02,
-        "qtde": 1
+      "Itajaí": {
+        "peso_kg": 4253.61,
+        "frete_rs": 7488.87,
+        "qtde": 2
       },
       "Porto Alegre": {
-        "peso_kg": 1176.77,
-        "frete_rs": 1459.73,
-        "qtde": 1
+        "peso_kg": 5138.09,
+        "frete_rs": 6589.57,
+        "qtde": 2
       }
     }
   },
@@ -175,30 +341,10 @@
         "frete_rs": 561.71,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.56 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "18/12/2026 17:42:54",
-          "lat": -27.8239841,
-          "lon": -50.3628051
-        },
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "RSL045090-1",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "CXS",
-        "dest_city": "CAXIAS DO SUL/RS",
-        "placa": "RXW1A77",
-        "motorista": "FERNANDO DE OLIVEIRA",
-        "peso_real_kg": 3862.88,
-        "frete_rs": 4395.34,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "18/12/2026 17:42:52",
-          "lat": -29.146304,
-          "lon": -51.1648384
+          "referencia": "0.45 km de TRANSPORTES RODOVIARIO DE CARGAS ZAPPELLINI LTDA - LAGES/SC",
+          "data_hora_posicao": "18/12/2026 17:53:21",
+          "lat": -27.7922001,
+          "lon": -50.3585515
         },
         "distancia_km": null,
         "proximo": false
@@ -208,11 +354,6 @@
       "Porto Alegre": {
         "peso_kg": 195.03,
         "frete_rs": 561.71,
-        "qtde": 1
-      },
-      "Rio do Sul": {
-        "peso_kg": 3862.88,
-        "frete_rs": 4395.34,
         "qtde": 1
       }
     }
@@ -232,9 +373,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIN - CURITIBA/PR",
-          "data_hora_posicao": "18/12/2026 17:43:17",
-          "lat": -25.527704,
-          "lon": -49.2954912
+          "data_hora_posicao": "18/12/2026 17:58:05",
+          "lat": -25.5277168,
+          "lon": -49.2955136
         },
         "distancia_km": null,
         "proximo": false
@@ -248,36 +389,5 @@
       }
     }
   },
-  "GRU": {
-    "veiculos": [
-      {
-        "manif": "RSL045103-7",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "TQB5A94",
-        "motorista": "NILTON ABEL DA SILVA",
-        "peso_real_kg": 29200.7,
-        "frete_rs": 15502.36,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.18 km de POSTO RUSSI 4 PAMPLONA RIO DO SUL - RIO DO SUL/SC",
-          "data_hora_posicao": "18/12/2026 17:42:40",
-          "lat": -27.2443456,
-          "lon": -49.6887136
-        },
-        "distancia_km": 530.2,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Rio do Sul": {
-        "peso_kg": 29200.7,
-        "frete_rs": 15502.36,
-        "qtde": 1
-      }
-    }
-  },
-  "_gerado_em": "2026-12-18T17:47:38"
+  "_gerado_em": "2026-12-18T18:02:40"
 }
