@@ -13,10 +13,10 @@
         "frete_rs": 6868.64,
         "grupo_origem": "CRC",
         "posicao_raster": {
-          "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "18/12/2026 17:14:03",
-          "lat": -26.8873763,
-          "lon": -48.7211875
+          "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "18/12/2026 17:28:27",
+          "lat": -26.8875778,
+          "lon": -48.7210566
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -33,12 +33,12 @@
         "frete_rs": 12522.17,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.14 km de BENDINI - OPERADOR LOGÍSTICO - PENHA/SC",
-          "data_hora_posicao": "18/12/2026 17:14:10",
-          "lat": -26.8163552,
-          "lon": -48.6833888
+          "referencia": "0.09 km de POSTO PONTE AÇU - NAVEGANTES/SC",
+          "data_hora_posicao": "18/12/2026 17:28:10",
+          "lat": -26.8398864,
+          "lon": -48.7145248
         },
-        "distancia_km": 8.7,
+        "distancia_km": 5.3,
         "proximo": true
       },
       {
@@ -53,10 +53,10 @@
         "frete_rs": 1561.08,
         "grupo_origem": "TUB",
         "posicao_raster": {
-          "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "18/12/2026 17:14:03",
-          "lat": -26.8873763,
-          "lon": -48.7211875
+          "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "18/12/2026 17:28:27",
+          "lat": -26.8875778,
+          "lon": -48.7210566
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -94,12 +94,32 @@
         "frete_rs": 15748.06,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "2.72 km de 3ª COMPANHIA DE POLÍCIA MILITAR RODOVIÁRIA - BLUMENAU/SC",
-          "data_hora_posicao": "18/12/2026 17:03:58",
-          "lat": -26.7397952,
-          "lon": -49.0694592
+          "referencia": "1.83 km de COLETA EUDORA SC - BLUMENAU/SC",
+          "data_hora_posicao": "18/12/2026 17:27:58",
+          "lat": -26.8279856,
+          "lon": -49.0898944
         },
-        "distancia_km": 77.4,
+        "distancia_km": 69.6,
+        "proximo": false
+      },
+      {
+        "manif": "LGS001636-5",
+        "origin_unit": "LGS",
+        "origin_city": "LAGES/SC",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "RXT0B60",
+        "motorista": "DENIS VICENTIN",
+        "peso_real_kg": 189.0,
+        "frete_rs": 210.02,
+        "grupo_origem": "Caxias do Sul / Lages",
+        "posicao_raster": {
+          "referencia": "0.56 km de COMERCIAL GERDAU LTDA - LAGES/SC",
+          "data_hora_posicao": "18/12/2026 17:26:54",
+          "lat": -27.8239841,
+          "lon": -50.3628051
+        },
+        "distancia_km": 98.3,
         "proximo": false
       },
       {
@@ -115,7 +135,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.56 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "18/12/2026 17:10:54",
+          "data_hora_posicao": "18/12/2026 17:26:54",
           "lat": -27.8239841,
           "lon": -50.3628051
         },
@@ -127,6 +147,11 @@
       "Guarulhos": {
         "peso_kg": 14316.79,
         "frete_rs": 15748.06,
+        "qtde": 1
+      },
+      "Caxias do Sul / Lages": {
+        "peso_kg": 189.0,
+        "frete_rs": 210.02,
         "qtde": 1
       },
       "Porto Alegre": {
@@ -151,7 +176,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.56 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "18/12/2026 17:10:54",
+          "data_hora_posicao": "18/12/2026 17:26:54",
           "lat": -27.8239841,
           "lon": -50.3628051
         },
@@ -171,7 +196,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "18/12/2026 17:12:52",
+          "data_hora_posicao": "18/12/2026 17:28:52",
           "lat": -29.146304,
           "lon": -51.1648384
         },
@@ -207,9 +232,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIN - CURITIBA/PR",
-          "data_hora_posicao": "18/12/2026 17:14:05",
-          "lat": -25.5277024,
-          "lon": -49.2954624
+          "data_hora_posicao": "18/12/2026 17:28:05",
+          "lat": -25.5276992,
+          "lon": -49.2954784
         },
         "distancia_km": null,
         "proximo": false
@@ -238,7 +263,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.18 km de POSTO RUSSI 4 PAMPLONA RIO DO SUL - RIO DO SUL/SC",
-          "data_hora_posicao": "18/12/2026 17:14:05",
+          "data_hora_posicao": "18/12/2026 17:26:05",
           "lat": -27.2443456,
           "lon": -49.6887136
         },
@@ -254,5 +279,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-18T17:17:39"
+  "_gerado_em": "2026-12-18T17:32:39"
 }
