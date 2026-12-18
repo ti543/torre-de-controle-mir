@@ -14,7 +14,7 @@
         "grupo_origem": "Curitiba",
         "posicao_raster": {
           "referencia": "0.08 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "18/12/2026 07:41:50",
+          "data_hora_posicao": "18/12/2026 07:57:50",
           "lat": -23.4708864,
           "lon": -46.4613184
         },
@@ -34,7 +34,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.06 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "18/12/2026 07:43:15",
+          "data_hora_posicao": "18/12/2026 07:57:15",
           "lat": -23.4703648,
           "lon": -46.4626272
         },
@@ -54,7 +54,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.06 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "18/12/2026 07:43:15",
+          "data_hora_posicao": "18/12/2026 07:57:15",
           "lat": -23.4703648,
           "lon": -46.4626272
         },
@@ -74,7 +74,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.06 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "18/12/2026 07:42:44",
+          "data_hora_posicao": "18/12/2026 07:58:44",
           "lat": -23.4703152,
           "lon": -46.4626048
         },
@@ -103,26 +103,6 @@
   "RSL": {
     "veiculos": [
       {
-        "manif": "CTB013829-1",
-        "origin_unit": "CTB",
-        "origin_city": "CURITIBA/PR",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "RXT0A19",
-        "motorista": "VINICIO EWALD",
-        "peso_real_kg": 890.25,
-        "frete_rs": 1910.03,
-        "grupo_origem": "Curitiba",
-        "posicao_raster": {
-          "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "18/12/2026 07:43:20",
-          "lat": -27.20607,
-          "lon": -49.6494383333333
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
         "manif": "GRU076070-6",
         "origin_unit": "GRU",
         "origin_city": "GUARULHOS/SP",
@@ -150,7 +130,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.47 km de BROSE DO BRASIL LTDA - SAO JOSE DOS PINHAIS/PR",
-          "data_hora_posicao": "18/12/2026 07:42:50",
+          "data_hora_posicao": "18/12/2026 07:58:50",
           "lat": -25.664352,
           "lon": -49.1538912
         },
@@ -170,7 +150,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.03 km de POSTO SIM | CAJATI - CAJATI/SP",
-          "data_hora_posicao": "18/12/2026 07:41:58",
+          "data_hora_posicao": "18/12/2026 07:57:58",
           "lat": -24.7793424,
           "lon": -48.1856704
         },
@@ -193,46 +173,6 @@
         "proximo": false
       },
       {
-        "manif": "ITJ024485-6",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "RXT0A19",
-        "motorista": "VINICIO EWALD",
-        "peso_real_kg": 1715.0,
-        "frete_rs": 2044.99,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "18/12/2026 07:43:20",
-          "lat": -27.20607,
-          "lon": -49.6494383333333
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "ITJ024486-4",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "RXT0A19",
-        "motorista": "CLESIO RODE",
-        "peso_real_kg": 2392.51,
-        "frete_rs": 2792.17,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "18/12/2026 07:43:20",
-          "lat": -27.20607,
-          "lon": -49.6494383333333
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
         "manif": "POA016428-3",
         "origin_unit": "POA",
         "origin_city": "PORTO ALEGRE/RS",
@@ -245,7 +185,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "18/12/2026 07:40:11",
+          "data_hora_posicao": "18/12/2026 07:58:50",
           "lat": -29.1463181,
           "lon": -51.1650213
         },
@@ -254,20 +194,10 @@
       }
     ],
     "por_origem": {
-      "Curitiba": {
-        "peso_kg": 890.25,
-        "frete_rs": 1910.03,
-        "qtde": 1
-      },
       "Guarulhos": {
         "peso_kg": 37748.35,
         "frete_rs": 43530.84,
         "qtde": 4
-      },
-      "Itajaí": {
-        "peso_kg": 4107.51,
-        "frete_rs": 4837.16,
-        "qtde": 2
       },
       "Porto Alegre": {
         "peso_kg": 1176.77,
@@ -305,12 +235,12 @@
         "frete_rs": 12522.17,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "1.52 km de RESTAURANTE AGRO BOTANICA - PIRAQUARA/PR",
-          "data_hora_posicao": "18/12/2026 07:40:10",
-          "lat": -25.4736688,
-          "lon": -49.0940512
+          "referencia": "0.41 km de CIA PROVIDENCIA - SAO JOSE DOS PINHAIS - SAO JOSE DOS PINHAIS/PR",
+          "data_hora_posicao": "18/12/2026 07:58:10",
+          "lat": -25.5834672,
+          "lon": -49.176864
         },
-        "distancia_km": 161.6,
+        "distancia_km": 152.0,
         "proximo": false
       },
       {
@@ -325,12 +255,12 @@
         "frete_rs": 122.5,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.29 km de PEDAGIO - PALHOCA - PALHOCA/SC",
-          "data_hora_posicao": "18/12/2026 07:43:40",
-          "lat": -27.8825472,
-          "lon": -48.6473056
+          "referencia": "0.55 km de POSTO GALO (PRAIA DE FORA) - PALHOCA/SC",
+          "data_hora_posicao": "18/12/2026 07:57:40",
+          "lat": -27.727296,
+          "lon": -48.64272
         },
-        "distancia_km": 110.9,
+        "distancia_km": 93.7,
         "proximo": false
       }
     ],
@@ -378,6 +308,21 @@
         "posicao_raster": null,
         "distancia_km": null,
         "proximo": false
+      },
+      {
+        "manif": "RSL045096-1",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "TBO",
+        "dest_city": "TIMBO/SC",
+        "placa": "MBR6B68",
+        "motorista": "VALDINEI PINHEIRO",
+        "peso_real_kg": 1241.68,
+        "frete_rs": 1587.69,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
       }
     ],
     "por_origem": {
@@ -385,36 +330,10 @@
         "peso_kg": 8071.25,
         "frete_rs": 14503.099999999999,
         "qtde": 2
-      }
-    }
-  },
-  "CTB": {
-    "veiculos": [
-      {
-        "manif": "GRU076118-4",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "CTB",
-        "dest_city": "CURITIBA/PR",
-        "placa": "TQM0A99",
-        "motorista": "SAMUEL RAMOS DO NASCIMENTO",
-        "peso_real_kg": 8290.89,
-        "frete_rs": 8963.35,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.05 km de FILIAL MIRIN - CURITIBA/PR",
-          "data_hora_posicao": "18/12/2026 07:43:14",
-          "lat": -25.5276256,
-          "lon": -49.295312
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      }
-    ],
-    "por_origem": {
-      "Guarulhos": {
-        "peso_kg": 8290.89,
-        "frete_rs": 8963.35,
+      },
+      "Rio do Sul": {
+        "peso_kg": 1241.68,
+        "frete_rs": 1587.69,
         "qtde": 1
       }
     }
@@ -433,10 +352,10 @@
         "frete_rs": 632.94,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.31 km de POSTO IRMÃO DA ESTRADA (SIMON) - ARARANGUA/SC",
-          "data_hora_posicao": "18/12/2026 07:40:00",
-          "lat": -28.9753245,
-          "lon": -49.5331756
+          "referencia": "0.33 km de POSTO IRMÃO DA ESTRADA (SIMON) - ARARANGUA/SC",
+          "data_hora_posicao": "18/12/2026 07:58:22",
+          "lat": -28.9753408,
+          "lon": -49.5333665
         },
         "distancia_km": null,
         "proximo": false
@@ -464,10 +383,10 @@
         "frete_rs": 5058.68,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.31 km de POSTO IRMÃO DA ESTRADA (SIMON) - ARARANGUA/SC",
-          "data_hora_posicao": "18/12/2026 07:40:00",
-          "lat": -28.9753245,
-          "lon": -49.5331756
+          "referencia": "0.33 km de POSTO IRMÃO DA ESTRADA (SIMON) - ARARANGUA/SC",
+          "data_hora_posicao": "18/12/2026 07:58:22",
+          "lat": -28.9753408,
+          "lon": -49.5333665
         },
         "distancia_km": null,
         "proximo": false
@@ -495,10 +414,10 @@
         "frete_rs": 3176.28,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.31 km de POSTO IRMÃO DA ESTRADA (SIMON) - ARARANGUA/SC",
-          "data_hora_posicao": "18/12/2026 07:40:00",
-          "lat": -28.9753245,
-          "lon": -49.5331756
+          "referencia": "0.33 km de POSTO IRMÃO DA ESTRADA (SIMON) - ARARANGUA/SC",
+          "data_hora_posicao": "18/12/2026 07:58:22",
+          "lat": -28.9753408,
+          "lon": -49.5333665
         },
         "distancia_km": null,
         "proximo": false
@@ -527,7 +446,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "18/12/2026 07:40:11",
+          "data_hora_posicao": "18/12/2026 07:58:50",
           "lat": -29.1463181,
           "lon": -51.1650213
         },
@@ -546,10 +465,10 @@
         "frete_rs": 4395.34,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.68 km de VOSSKO DO BRASIL ALIMENTOS CONGELADOS LTDA - LAGES/SC",
-          "data_hora_posicao": "18/12/2026 07:42:52",
-          "lat": -27.7576224,
-          "lon": -50.3346912
+          "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
+          "data_hora_posicao": "18/12/2026 07:58:52",
+          "lat": -27.8238144,
+          "lon": -50.362928
         },
         "distancia_km": null,
         "proximo": false
@@ -582,10 +501,10 @@
         "frete_rs": 78.09,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.03 km de FILIAL MIRIN - CURITIBA/PR",
-          "data_hora_posicao": "18/12/2026 07:43:08",
-          "lat": -25.5277152,
-          "lon": -49.2955168
+          "referencia": "0.01 km de FILIAL MIRIN - CURITIBA/PR",
+          "data_hora_posicao": "18/12/2026 07:58:05",
+          "lat": -25.5278752,
+          "lon": -49.295472
         },
         "distancia_km": null,
         "proximo": false
@@ -613,10 +532,10 @@
         "frete_rs": 5041.45,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.68 km de VOSSKO DO BRASIL ALIMENTOS CONGELADOS LTDA - LAGES/SC",
-          "data_hora_posicao": "18/12/2026 07:42:52",
-          "lat": -27.7576224,
-          "lon": -50.3346912
+          "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
+          "data_hora_posicao": "18/12/2026 07:58:52",
+          "lat": -27.8238144,
+          "lon": -50.362928
         },
         "distancia_km": null,
         "proximo": false
@@ -630,5 +549,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-18T07:47:37"
+  "_gerado_em": "2026-12-18T08:02:37"
 }
