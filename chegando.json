@@ -13,12 +13,12 @@
         "frete_rs": 2109.31,
         "grupo_origem": "Campinas",
         "posicao_raster": {
-          "referencia": "1.71 km de CAI CARREFOUR VILA BRANDINA - CAMPINAS/SP - CAMPINAS/SP",
-          "data_hora_posicao": "18/12/2026 18:44:05",
-          "lat": -22.8776233333333,
-          "lon": -47.0160383333333
+          "referencia": "3.75 km de POSTO PETROBRAS - VALINHOS - VALINHOS/SP",
+          "data_hora_posicao": "18/12/2026 18:58:37",
+          "lat": -22.931615,
+          "lon": -46.93595
         },
-        "distancia_km": 86.9,
+        "distancia_km": 77.0,
         "proximo": false
       },
       {
@@ -34,7 +34,7 @@
         "grupo_origem": "Curitiba",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIN - CURITIBA/PR",
-          "data_hora_posicao": "18/12/2026 18:43:14",
+          "data_hora_posicao": "18/12/2026 18:59:14",
           "lat": -25.5277264,
           "lon": -49.2954816
         },
@@ -54,11 +54,31 @@
         "grupo_origem": "Curitiba",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIN - CURITIBA/PR",
-          "data_hora_posicao": "18/12/2026 18:43:14",
+          "data_hora_posicao": "18/12/2026 18:59:14",
           "lat": -25.5277264,
           "lon": -49.2954816
         },
         "distancia_km": 366.7,
+        "proximo": false
+      },
+      {
+        "manif": "ITJ024497-0",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "SXM8A25",
+        "motorista": "CLAUDIOMIRO CORREA",
+        "peso_real_kg": 15534.65,
+        "frete_rs": 21400.75,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "18/12/2026 18:58:10",
+          "lat": -26.8876768,
+          "lon": -48.7206752
+        },
+        "distancia_km": 442.7,
         "proximo": false
       },
       {
@@ -73,12 +93,12 @@
         "frete_rs": 15502.36,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.23 km de POSTO RUSSI 4 PAMPLONA RIO DO SUL - RIO DO SUL/SC",
-          "data_hora_posicao": "18/12/2026 18:43:05",
-          "lat": -27.2447744,
-          "lon": -49.6888224
+          "referencia": "0.03 km de POSTO RUSSI 4 PAMPLONA RIO DO SUL - RIO DO SUL/SC",
+          "data_hora_posicao": "18/12/2026 18:58:36",
+          "lat": -27.2430784,
+          "lon": -49.6882048
         },
-        "distancia_km": 530.3,
+        "distancia_km": 530.1,
         "proximo": false
       },
       {
@@ -94,7 +114,7 @@
         "grupo_origem": "Timbó",
         "posicao_raster": {
           "referencia": "0.03 km de POSTO RUSSI INDAIAL - INDAIAL/SC",
-          "data_hora_posicao": "18/12/2026 18:42:44",
+          "data_hora_posicao": "18/12/2026 18:59:10",
           "lat": -26.8751072,
           "lon": -49.1860736
         },
@@ -112,6 +132,11 @@
         "peso_kg": 3070.0,
         "frete_rs": 4565.83,
         "qtde": 2
+      },
+      "Itajaí": {
+        "peso_kg": 15534.65,
+        "frete_rs": 21400.75,
+        "qtde": 1
       },
       "Rio do Sul": {
         "peso_kg": 29200.7,
@@ -140,7 +165,7 @@
         "grupo_origem": "CRC",
         "posicao_raster": {
           "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "18/12/2026 18:44:27",
+          "data_hora_posicao": "18/12/2026 18:56:27",
           "lat": -26.887556,
           "lon": -48.720978
         },
@@ -159,33 +184,13 @@
         "frete_rs": 111.27,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.04 km de A.J. FUCHS TRANSPORTES LTDA (MATRIZ) - JF TRANSPORTES - CURITIBA/PR",
-          "data_hora_posicao": "18/12/2026 18:44:05",
-          "lat": -25.5275664,
-          "lon": -49.295424
+          "referencia": "0.18 km de A.J. FUCHS TRANSPORTES LTDA (MATRIZ) - JF TRANSPORTES - CURITIBA/PR",
+          "data_hora_posicao": "18/12/2026 18:59:19",
+          "lat": -25.5266384,
+          "lon": -49.297328
         },
-        "distancia_km": 161.7,
+        "distancia_km": 161.9,
         "proximo": false
-      },
-      {
-        "manif": "GRU076116-8",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "SXM8A25",
-        "motorista": "CLAUDIOMIRO CORREA",
-        "peso_real_kg": 7779.33,
-        "frete_rs": 12522.17,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "18/12/2026 18:44:10",
-          "lat": -26.8876768,
-          "lon": -48.7206752
-        },
-        "distancia_km": 0.0,
-        "proximo": true
       },
       {
         "manif": "TUB000437-5",
@@ -200,7 +205,7 @@
         "grupo_origem": "TUB",
         "posicao_raster": {
           "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "18/12/2026 18:44:27",
+          "data_hora_posicao": "18/12/2026 18:56:27",
           "lat": -26.887556,
           "lon": -48.720978
         },
@@ -217,11 +222,6 @@
       "Curitiba": {
         "peso_kg": 4.05,
         "frete_rs": 111.27,
-        "qtde": 1
-      },
-      "Guarulhos": {
-        "peso_kg": 7779.33,
-        "frete_rs": 12522.17,
         "qtde": 1
       },
       "TUB": {
@@ -245,12 +245,12 @@
         "frete_rs": 3824.39,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.04 km de A.J. FUCHS TRANSPORTES LTDA (MATRIZ) - JF TRANSPORTES - CURITIBA/PR",
-          "data_hora_posicao": "18/12/2026 18:44:05",
-          "lat": -25.5275664,
-          "lon": -49.295424
+          "referencia": "0.18 km de A.J. FUCHS TRANSPORTES LTDA (MATRIZ) - JF TRANSPORTES - CURITIBA/PR",
+          "data_hora_posicao": "18/12/2026 18:59:19",
+          "lat": -25.5266384,
+          "lon": -49.297328
         },
-        "distancia_km": 189.9,
+        "distancia_km": 190.0,
         "proximo": false
       },
       {
@@ -266,7 +266,7 @@
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
           "referencia": "0.06 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "18/12/2026 18:42:52",
+          "data_hora_posicao": "18/12/2026 18:58:52",
           "lat": -29.1468384,
           "lon": -51.1647744
         },
@@ -285,13 +285,13 @@
         "frete_rs": 15748.06,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "1.24 km de POSTO FERRARI - ASCURRA/SC",
-          "data_hora_posicao": "18/12/2026 18:40:27",
-          "lat": -26.976128,
-          "lon": -49.3682944
+          "referencia": "4.18 km de POSTO PILÃO - IBIRAMA - IBIRAMA/SC",
+          "data_hora_posicao": "18/12/2026 18:59:03",
+          "lat": -27.0810912,
+          "lon": -49.4413056
         },
-        "distancia_km": 37.8,
-        "proximo": false
+        "distancia_km": 24.9,
+        "proximo": true
       },
       {
         "manif": "ITJ024498-8",
@@ -305,12 +305,12 @@
         "frete_rs": 7359.07,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.04 km de POSTO JUNINHO - ILHOTA/SC",
-          "data_hora_posicao": "18/12/2026 18:44:17",
-          "lat": -26.8900416,
-          "lon": -48.8830208
+          "referencia": "1.61 km de SEGALAS ALIMENTOS LTDA - GASPAR/SC",
+          "data_hora_posicao": "18/12/2026 18:58:43",
+          "lat": -26.8715712,
+          "lon": -49.01648
         },
-        "distancia_km": 83.7,
+        "distancia_km": 72.9,
         "proximo": false
       },
       {
@@ -325,12 +325,12 @@
         "frete_rs": 129.8,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.04 km de POSTO JUNINHO - ILHOTA/SC",
-          "data_hora_posicao": "18/12/2026 18:44:17",
-          "lat": -26.8900416,
-          "lon": -48.8830208
+          "referencia": "1.61 km de SEGALAS ALIMENTOS LTDA - GASPAR/SC",
+          "data_hora_posicao": "18/12/2026 18:58:43",
+          "lat": -26.8715712,
+          "lon": -49.01648
         },
-        "distancia_km": 83.7,
+        "distancia_km": 72.9,
         "proximo": false
       },
       {
@@ -345,12 +345,12 @@
         "frete_rs": 210.02,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "0.21 km de ESTACIONAMENTO DO POSTO SERRANO (R70) - SAO CRISTOVAO DO SUL/SC",
-          "data_hora_posicao": "18/12/2026 18:42:11",
-          "lat": -27.302017,
-          "lon": -50.419869
+          "referencia": "2.02 km de SABOR DA SERRA - SAO CRISTOVAO DO SUL/SC",
+          "data_hora_posicao": "18/12/2026 18:58:21",
+          "lat": -27.3005456,
+          "lon": -50.2148446
         },
-        "distancia_km": 76.9,
+        "distancia_km": 56.8,
         "proximo": false
       },
       {
@@ -365,12 +365,12 @@
         "frete_rs": 1459.73,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.21 km de ESTACIONAMENTO DO POSTO SERRANO (R70) - SAO CRISTOVAO DO SUL/SC",
-          "data_hora_posicao": "18/12/2026 18:42:11",
-          "lat": -27.302017,
-          "lon": -50.419869
+          "referencia": "2.02 km de SABOR DA SERRA - SAO CRISTOVAO DO SUL/SC",
+          "data_hora_posicao": "18/12/2026 18:58:21",
+          "lat": -27.3005456,
+          "lon": -50.2148446
         },
-        "distancia_km": 76.9,
+        "distancia_km": 56.8,
         "proximo": false
       },
       {
@@ -385,12 +385,12 @@
         "frete_rs": 5129.84,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.28 km de TFL DO BRASIL - SAO LEOPOLDO/RS",
-          "data_hora_posicao": "18/12/2026 18:44:29",
-          "lat": -29.7651744,
-          "lon": -51.1539072
+          "referencia": "0.32 km de POSTO BUFFON 16 - PORTAO/RS",
+          "data_hora_posicao": "18/12/2026 18:59:21",
+          "lat": -29.6818112,
+          "lon": -51.2425952
         },
-        "distancia_km": 320.3,
+        "distancia_km": 316.3,
         "proximo": false
       },
       {
@@ -456,10 +456,10 @@
         "frete_rs": 561.71,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.21 km de ESTACIONAMENTO DO POSTO SERRANO (R70) - SAO CRISTOVAO DO SUL/SC",
-          "data_hora_posicao": "18/12/2026 18:42:11",
-          "lat": -27.302017,
-          "lon": -50.419869
+          "referencia": "2.02 km de SABOR DA SERRA - SAO CRISTOVAO DO SUL/SC",
+          "data_hora_posicao": "18/12/2026 18:58:21",
+          "lat": -27.3005456,
+          "lon": -50.2148446
         },
         "distancia_km": null,
         "proximo": false
@@ -487,10 +487,10 @@
         "frete_rs": 78.09,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.04 km de A.J. FUCHS TRANSPORTES LTDA (MATRIZ) - JF TRANSPORTES - CURITIBA/PR",
-          "data_hora_posicao": "18/12/2026 18:44:05",
-          "lat": -25.5275664,
-          "lon": -49.295424
+          "referencia": "0.18 km de A.J. FUCHS TRANSPORTES LTDA (MATRIZ) - JF TRANSPORTES - CURITIBA/PR",
+          "data_hora_posicao": "18/12/2026 18:59:19",
+          "lat": -25.5266384,
+          "lon": -49.297328
         },
         "distancia_km": null,
         "proximo": false
@@ -530,5 +530,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-18T18:47:42"
+  "_gerado_em": "2026-12-18T19:02:40"
 }
