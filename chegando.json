@@ -13,13 +13,13 @@
         "frete_rs": 6868.64,
         "grupo_origem": "CRC",
         "posicao_raster": {
-          "referencia": "1.16 km de POSTO GRAAL GP SUL - BALNEARIO PICARRAS/SC",
-          "data_hora_posicao": "18/12/2026 15:28:01",
-          "lat": -27.1630041,
-          "lon": -48.6111511
+          "referencia": "0.41 km de POSTO PETROMAR (ATALAIA) - ITAPEMA/SC",
+          "data_hora_posicao": "18/12/2026 15:43:08",
+          "lat": -27.070899,
+          "lon": -48.5955755
         },
-        "distancia_km": 32.5,
-        "proximo": false
+        "distancia_km": 23.9,
+        "proximo": true
       },
       {
         "manif": "GRU076116-8",
@@ -33,12 +33,12 @@
         "frete_rs": 12522.17,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "1.31 km de AUTO POSTO AVIZ - BARRA VELHA/SC",
-          "data_hora_posicao": "18/12/2026 15:28:10",
-          "lat": -26.6602864,
-          "lon": -48.6884928
+          "referencia": "1.78 km de POSTO PARADA FERRETTI - BARRA VELHA/SC",
+          "data_hora_posicao": "18/12/2026 15:44:10",
+          "lat": -26.6733184,
+          "lon": -48.6905088
         },
-        "distancia_km": 25.5,
+        "distancia_km": 24.0,
         "proximo": true
       },
       {
@@ -53,12 +53,12 @@
         "frete_rs": 122.5,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.41 km de INIVIO TORNO FERRO E AÇO - ITAJAI/SC",
-          "data_hora_posicao": "18/12/2026 15:28:43",
-          "lat": -26.8912768,
-          "lon": -48.6809696
+          "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "18/12/2026 15:42:43",
+          "lat": -26.8875584,
+          "lon": -48.7207232
         },
-        "distancia_km": 4.0,
+        "distancia_km": 0.0,
         "proximo": true
       },
       {
@@ -73,13 +73,13 @@
         "frete_rs": 1561.08,
         "grupo_origem": "TUB",
         "posicao_raster": {
-          "referencia": "1.16 km de POSTO GRAAL GP SUL - BALNEARIO PICARRAS/SC",
-          "data_hora_posicao": "18/12/2026 15:28:01",
-          "lat": -27.1630041,
-          "lon": -48.6111511
+          "referencia": "0.41 km de POSTO PETROMAR (ATALAIA) - ITAPEMA/SC",
+          "data_hora_posicao": "18/12/2026 15:43:08",
+          "lat": -27.070899,
+          "lon": -48.5955755
         },
-        "distancia_km": 32.5,
-        "proximo": false
+        "distancia_km": 23.9,
+        "proximo": true
       }
     ],
     "por_origem": {
@@ -108,26 +108,6 @@
   "RSL": {
     "veiculos": [
       {
-        "manif": "GRU076113-3",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "SXS3A23",
-        "motorista": "NILSON PORTO",
-        "peso_real_kg": 7825.12,
-        "frete_rs": 10766.69,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.06 km de CONCESSIONARIA MERCEDES BENZ - RIO DO SUL/SC",
-          "data_hora_posicao": "18/12/2026 15:29:06",
-          "lat": -27.2068736,
-          "lon": -49.6484832
-        },
-        "distancia_km": 0.2,
-        "proximo": true
-      },
-      {
         "manif": "GRU076114-1",
         "origin_unit": "GRU",
         "origin_city": "GUARULHOS/SP",
@@ -139,12 +119,12 @@
         "frete_rs": 15748.06,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.73 km de POSTO BUFFON 15 - JOINVILLE/SC",
-          "data_hora_posicao": "18/12/2026 15:27:58",
-          "lat": -26.2546176,
-          "lon": -48.9056576
+          "referencia": "1.22 km de JV MECATRÔNICA - JOINVILLE/SC",
+          "data_hora_posicao": "18/12/2026 15:43:58",
+          "lat": -26.3868352,
+          "lon": -48.8433824
         },
-        "distancia_km": 129.0,
+        "distancia_km": 121.3,
         "proximo": false
       },
       {
@@ -160,7 +140,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "18/12/2026 15:26:54",
+          "data_hora_posicao": "18/12/2026 15:42:54",
           "lat": -27.823947,
           "lon": -50.3628393
         },
@@ -170,9 +150,9 @@
     ],
     "por_origem": {
       "Guarulhos": {
-        "peso_kg": 22141.91,
-        "frete_rs": 26514.75,
-        "qtde": 2
+        "peso_kg": 14316.79,
+        "frete_rs": 15748.06,
+        "qtde": 1
       },
       "Porto Alegre": {
         "peso_kg": 1176.77,
@@ -195,10 +175,10 @@
         "frete_rs": 5556.14,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.95 km de DEPOSITO DE RESIDUOS - GOVERNADOR CELSO RAMOS/SC",
-          "data_hora_posicao": "18/12/2026 15:29:17",
-          "lat": -27.3645608,
-          "lon": -48.6506748
+          "referencia": "0.36 km de FÁBRICA THF MÓVEIS - TIJUCAS/SC",
+          "data_hora_posicao": "18/12/2026 15:42:43",
+          "lat": -27.215281,
+          "lon": -48.623378
         },
         "distancia_km": null,
         "proximo": false
@@ -215,10 +195,10 @@
         "frete_rs": 2652.35,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.95 km de DEPOSITO DE RESIDUOS - GOVERNADOR CELSO RAMOS/SC",
-          "data_hora_posicao": "18/12/2026 15:29:17",
-          "lat": -27.3645608,
-          "lon": -48.6506748
+          "referencia": "0.36 km de FÁBRICA THF MÓVEIS - TIJUCAS/SC",
+          "data_hora_posicao": "18/12/2026 15:42:43",
+          "lat": -27.215281,
+          "lon": -48.623378
         },
         "distancia_km": null,
         "proximo": false
@@ -247,7 +227,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "18/12/2026 15:26:54",
+          "data_hora_posicao": "18/12/2026 15:42:54",
           "lat": -27.823947,
           "lon": -50.3628393
         },
@@ -267,7 +247,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "18/12/2026 15:28:52",
+          "data_hora_posicao": "18/12/2026 15:42:52",
           "lat": -29.1463712,
           "lon": -51.1648544
         },
@@ -303,9 +283,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIN - CURITIBA/PR",
-          "data_hora_posicao": "18/12/2026 15:28:05",
-          "lat": -25.5279008,
-          "lon": -49.295504
+          "data_hora_posicao": "18/12/2026 15:44:05",
+          "lat": -25.527872,
+          "lon": -49.2954944
         },
         "distancia_km": null,
         "proximo": false
@@ -319,5 +299,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-18T15:33:05"
+  "_gerado_em": "2026-12-18T15:47:52"
 }
