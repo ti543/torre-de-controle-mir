@@ -13,10 +13,10 @@
         "frete_rs": 932.86,
         "grupo_origem": "Campinas",
         "posicao_raster": {
-          "referencia": "1.09 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
-          "data_hora_posicao": "18/12/2026 08:58:33",
-          "lat": -22.8466352,
-          "lon": -47.1249344
+          "referencia": "1.08 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
+          "data_hora_posicao": "18/12/2026 09:14:33",
+          "lat": -22.8466688,
+          "lon": -47.1248384
         },
         "distancia_km": 97.0,
         "proximo": false
@@ -34,7 +34,7 @@
         "grupo_origem": "Curitiba",
         "posicao_raster": {
           "referencia": "0.08 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "18/12/2026 08:57:50",
+          "data_hora_posicao": "18/12/2026 09:13:50",
           "lat": -23.4708864,
           "lon": -46.4613184
         },
@@ -54,7 +54,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.06 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "18/12/2026 08:59:15",
+          "data_hora_posicao": "18/12/2026 09:13:15",
           "lat": -23.4703648,
           "lon": -46.4626272
         },
@@ -74,7 +74,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.06 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "18/12/2026 08:59:15",
+          "data_hora_posicao": "18/12/2026 09:13:15",
           "lat": -23.4703648,
           "lon": -46.4626272
         },
@@ -94,7 +94,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.06 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "18/12/2026 08:58:44",
+          "data_hora_posicao": "18/12/2026 09:12:44",
           "lat": -23.4703152,
           "lon": -46.4626048
         },
@@ -121,112 +121,6 @@
       "Rio do Sul": {
         "peso_kg": 32248.1,
         "frete_rs": 19306.8,
-        "qtde": 1
-      }
-    }
-  },
-  "RSL": {
-    "veiculos": [
-      {
-        "manif": "GRU076070-6",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "FWF0J53",
-        "motorista": "MARINO JOSE ODORIZZI",
-        "peso_real_kg": 1094.05,
-        "frete_rs": 2913.36,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "GRU076113-3",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "SXS3A23",
-        "motorista": "NILSON PORTO",
-        "peso_real_kg": 7825.12,
-        "frete_rs": 10766.69,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.26 km de POSTO PELANDA 27 (ANTIGO IGUAÇU II) - SAO JOSE DOS PINHAIS/PR",
-          "data_hora_posicao": "18/12/2026 08:58:50",
-          "lat": -25.6777056,
-          "lon": -49.1498976
-        },
-        "distancia_km": 177.1,
-        "proximo": false
-      },
-      {
-        "manif": "GRU076114-1",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "TQB5B04",
-        "motorista": "FABIANO FISCHER",
-        "peso_real_kg": 14316.79,
-        "frete_rs": 15748.06,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.64 km de POSTO JUNINHO KM528 - BARRA DO TURVO/SP",
-          "data_hora_posicao": "18/12/2026 08:57:58",
-          "lat": -24.9386464,
-          "lon": -48.3003488
-        },
-        "distancia_km": 285.9,
-        "proximo": false
-      },
-      {
-        "manif": "GRU076119-2",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "DCU9H14",
-        "motorista": "ADALBERTO KICH",
-        "peso_real_kg": 14512.39,
-        "frete_rs": 14102.73,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "POA016428-3",
-        "origin_unit": "POA",
-        "origin_city": "PORTO ALEGRE/RS",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "RXT0B60",
-        "motorista": "DENIS VICENTIN",
-        "peso_real_kg": 1176.77,
-        "frete_rs": 1459.73,
-        "grupo_origem": "Porto Alegre",
-        "posicao_raster": {
-          "referencia": "0.03 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "18/12/2026 08:56:01",
-          "lat": -29.1465286,
-          "lon": -51.1648053
-        },
-        "distancia_km": 261.9,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Guarulhos": {
-        "peso_kg": 37748.35,
-        "frete_rs": 43530.84,
-        "qtde": 4
-      },
-      "Porto Alegre": {
-        "peso_kg": 1176.77,
-        "frete_rs": 1459.73,
         "qtde": 1
       }
     }
@@ -260,12 +154,12 @@
         "frete_rs": 12522.17,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.15 km de POSTO PARQUE DO BOSQUE (MARIENTAL) - SAO JOSE DOS PINHAIS/PR",
-          "data_hora_posicao": "18/12/2026 08:58:10",
-          "lat": -25.6453984,
-          "lon": -49.158944
+          "referencia": "0.2 km de POSTO TIO ZICO II - COM SERVIÇO GNV - CAMPO LARGO/PR",
+          "data_hora_posicao": "18/12/2026 09:14:10",
+          "lat": -25.6502912,
+          "lon": -49.1577696
         },
-        "distancia_km": 144.8,
+        "distancia_km": 144.3,
         "proximo": false
       },
       {
@@ -280,13 +174,13 @@
         "frete_rs": 122.5,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "1.58 km de BALANÇA - ITAPEMA/SC",
-          "data_hora_posicao": "18/12/2026 08:57:58",
-          "lat": -27.141152,
-          "lon": -48.6101504
+          "referencia": "0.36 km de BIG HIPERMERCADO WALMART (LOJA 200) - BALNEARIO CAMBORIU/SC",
+          "data_hora_posicao": "18/12/2026 09:13:40",
+          "lat": -27.0051776,
+          "lon": -48.6256096
         },
-        "distancia_km": 30.3,
-        "proximo": false
+        "distancia_km": 16.2,
+        "proximo": true
       }
     ],
     "por_origem": {
@@ -363,6 +257,97 @@
       }
     }
   },
+  "RSL": {
+    "veiculos": [
+      {
+        "manif": "GRU076113-3",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "SXS3A23",
+        "motorista": "NILSON PORTO",
+        "peso_real_kg": 7825.12,
+        "frete_rs": 10766.69,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "0.32 km de POSTO PELANDA 27 (ANTIGO IGUAÇU II) - SAO JOSE DOS PINHAIS/PR",
+          "data_hora_posicao": "18/12/2026 09:14:35",
+          "lat": -25.6782224,
+          "lon": -49.1497408
+        },
+        "distancia_km": 177.0,
+        "proximo": false
+      },
+      {
+        "manif": "GRU076114-1",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "TQB5B04",
+        "motorista": "FABIANO FISCHER",
+        "peso_real_kg": 14316.79,
+        "frete_rs": 15748.06,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "1.9 km de BASE OPERACIONAL DA AUTOPISTA RÉGIS BITTENCOURT (BASE 07) - BARRA DO TURVO/SP",
+          "data_hora_posicao": "18/12/2026 09:10:33",
+          "lat": -24.9489408,
+          "lon": -48.4236288
+        },
+        "distancia_km": 279.3,
+        "proximo": false
+      },
+      {
+        "manif": "GRU076119-2",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "DCU9H14",
+        "motorista": "ADALBERTO KICH",
+        "peso_real_kg": 14512.39,
+        "frete_rs": 14102.73,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
+      },
+      {
+        "manif": "POA016428-3",
+        "origin_unit": "POA",
+        "origin_city": "PORTO ALEGRE/RS",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "RXT0B60",
+        "motorista": "DENIS VICENTIN",
+        "peso_real_kg": 1176.77,
+        "frete_rs": 1459.73,
+        "grupo_origem": "Porto Alegre",
+        "posicao_raster": {
+          "referencia": "0.19 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "18/12/2026 09:11:39",
+          "lat": -29.1480303,
+          "lon": -51.1647931
+        },
+        "distancia_km": 262.1,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Guarulhos": {
+        "peso_kg": 36654.3,
+        "frete_rs": 40617.479999999996,
+        "qtde": 3
+      },
+      "Porto Alegre": {
+        "peso_kg": 1176.77,
+        "frete_rs": 1459.73,
+        "qtde": 1
+      }
+    }
+  },
   "ARR": {
     "veiculos": [
       {
@@ -378,7 +363,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.2 km de CHROMO IND. E COM. DE EMBALAGENS PLASTICAS LTDA - ICARA/SC",
-          "data_hora_posicao": "18/12/2026 08:58:58",
+          "data_hora_posicao": "18/12/2026 09:13:34",
           "lat": -28.6900618,
           "lon": -49.3156131
         },
@@ -409,7 +394,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.2 km de CHROMO IND. E COM. DE EMBALAGENS PLASTICAS LTDA - ICARA/SC",
-          "data_hora_posicao": "18/12/2026 08:58:58",
+          "data_hora_posicao": "18/12/2026 09:13:34",
           "lat": -28.6900618,
           "lon": -49.3156131
         },
@@ -440,7 +425,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "18/12/2026 08:56:33",
+          "data_hora_posicao": "18/12/2026 09:12:33",
           "lat": -26.887607,
           "lon": -48.720648
         },
@@ -460,7 +445,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "18/12/2026 08:56:33",
+          "data_hora_posicao": "18/12/2026 09:12:33",
           "lat": -26.887607,
           "lon": -48.720648
         },
@@ -490,10 +475,10 @@
         "frete_rs": 561.71,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.03 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "18/12/2026 08:56:01",
-          "lat": -29.1465286,
-          "lon": -51.1648053
+          "referencia": "0.19 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "18/12/2026 09:11:39",
+          "lat": -29.1480303,
+          "lon": -51.1647931
         },
         "distancia_km": null,
         "proximo": false
@@ -510,10 +495,10 @@
         "frete_rs": 4395.34,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.18 km de JBS FOODS - SEARA ALIMENTOS LTDA - LAGES/SC",
-          "data_hora_posicao": "18/12/2026 08:58:52",
-          "lat": -27.8721184,
-          "lon": -50.400528
+          "referencia": "3.81 km de POSTO SERRA SUL - CAPAO ALTO/SC",
+          "data_hora_posicao": "18/12/2026 09:12:19",
+          "lat": -27.9808512,
+          "lon": -50.5138176
         },
         "distancia_km": null,
         "proximo": false
@@ -547,9 +532,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIN - CURITIBA/PR",
-          "data_hora_posicao": "18/12/2026 08:58:05",
-          "lat": -25.527872,
-          "lon": -49.295472
+          "data_hora_posicao": "18/12/2026 09:14:05",
+          "lat": -25.5278896,
+          "lon": -49.2954944
         },
         "distancia_km": null,
         "proximo": false
@@ -563,5 +548,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-18T09:02:45"
+  "_gerado_em": "2026-12-18T09:17:42"
 }
