@@ -1,175 +1,4 @@
 {
-  "GRU": {
-    "veiculos": [
-      {
-        "manif": "CMP010600-3",
-        "origin_unit": "CMP",
-        "origin_city": "CAMPINAS/SP",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "RKW3J80",
-        "motorista": "MATEUS CARDOSO CHAVES",
-        "peso_real_kg": 543.54,
-        "frete_rs": 2109.31,
-        "grupo_origem": "Campinas",
-        "posicao_raster": {
-          "referencia": "0.13 km de CVS COM. DE ALIMENTOS E SERVS. DE CARTOES LTDA - GUARULHOS/SP",
-          "data_hora_posicao": "18/12/2026 20:59:15",
-          "lat": -23.4718733333333,
-          "lon": -46.46185
-        },
-        "distancia_km": 0.2,
-        "proximo": true
-      },
-      {
-        "manif": "CTB013840-1",
-        "origin_unit": "CTB",
-        "origin_city": "CURITIBA/PR",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "TQM0A99",
-        "motorista": "SAMUEL RAMOS DO NASCIMENTO",
-        "peso_real_kg": 1567.0,
-        "frete_rs": 1639.94,
-        "grupo_origem": "Curitiba",
-        "posicao_raster": {
-          "referencia": "0.02 km de POSTO MEGA POSTO CURITIBA - CAMPINA GRANDE DO SUL/PR",
-          "data_hora_posicao": "18/12/2026 20:59:15",
-          "lat": -25.3505136,
-          "lon": -49.0602752
-        },
-        "distancia_km": 336.0,
-        "proximo": false
-      },
-      {
-        "manif": "CTB013841-0",
-        "origin_unit": "CTB",
-        "origin_city": "CURITIBA/PR",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "TQM0A99",
-        "motorista": "SAMUEL RAMOS DO NASCIMENTO",
-        "peso_real_kg": 1503.0,
-        "frete_rs": 2925.89,
-        "grupo_origem": "Curitiba",
-        "posicao_raster": {
-          "referencia": "0.02 km de POSTO MEGA POSTO CURITIBA - CAMPINA GRANDE DO SUL/PR",
-          "data_hora_posicao": "18/12/2026 20:59:15",
-          "lat": -25.3505136,
-          "lon": -49.0602752
-        },
-        "distancia_km": 336.0,
-        "proximo": false
-      },
-      {
-        "manif": "ITJ024497-0",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "SXM8A25",
-        "motorista": "CLAUDIOMIRO CORREA",
-        "peso_real_kg": 15534.65,
-        "frete_rs": 21400.75,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.06 km de POSTO SIM SANTA ROSA - ITAJAI/SC",
-          "data_hora_posicao": "18/12/2026 20:58:10",
-          "lat": -26.8869856,
-          "lon": -48.7234752
-        },
-        "distancia_km": 442.8,
-        "proximo": false
-      },
-      {
-        "manif": "ITJ024500-3",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "SXQ8C23",
-        "motorista": "CLAUDIOMIRO TAVARES DA SILVA",
-        "peso_real_kg": 4216.65,
-        "frete_rs": 6946.18,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "18/12/2026 20:58:44",
-          "lat": -26.8874528,
-          "lon": -48.7212032
-        },
-        "distancia_km": 442.7,
-        "proximo": false
-      },
-      {
-        "manif": "RSL045103-7",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "TQB5A94",
-        "motorista": "NILTON ABEL DA SILVA",
-        "peso_real_kg": 29200.7,
-        "frete_rs": 15502.36,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "2 km de WANKE S/A - MATRIZ - INDAIAL/SC",
-          "data_hora_posicao": "18/12/2026 20:58:05",
-          "lat": -26.9102496,
-          "lon": -49.276256
-        },
-        "distancia_km": 475.8,
-        "proximo": false
-      },
-      {
-        "manif": "TBO016745-2",
-        "origin_unit": "TBO",
-        "origin_city": "TIMBO/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "SXQ8C23",
-        "motorista": "CLAUDIOMIRO TAVARES DA SILVA",
-        "peso_real_kg": 12126.88,
-        "frete_rs": 15636.35,
-        "grupo_origem": "Timbó",
-        "posicao_raster": {
-          "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "18/12/2026 20:58:44",
-          "lat": -26.8874528,
-          "lon": -48.7212032
-        },
-        "distancia_km": 442.7,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Campinas": {
-        "peso_kg": 543.54,
-        "frete_rs": 2109.31,
-        "qtde": 1
-      },
-      "Curitiba": {
-        "peso_kg": 3070.0,
-        "frete_rs": 4565.83,
-        "qtde": 2
-      },
-      "Itajaí": {
-        "peso_kg": 19751.3,
-        "frete_rs": 28346.93,
-        "qtde": 2
-      },
-      "Rio do Sul": {
-        "peso_kg": 29200.7,
-        "frete_rs": 15502.36,
-        "qtde": 1
-      },
-      "Timbó": {
-        "peso_kg": 12126.88,
-        "frete_rs": 15636.35,
-        "qtde": 1
-      }
-    }
-  },
   "ITJ": {
     "veiculos": [
       {
@@ -185,7 +14,7 @@
         "grupo_origem": "CRC",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "18/12/2026 20:56:29",
+          "data_hora_posicao": "18/12/2026 21:12:29",
           "lat": -26.887632,
           "lon": -48.7209473
         },
@@ -204,12 +33,12 @@
         "frete_rs": 111.27,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.39 km de BRITÂNIA LOGÍSTICA - JOINVILLE/SC",
-          "data_hora_posicao": "18/12/2026 20:59:12",
-          "lat": -26.1667712,
-          "lon": -48.9074976
+          "referencia": "0.05 km de CONCESSIONARIA MERCEDES BENZ - JOINVILLE/SC",
+          "data_hora_posicao": "18/12/2026 21:14:05",
+          "lat": -26.3052736,
+          "lon": -48.8811104
         },
-        "distancia_km": 82.3,
+        "distancia_km": 66.7,
         "proximo": false
       },
       {
@@ -225,7 +54,7 @@
         "grupo_origem": "TUB",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "18/12/2026 20:56:29",
+          "data_hora_posicao": "18/12/2026 21:12:29",
           "lat": -26.887632,
           "lon": -48.7209473
         },
@@ -265,12 +94,12 @@
         "frete_rs": 3824.39,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.39 km de BRITÂNIA LOGÍSTICA - JOINVILLE/SC",
-          "data_hora_posicao": "18/12/2026 20:59:12",
-          "lat": -26.1667712,
-          "lon": -48.9074976
+          "referencia": "0.05 km de CONCESSIONARIA MERCEDES BENZ - JOINVILLE/SC",
+          "data_hora_posicao": "18/12/2026 21:14:05",
+          "lat": -26.3052736,
+          "lon": -48.8811104
         },
-        "distancia_km": 137.1,
+        "distancia_km": 125.9,
         "proximo": false
       },
       {
@@ -285,27 +114,12 @@
         "frete_rs": 5157.63,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "0.08 km de POSTO PETROBRAS JUVENTUDE RS - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "18/12/2026 20:58:52",
-          "lat": -29.1517184,
-          "lon": -51.167664
+          "referencia": "0.9 km de POSTO ANDREAZZA SAO GOTARDO - FLORES DA CUNHA/RS",
+          "data_hora_posicao": "18/12/2026 21:14:12",
+          "lat": -29.0795072,
+          "lon": -51.1908544
         },
-        "distancia_km": 262.6,
-        "proximo": false
-      },
-      {
-        "manif": "GRU076114-1",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "TQB5B04",
-        "motorista": "FABIANO FISCHER",
-        "peso_real_kg": 14316.79,
-        "frete_rs": 15748.06,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": null,
-        "distancia_km": null,
+        "distancia_km": 257.3,
         "proximo": false
       },
       {
@@ -321,7 +135,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.01 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "18/12/2026 20:58:43",
+          "data_hora_posicao": "18/12/2026 21:12:43",
           "lat": -27.2058592,
           "lon": -49.6492928
         },
@@ -341,7 +155,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.01 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "18/12/2026 20:58:43",
+          "data_hora_posicao": "18/12/2026 21:12:43",
           "lat": -27.2058592,
           "lon": -49.6492928
         },
@@ -360,12 +174,12 @@
         "frete_rs": 5129.84,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.5 km de VIDRO FORTE INDÚSTRIA COMÉRCIO - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "18/12/2026 20:59:21",
-          "lat": -29.1501472,
-          "lon": -51.171888
+          "referencia": "0.9 km de POSTO ANDREAZZA SAO GOTARDO - FLORES DA CUNHA/RS",
+          "data_hora_posicao": "18/12/2026 21:14:10",
+          "lat": -29.079488,
+          "lon": -51.1907168
         },
-        "distancia_km": 262.7,
+        "distancia_km": 257.3,
         "proximo": false
       }
     ],
@@ -380,11 +194,6 @@
         "frete_rs": 5157.63,
         "qtde": 1
       },
-      "Guarulhos": {
-        "peso_kg": 14316.79,
-        "frete_rs": 15748.06,
-        "qtde": 1
-      },
       "Itajaí": {
         "peso_kg": 4253.61,
         "frete_rs": 7488.87,
@@ -393,6 +202,152 @@
       "Porto Alegre": {
         "peso_kg": 3961.32,
         "frete_rs": 5129.84,
+        "qtde": 1
+      }
+    }
+  },
+  "GRU": {
+    "veiculos": [
+      {
+        "manif": "CTB013840-1",
+        "origin_unit": "CTB",
+        "origin_city": "CURITIBA/PR",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "TQM0A99",
+        "motorista": "SAMUEL RAMOS DO NASCIMENTO",
+        "peso_real_kg": 1567.0,
+        "frete_rs": 1639.94,
+        "grupo_origem": "Curitiba",
+        "posicao_raster": {
+          "referencia": "0.46 km de POSTO SIM - CAMPINA GRANDE DO SUL - CAMPINA GRANDE DO SUL/PR",
+          "data_hora_posicao": "18/12/2026 21:13:15",
+          "lat": -25.3537328,
+          "lon": -49.0636896
+        },
+        "distancia_km": 336.5,
+        "proximo": false
+      },
+      {
+        "manif": "CTB013841-0",
+        "origin_unit": "CTB",
+        "origin_city": "CURITIBA/PR",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "TQM0A99",
+        "motorista": "SAMUEL RAMOS DO NASCIMENTO",
+        "peso_real_kg": 1503.0,
+        "frete_rs": 2925.89,
+        "grupo_origem": "Curitiba",
+        "posicao_raster": {
+          "referencia": "0.46 km de POSTO SIM - CAMPINA GRANDE DO SUL - CAMPINA GRANDE DO SUL/PR",
+          "data_hora_posicao": "18/12/2026 21:13:15",
+          "lat": -25.3537328,
+          "lon": -49.0636896
+        },
+        "distancia_km": 336.5,
+        "proximo": false
+      },
+      {
+        "manif": "ITJ024497-0",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "SXM8A25",
+        "motorista": "CLAUDIOMIRO CORREA",
+        "peso_real_kg": 15534.65,
+        "frete_rs": 21400.75,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "0.06 km de POSTO SIM SANTA ROSA - ITAJAI/SC",
+          "data_hora_posicao": "18/12/2026 21:14:10",
+          "lat": -26.8869856,
+          "lon": -48.7234752
+        },
+        "distancia_km": 442.8,
+        "proximo": false
+      },
+      {
+        "manif": "ITJ024500-3",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "SXQ8C23",
+        "motorista": "CLAUDIOMIRO TAVARES DA SILVA",
+        "peso_real_kg": 4216.65,
+        "frete_rs": 6946.18,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "18/12/2026 21:12:44",
+          "lat": -26.8874528,
+          "lon": -48.7212032
+        },
+        "distancia_km": 442.7,
+        "proximo": false
+      },
+      {
+        "manif": "RSL045103-7",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "TQB5A94",
+        "motorista": "NILTON ABEL DA SILVA",
+        "peso_real_kg": 29200.7,
+        "frete_rs": 15502.36,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.36 km de POSTO AGRICOPEL (MIME 16) - BLUMENAU/SC",
+          "data_hora_posicao": "18/12/2026 21:14:05",
+          "lat": -26.8765696,
+          "lon": -49.1267552
+        },
+        "distancia_km": 464.0,
+        "proximo": false
+      },
+      {
+        "manif": "TBO016745-2",
+        "origin_unit": "TBO",
+        "origin_city": "TIMBO/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "SXQ8C23",
+        "motorista": "CLAUDIOMIRO TAVARES DA SILVA",
+        "peso_real_kg": 12126.88,
+        "frete_rs": 15636.35,
+        "grupo_origem": "Timbó",
+        "posicao_raster": {
+          "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "18/12/2026 21:12:44",
+          "lat": -26.8874528,
+          "lon": -48.7212032
+        },
+        "distancia_km": 442.7,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Curitiba": {
+        "peso_kg": 3070.0,
+        "frete_rs": 4565.83,
+        "qtde": 2
+      },
+      "Itajaí": {
+        "peso_kg": 19751.3,
+        "frete_rs": 28346.93,
+        "qtde": 2
+      },
+      "Rio do Sul": {
+        "peso_kg": 29200.7,
+        "frete_rs": 15502.36,
+        "qtde": 1
+      },
+      "Timbó": {
+        "peso_kg": 12126.88,
+        "frete_rs": 15636.35,
         "qtde": 1
       }
     }
@@ -411,10 +366,10 @@
         "frete_rs": 561.71,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "18/12/2026 20:52:45",
-          "lat": -27.2060276,
-          "lon": -49.649364
+          "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
+          "data_hora_posicao": "18/12/2026 21:12:51",
+          "lat": -27.2061516,
+          "lon": -49.6493038
         },
         "distancia_km": null,
         "proximo": false
@@ -442,10 +397,10 @@
         "frete_rs": 78.09,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.39 km de BRITÂNIA LOGÍSTICA - JOINVILLE/SC",
-          "data_hora_posicao": "18/12/2026 20:59:12",
-          "lat": -26.1667712,
-          "lon": -48.9074976
+          "referencia": "0.05 km de CONCESSIONARIA MERCEDES BENZ - JOINVILLE/SC",
+          "data_hora_posicao": "18/12/2026 21:14:05",
+          "lat": -26.3052736,
+          "lon": -48.8811104
         },
         "distancia_km": null,
         "proximo": false
@@ -485,5 +440,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-18T21:02:37"
+  "_gerado_em": "2026-12-18T21:17:38"
 }
