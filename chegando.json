@@ -14,7 +14,7 @@
         "grupo_origem": "CRC",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "18/12/2026 21:28:29",
+          "data_hora_posicao": "18/12/2026 21:40:29",
           "lat": -26.887632,
           "lon": -48.7209473
         },
@@ -33,12 +33,12 @@
         "frete_rs": 111.27,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.07 km de POSTO GNV - ARAQUARI - ARAQUARI/SC",
-          "data_hora_posicao": "18/12/2026 21:28:05",
-          "lat": -26.4357152,
-          "lon": -48.8136224
+          "referencia": "0.2 km de POSTO MIME  ARAQUARI - ARAQUARI/SC",
+          "data_hora_posicao": "18/12/2026 21:42:05",
+          "lat": -26.5269488,
+          "lon": -48.715488
         },
-        "distancia_km": 51.1,
+        "distancia_km": 40.1,
         "proximo": false
       },
       {
@@ -54,7 +54,7 @@
         "grupo_origem": "TUB",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "18/12/2026 21:28:29",
+          "data_hora_posicao": "18/12/2026 21:40:29",
           "lat": -26.887632,
           "lon": -48.7209473
         },
@@ -94,12 +94,12 @@
         "frete_rs": 3824.39,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.07 km de POSTO GNV - ARAQUARI - ARAQUARI/SC",
-          "data_hora_posicao": "18/12/2026 21:28:05",
-          "lat": -26.4357152,
-          "lon": -48.8136224
+          "referencia": "0.2 km de POSTO MIME  ARAQUARI - ARAQUARI/SC",
+          "data_hora_posicao": "18/12/2026 21:42:05",
+          "lat": -26.5269488,
+          "lon": -48.715488
         },
-        "distancia_km": 119.3,
+        "distancia_km": 119.5,
         "proximo": false
       },
       {
@@ -114,12 +114,32 @@
         "frete_rs": 5157.63,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "0.03 km de POSTO SIM | FLORES PÉROLA - FLORES DA CUNHA/RS",
-          "data_hora_posicao": "18/12/2026 21:26:52",
-          "lat": -29.0509152,
-          "lon": -51.1934688
+          "referencia": "1.88 km de PEDAGIO - FLORES DA CUNHA - FLORES DA CUNHA/RS",
+          "data_hora_posicao": "18/12/2026 21:39:08",
+          "lat": -28.9789056,
+          "lon": -51.1807904
         },
-        "distancia_km": 254.9,
+        "distancia_km": 247.8,
+        "proximo": false
+      },
+      {
+        "manif": "GRU076170-2",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "RXT2B48",
+        "motorista": "ALEX DO PRADO",
+        "peso_real_kg": 29319.62,
+        "frete_rs": 30509.23,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "0.03 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "18/12/2026 21:43:33",
+          "lat": -23.470385,
+          "lon": -46.4619933333333
+        },
+        "distancia_km": 524.5,
         "proximo": false
       },
       {
@@ -135,7 +155,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.01 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "18/12/2026 21:28:43",
+          "data_hora_posicao": "18/12/2026 21:42:43",
           "lat": -27.2058592,
           "lon": -49.6492928
         },
@@ -155,7 +175,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.01 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "18/12/2026 21:28:43",
+          "data_hora_posicao": "18/12/2026 21:42:43",
           "lat": -27.2058592,
           "lon": -49.6492928
         },
@@ -174,12 +194,12 @@
         "frete_rs": 5129.84,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.05 km de POSTO SIM | FLORES PÉROLA - FLORES DA CUNHA/RS",
-          "data_hora_posicao": "18/12/2026 21:28:40",
-          "lat": -29.0510944,
-          "lon": -51.1937184
+          "referencia": "4.56 km de PEDAGIO - FLORES DA CUNHA - FLORES DA CUNHA/RS",
+          "data_hora_posicao": "18/12/2026 21:43:21",
+          "lat": -28.9557792,
+          "lon": -51.1715136
         },
-        "distancia_km": 255.0,
+        "distancia_km": 245.2,
         "proximo": false
       }
     ],
@@ -192,6 +212,11 @@
       "Caxias do Sul / Lages": {
         "peso_kg": 2957.96,
         "frete_rs": 5157.63,
+        "qtde": 1
+      },
+      "Guarulhos": {
+        "peso_kg": 29319.62,
+        "frete_rs": 30509.23,
         "qtde": 1
       },
       "Itajaí": {
@@ -220,12 +245,12 @@
         "frete_rs": 1639.94,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.94 km de PRF - UOP CAMPINA GRANDE DO SUL - CAMPINA GRANDE DO SUL/PR",
-          "data_hora_posicao": "18/12/2026 21:27:15",
-          "lat": -25.2731216,
-          "lon": -48.9212576
+          "referencia": "1.2 km de POSTO JUNINHO BR 116 SUL - CAMPINA GRANDE DO SUL/PR",
+          "data_hora_posicao": "18/12/2026 21:43:54",
+          "lat": -25.113744,
+          "lon": -48.8469632
         },
-        "distancia_km": 319.7,
+        "distancia_km": 303.0,
         "proximo": false
       },
       {
@@ -240,12 +265,12 @@
         "frete_rs": 2925.89,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.94 km de PRF - UOP CAMPINA GRANDE DO SUL - CAMPINA GRANDE DO SUL/PR",
-          "data_hora_posicao": "18/12/2026 21:27:15",
-          "lat": -25.2731216,
-          "lon": -48.9212576
+          "referencia": "1.2 km de POSTO JUNINHO BR 116 SUL - CAMPINA GRANDE DO SUL/PR",
+          "data_hora_posicao": "18/12/2026 21:43:54",
+          "lat": -25.113744,
+          "lon": -48.8469632
         },
-        "distancia_km": 319.7,
+        "distancia_km": 303.0,
         "proximo": false
       },
       {
@@ -261,7 +286,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.06 km de POSTO SIM SANTA ROSA - ITAJAI/SC",
-          "data_hora_posicao": "18/12/2026 21:28:10",
+          "data_hora_posicao": "18/12/2026 21:42:22",
           "lat": -26.8869856,
           "lon": -48.7234752
         },
@@ -281,7 +306,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "18/12/2026 21:28:44",
+          "data_hora_posicao": "18/12/2026 21:42:44",
           "lat": -26.8875456,
           "lon": -48.7211968
         },
@@ -300,12 +325,12 @@
         "frete_rs": 15502.36,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.13 km de PROJESAN SANEAMENTO AMBIENTAL - GASPAR/SC",
-          "data_hora_posicao": "18/12/2026 21:27:52",
-          "lat": -26.8807936,
-          "lon": -48.9983968
+          "referencia": "0.33 km de CAPIM BRANCO TRANSPORTE - ILHOTA/SC",
+          "data_hora_posicao": "18/12/2026 21:43:21",
+          "lat": -26.880304,
+          "lon": -48.83896
         },
-        "distancia_km": 457.1,
+        "distancia_km": 448.3,
         "proximo": false
       },
       {
@@ -321,7 +346,7 @@
         "grupo_origem": "Timbó",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "18/12/2026 21:28:44",
+          "data_hora_posicao": "18/12/2026 21:42:44",
           "lat": -26.8875456,
           "lon": -48.7211968
         },
@@ -367,7 +392,7 @@
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
           "referencia": "0.06 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "18/12/2026 21:27:00",
+          "data_hora_posicao": "18/12/2026 21:43:00",
           "lat": -27.2058206,
           "lon": -49.649868
         },
@@ -397,10 +422,10 @@
         "frete_rs": 78.09,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.07 km de POSTO GNV - ARAQUARI - ARAQUARI/SC",
-          "data_hora_posicao": "18/12/2026 21:28:05",
-          "lat": -26.4357152,
-          "lon": -48.8136224
+          "referencia": "0.2 km de POSTO MIME  ARAQUARI - ARAQUARI/SC",
+          "data_hora_posicao": "18/12/2026 21:42:05",
+          "lat": -26.5269488,
+          "lon": -48.715488
         },
         "distancia_km": null,
         "proximo": false
@@ -440,5 +465,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-18T21:32:35"
+  "_gerado_em": "2026-12-18T21:47:42"
 }
