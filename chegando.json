@@ -14,7 +14,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "21/12/2026 19:29:00",
+          "data_hora_posicao": "21/12/2026 19:43:00",
           "lat": -26.8874048,
           "lon": -48.7208864
         },
@@ -26,6 +26,37 @@
       "Guarulhos": {
         "peso_kg": 5243.14,
         "frete_rs": 4202.95,
+        "qtde": 1
+      }
+    }
+  },
+  "RSL": {
+    "veiculos": [
+      {
+        "manif": "GRU076226-1",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "RXT0A19",
+        "motorista": "VINICIO EWALD",
+        "peso_real_kg": 11968.14,
+        "frete_rs": 10323.38,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "0.03 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "21/12/2026 19:43:21",
+          "lat": -23.470575,
+          "lon": -46.4623366666667
+        },
+        "distancia_km": 524.5,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Guarulhos": {
+        "peso_kg": 11968.14,
+        "frete_rs": 10323.38,
         "qtde": 1
       }
     }
@@ -44,12 +75,12 @@
         "frete_rs": 6905.27,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.2 km de AUTO POSTO AVIZ - BARRA VELHA/SC",
-          "data_hora_posicao": "21/12/2026 19:29:26",
-          "lat": -26.64692,
-          "lon": -48.6868832
+          "referencia": "0 km de POSTO RUSSI ARAQUARI - ARAQUARI/SC",
+          "data_hora_posicao": "21/12/2026 19:43:07",
+          "lat": -26.5538784,
+          "lon": -48.7197952
         },
-        "distancia_km": 418.3,
+        "distancia_km": 411.4,
         "proximo": false
       },
       {
@@ -64,12 +95,12 @@
         "frete_rs": 14451.93,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.2 km de AUTO POSTO AVIZ - BARRA VELHA/SC",
-          "data_hora_posicao": "21/12/2026 19:29:26",
-          "lat": -26.64692,
-          "lon": -48.6868832
+          "referencia": "0 km de POSTO RUSSI ARAQUARI - ARAQUARI/SC",
+          "data_hora_posicao": "21/12/2026 19:43:07",
+          "lat": -26.5538784,
+          "lon": -48.7197952
         },
-        "distancia_km": 418.3,
+        "distancia_km": 411.4,
         "proximo": false
       },
       {
@@ -84,12 +115,12 @@
         "frete_rs": 11633.5,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.08 km de FILIAL MIRIN - TIMBO/SC",
-          "data_hora_posicao": "21/12/2026 19:29:21",
-          "lat": -26.8423552,
-          "lon": -49.272544
+          "referencia": "0.05 km de FILIAL MIRIN - TIMBO/SC",
+          "data_hora_posicao": "21/12/2026 19:44:11",
+          "lat": -26.8426832,
+          "lon": -49.2732224
         },
-        "distancia_km": 469.6,
+        "distancia_km": 469.7,
         "proximo": false
       },
       {
@@ -104,12 +135,12 @@
         "frete_rs": 406.46,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.08 km de FILIAL MIRIN - TIMBO/SC",
-          "data_hora_posicao": "21/12/2026 19:29:21",
-          "lat": -26.8423552,
-          "lon": -49.272544
+          "referencia": "0.05 km de FILIAL MIRIN - TIMBO/SC",
+          "data_hora_posicao": "21/12/2026 19:44:11",
+          "lat": -26.8426832,
+          "lon": -49.2732224
         },
-        "distancia_km": 469.6,
+        "distancia_km": 469.7,
         "proximo": false
       },
       {
@@ -124,12 +155,12 @@
         "frete_rs": 9459.77,
         "grupo_origem": "Timbó",
         "posicao_raster": {
-          "referencia": "0.08 km de FILIAL MIRIN - TIMBO/SC",
-          "data_hora_posicao": "21/12/2026 19:29:21",
-          "lat": -26.8423552,
-          "lon": -49.272544
+          "referencia": "0.05 km de FILIAL MIRIN - TIMBO/SC",
+          "data_hora_posicao": "21/12/2026 19:44:11",
+          "lat": -26.8426832,
+          "lon": -49.2732224
         },
-        "distancia_km": 469.6,
+        "distancia_km": 469.7,
         "proximo": false
       }
     ],
@@ -166,7 +197,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "21/12/2026 19:27:57",
+          "data_hora_posicao": "21/12/2026 19:43:57",
           "lat": -26.8874741,
           "lon": -48.7212013
         },
@@ -197,7 +228,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "21/12/2026 19:27:57",
+          "data_hora_posicao": "21/12/2026 19:43:57",
           "lat": -26.8874741,
           "lon": -48.7212013
         },
@@ -228,7 +259,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "21/12/2026 19:27:57",
+          "data_hora_posicao": "21/12/2026 19:43:57",
           "lat": -26.8874741,
           "lon": -48.7212013
         },
@@ -284,10 +315,10 @@
         "frete_rs": 3257.16,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.77 km de COOPERATIVA CENTRAL AURORA ALIMENTOS - FRIGORIFICO AURORA - JOACABA/SC",
-          "data_hora_posicao": "21/12/2026 19:24:06",
-          "lat": -27.15648,
-          "lon": -51.5942933333333
+          "referencia": "1.03 km de POSTO BEGNINI - CATANDUVAS/SC",
+          "data_hora_posicao": "21/12/2026 19:39:16",
+          "lat": -27.06128,
+          "lon": -51.6714666666667
         },
         "distancia_km": null,
         "proximo": false
@@ -315,12 +346,12 @@
         "frete_rs": 19574.52,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.81 km de PEDAGIO - FLORES DA CUNHA - FLORES DA CUNHA/RS",
-          "data_hora_posicao": "21/12/2026 19:29:10",
-          "lat": -28.9794688,
-          "lon": -51.1819072
+          "referencia": "0.87 km de POSTO SIM | FLORES PÉROLA - FLORES DA CUNHA/RS",
+          "data_hora_posicao": "21/12/2026 19:44:05",
+          "lat": -29.057824,
+          "lon": -51.189904
         },
-        "distancia_km": 111.6,
+        "distancia_km": 102.9,
         "proximo": false
       },
       {
@@ -335,12 +366,12 @@
         "frete_rs": 254.77,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.81 km de PEDAGIO - FLORES DA CUNHA - FLORES DA CUNHA/RS",
-          "data_hora_posicao": "21/12/2026 19:29:10",
-          "lat": -28.9794688,
-          "lon": -51.1819072
+          "referencia": "0.87 km de POSTO SIM | FLORES PÉROLA - FLORES DA CUNHA/RS",
+          "data_hora_posicao": "21/12/2026 19:44:05",
+          "lat": -29.057824,
+          "lon": -51.189904
         },
-        "distancia_km": 111.6,
+        "distancia_km": 102.9,
         "proximo": false
       }
     ],
@@ -367,9 +398,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "21/12/2026 19:28:05",
-          "lat": -27.2060288,
-          "lon": -49.6492192
+          "data_hora_posicao": "21/12/2026 19:44:05",
+          "lat": -27.2060256,
+          "lon": -49.6492416
         },
         "distancia_km": null,
         "proximo": false
@@ -387,9 +418,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "21/12/2026 19:28:05",
-          "lat": -27.2060288,
-          "lon": -49.6492192
+          "data_hora_posicao": "21/12/2026 19:44:05",
+          "lat": -27.2060256,
+          "lon": -49.6492416
         },
         "distancia_km": null,
         "proximo": false
@@ -407,9 +438,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "21/12/2026 19:28:05",
-          "lat": -27.2060288,
-          "lon": -49.6492192
+          "data_hora_posicao": "21/12/2026 19:44:05",
+          "lat": -27.2060256,
+          "lon": -49.6492416
         },
         "distancia_km": null,
         "proximo": false
@@ -438,9 +469,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "21/12/2026 19:28:05",
-          "lat": -27.2060288,
-          "lon": -49.6492192
+          "data_hora_posicao": "21/12/2026 19:44:05",
+          "lat": -27.2060256,
+          "lon": -49.6492416
         },
         "distancia_km": null,
         "proximo": false
@@ -454,5 +485,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-21T19:32:41"
+  "_gerado_em": "2026-12-21T19:47:29"
 }
