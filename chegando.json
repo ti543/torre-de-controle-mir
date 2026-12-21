@@ -29,9 +29,9 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.1 km de CONCESSIONARIA SCANIA - ITAJAI/SC",
-          "data_hora_posicao": "21/12/2026 11:51:00",
-          "lat": -26.8887968,
-          "lon": -48.72376
+          "data_hora_posicao": "21/12/2026 12:13:00",
+          "lat": -26.8888096,
+          "lon": -48.7237792
         },
         "distancia_km": 0.3,
         "proximo": true
@@ -90,12 +90,12 @@
         "frete_rs": 9234.01,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.07 km de BARBOSA AUTO POSTO - MAIRIPORA/SP",
-          "data_hora_posicao": "21/12/2026 11:29:50",
-          "lat": -23.3081328,
-          "lon": -46.5785088
+          "referencia": "2.47 km de BASE OPERACIONAL DA AUTOPISTA FERNÃO DIAS (BASE 01) - SAO PAULO/SP",
+          "data_hora_posicao": "21/12/2026 12:00:52",
+          "lat": -23.404792,
+          "lon": -46.5793696
         },
-        "distancia_km": 21.6,
+        "distancia_km": 14.0,
         "proximo": true
       },
       {
@@ -110,12 +110,12 @@
         "frete_rs": 11370.93,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.07 km de BARBOSA AUTO POSTO - MAIRIPORA/SP",
-          "data_hora_posicao": "21/12/2026 11:29:50",
-          "lat": -23.3081328,
-          "lon": -46.5785088
+          "referencia": "2.47 km de BASE OPERACIONAL DA AUTOPISTA FERNÃO DIAS (BASE 01) - SAO PAULO/SP",
+          "data_hora_posicao": "21/12/2026 12:00:52",
+          "lat": -23.404792,
+          "lon": -46.5793696
         },
-        "distancia_km": 21.6,
+        "distancia_km": 14.0,
         "proximo": true
       }
     ],
@@ -141,10 +141,10 @@
         "frete_rs": 4353.3,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.01 km de CONCESSIONARIA MERCEDES BENZ - RIO DO SUL/SC",
-          "data_hora_posicao": "21/12/2026 11:44:43",
-          "lat": -27.206304,
-          "lon": -49.648384
+          "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
+          "data_hora_posicao": "21/12/2026 12:01:07",
+          "lat": -27.205952,
+          "lon": -49.649488
         },
         "distancia_km": null,
         "proximo": false
@@ -161,10 +161,10 @@
         "frete_rs": 762.25,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.01 km de CONCESSIONARIA MERCEDES BENZ - RIO DO SUL/SC",
-          "data_hora_posicao": "21/12/2026 11:44:43",
-          "lat": -27.206304,
-          "lon": -49.648384
+          "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
+          "data_hora_posicao": "21/12/2026 12:01:07",
+          "lat": -27.205952,
+          "lon": -49.649488
         },
         "distancia_km": null,
         "proximo": false
@@ -192,10 +192,10 @@
         "frete_rs": 3257.16,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.05 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "21/12/2026 11:34:12",
-          "lat": -27.206,
-          "lon": -49.64976
+          "referencia": "0.61 km de POSTO RUSSI 4 PAMPLONA RIO DO SUL - RIO DO SUL/SC",
+          "data_hora_posicao": "21/12/2026 11:40:24",
+          "lat": -27.2456,
+          "lon": -49.69344
         },
         "distancia_km": null,
         "proximo": false
@@ -209,5 +209,56 @@
       }
     }
   },
-  "_gerado_em": "2026-12-21T12:02:38"
+  "POA": {
+    "veiculos": [
+      {
+        "manif": "RSL045130-4",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "POA",
+        "dest_city": "PORTO ALEGRE/RS",
+        "placa": "UMG2D54",
+        "motorista": "DANIEL DE LIMA EUFRAZIO",
+        "peso_real_kg": 12151.79,
+        "frete_rs": 19574.52,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
+          "data_hora_posicao": "21/12/2026 12:08:05",
+          "lat": -27.2060384,
+          "lon": -49.6494336
+        },
+        "distancia_km": 343.3,
+        "proximo": false
+      },
+      {
+        "manif": "RSL045131-2",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "POA",
+        "dest_city": "PORTO ALEGRE/RS",
+        "placa": "UMG2D54",
+        "motorista": "DANIEL DE LIMA EUFRAZIO",
+        "peso_real_kg": 168.0,
+        "frete_rs": 254.77,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
+          "data_hora_posicao": "21/12/2026 12:08:05",
+          "lat": -27.2060384,
+          "lon": -49.6494336
+        },
+        "distancia_km": 343.3,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Rio do Sul": {
+        "peso_kg": 12319.79,
+        "frete_rs": 19829.29,
+        "qtde": 2
+      }
+    }
+  },
+  "_gerado_em": "2026-12-21T12:17:30"
 }
