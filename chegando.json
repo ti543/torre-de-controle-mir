@@ -14,32 +14,12 @@
         "grupo_origem": "CRC",
         "posicao_raster": {
           "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "21/12/2026 08:26:16",
+          "data_hora_posicao": "21/12/2026 08:42:16",
           "lat": -26.8875946,
           "lon": -48.7206256
         },
         "distancia_km": 0.0,
         "proximo": true
-      },
-      {
-        "manif": "CTB013839-8",
-        "origin_unit": "CTB",
-        "origin_city": "CURITIBA/PR",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "RYD5B26",
-        "motorista": "CELIO PEREIRA",
-        "peso_real_kg": 4.05,
-        "frete_rs": 111.27,
-        "grupo_origem": "Curitiba",
-        "posicao_raster": {
-          "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "21/12/2026 08:28:28",
-          "lat": -27.2060704,
-          "lon": -49.6493376
-        },
-        "distancia_km": 98.5,
-        "proximo": false
       },
       {
         "manif": "GRU076175-3",
@@ -54,7 +34,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "21/12/2026 08:27:15",
+          "data_hora_posicao": "21/12/2026 08:43:15",
           "lat": -26.8876928,
           "lon": -48.7207072
         },
@@ -74,9 +54,9 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.1 km de CONCESSIONARIA SCANIA - ITAJAI/SC",
-          "data_hora_posicao": "21/12/2026 08:29:00",
-          "lat": -26.8887904,
-          "lon": -48.723728
+          "data_hora_posicao": "21/12/2026 08:43:00",
+          "lat": -26.8887584,
+          "lon": -48.7237664
         },
         "distancia_km": 0.3,
         "proximo": true
@@ -94,7 +74,7 @@
         "grupo_origem": "TUB",
         "posicao_raster": {
           "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "21/12/2026 08:26:16",
+          "data_hora_posicao": "21/12/2026 08:42:16",
           "lat": -26.8875946,
           "lon": -48.7206256
         },
@@ -106,11 +86,6 @@
       "CRC": {
         "peso_kg": 5112.33,
         "frete_rs": 6868.64,
-        "qtde": 1
-      },
-      "Curitiba": {
-        "peso_kg": 4.05,
-        "frete_rs": 111.27,
         "qtde": 1
       },
       "Guarulhos": {
@@ -140,7 +115,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "21/12/2026 08:27:15",
+          "data_hora_posicao": "21/12/2026 08:43:15",
           "lat": -26.8876928,
           "lon": -48.7207072
         },
@@ -206,7 +181,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.01 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "21/12/2026 08:28:44",
+          "data_hora_posicao": "21/12/2026 08:42:44",
           "lat": -23.470712,
           "lon": -46.4622048
         },
@@ -225,10 +200,10 @@
         "frete_rs": 9234.01,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.05 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
-          "data_hora_posicao": "21/12/2026 08:28:52",
-          "lat": -22.8468624,
-          "lon": -47.1246208
+          "referencia": "1.06 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
+          "data_hora_posicao": "21/12/2026 08:42:52",
+          "lat": -22.8469072,
+          "lon": -47.1247104
         },
         "distancia_km": 96.9,
         "proximo": false
@@ -245,10 +220,10 @@
         "frete_rs": 11370.93,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.05 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
-          "data_hora_posicao": "21/12/2026 08:28:52",
-          "lat": -22.8468624,
-          "lon": -47.1246208
+          "referencia": "1.06 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
+          "data_hora_posicao": "21/12/2026 08:42:52",
+          "lat": -22.8469072,
+          "lon": -47.1247104
         },
         "distancia_km": 96.9,
         "proximo": false
@@ -266,7 +241,7 @@
         "grupo_origem": "Timbó",
         "posicao_raster": {
           "referencia": "0.01 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "21/12/2026 08:28:44",
+          "data_hora_posicao": "21/12/2026 08:42:44",
           "lat": -23.470712,
           "lon": -46.4622048
         },
@@ -292,5 +267,31 @@
       }
     }
   },
-  "_gerado_em": "2026-12-21T08:32:31"
+  "BRQ": {
+    "veiculos": [
+      {
+        "manif": "ITJ024501-1",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "BRQ",
+        "dest_city": "BRUSQUE/SC",
+        "placa": "OKD7820",
+        "motorista": "DANIEL BANHOLINE",
+        "peso_real_kg": 1518.26,
+        "frete_rs": 1772.83,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Itajaí": {
+        "peso_kg": 1518.26,
+        "frete_rs": 1772.83,
+        "qtde": 1
+      }
+    }
+  },
+  "_gerado_em": "2026-12-21T08:47:33"
 }
