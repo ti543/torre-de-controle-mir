@@ -14,7 +14,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "21/12/2026 17:59:00",
+          "data_hora_posicao": "21/12/2026 18:13:00",
           "lat": -26.887488,
           "lon": -48.7209152
         },
@@ -70,10 +70,10 @@
         "frete_rs": 6905.27,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "21/12/2026 17:58:44",
-          "lat": -26.8876672,
-          "lon": -48.720672
+          "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "21/12/2026 18:14:44",
+          "lat": -26.8874272,
+          "lon": -48.7214176
         },
         "distancia_km": 442.7,
         "proximo": false
@@ -90,10 +90,10 @@
         "frete_rs": 14451.93,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "21/12/2026 17:58:44",
-          "lat": -26.8876672,
-          "lon": -48.720672
+          "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "21/12/2026 18:14:44",
+          "lat": -26.8874272,
+          "lon": -48.7214176
         },
         "distancia_km": 442.7,
         "proximo": false
@@ -111,7 +111,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.08 km de FILIAL MIRIN - TIMBO/SC",
-          "data_hora_posicao": "21/12/2026 17:58:11",
+          "data_hora_posicao": "21/12/2026 18:14:11",
           "lat": -26.8423648,
           "lon": -49.2724416
         },
@@ -131,7 +131,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.08 km de FILIAL MIRIN - TIMBO/SC",
-          "data_hora_posicao": "21/12/2026 17:58:11",
+          "data_hora_posicao": "21/12/2026 18:14:11",
           "lat": -26.8423648,
           "lon": -49.2724416
         },
@@ -149,6 +149,99 @@
         "peso_kg": 4695.320000000001,
         "frete_rs": 12039.96,
         "qtde": 2
+      }
+    }
+  },
+  "ARR": {
+    "veiculos": [
+      {
+        "manif": "ITJ024508-9",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "ARR",
+        "dest_city": "ARARANGUA/SC",
+        "placa": "RDW1H87",
+        "motorista": "FELIPE DA SILVA",
+        "peso_real_kg": 57.58,
+        "frete_rs": 269.68,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "21/12/2026 18:12:28",
+          "lat": -26.8874741,
+          "lon": -48.7212013
+        },
+        "distancia_km": null,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Itajaí": {
+        "peso_kg": 57.58,
+        "frete_rs": 269.68,
+        "qtde": 1
+      }
+    }
+  },
+  "CRC": {
+    "veiculos": [
+      {
+        "manif": "ITJ024509-7",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "CRC",
+        "dest_city": "ICARA/SC",
+        "placa": "RDW1H87",
+        "motorista": "FELIPE DA SILVA",
+        "peso_real_kg": 1715.02,
+        "frete_rs": 3269.82,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "21/12/2026 18:12:28",
+          "lat": -26.8874741,
+          "lon": -48.7212013
+        },
+        "distancia_km": null,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Itajaí": {
+        "peso_kg": 1715.02,
+        "frete_rs": 3269.82,
+        "qtde": 1
+      }
+    }
+  },
+  "TUB": {
+    "veiculos": [
+      {
+        "manif": "ITJ024510-1",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "TUB",
+        "dest_city": "TUBARAO/SC",
+        "placa": "RDW1H87",
+        "motorista": "FELIPE DA SILVA",
+        "peso_real_kg": 175.17,
+        "frete_rs": 669.31,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "21/12/2026 18:12:28",
+          "lat": -26.8874741,
+          "lon": -48.7212013
+        },
+        "distancia_km": null,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Itajaí": {
+        "peso_kg": 175.17,
+        "frete_rs": 669.31,
+        "qtde": 1
       }
     }
   },
@@ -192,10 +285,10 @@
         "frete_rs": 3257.16,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.15 km de REUNIDAS TURISMO S/A - JB1 - JOACABA/SC",
-          "data_hora_posicao": "21/12/2026 17:56:56",
-          "lat": -27.18528,
-          "lon": -51.5191466666667
+          "referencia": "0.05 km de REUNIDAS TURISMO S/A - JB1 - JOACABA/SC",
+          "data_hora_posicao": "21/12/2026 18:06:55",
+          "lat": -27.1846133333333,
+          "lon": -51.5198933333333
         },
         "distancia_km": null,
         "proximo": false
@@ -223,12 +316,12 @@
         "frete_rs": 19574.52,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.63 km de POSTO A B L - IPE/RS",
-          "data_hora_posicao": "21/12/2026 17:54:28",
-          "lat": -28.6750464,
-          "lon": -51.195776
+          "referencia": "2.84 km de 36º BATALHÃO DE POLÍCIA MILITAR - IPE/RS",
+          "data_hora_posicao": "21/12/2026 18:10:29",
+          "lat": -28.7957184,
+          "lon": -51.270944
         },
-        "distancia_km": 145.5,
+        "distancia_km": 132.3,
         "proximo": false
       },
       {
@@ -243,12 +336,12 @@
         "frete_rs": 254.77,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.63 km de POSTO A B L - IPE/RS",
-          "data_hora_posicao": "21/12/2026 17:54:28",
-          "lat": -28.6750464,
-          "lon": -51.195776
+          "referencia": "2.84 km de 36º BATALHÃO DE POLÍCIA MILITAR - IPE/RS",
+          "data_hora_posicao": "21/12/2026 18:10:29",
+          "lat": -28.7957184,
+          "lon": -51.270944
         },
-        "distancia_km": 145.5,
+        "distancia_km": 132.3,
         "proximo": false
       }
     ],
@@ -260,5 +353,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-21T18:02:25"
+  "_gerado_em": "2026-12-21T18:17:42"
 }
