@@ -13,10 +13,10 @@
         "frete_rs": 4202.95,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.01 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "21/12/2026 17:43:00",
-          "lat": -26.8873984,
-          "lon": -48.7208928
+          "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "21/12/2026 17:59:00",
+          "lat": -26.887488,
+          "lon": -48.7209152
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -53,6 +53,102 @@
         "peso_kg": 11968.14,
         "frete_rs": 10323.38,
         "qtde": 1
+      }
+    }
+  },
+  "GRU": {
+    "veiculos": [
+      {
+        "manif": "ITJ024506-2",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "SXQ3J83",
+        "motorista": "VOLMIR ANTONIO SANDER",
+        "peso_real_kg": 5315.74,
+        "frete_rs": 6905.27,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "21/12/2026 17:58:44",
+          "lat": -26.8876672,
+          "lon": -48.720672
+        },
+        "distancia_km": 442.7,
+        "proximo": false
+      },
+      {
+        "manif": "ITJ024507-1",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "SXQ3J83",
+        "motorista": "VOLMIR ANTONIO SANDER",
+        "peso_real_kg": 11513.49,
+        "frete_rs": 14451.93,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "21/12/2026 17:58:44",
+          "lat": -26.8876672,
+          "lon": -48.720672
+        },
+        "distancia_km": 442.7,
+        "proximo": false
+      },
+      {
+        "manif": "RSL045135-5",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "RXW1A77",
+        "motorista": "FERNANDO DE OLIVEIRA",
+        "peso_real_kg": 4656.3,
+        "frete_rs": 11633.5,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.08 km de FILIAL MIRIN - TIMBO/SC",
+          "data_hora_posicao": "21/12/2026 17:58:11",
+          "lat": -26.8423648,
+          "lon": -49.2724416
+        },
+        "distancia_km": 469.6,
+        "proximo": false
+      },
+      {
+        "manif": "RSL045137-1",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "RXW1A77",
+        "motorista": "FERNANDO DE OLIVEIRA",
+        "peso_real_kg": 39.02,
+        "frete_rs": 406.46,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.08 km de FILIAL MIRIN - TIMBO/SC",
+          "data_hora_posicao": "21/12/2026 17:58:11",
+          "lat": -26.8423648,
+          "lon": -49.2724416
+        },
+        "distancia_km": 469.6,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Itajaí": {
+        "peso_kg": 16829.23,
+        "frete_rs": 21357.2,
+        "qtde": 2
+      },
+      "Rio do Sul": {
+        "peso_kg": 4695.320000000001,
+        "frete_rs": 12039.96,
+        "qtde": 2
       }
     }
   },
@@ -96,10 +192,10 @@
         "frete_rs": 3257.16,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.3 km de POSTO PASINATO - ERVAL VELHO/SC",
-          "data_hora_posicao": "21/12/2026 17:41:55",
-          "lat": -27.2416266666667,
-          "lon": -51.4485333333333
+          "referencia": "0.15 km de REUNIDAS TURISMO S/A - JB1 - JOACABA/SC",
+          "data_hora_posicao": "21/12/2026 17:56:56",
+          "lat": -27.18528,
+          "lon": -51.5191466666667
         },
         "distancia_km": null,
         "proximo": false
@@ -127,12 +223,12 @@
         "frete_rs": 19574.52,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.09 km de CAFETERIA TENDA DO BELEZA - CAMPESTRE DA SERRA/RS",
-          "data_hora_posicao": "21/12/2026 17:44:05",
-          "lat": -28.6626368,
-          "lon": -51.1065376
+          "referencia": "0.63 km de POSTO A B L - IPE/RS",
+          "data_hora_posicao": "21/12/2026 17:54:28",
+          "lat": -28.6750464,
+          "lon": -51.195776
         },
-        "distancia_km": 147.1,
+        "distancia_km": 145.5,
         "proximo": false
       },
       {
@@ -147,12 +243,12 @@
         "frete_rs": 254.77,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.09 km de CAFETERIA TENDA DO BELEZA - CAMPESTRE DA SERRA/RS",
-          "data_hora_posicao": "21/12/2026 17:44:05",
-          "lat": -28.6626368,
-          "lon": -51.1065376
+          "referencia": "0.63 km de POSTO A B L - IPE/RS",
+          "data_hora_posicao": "21/12/2026 17:54:28",
+          "lat": -28.6750464,
+          "lon": -51.195776
         },
-        "distancia_km": 147.1,
+        "distancia_km": 145.5,
         "proximo": false
       }
     ],
@@ -164,56 +260,5 @@
       }
     }
   },
-  "GRU": {
-    "veiculos": [
-      {
-        "manif": "RSL045135-5",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "RXW1A77",
-        "motorista": "FERNANDO DE OLIVEIRA",
-        "peso_real_kg": 4656.3,
-        "frete_rs": 11633.5,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.08 km de FILIAL MIRIN - TIMBO/SC",
-          "data_hora_posicao": "21/12/2026 17:44:42",
-          "lat": -26.8423344,
-          "lon": -49.272384
-        },
-        "distancia_km": 469.6,
-        "proximo": false
-      },
-      {
-        "manif": "RSL045137-1",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "RXW1A77",
-        "motorista": "FERNANDO DE OLIVEIRA",
-        "peso_real_kg": 39.02,
-        "frete_rs": 406.46,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.08 km de FILIAL MIRIN - TIMBO/SC",
-          "data_hora_posicao": "21/12/2026 17:44:42",
-          "lat": -26.8423344,
-          "lon": -49.272384
-        },
-        "distancia_km": 469.6,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Rio do Sul": {
-        "peso_kg": 4695.320000000001,
-        "frete_rs": 12039.96,
-        "qtde": 2
-      }
-    }
-  },
-  "_gerado_em": "2026-12-21T17:47:33"
+  "_gerado_em": "2026-12-21T18:02:25"
 }
