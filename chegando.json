@@ -14,7 +14,7 @@
         "grupo_origem": "CRC",
         "posicao_raster": {
           "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "21/12/2026 08:10:16",
+          "data_hora_posicao": "21/12/2026 08:26:16",
           "lat": -26.8875946,
           "lon": -48.7206256
         },
@@ -34,9 +34,9 @@
         "grupo_origem": "Curitiba",
         "posicao_raster": {
           "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "21/12/2026 08:14:05",
+          "data_hora_posicao": "21/12/2026 08:28:28",
           "lat": -27.2060704,
-          "lon": -49.6493504
+          "lon": -49.6493376
         },
         "distancia_km": 98.5,
         "proximo": false
@@ -54,7 +54,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "21/12/2026 08:13:15",
+          "data_hora_posicao": "21/12/2026 08:27:15",
           "lat": -26.8876928,
           "lon": -48.7207072
         },
@@ -74,9 +74,9 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.1 km de CONCESSIONARIA SCANIA - ITAJAI/SC",
-          "data_hora_posicao": "21/12/2026 08:13:00",
-          "lat": -26.8887712,
-          "lon": -48.7237504
+          "data_hora_posicao": "21/12/2026 08:29:00",
+          "lat": -26.8887904,
+          "lon": -48.723728
         },
         "distancia_km": 0.3,
         "proximo": true
@@ -94,7 +94,7 @@
         "grupo_origem": "TUB",
         "posicao_raster": {
           "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "21/12/2026 08:10:16",
+          "data_hora_posicao": "21/12/2026 08:26:16",
           "lat": -26.8875946,
           "lon": -48.7206256
         },
@@ -125,143 +125,6 @@
       }
     }
   },
-  "RSL": {
-    "veiculos": [
-      {
-        "manif": "CXS002280-2",
-        "origin_unit": "CXS",
-        "origin_city": "CAXIAS DO SUL/RS",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "RXW1A77",
-        "motorista": "FERNANDO DE OLIVEIRA",
-        "peso_real_kg": 2957.96,
-        "frete_rs": 5157.63,
-        "grupo_origem": "Caxias do Sul / Lages",
-        "posicao_raster": {
-          "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "21/12/2026 08:14:10",
-          "lat": -27.2058784,
-          "lon": -49.64896
-        },
-        "distancia_km": 0.1,
-        "proximo": true
-      },
-      {
-        "manif": "GRU076170-2",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "RXT2B48",
-        "motorista": "ALEX DO PRADO",
-        "peso_real_kg": 29319.62,
-        "frete_rs": 30509.23,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "21/12/2026 08:14:07",
-          "lat": -27.2059333333333,
-          "lon": -49.6488833333333
-        },
-        "distancia_km": 0.1,
-        "proximo": true
-      },
-      {
-        "manif": "POA016433-0",
-        "origin_unit": "POA",
-        "origin_city": "PORTO ALEGRE/RS",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "UMG2D54",
-        "motorista": "DANIEL DE LIMA EUFRAZIO",
-        "peso_real_kg": 3961.32,
-        "frete_rs": 5129.84,
-        "grupo_origem": "Porto Alegre",
-        "posicao_raster": {
-          "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "21/12/2026 08:14:05",
-          "lat": -27.206032,
-          "lon": -49.6494304
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      }
-    ],
-    "por_origem": {
-      "Caxias do Sul / Lages": {
-        "peso_kg": 2957.96,
-        "frete_rs": 5157.63,
-        "qtde": 1
-      },
-      "Guarulhos": {
-        "peso_kg": 29319.62,
-        "frete_rs": 30509.23,
-        "qtde": 1
-      },
-      "Porto Alegre": {
-        "peso_kg": 3961.32,
-        "frete_rs": 5129.84,
-        "qtde": 1
-      }
-    }
-  },
-  "CMP": {
-    "veiculos": [
-      {
-        "manif": "GRU076173-7",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "CMP",
-        "dest_city": "CAMPINAS/SP",
-        "placa": "RKW3J80",
-        "motorista": "MATEUS CARDOSO CHAVES",
-        "peso_real_kg": 4456.66,
-        "frete_rs": 6180.74,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "1.08 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
-          "data_hora_posicao": "21/12/2026 08:05:09",
-          "lat": -22.8467466666667,
-          "lon": -47.1248
-        },
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "RSL045108-8",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "CMP",
-        "dest_city": "CAMPINAS/SP",
-        "placa": "SXS3A23",
-        "motorista": "NILSON PORTO",
-        "peso_real_kg": 9991.13,
-        "frete_rs": 17648.34,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "1.05 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
-          "data_hora_posicao": "21/12/2026 08:12:52",
-          "lat": -22.8468624,
-          "lon": -47.1246208
-        },
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Guarulhos": {
-        "peso_kg": 4456.66,
-        "frete_rs": 6180.74,
-        "qtde": 1
-      },
-      "Rio do Sul": {
-        "peso_kg": 9991.13,
-        "frete_rs": 17648.34,
-        "qtde": 1
-      }
-    }
-  },
   "TBO": {
     "veiculos": [
       {
@@ -277,7 +140,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "21/12/2026 08:13:15",
+          "data_hora_posicao": "21/12/2026 08:27:15",
           "lat": -26.8876928,
           "lon": -48.7207072
         },
@@ -343,7 +206,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.01 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "21/12/2026 08:12:44",
+          "data_hora_posicao": "21/12/2026 08:28:44",
           "lat": -23.470712,
           "lon": -46.4622048
         },
@@ -363,7 +226,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "1.05 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
-          "data_hora_posicao": "21/12/2026 08:12:52",
+          "data_hora_posicao": "21/12/2026 08:28:52",
           "lat": -22.8468624,
           "lon": -47.1246208
         },
@@ -383,7 +246,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "1.05 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
-          "data_hora_posicao": "21/12/2026 08:12:52",
+          "data_hora_posicao": "21/12/2026 08:28:52",
           "lat": -22.8468624,
           "lon": -47.1246208
         },
@@ -403,7 +266,7 @@
         "grupo_origem": "Timbó",
         "posicao_raster": {
           "referencia": "0.01 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "21/12/2026 08:12:44",
+          "data_hora_posicao": "21/12/2026 08:28:44",
           "lat": -23.470712,
           "lon": -46.4622048
         },
@@ -429,5 +292,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-21T08:17:24"
+  "_gerado_em": "2026-12-21T08:32:31"
 }
