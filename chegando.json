@@ -49,7 +49,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.07 km de FILIAL MIRIN - TIMBO/SC",
-          "data_hora_posicao": "21/12/2026 10:57:15",
+          "data_hora_posicao": "21/12/2026 11:10:07",
           "lat": -26.8424048,
           "lon": -49.2724672
         },
@@ -69,9 +69,9 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.1 km de CONCESSIONARIA SCANIA - ITAJAI/SC",
-          "data_hora_posicao": "21/12/2026 10:59:00",
+          "data_hora_posicao": "21/12/2026 11:13:00",
           "lat": -26.8887936,
-          "lon": -48.723744
+          "lon": -48.7237696
         },
         "distancia_km": 0.3,
         "proximo": true
@@ -123,26 +123,6 @@
   "TBO": {
     "veiculos": [
       {
-        "manif": "GRU076176-1",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "TBO",
-        "dest_city": "TIMBO/SC",
-        "placa": "TPJ0A49",
-        "motorista": "EDMILSON MAGERANT DA SILVA",
-        "peso_real_kg": 5564.58,
-        "frete_rs": 6570.86,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.07 km de FILIAL MIRIN - TIMBO/SC",
-          "data_hora_posicao": "21/12/2026 10:57:15",
-          "lat": -26.8424048,
-          "lon": -49.2724672
-        },
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
         "manif": "RSL045104-5",
         "origin_unit": "RSL",
         "origin_city": "RIO DO SUL/SC",
@@ -156,33 +136,13 @@
         "posicao_raster": null,
         "distancia_km": null,
         "proximo": false
-      },
-      {
-        "manif": "RSL045117-7",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "TBO",
-        "dest_city": "TIMBO/SC",
-        "placa": "MBR6B68",
-        "motorista": "VALDINEI PINHEIRO",
-        "peso_real_kg": 2796.12,
-        "frete_rs": 1983.56,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
       }
     ],
     "por_origem": {
-      "Guarulhos": {
-        "peso_kg": 5564.58,
-        "frete_rs": 6570.86,
-        "qtde": 1
-      },
       "Rio do Sul": {
-        "peso_kg": 2806.8599999999997,
-        "frete_rs": 2098.7,
-        "qtde": 2
+        "peso_kg": 10.74,
+        "frete_rs": 115.14,
+        "qtde": 1
       }
     }
   },
@@ -200,12 +160,12 @@
         "frete_rs": 9234.01,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.55 km de MCASSAB (CENTRO DE DISTRIBUIÇÃO) - JARINU/SP",
-          "data_hora_posicao": "21/12/2026 10:50:54",
-          "lat": -23.0366464,
-          "lon": -46.7079936
+          "referencia": "1.08 km de POSTO FRANGO ASSADO (ATIBAIA 44) - ATIBAIA/SP",
+          "data_hora_posicao": "21/12/2026 11:10:54",
+          "lat": -23.153024,
+          "lon": -46.574336
         },
-        "distancia_km": 54.4,
+        "distancia_km": 37.1,
         "proximo": false
       },
       {
@@ -220,12 +180,12 @@
         "frete_rs": 11370.93,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.55 km de MCASSAB (CENTRO DE DISTRIBUIÇÃO) - JARINU/SP",
-          "data_hora_posicao": "21/12/2026 10:50:54",
-          "lat": -23.0366464,
-          "lon": -46.7079936
+          "referencia": "1.08 km de POSTO FRANGO ASSADO (ATIBAIA 44) - ATIBAIA/SP",
+          "data_hora_posicao": "21/12/2026 11:10:54",
+          "lat": -23.153024,
+          "lon": -46.574336
         },
-        "distancia_km": 54.4,
+        "distancia_km": 37.1,
         "proximo": false
       }
     ],
@@ -252,7 +212,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.01 km de CONCESSIONARIA MERCEDES BENZ - RIO DO SUL/SC",
-          "data_hora_posicao": "21/12/2026 10:58:43",
+          "data_hora_posicao": "21/12/2026 11:12:43",
           "lat": -27.2064256,
           "lon": -49.6485152
         },
@@ -272,7 +232,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.01 km de CONCESSIONARIA MERCEDES BENZ - RIO DO SUL/SC",
-          "data_hora_posicao": "21/12/2026 10:58:43",
+          "data_hora_posicao": "21/12/2026 11:12:43",
           "lat": -27.2064256,
           "lon": -49.6485152
         },
@@ -288,5 +248,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-21T11:02:36"
+  "_gerado_em": "2026-12-21T11:17:33"
 }
