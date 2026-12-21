@@ -14,7 +14,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "21/12/2026 17:29:00",
+          "data_hora_posicao": "21/12/2026 17:43:00",
           "lat": -26.8873984,
           "lon": -48.7208928
         },
@@ -72,33 +72,13 @@
         "posicao_raster": null,
         "distancia_km": null,
         "proximo": false
-      },
-      {
-        "manif": "RSL045136-3",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "TBO",
-        "dest_city": "TIMBO/SC",
-        "placa": "RXW1A77",
-        "motorista": "FERNANDO DE OLIVEIRA",
-        "peso_real_kg": 30.4,
-        "frete_rs": 119.53,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.1 km de FILIAL MIRIN - TIMBO/SC",
-          "data_hora_posicao": "21/12/2026 17:29:08",
-          "lat": -26.8422464,
-          "lon": -49.2722144
-        },
-        "distancia_km": null,
-        "proximo": false
       }
     ],
     "por_origem": {
       "Rio do Sul": {
-        "peso_kg": 41.14,
-        "frete_rs": 234.67000000000002,
-        "qtde": 2
+        "peso_kg": 10.74,
+        "frete_rs": 115.14,
+        "qtde": 1
       }
     }
   },
@@ -116,10 +96,10 @@
         "frete_rs": 3257.16,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "5.74 km de POSTO NOSSA SENHORA DE LOURDES - ERVAL VELHO/SC",
-          "data_hora_posicao": "21/12/2026 17:26:57",
-          "lat": -27.30528,
-          "lon": -51.3806933333333
+          "referencia": "0.3 km de POSTO PASINATO - ERVAL VELHO/SC",
+          "data_hora_posicao": "21/12/2026 17:41:55",
+          "lat": -27.2416266666667,
+          "lon": -51.4485333333333
         },
         "distancia_km": null,
         "proximo": false
@@ -147,12 +127,12 @@
         "frete_rs": 19574.52,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "4.6 km de RESTAURANTE QUIOSQUE DO GUARANÁ - VACARIA/RS",
-          "data_hora_posicao": "21/12/2026 17:29:05",
-          "lat": -28.5945088,
-          "lon": -51.0300736
+          "referencia": "1.09 km de CAFETERIA TENDA DO BELEZA - CAMPESTRE DA SERRA/RS",
+          "data_hora_posicao": "21/12/2026 17:44:05",
+          "lat": -28.6626368,
+          "lon": -51.1065376
         },
-        "distancia_km": 155.2,
+        "distancia_km": 147.1,
         "proximo": false
       },
       {
@@ -167,12 +147,12 @@
         "frete_rs": 254.77,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "4.6 km de RESTAURANTE QUIOSQUE DO GUARANÁ - VACARIA/RS",
-          "data_hora_posicao": "21/12/2026 17:29:05",
-          "lat": -28.5945088,
-          "lon": -51.0300736
+          "referencia": "1.09 km de CAFETERIA TENDA DO BELEZA - CAMPESTRE DA SERRA/RS",
+          "data_hora_posicao": "21/12/2026 17:44:05",
+          "lat": -28.6626368,
+          "lon": -51.1065376
         },
-        "distancia_km": 155.2,
+        "distancia_km": 147.1,
         "proximo": false
       }
     ],
@@ -198,10 +178,10 @@
         "frete_rs": 11633.5,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.1 km de FILIAL MIRIN - TIMBO/SC",
-          "data_hora_posicao": "21/12/2026 17:29:08",
-          "lat": -26.8422464,
-          "lon": -49.2722144
+          "referencia": "0.08 km de FILIAL MIRIN - TIMBO/SC",
+          "data_hora_posicao": "21/12/2026 17:44:42",
+          "lat": -26.8423344,
+          "lon": -49.272384
         },
         "distancia_km": 469.6,
         "proximo": false
@@ -218,10 +198,10 @@
         "frete_rs": 406.46,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.1 km de FILIAL MIRIN - TIMBO/SC",
-          "data_hora_posicao": "21/12/2026 17:29:08",
-          "lat": -26.8422464,
-          "lon": -49.2722144
+          "referencia": "0.08 km de FILIAL MIRIN - TIMBO/SC",
+          "data_hora_posicao": "21/12/2026 17:44:42",
+          "lat": -26.8423344,
+          "lon": -49.272384
         },
         "distancia_km": 469.6,
         "proximo": false
@@ -235,5 +215,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-21T17:33:08"
+  "_gerado_em": "2026-12-21T17:47:33"
 }
