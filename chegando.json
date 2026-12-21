@@ -14,7 +14,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "21/12/2026 19:13:00",
+          "data_hora_posicao": "21/12/2026 19:29:00",
           "lat": -26.8874048,
           "lon": -48.7208864
         },
@@ -44,12 +44,12 @@
         "frete_rs": 6905.27,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.42 km de BENDINI - OPERADOR LOGÍSTICO - PENHA/SC",
-          "data_hora_posicao": "21/12/2026 19:13:42",
-          "lat": -26.8121248,
-          "lon": -48.6831552
+          "referencia": "0.2 km de AUTO POSTO AVIZ - BARRA VELHA/SC",
+          "data_hora_posicao": "21/12/2026 19:29:26",
+          "lat": -26.64692,
+          "lon": -48.6868832
         },
-        "distancia_km": 433.6,
+        "distancia_km": 418.3,
         "proximo": false
       },
       {
@@ -64,12 +64,12 @@
         "frete_rs": 14451.93,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.42 km de BENDINI - OPERADOR LOGÍSTICO - PENHA/SC",
-          "data_hora_posicao": "21/12/2026 19:13:42",
-          "lat": -26.8121248,
-          "lon": -48.6831552
+          "referencia": "0.2 km de AUTO POSTO AVIZ - BARRA VELHA/SC",
+          "data_hora_posicao": "21/12/2026 19:29:26",
+          "lat": -26.64692,
+          "lon": -48.6868832
         },
-        "distancia_km": 433.6,
+        "distancia_km": 418.3,
         "proximo": false
       },
       {
@@ -84,10 +84,10 @@
         "frete_rs": 11633.5,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.09 km de FILIAL MIRIN - TIMBO/SC",
-          "data_hora_posicao": "21/12/2026 19:12:11",
-          "lat": -26.8423168,
-          "lon": -49.2723584
+          "referencia": "0.08 km de FILIAL MIRIN - TIMBO/SC",
+          "data_hora_posicao": "21/12/2026 19:29:21",
+          "lat": -26.8423552,
+          "lon": -49.272544
         },
         "distancia_km": 469.6,
         "proximo": false
@@ -104,10 +104,30 @@
         "frete_rs": 406.46,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.09 km de FILIAL MIRIN - TIMBO/SC",
-          "data_hora_posicao": "21/12/2026 19:12:11",
-          "lat": -26.8423168,
-          "lon": -49.2723584
+          "referencia": "0.08 km de FILIAL MIRIN - TIMBO/SC",
+          "data_hora_posicao": "21/12/2026 19:29:21",
+          "lat": -26.8423552,
+          "lon": -49.272544
+        },
+        "distancia_km": 469.6,
+        "proximo": false
+      },
+      {
+        "manif": "TBO016759-2",
+        "origin_unit": "TBO",
+        "origin_city": "TIMBO/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "RXW1A77",
+        "motorista": "FERNANDO DE OLIVEIRA",
+        "peso_real_kg": 9572.64,
+        "frete_rs": 9459.77,
+        "grupo_origem": "Timbó",
+        "posicao_raster": {
+          "referencia": "0.08 km de FILIAL MIRIN - TIMBO/SC",
+          "data_hora_posicao": "21/12/2026 19:29:21",
+          "lat": -26.8423552,
+          "lon": -49.272544
         },
         "distancia_km": 469.6,
         "proximo": false
@@ -123,6 +143,11 @@
         "peso_kg": 4695.320000000001,
         "frete_rs": 12039.96,
         "qtde": 2
+      },
+      "Timbó": {
+        "peso_kg": 9572.64,
+        "frete_rs": 9459.77,
+        "qtde": 1
       }
     }
   },
@@ -141,7 +166,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "21/12/2026 19:11:57",
+          "data_hora_posicao": "21/12/2026 19:27:57",
           "lat": -26.8874741,
           "lon": -48.7212013
         },
@@ -172,7 +197,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "21/12/2026 19:11:57",
+          "data_hora_posicao": "21/12/2026 19:27:57",
           "lat": -26.8874741,
           "lon": -48.7212013
         },
@@ -203,7 +228,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "21/12/2026 19:11:57",
+          "data_hora_posicao": "21/12/2026 19:27:57",
           "lat": -26.8874741,
           "lon": -48.7212013
         },
@@ -259,10 +284,10 @@
         "frete_rs": 3257.16,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.26 km de POSTO SÃO CRISTÓVÃO - JOACABA/SC",
-          "data_hora_posicao": "21/12/2026 19:09:14",
-          "lat": -27.1794933333333,
-          "lon": -51.53392
+          "referencia": "0.77 km de COOPERATIVA CENTRAL AURORA ALIMENTOS - FRIGORIFICO AURORA - JOACABA/SC",
+          "data_hora_posicao": "21/12/2026 19:24:06",
+          "lat": -27.15648,
+          "lon": -51.5942933333333
         },
         "distancia_km": null,
         "proximo": false
@@ -290,12 +315,12 @@
         "frete_rs": 19574.52,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "3.2 km de RESTAURANTE E LANCHERIA DO ZÉCA - ANTONIO PRADO/RS",
-          "data_hora_posicao": "21/12/2026 19:13:32",
-          "lat": -28.9359872,
-          "lon": -51.1844032
+          "referencia": "1.81 km de PEDAGIO - FLORES DA CUNHA - FLORES DA CUNHA/RS",
+          "data_hora_posicao": "21/12/2026 19:29:10",
+          "lat": -28.9794688,
+          "lon": -51.1819072
         },
-        "distancia_km": 116.5,
+        "distancia_km": 111.6,
         "proximo": false
       },
       {
@@ -310,12 +335,12 @@
         "frete_rs": 254.77,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "3.2 km de RESTAURANTE E LANCHERIA DO ZÉCA - ANTONIO PRADO/RS",
-          "data_hora_posicao": "21/12/2026 19:13:32",
-          "lat": -28.9359872,
-          "lon": -51.1844032
+          "referencia": "1.81 km de PEDAGIO - FLORES DA CUNHA - FLORES DA CUNHA/RS",
+          "data_hora_posicao": "21/12/2026 19:29:10",
+          "lat": -28.9794688,
+          "lon": -51.1819072
         },
-        "distancia_km": 116.5,
+        "distancia_km": 111.6,
         "proximo": false
       }
     ],
@@ -342,9 +367,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "21/12/2026 19:12:05",
-          "lat": -27.2060384,
-          "lon": -49.6492256
+          "data_hora_posicao": "21/12/2026 19:28:05",
+          "lat": -27.2060288,
+          "lon": -49.6492192
         },
         "distancia_km": null,
         "proximo": false
@@ -362,9 +387,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "21/12/2026 19:12:05",
-          "lat": -27.2060384,
-          "lon": -49.6492256
+          "data_hora_posicao": "21/12/2026 19:28:05",
+          "lat": -27.2060288,
+          "lon": -49.6492192
         },
         "distancia_km": null,
         "proximo": false
@@ -382,9 +407,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "21/12/2026 19:12:05",
-          "lat": -27.2060384,
-          "lon": -49.6492256
+          "data_hora_posicao": "21/12/2026 19:28:05",
+          "lat": -27.2060288,
+          "lon": -49.6492192
         },
         "distancia_km": null,
         "proximo": false
@@ -413,9 +438,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "21/12/2026 19:12:05",
-          "lat": -27.2060384,
-          "lon": -49.6492256
+          "data_hora_posicao": "21/12/2026 19:28:05",
+          "lat": -27.2060288,
+          "lon": -49.6492192
         },
         "distancia_km": null,
         "proximo": false
@@ -429,5 +454,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-21T19:17:27"
+  "_gerado_em": "2026-12-21T19:32:41"
 }
