@@ -29,9 +29,9 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.1 km de CONCESSIONARIA SCANIA - ITAJAI/SC",
-          "data_hora_posicao": "21/12/2026 15:29:00",
-          "lat": -26.8888064,
-          "lon": -48.7237632
+          "data_hora_posicao": "21/12/2026 15:43:00",
+          "lat": -26.8887936,
+          "lon": -48.7237664
         },
         "distancia_km": 0.3,
         "proximo": true
@@ -46,6 +46,37 @@
       "Guarulhos": {
         "peso_kg": 5243.14,
         "frete_rs": 4202.95,
+        "qtde": 1
+      }
+    }
+  },
+  "RSL": {
+    "veiculos": [
+      {
+        "manif": "GRU076225-3",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "TQB5A94",
+        "motorista": "NILTON ABEL DA SILVA",
+        "peso_real_kg": 11968.14,
+        "frete_rs": 10323.38,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "0.03 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "21/12/2026 15:43:46",
+          "lat": -23.4704144,
+          "lon": -46.4621088
+        },
+        "distancia_km": 524.5,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Guarulhos": {
+        "peso_kg": 11968.14,
+        "frete_rs": 10323.38,
         "qtde": 1
       }
     }
@@ -66,13 +97,33 @@
         "posicao_raster": null,
         "distancia_km": null,
         "proximo": false
+      },
+      {
+        "manif": "RSL045136-3",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "TBO",
+        "dest_city": "TIMBO/SC",
+        "placa": "RXW1A77",
+        "motorista": "FERNANDO DE OLIVEIRA",
+        "peso_real_kg": 30.4,
+        "frete_rs": 119.53,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.11 km de CONCESSIONARIA MERCEDES BENZ - RIO DO SUL/SC",
+          "data_hora_posicao": "21/12/2026 15:44:11",
+          "lat": -27.2072992,
+          "lon": -49.6488
+        },
+        "distancia_km": null,
+        "proximo": false
       }
     ],
     "por_origem": {
       "Rio do Sul": {
-        "peso_kg": 10.74,
-        "frete_rs": 115.14,
-        "qtde": 1
+        "peso_kg": 41.14,
+        "frete_rs": 234.67000000000002,
+        "qtde": 2
       }
     }
   },
@@ -90,10 +141,10 @@
         "frete_rs": 4353.3,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "21/12/2026 15:28:43",
-          "lat": -27.8238368,
-          "lon": -50.362736
+          "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
+          "data_hora_posicao": "21/12/2026 15:44:15",
+          "lat": -27.8237888,
+          "lon": -50.3629952
         },
         "distancia_km": null,
         "proximo": false
@@ -110,10 +161,10 @@
         "frete_rs": 762.25,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "21/12/2026 15:28:43",
-          "lat": -27.8238368,
-          "lon": -50.362736
+          "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
+          "data_hora_posicao": "21/12/2026 15:44:15",
+          "lat": -27.8237888,
+          "lon": -50.3629952
         },
         "distancia_km": null,
         "proximo": false
@@ -141,10 +192,10 @@
         "frete_rs": 3257.16,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1 km de BPM - SÃO FRANCISCO - CURITIBANOS/SC",
-          "data_hora_posicao": "21/12/2026 15:26:46",
-          "lat": -27.2978933333333,
-          "lon": -50.5859733333333
+          "referencia": "9.11 km de CALDO DE CANA E PASTEL DA LHU?? - BRUNOPOLIS/SC",
+          "data_hora_posicao": "21/12/2026 15:41:49",
+          "lat": -27.30304,
+          "lon": -50.7072533333333
         },
         "distancia_km": null,
         "proximo": false
@@ -172,12 +223,12 @@
         "frete_rs": 19574.52,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.75 km de POSTO PALMEIRAS - LAGES/SC",
-          "data_hora_posicao": "21/12/2026 15:28:05",
-          "lat": -27.8218496,
-          "lon": -50.376096
+          "referencia": "5.81 km de 1ªCIA/2ºPEL/4ºGP - 4º GRUPO - CAPAO ALTO/SC",
+          "data_hora_posicao": "21/12/2026 15:41:25",
+          "lat": -27.9261184,
+          "lon": -50.4539648
         },
-        "distancia_km": 253.0,
+        "distancia_km": 239.6,
         "proximo": false
       },
       {
@@ -192,12 +243,12 @@
         "frete_rs": 254.77,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.75 km de POSTO PALMEIRAS - LAGES/SC",
-          "data_hora_posicao": "21/12/2026 15:28:05",
-          "lat": -27.8218496,
-          "lon": -50.376096
+          "referencia": "5.81 km de 1ªCIA/2ºPEL/4ºGP - 4º GRUPO - CAPAO ALTO/SC",
+          "data_hora_posicao": "21/12/2026 15:41:25",
+          "lat": -27.9261184,
+          "lon": -50.4539648
         },
-        "distancia_km": 253.0,
+        "distancia_km": 239.6,
         "proximo": false
       }
     ],
@@ -209,5 +260,56 @@
       }
     }
   },
-  "_gerado_em": "2026-12-21T15:32:33"
+  "GRU": {
+    "veiculos": [
+      {
+        "manif": "RSL045135-5",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "RXW1A77",
+        "motorista": "FERNANDO DE OLIVEIRA",
+        "peso_real_kg": 4656.3,
+        "frete_rs": 11633.5,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.11 km de CONCESSIONARIA MERCEDES BENZ - RIO DO SUL/SC",
+          "data_hora_posicao": "21/12/2026 15:44:11",
+          "lat": -27.2072992,
+          "lon": -49.6488
+        },
+        "distancia_km": 524.5,
+        "proximo": false
+      },
+      {
+        "manif": "RSL045137-1",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "RXW1A77",
+        "motorista": "FERNANDO DE OLIVEIRA",
+        "peso_real_kg": 39.02,
+        "frete_rs": 406.46,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.11 km de CONCESSIONARIA MERCEDES BENZ - RIO DO SUL/SC",
+          "data_hora_posicao": "21/12/2026 15:44:11",
+          "lat": -27.2072992,
+          "lon": -49.6488
+        },
+        "distancia_km": 524.5,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Rio do Sul": {
+        "peso_kg": 4695.320000000001,
+        "frete_rs": 12039.96,
+        "qtde": 2
+      }
+    }
+  },
+  "_gerado_em": "2026-12-21T15:47:43"
 }
