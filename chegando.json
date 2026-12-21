@@ -13,10 +13,10 @@
         "frete_rs": 6868.64,
         "grupo_origem": "CRC",
         "posicao_raster": {
-          "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "21/12/2026 09:58:15",
-          "lat": -26.8875946,
-          "lon": -48.7206256
+          "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "21/12/2026 10:14:15",
+          "lat": -26.8874578,
+          "lon": -48.7207181
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -33,12 +33,12 @@
         "frete_rs": 7796.2,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.21 km de MAGGIOR TEXTIL - INDAIAL/SC",
-          "data_hora_posicao": "21/12/2026 09:59:15",
-          "lat": -26.869616,
-          "lon": -49.204944
+          "referencia": "0.08 km de FILIAL MIRIN - TIMBO/SC",
+          "data_hora_posicao": "21/12/2026 10:14:28",
+          "lat": -26.8423424,
+          "lon": -49.2723936
         },
-        "distancia_km": 48.0,
+        "distancia_km": 54.9,
         "proximo": false
       },
       {
@@ -54,9 +54,9 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.1 km de CONCESSIONARIA SCANIA - ITAJAI/SC",
-          "data_hora_posicao": "21/12/2026 09:59:00",
-          "lat": -26.8887968,
-          "lon": -48.7237632
+          "data_hora_posicao": "21/12/2026 10:13:00",
+          "lat": -26.8887936,
+          "lon": -48.723744
         },
         "distancia_km": 0.3,
         "proximo": true
@@ -73,10 +73,10 @@
         "frete_rs": 1561.08,
         "grupo_origem": "TUB",
         "posicao_raster": {
-          "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "21/12/2026 09:58:15",
-          "lat": -26.8875946,
-          "lon": -48.7206256
+          "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "21/12/2026 10:14:15",
+          "lat": -26.8874578,
+          "lon": -48.7207181
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -114,10 +114,10 @@
         "frete_rs": 6570.86,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.21 km de MAGGIOR TEXTIL - INDAIAL/SC",
-          "data_hora_posicao": "21/12/2026 09:59:15",
-          "lat": -26.869616,
-          "lon": -49.204944
+          "referencia": "0.08 km de FILIAL MIRIN - TIMBO/SC",
+          "data_hora_posicao": "21/12/2026 10:14:28",
+          "lat": -26.8423424,
+          "lon": -49.2723936
         },
         "distancia_km": null,
         "proximo": false
@@ -169,26 +169,6 @@
   "GRU": {
     "veiculos": [
       {
-        "manif": "ITJ024500-3",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "SXQ8C23",
-        "motorista": "CLAUDIOMIRO TAVARES DA SILVA",
-        "peso_real_kg": 4216.65,
-        "frete_rs": 6946.18,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.01 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "21/12/2026 09:58:44",
-          "lat": -23.470712,
-          "lon": -46.4622048
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
         "manif": "RSL045109-6",
         "origin_unit": "RSL",
         "origin_city": "RIO DO SUL/SC",
@@ -200,12 +180,12 @@
         "frete_rs": 9234.01,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.22 km de MAKRO ATACADISTA S/A (DOM PEDRO I) - CAMPINAS/SP",
-          "data_hora_posicao": "21/12/2026 09:58:52",
-          "lat": -22.8464624,
-          "lon": -47.0873376
+          "referencia": "0.13 km de POSTO DOM PEDRO I - VALINHOS/SP",
+          "data_hora_posicao": "21/12/2026 10:12:52",
+          "lat": -22.908688,
+          "lon": -46.9721728
         },
-        "distancia_km": 94.3,
+        "distancia_km": 81.4,
         "proximo": false
       },
       {
@@ -220,52 +200,73 @@
         "frete_rs": 11370.93,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.22 km de MAKRO ATACADISTA S/A (DOM PEDRO I) - CAMPINAS/SP",
-          "data_hora_posicao": "21/12/2026 09:58:52",
-          "lat": -22.8464624,
-          "lon": -47.0873376
+          "referencia": "0.13 km de POSTO DOM PEDRO I - VALINHOS/SP",
+          "data_hora_posicao": "21/12/2026 10:12:52",
+          "lat": -22.908688,
+          "lon": -46.9721728
         },
-        "distancia_km": 94.3,
+        "distancia_km": 81.4,
         "proximo": false
-      },
-      {
-        "manif": "TBO016745-2",
-        "origin_unit": "TBO",
-        "origin_city": "TIMBO/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "SXQ8C23",
-        "motorista": "CLAUDIOMIRO TAVARES DA SILVA",
-        "peso_real_kg": 12126.88,
-        "frete_rs": 15636.35,
-        "grupo_origem": "Timbó",
-        "posicao_raster": {
-          "referencia": "0.01 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "21/12/2026 09:58:44",
-          "lat": -23.470712,
-          "lon": -46.4622048
-        },
-        "distancia_km": 0.0,
-        "proximo": true
       }
     ],
     "por_origem": {
-      "Itajaí": {
-        "peso_kg": 4216.65,
-        "frete_rs": 6946.18,
-        "qtde": 1
-      },
       "Rio do Sul": {
         "peso_kg": 22337.52,
         "frete_rs": 20604.940000000002,
         "qtde": 2
-      },
-      "Timbó": {
-        "peso_kg": 12126.88,
-        "frete_rs": 15636.35,
-        "qtde": 1
       }
     }
   },
-  "_gerado_em": "2026-12-21T10:02:41"
+  "LGS": {
+    "veiculos": [
+      {
+        "manif": "RSL045122-3",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "LGS",
+        "dest_city": "LAGES/SC",
+        "placa": "UMG2C94",
+        "motorista": "FELIPE ALVES DOS SANTOS",
+        "peso_real_kg": 3049.66,
+        "frete_rs": 4353.3,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.06 km de CONCESSIONARIA MERCEDES BENZ - RIO DO SUL/SC",
+          "data_hora_posicao": "21/12/2026 10:14:17",
+          "lat": -27.2068896,
+          "lon": -49.6486016
+        },
+        "distancia_km": null,
+        "proximo": false
+      },
+      {
+        "manif": "RSL045123-1",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "LGS",
+        "dest_city": "LAGES/SC",
+        "placa": "UMG2C94",
+        "motorista": "FELIPE ALVES DOS SANTOS",
+        "peso_real_kg": 596.45,
+        "frete_rs": 762.25,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.06 km de CONCESSIONARIA MERCEDES BENZ - RIO DO SUL/SC",
+          "data_hora_posicao": "21/12/2026 10:14:17",
+          "lat": -27.2068896,
+          "lon": -49.6486016
+        },
+        "distancia_km": null,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Rio do Sul": {
+        "peso_kg": 3646.1099999999997,
+        "frete_rs": 5115.55,
+        "qtde": 2
+      }
+    }
+  },
+  "_gerado_em": "2026-12-21T10:17:53"
 }
