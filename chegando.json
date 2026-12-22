@@ -13,44 +13,19 @@
         "frete_rs": 741.96,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.05 km de POSTO TIO ZICO 02 - SAO JOSE DOS PINHAIS/PR",
-          "data_hora_posicao": "22/12/2026 09:58:47",
-          "lat": -25.6524784,
-          "lon": -49.1580192
+          "referencia": "1.01 km de POSTO PEDRO PELANDA TIJUCAS DO SUL - TIJUCAS DO SUL/PR",
+          "data_hora_posicao": "22/12/2026 10:14:10",
+          "lat": -25.786656,
+          "lon": -49.1228992
         },
-        "distancia_km": 144.1,
+        "distancia_km": 128.8,
         "proximo": false
-      },
-      {
-        "manif": "GRU076229-6",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "SXQ8C23",
-        "motorista": "CLAUDIOMIRO TAVARES DA SILVA",
-        "peso_real_kg": 5654.86,
-        "frete_rs": 10919.57,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "22/12/2026 09:59:34",
-          "lat": -26.8876448,
-          "lon": -48.7206848
-        },
-        "distancia_km": 0.0,
-        "proximo": true
       }
     ],
     "por_origem": {
       "Curitiba": {
         "peso_kg": 676.84,
         "frete_rs": 741.96,
-        "qtde": 1
-      },
-      "Guarulhos": {
-        "peso_kg": 5654.86,
-        "frete_rs": 10919.57,
         "qtde": 1
       }
     }
@@ -69,13 +44,13 @@
         "frete_rs": 10323.38,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "1.34 km de DYSTAR INDÚSTRA E COMÉRCIO DE PRODUTOS QUÍMICOS LTDA - APIUNA/SC",
-          "data_hora_posicao": "22/12/2026 09:59:09",
-          "lat": -27.0003883333333,
-          "lon": -49.37531
+          "referencia": "4.88 km de POSTO PILÃO - IBIRAMA - IBIRAMA/SC",
+          "data_hora_posicao": "22/12/2026 10:13:42",
+          "lat": -27.07881,
+          "lon": -49.43431
         },
-        "distancia_km": 35.5,
-        "proximo": false
+        "distancia_km": 25.6,
+        "proximo": true
       },
       {
         "manif": "GRU076232-6",
@@ -89,12 +64,12 @@
         "frete_rs": 13090.09,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.05 km de POSTO TIO ZICO 02 - SAO JOSE DOS PINHAIS/PR",
-          "data_hora_posicao": "22/12/2026 09:58:47",
-          "lat": -25.6524784,
-          "lon": -49.1580192
+          "referencia": "1.01 km de POSTO PEDRO PELANDA TIJUCAS DO SUL - TIJUCAS DO SUL/PR",
+          "data_hora_posicao": "22/12/2026 10:14:10",
+          "lat": -25.786656,
+          "lon": -49.1228992
         },
-        "distancia_km": 179.6,
+        "distancia_km": 166.3,
         "proximo": false
       }
     ],
@@ -121,10 +96,25 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "22/12/2026 09:59:34",
+          "data_hora_posicao": "22/12/2026 10:12:44",
           "lat": -26.8876448,
           "lon": -48.7206848
         },
+        "distancia_km": null,
+        "proximo": false
+      },
+      {
+        "manif": "RSL045157-6",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "TBO",
+        "dest_city": "TIMBO/SC",
+        "placa": "MBR6B68",
+        "motorista": "VALDINEI PINHEIRO",
+        "peso_real_kg": 1027.74,
+        "frete_rs": 1264.12,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": null,
         "distancia_km": null,
         "proximo": false
       }
@@ -133,6 +123,11 @@
       "Guarulhos": {
         "peso_kg": 3221.74,
         "frete_rs": 4660.14,
+        "qtde": 1
+      },
+      "Rio do Sul": {
+        "peso_kg": 1027.74,
+        "frete_rs": 1264.12,
         "qtde": 1
       }
     }
@@ -151,12 +146,12 @@
         "frete_rs": 6905.27,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.17 km de PARK BOARD ESTACIONAMENTO - GUARULHOS/SP",
-          "data_hora_posicao": "22/12/2026 09:58:44",
-          "lat": -23.4589824,
-          "lon": -46.4827104
+          "referencia": "0.02 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "22/12/2026 10:12:44",
+          "lat": -23.470672,
+          "lon": -46.462272
         },
-        "distancia_km": 2.4,
+        "distancia_km": 0.0,
         "proximo": true
       },
       {
@@ -171,12 +166,12 @@
         "frete_rs": 14451.93,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.17 km de PARK BOARD ESTACIONAMENTO - GUARULHOS/SP",
-          "data_hora_posicao": "22/12/2026 09:58:44",
-          "lat": -23.4589824,
-          "lon": -46.4827104
+          "referencia": "0.02 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "22/12/2026 10:12:44",
+          "lat": -23.470672,
+          "lon": -46.462272
         },
-        "distancia_km": 2.4,
+        "distancia_km": 0.0,
         "proximo": true
       },
       {
@@ -191,12 +186,12 @@
         "frete_rs": 11633.5,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.85 km de DELEGACIA SECCIONAL DE POLÍCIA - JACUPIRANGA/SP",
-          "data_hora_posicao": "22/12/2026 09:58:12",
-          "lat": -24.7062352,
-          "lon": -48.0139616
+          "referencia": "4.74 km de POSTO GRAAL PETROPEN - PARIQUERA-ACU/SP",
+          "data_hora_posicao": "22/12/2026 10:14:12",
+          "lat": -24.582072,
+          "lon": -47.8844864
         },
-        "distancia_km": 209.0,
+        "distancia_km": 190.1,
         "proximo": false
       },
       {
@@ -211,12 +206,12 @@
         "frete_rs": 406.46,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.85 km de DELEGACIA SECCIONAL DE POLÍCIA - JACUPIRANGA/SP",
-          "data_hora_posicao": "22/12/2026 09:58:12",
-          "lat": -24.7062352,
-          "lon": -48.0139616
+          "referencia": "4.74 km de POSTO GRAAL PETROPEN - PARIQUERA-ACU/SP",
+          "data_hora_posicao": "22/12/2026 10:14:12",
+          "lat": -24.582072,
+          "lon": -47.8844864
         },
-        "distancia_km": 209.0,
+        "distancia_km": 190.1,
         "proximo": false
       },
       {
@@ -231,12 +226,12 @@
         "frete_rs": 9459.77,
         "grupo_origem": "Timbó",
         "posicao_raster": {
-          "referencia": "0.85 km de DELEGACIA SECCIONAL DE POLÍCIA - JACUPIRANGA/SP",
-          "data_hora_posicao": "22/12/2026 09:58:12",
-          "lat": -24.7062352,
-          "lon": -48.0139616
+          "referencia": "4.74 km de POSTO GRAAL PETROPEN - PARIQUERA-ACU/SP",
+          "data_hora_posicao": "22/12/2026 10:14:12",
+          "lat": -24.582072,
+          "lon": -47.8844864
         },
-        "distancia_km": 209.0,
+        "distancia_km": 190.1,
         "proximo": false
       }
     ],
@@ -258,37 +253,6 @@
       }
     }
   },
-  "ARR": {
-    "veiculos": [
-      {
-        "manif": "ITJ024508-9",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "ARR",
-        "dest_city": "ARARANGUA/SC",
-        "placa": "RDW1H87",
-        "motorista": "FELIPE DA SILVA",
-        "peso_real_kg": 57.58,
-        "frete_rs": 269.68,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.33 km de POSTO IRMÃO DA ESTRADA (SIMON) - ARARANGUA/SC",
-          "data_hora_posicao": "22/12/2026 09:58:33",
-          "lat": -28.9753345,
-          "lon": -49.533365
-        },
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Itajaí": {
-        "peso_kg": 57.58,
-        "frete_rs": 269.68,
-        "qtde": 1
-      }
-    }
-  },
   "CRC": {
     "veiculos": [
       {
@@ -304,7 +268,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.33 km de POSTO IRMÃO DA ESTRADA (SIMON) - ARARANGUA/SC",
-          "data_hora_posicao": "22/12/2026 09:58:33",
+          "data_hora_posicao": "22/12/2026 10:10:33",
           "lat": -28.9753345,
           "lon": -49.533365
         },
@@ -334,12 +298,12 @@
         "frete_rs": 2627.81,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.1 km de POSTO BUFFON 15 - JOINVILLE/SC",
-          "data_hora_posicao": "22/12/2026 09:58:26",
-          "lat": -26.2485233333333,
-          "lon": -48.9096016666667
+          "referencia": "0.28 km de BALANÇA - GARUVA/SC",
+          "data_hora_posicao": "22/12/2026 10:12:39",
+          "lat": -26.1024483333333,
+          "lon": -48.86983
         },
-        "distancia_km": 89.0,
+        "distancia_km": 76.8,
         "proximo": false
       },
       {
@@ -354,12 +318,12 @@
         "frete_rs": 4727.1,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.1 km de POSTO BUFFON 15 - JOINVILLE/SC",
-          "data_hora_posicao": "22/12/2026 09:58:26",
-          "lat": -26.2485233333333,
-          "lon": -48.9096016666667
+          "referencia": "0.28 km de BALANÇA - GARUVA/SC",
+          "data_hora_posicao": "22/12/2026 10:12:39",
+          "lat": -26.1024483333333,
+          "lon": -48.86983
         },
-        "distancia_km": 89.0,
+        "distancia_km": 76.8,
         "proximo": false
       },
       {
@@ -374,12 +338,12 @@
         "frete_rs": 283.29,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.1 km de POSTO BUFFON 15 - JOINVILLE/SC",
-          "data_hora_posicao": "22/12/2026 09:58:26",
-          "lat": -26.2485233333333,
-          "lon": -48.9096016666667
+          "referencia": "0.28 km de BALANÇA - GARUVA/SC",
+          "data_hora_posicao": "22/12/2026 10:12:39",
+          "lat": -26.1024483333333,
+          "lon": -48.86983
         },
-        "distancia_km": 89.0,
+        "distancia_km": 76.8,
         "proximo": false
       }
     ],
@@ -410,10 +374,10 @@
         "frete_rs": 3257.16,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "2.28 km de POSTO COTRAOCA - CHAPECO/SC",
-          "data_hora_posicao": "22/12/2026 09:58:01",
-          "lat": -27.0580266666667,
-          "lon": -52.6037333333333
+          "referencia": "2.32 km de POSTO COTRAOCA - CHAPECO/SC",
+          "data_hora_posicao": "22/12/2026 10:13:01",
+          "lat": -27.0571733333333,
+          "lon": -52.60384
         },
         "distancia_km": null,
         "proximo": false
@@ -441,10 +405,10 @@
         "frete_rs": 1430.72,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.03 km de POSTO FISCAL - PASSO DO SOCORRO - VACARIA/RS",
-          "data_hora_posicao": "22/12/2026 09:59:43",
-          "lat": -28.2659744,
-          "lon": -50.78816
+          "referencia": "7.46 km de POSTO BERNARDI - VACARIA/RS",
+          "data_hora_posicao": "22/12/2026 10:10:05",
+          "lat": -28.3451552,
+          "lon": -50.8185664
         },
         "distancia_km": null,
         "proximo": false
@@ -461,10 +425,10 @@
         "frete_rs": 3544.43,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.03 km de POSTO FISCAL - PASSO DO SOCORRO - VACARIA/RS",
-          "data_hora_posicao": "22/12/2026 09:59:43",
-          "lat": -28.2659744,
-          "lon": -50.78816
+          "referencia": "7.46 km de POSTO BERNARDI - VACARIA/RS",
+          "data_hora_posicao": "22/12/2026 10:10:05",
+          "lat": -28.3451552,
+          "lon": -50.8185664
         },
         "distancia_km": null,
         "proximo": false
@@ -481,10 +445,10 @@
         "frete_rs": 1288.84,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.03 km de POSTO FISCAL - PASSO DO SOCORRO - VACARIA/RS",
-          "data_hora_posicao": "22/12/2026 09:59:43",
-          "lat": -28.2659744,
-          "lon": -50.78816
+          "referencia": "7.46 km de POSTO BERNARDI - VACARIA/RS",
+          "data_hora_posicao": "22/12/2026 10:10:05",
+          "lat": -28.3451552,
+          "lon": -50.8185664
         },
         "distancia_km": null,
         "proximo": false
@@ -498,5 +462,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-22T10:02:43"
+  "_gerado_em": "2026-12-22T10:17:37"
 }
