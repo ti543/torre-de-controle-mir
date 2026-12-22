@@ -13,12 +13,12 @@
         "frete_rs": 330.92,
         "grupo_origem": "ARR",
         "posicao_raster": {
-          "referencia": "0.25 km de POSTO IPIRANGA - PAULO LOPES - PAULO LOPES/SC",
-          "data_hora_posicao": "22/12/2026 15:12:44",
-          "lat": -27.9434725,
-          "lon": -48.6675193
+          "referencia": "2.07 km de POSTO SÃO CRISTÓVÃO - PALHOCA/SC",
+          "data_hora_posicao": "22/12/2026 15:28:19",
+          "lat": -27.794584,
+          "lon": -48.6381328
         },
-        "distancia_km": 117.5,
+        "distancia_km": 101.2,
         "proximo": false
       },
       {
@@ -33,12 +33,12 @@
         "frete_rs": 741.96,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "1.22 km de POSTO PILÃO - IBIRAMA - IBIRAMA/SC",
-          "data_hora_posicao": "22/12/2026 15:14:10",
-          "lat": -27.0774304,
-          "lon": -49.4950272
+          "referencia": "1.27 km de POSTO COLIBRIS - LONTRAS/SC",
+          "data_hora_posicao": "22/12/2026 15:28:10",
+          "lat": -27.1578496,
+          "lon": -49.556544
         },
-        "distancia_km": 79.5,
+        "distancia_km": 88.0,
         "proximo": false
       },
       {
@@ -53,12 +53,12 @@
         "frete_rs": 5212.98,
         "grupo_origem": "TUB",
         "posicao_raster": {
-          "referencia": "0.25 km de POSTO IPIRANGA - PAULO LOPES - PAULO LOPES/SC",
-          "data_hora_posicao": "22/12/2026 15:12:44",
-          "lat": -27.9434725,
-          "lon": -48.6675193
+          "referencia": "2.07 km de POSTO SÃO CRISTÓVÃO - PALHOCA/SC",
+          "data_hora_posicao": "22/12/2026 15:28:19",
+          "lat": -27.794584,
+          "lon": -48.6381328
         },
-        "distancia_km": 117.5,
+        "distancia_km": 101.2,
         "proximo": false
       }
     ],
@@ -95,7 +95,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "22/12/2026 15:12:44",
+          "data_hora_posicao": "22/12/2026 15:28:44",
           "lat": -26.8876448,
           "lon": -48.7206848
         },
@@ -145,12 +145,12 @@
         "frete_rs": 13090.09,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "1.22 km de POSTO PILÃO - IBIRAMA - IBIRAMA/SC",
-          "data_hora_posicao": "22/12/2026 15:14:10",
-          "lat": -27.0774304,
-          "lon": -49.4950272
+          "referencia": "1.27 km de POSTO COLIBRIS - LONTRAS/SC",
+          "data_hora_posicao": "22/12/2026 15:28:10",
+          "lat": -27.1578496,
+          "lon": -49.556544
         },
-        "distancia_km": 20.9,
+        "distancia_km": 10.7,
         "proximo": true
       }
     ],
@@ -176,10 +176,10 @@
         "frete_rs": 3257.16,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.22 km de POSTO CAMPO VERDE - SAO CARLOS/SC",
-          "data_hora_posicao": "22/12/2026 15:12:20",
-          "lat": -27.0802933333333,
-          "lon": -53.0333866666667
+          "referencia": "0.29 km de POSTO IPIRANGA - PALMITOS/SC",
+          "data_hora_posicao": "22/12/2026 15:28:06",
+          "lat": -27.07368,
+          "lon": -53.1564266666667
         },
         "distancia_km": null,
         "proximo": false
@@ -193,36 +193,5 @@
       }
     }
   },
-  "GRU": {
-    "veiculos": [
-      {
-        "manif": "RSL045160-6",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "TPJ0A49",
-        "motorista": "EDMILSON MAGERANT DA SILVA",
-        "peso_real_kg": 6272.48,
-        "frete_rs": 16208.34,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.08 km de FILIAL MIRIN - TIMBO/SC",
-          "data_hora_posicao": "22/12/2026 15:13:15",
-          "lat": -26.8423808,
-          "lon": -49.2724832
-        },
-        "distancia_km": 469.6,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Rio do Sul": {
-        "peso_kg": 6272.48,
-        "frete_rs": 16208.34,
-        "qtde": 1
-      }
-    }
-  },
-  "_gerado_em": "2026-12-22T15:17:28"
+  "_gerado_em": "2026-12-22T15:32:30"
 }
