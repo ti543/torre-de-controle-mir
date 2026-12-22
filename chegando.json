@@ -14,7 +14,7 @@
         "grupo_origem": "ARR",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "22/12/2026 17:56:44",
+          "data_hora_posicao": "22/12/2026 18:12:33",
           "lat": -26.887601,
           "lon": -48.7211355
         },
@@ -34,7 +34,7 @@
         "grupo_origem": "Curitiba",
         "posicao_raster": {
           "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "22/12/2026 17:58:10",
+          "data_hora_posicao": "22/12/2026 18:14:10",
           "lat": -27.2061152,
           "lon": -49.64952
         },
@@ -54,7 +54,7 @@
         "grupo_origem": "TUB",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "22/12/2026 17:56:44",
+          "data_hora_posicao": "22/12/2026 18:12:33",
           "lat": -26.887601,
           "lon": -48.7211355
         },
@@ -80,6 +80,127 @@
       }
     }
   },
+  "GRU": {
+    "veiculos": [
+      {
+        "manif": "CMP010609-7",
+        "origin_unit": "CMP",
+        "origin_city": "CAMPINAS/SP",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "RKW3J80",
+        "motorista": "MATEUS CARDOSO CHAVES",
+        "peso_real_kg": 1.4,
+        "frete_rs": 122.2,
+        "grupo_origem": "Campinas",
+        "posicao_raster": {
+          "referencia": "1.07 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
+          "data_hora_posicao": "22/12/2026 18:11:00",
+          "lat": -22.8469066666667,
+          "lon": -47.1248
+        },
+        "distancia_km": 96.9,
+        "proximo": false
+      },
+      {
+        "manif": "ITJ024516-0",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "TPV8F30",
+        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
+        "peso_real_kg": 8204.52,
+        "frete_rs": 9818.7,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "0.33 km de GRAAL GP SUL - BALNEARIO PICARRAS/SC",
+          "data_hora_posicao": "22/12/2026 18:13:00",
+          "lat": -26.7829632,
+          "lon": -48.6831008
+        },
+        "distancia_km": 430.8,
+        "proximo": false
+      },
+      {
+        "manif": "ITJ024517-8",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "TPV8F30",
+        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
+        "peso_real_kg": 6510.32,
+        "frete_rs": 8286.17,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "0.33 km de GRAAL GP SUL - BALNEARIO PICARRAS/SC",
+          "data_hora_posicao": "22/12/2026 18:13:00",
+          "lat": -26.7829632,
+          "lon": -48.6831008
+        },
+        "distancia_km": 430.8,
+        "proximo": false
+      },
+      {
+        "manif": "ITJ024518-6",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "TPV8F30",
+        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
+        "peso_real_kg": 1247.64,
+        "frete_rs": 2629.93,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "0.33 km de GRAAL GP SUL - BALNEARIO PICARRAS/SC",
+          "data_hora_posicao": "22/12/2026 18:13:00",
+          "lat": -26.7829632,
+          "lon": -48.6831008
+        },
+        "distancia_km": 430.8,
+        "proximo": false
+      },
+      {
+        "manif": "TBO016767-3",
+        "origin_unit": "TBO",
+        "origin_city": "TIMBO/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "TPJ0A49",
+        "motorista": "EDMILSON MAGERANT DA SILVA",
+        "peso_real_kg": 5336.9,
+        "frete_rs": 10023.56,
+        "grupo_origem": "Timbó",
+        "posicao_raster": {
+          "referencia": "0.08 km de FILIAL MIRIN - TIMBO/SC",
+          "data_hora_posicao": "22/12/2026 18:13:31",
+          "lat": -26.8423808,
+          "lon": -49.2724832
+        },
+        "distancia_km": 469.6,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Campinas": {
+        "peso_kg": 1.4,
+        "frete_rs": 122.2,
+        "qtde": 1
+      },
+      "Itajaí": {
+        "peso_kg": 15962.48,
+        "frete_rs": 20734.800000000003,
+        "qtde": 3
+      },
+      "Timbó": {
+        "peso_kg": 5336.9,
+        "frete_rs": 10023.56,
+        "qtde": 1
+      }
+    }
+  },
   "RSL": {
     "veiculos": [
       {
@@ -95,9 +216,9 @@
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
           "referencia": "0.08 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "22/12/2026 17:58:05",
-          "lat": -29.1469856,
-          "lon": -51.16472
+          "data_hora_posicao": "22/12/2026 18:14:05",
+          "lat": -29.1469824,
+          "lon": -51.1647296
         },
         "distancia_km": 262.0,
         "proximo": false
@@ -114,12 +235,12 @@
         "frete_rs": 4532.12,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.87 km de AMAZON CD POA1 - NOVA SANTA RITA/RS",
-          "data_hora_posicao": "22/12/2026 17:58:54",
-          "lat": -29.877376,
-          "lon": -51.233424
+          "referencia": "0.5 km de DALLEAÇO SOLUÇÕES EM AÇOS PLANOS - SAO LEOPOLDO/RS",
+          "data_hora_posicao": "22/12/2026 18:14:06",
+          "lat": -29.7601408,
+          "lon": -51.151952
         },
-        "distancia_km": 334.9,
+        "distancia_km": 319.7,
         "proximo": false
       },
       {
@@ -134,27 +255,12 @@
         "frete_rs": 1867.7,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.87 km de AMAZON CD POA1 - NOVA SANTA RITA/RS",
-          "data_hora_posicao": "22/12/2026 17:58:54",
-          "lat": -29.877376,
-          "lon": -51.233424
+          "referencia": "0.5 km de DALLEAÇO SOLUÇÕES EM AÇOS PLANOS - SAO LEOPOLDO/RS",
+          "data_hora_posicao": "22/12/2026 18:14:06",
+          "lat": -29.7601408,
+          "lon": -51.151952
         },
-        "distancia_km": 334.9,
-        "proximo": false
-      },
-      {
-        "manif": "TBO016766-5",
-        "origin_unit": "TBO",
-        "origin_city": "TIMBO/SC",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "MBR6B68",
-        "motorista": "VALDINEI PINHEIRO",
-        "peso_real_kg": 497.08,
-        "frete_rs": 550.02,
-        "grupo_origem": "Timbó",
-        "posicao_raster": null,
-        "distancia_km": null,
+        "distancia_km": 319.7,
         "proximo": false
       }
     ],
@@ -168,11 +274,6 @@
         "peso_kg": 4885.1,
         "frete_rs": 6399.82,
         "qtde": 2
-      },
-      "Timbó": {
-        "peso_kg": 497.08,
-        "frete_rs": 550.02,
-        "qtde": 1
       }
     }
   },
@@ -191,7 +292,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.11 km de FILIAL MIRIN - TIMBO/SC",
-          "data_hora_posicao": "22/12/2026 17:58:44",
+          "data_hora_posicao": "22/12/2026 18:12:44",
           "lat": -26.8422464,
           "lon": -49.2721184
         },
@@ -204,77 +305,6 @@
         "peso_kg": 3221.74,
         "frete_rs": 4660.14,
         "qtde": 1
-      }
-    }
-  },
-  "GRU": {
-    "veiculos": [
-      {
-        "manif": "ITJ024516-0",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "TPV8F30",
-        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
-        "peso_real_kg": 8204.52,
-        "frete_rs": 9818.7,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.15 km de COMAVIX ARMAZÉNS GERAIS - ITAJAI/SC",
-          "data_hora_posicao": "22/12/2026 17:57:50",
-          "lat": -26.8664192,
-          "lon": -48.7299616
-        },
-        "distancia_km": 441.2,
-        "proximo": false
-      },
-      {
-        "manif": "ITJ024517-8",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "TPV8F30",
-        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
-        "peso_real_kg": 6510.32,
-        "frete_rs": 8286.17,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.15 km de COMAVIX ARMAZÉNS GERAIS - ITAJAI/SC",
-          "data_hora_posicao": "22/12/2026 17:57:50",
-          "lat": -26.8664192,
-          "lon": -48.7299616
-        },
-        "distancia_km": 441.2,
-        "proximo": false
-      },
-      {
-        "manif": "ITJ024518-6",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "TPV8F30",
-        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
-        "peso_real_kg": 1247.64,
-        "frete_rs": 2629.93,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.15 km de COMAVIX ARMAZÉNS GERAIS - ITAJAI/SC",
-          "data_hora_posicao": "22/12/2026 17:57:50",
-          "lat": -26.8664192,
-          "lon": -48.7299616
-        },
-        "distancia_km": 441.2,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Itajaí": {
-        "peso_kg": 15962.48,
-        "frete_rs": 20734.800000000003,
-        "qtde": 3
       }
     }
   },
@@ -292,10 +322,10 @@
         "frete_rs": 3257.16,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "5.18 km de 1ªCIA/1ºPEL/1GP – 1° GRUPO - DESCANSO/SC",
-          "data_hora_posicao": "22/12/2026 17:55:24",
-          "lat": -26.8711466666667,
-          "lon": -53.4980266666667
+          "referencia": "2.78 km de 1ªCIA/1ºPEL/1GP – 1° GRUPO - DESCANSO/SC",
+          "data_hora_posicao": "22/12/2026 18:10:20",
+          "lat": -26.8137866666667,
+          "lon": -53.4765866666667
         },
         "distancia_km": null,
         "proximo": false
@@ -309,5 +339,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-22T18:02:26"
+  "_gerado_em": "2026-12-22T18:17:34"
 }
