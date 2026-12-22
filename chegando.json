@@ -13,12 +13,12 @@
         "frete_rs": 10323.38,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.93 km de POSTO ZANDONÁ 04 - MASSARANDUBA/SC",
-          "data_hora_posicao": "22/12/2026 08:28:42",
-          "lat": -26.57864,
-          "lon": -48.9792
+          "referencia": "8.99 km de 2ªCIA/1ºPEL/1ºGP - 1º GRUPO - MASSARANDUBA/SC",
+          "data_hora_posicao": "22/12/2026 08:43:14",
+          "lat": -26.6850316666667,
+          "lon": -49.0413316666667
         },
-        "distancia_km": 96.4,
+        "distancia_km": 83.6,
         "proximo": false
       },
       {
@@ -34,7 +34,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIN - CURITIBA/PR",
-          "data_hora_posicao": "22/12/2026 08:28:10",
+          "data_hora_posicao": "22/12/2026 08:44:10",
           "lat": -25.5277024,
           "lon": -49.2955104
         },
@@ -64,12 +64,12 @@
         "frete_rs": 10919.57,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.03 km de POSTO MAIOCHI TREVO SUL (BRASKEM PARADA PROIBIDA PARA PERNOITE) - ARAQUARI/SC",
-          "data_hora_posicao": "22/12/2026 08:28:44",
-          "lat": -26.4366832,
-          "lon": -48.8140832
+          "referencia": "0.65 km de HYOSUNG INDÚSTRIA E COMÉRCIO DE FIBRAS LTDA - ARAQUARI/SC",
+          "data_hora_posicao": "22/12/2026 08:42:44",
+          "lat": -26.5062944,
+          "lon": -48.7261344
         },
-        "distancia_km": 51.0,
+        "distancia_km": 42.4,
         "proximo": false
       }
     ],
@@ -95,10 +95,10 @@
         "frete_rs": 4660.14,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.03 km de POSTO MAIOCHI TREVO SUL (BRASKEM PARADA PROIBIDA PARA PERNOITE) - ARAQUARI/SC",
-          "data_hora_posicao": "22/12/2026 08:28:44",
-          "lat": -26.4366832,
-          "lon": -48.8140832
+          "referencia": "0.65 km de HYOSUNG INDÚSTRIA E COMÉRCIO DE FIBRAS LTDA - ARAQUARI/SC",
+          "data_hora_posicao": "22/12/2026 08:42:44",
+          "lat": -26.5062944,
+          "lon": -48.7261344
         },
         "distancia_km": null,
         "proximo": false
@@ -109,82 +109,6 @@
         "peso_kg": 3221.74,
         "frete_rs": 4660.14,
         "qtde": 1
-      }
-    }
-  },
-  "CTB": {
-    "veiculos": [
-      {
-        "manif": "GRU076231-8",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "CTB",
-        "dest_city": "CURITIBA/PR",
-        "placa": "SXM8A25",
-        "motorista": "CLAUDIOMIRO CORREA",
-        "peso_real_kg": 424.98,
-        "frete_rs": 951.59,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.03 km de FILIAL MIRIN - CURITIBA/PR",
-          "data_hora_posicao": "22/12/2026 08:28:10",
-          "lat": -25.5277024,
-          "lon": -49.2955104
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "RSL045143-6",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "CTB",
-        "dest_city": "CURITIBA/PR",
-        "placa": "RXT2B48",
-        "motorista": "ALEX DO PRADO",
-        "peso_real_kg": 3977.91,
-        "frete_rs": 4727.1,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "22/12/2026 08:27:56",
-          "lat": -26.8876266666667,
-          "lon": -48.7207
-        },
-        "distancia_km": 161.7,
-        "proximo": false
-      },
-      {
-        "manif": "RSL045145-2",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "CTB",
-        "dest_city": "CURITIBA/PR",
-        "placa": "RXT2B48",
-        "motorista": "ALEX DO PRADO",
-        "peso_real_kg": 115.0,
-        "frete_rs": 283.29,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "22/12/2026 08:27:56",
-          "lat": -26.8876266666667,
-          "lon": -48.7207
-        },
-        "distancia_km": 161.7,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Guarulhos": {
-        "peso_kg": 424.98,
-        "frete_rs": 951.59,
-        "qtde": 1
-      },
-      "Rio do Sul": {
-        "peso_kg": 4092.91,
-        "frete_rs": 5010.39,
-        "qtde": 2
       }
     }
   },
@@ -202,12 +126,12 @@
         "frete_rs": 6905.27,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.31 km de CHURRASCARIA CAMINHO DO SUL - ITAPECERICA DA SERRA/SP",
-          "data_hora_posicao": "22/12/2026 08:28:44",
-          "lat": -23.7038096,
-          "lon": -46.8723456
+          "referencia": "0.66 km de BASE DA POLICIA MILITAR - OSASCO/SP",
+          "data_hora_posicao": "22/12/2026 08:44:03",
+          "lat": -23.5813088,
+          "lon": -46.8083008
         },
-        "distancia_km": 49.2,
+        "distancia_km": 37.4,
         "proximo": false
       },
       {
@@ -222,12 +146,12 @@
         "frete_rs": 14451.93,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.31 km de CHURRASCARIA CAMINHO DO SUL - ITAPECERICA DA SERRA/SP",
-          "data_hora_posicao": "22/12/2026 08:28:44",
-          "lat": -23.7038096,
-          "lon": -46.8723456
+          "referencia": "0.66 km de BASE DA POLICIA MILITAR - OSASCO/SP",
+          "data_hora_posicao": "22/12/2026 08:44:03",
+          "lat": -23.5813088,
+          "lon": -46.8083008
         },
-        "distancia_km": 49.2,
+        "distancia_km": 37.4,
         "proximo": false
       },
       {
@@ -242,12 +166,12 @@
         "frete_rs": 11633.5,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "4.67 km de POSTO GIOVANELA - BARRA DO TURVO/SP",
-          "data_hora_posicao": "22/12/2026 08:25:30",
-          "lat": -24.9664768,
-          "lon": -48.4602368
+          "referencia": "0.71 km de PRF - UOP BARRA DO TURVO - BARRA DO TURVO/SP",
+          "data_hora_posicao": "22/12/2026 08:44:12",
+          "lat": -24.9261856,
+          "lon": -48.2668256
         },
-        "distancia_km": 262.1,
+        "distancia_km": 244.3,
         "proximo": false
       },
       {
@@ -262,12 +186,12 @@
         "frete_rs": 406.46,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "4.67 km de POSTO GIOVANELA - BARRA DO TURVO/SP",
-          "data_hora_posicao": "22/12/2026 08:25:30",
-          "lat": -24.9664768,
-          "lon": -48.4602368
+          "referencia": "0.71 km de PRF - UOP BARRA DO TURVO - BARRA DO TURVO/SP",
+          "data_hora_posicao": "22/12/2026 08:44:12",
+          "lat": -24.9261856,
+          "lon": -48.2668256
         },
-        "distancia_km": 262.1,
+        "distancia_km": 244.3,
         "proximo": false
       },
       {
@@ -282,12 +206,12 @@
         "frete_rs": 9459.77,
         "grupo_origem": "Timbó",
         "posicao_raster": {
-          "referencia": "4.67 km de POSTO GIOVANELA - BARRA DO TURVO/SP",
-          "data_hora_posicao": "22/12/2026 08:25:30",
-          "lat": -24.9664768,
-          "lon": -48.4602368
+          "referencia": "0.71 km de PRF - UOP BARRA DO TURVO - BARRA DO TURVO/SP",
+          "data_hora_posicao": "22/12/2026 08:44:12",
+          "lat": -24.9261856,
+          "lon": -48.2668256
         },
-        "distancia_km": 262.1,
+        "distancia_km": 244.3,
         "proximo": false
       }
     ],
@@ -323,10 +247,10 @@
         "frete_rs": 269.68,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.01 km de EXPRESSO LEOMAR - TUBARÃO/SC (TUB) - TUBARAO/SC",
-          "data_hora_posicao": "22/12/2026 08:29:15",
-          "lat": -28.4687173,
-          "lon": -49.0188453
+          "referencia": "0.63 km de POSTO A. NUNES 03 - TUBARAO/SC",
+          "data_hora_posicao": "22/12/2026 08:43:46",
+          "lat": -28.4835508,
+          "lon": -49.0356106
         },
         "distancia_km": null,
         "proximo": false
@@ -354,10 +278,10 @@
         "frete_rs": 3269.82,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.01 km de EXPRESSO LEOMAR - TUBARÃO/SC (TUB) - TUBARAO/SC",
-          "data_hora_posicao": "22/12/2026 08:29:15",
-          "lat": -28.4687173,
-          "lon": -49.0188453
+          "referencia": "0.63 km de POSTO A. NUNES 03 - TUBARAO/SC",
+          "data_hora_posicao": "22/12/2026 08:43:46",
+          "lat": -28.4835508,
+          "lon": -49.0356106
         },
         "distancia_km": null,
         "proximo": false
@@ -385,10 +309,10 @@
         "frete_rs": 669.31,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.01 km de EXPRESSO LEOMAR - TUBARÃO/SC (TUB) - TUBARAO/SC",
-          "data_hora_posicao": "22/12/2026 08:29:15",
-          "lat": -28.4687173,
-          "lon": -49.0188453
+          "referencia": "0.63 km de POSTO A. NUNES 03 - TUBARAO/SC",
+          "data_hora_posicao": "22/12/2026 08:43:46",
+          "lat": -28.4835508,
+          "lon": -49.0356106
         },
         "distancia_km": null,
         "proximo": false
@@ -399,6 +323,82 @@
         "peso_kg": 175.17,
         "frete_rs": 669.31,
         "qtde": 1
+      }
+    }
+  },
+  "CTB": {
+    "veiculos": [
+      {
+        "manif": "ITJ024512-7",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "CTB",
+        "dest_city": "CURITIBA/PR",
+        "placa": "RXT2B48",
+        "motorista": "ALEX DO PRADO",
+        "peso_real_kg": 2028.15,
+        "frete_rs": 2627.81,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "22/12/2026 08:43:55",
+          "lat": -26.8876283333333,
+          "lon": -48.72067
+        },
+        "distancia_km": 161.7,
+        "proximo": false
+      },
+      {
+        "manif": "RSL045143-6",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "CTB",
+        "dest_city": "CURITIBA/PR",
+        "placa": "RXT2B48",
+        "motorista": "ALEX DO PRADO",
+        "peso_real_kg": 3977.91,
+        "frete_rs": 4727.1,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "22/12/2026 08:43:55",
+          "lat": -26.8876283333333,
+          "lon": -48.72067
+        },
+        "distancia_km": 161.7,
+        "proximo": false
+      },
+      {
+        "manif": "RSL045145-2",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "CTB",
+        "dest_city": "CURITIBA/PR",
+        "placa": "RXT2B48",
+        "motorista": "ALEX DO PRADO",
+        "peso_real_kg": 115.0,
+        "frete_rs": 283.29,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "22/12/2026 08:43:55",
+          "lat": -26.8876283333333,
+          "lon": -48.72067
+        },
+        "distancia_km": 161.7,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Itajaí": {
+        "peso_kg": 2028.15,
+        "frete_rs": 2627.81,
+        "qtde": 1
+      },
+      "Rio do Sul": {
+        "peso_kg": 4092.91,
+        "frete_rs": 5010.39,
+        "qtde": 2
       }
     }
   },
@@ -416,10 +416,10 @@
         "frete_rs": 3257.16,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.09 km de CANADÁ TRANSPORTES - CHAPECO/SC",
-          "data_hora_posicao": "22/12/2026 08:27:59",
-          "lat": -27.0602133333333,
-          "lon": -52.63472
+          "referencia": "0.16 km de LF CAMINHÕES/ MAN - CHAPECO/SC",
+          "data_hora_posicao": "22/12/2026 08:42:55",
+          "lat": -27.0374133333333,
+          "lon": -52.6349866666667
         },
         "distancia_km": null,
         "proximo": false
@@ -430,57 +430,6 @@
         "peso_kg": 1862.95,
         "frete_rs": 3257.16,
         "qtde": 1
-      }
-    }
-  },
-  "POA": {
-    "veiculos": [
-      {
-        "manif": "RSL045130-4",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "POA",
-        "dest_city": "PORTO ALEGRE/RS",
-        "placa": "UMG2D54",
-        "motorista": "DANIEL DE LIMA EUFRAZIO",
-        "peso_real_kg": 12151.79,
-        "frete_rs": 19574.52,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "22/12/2026 08:28:06",
-          "lat": -29.9833504,
-          "lon": -51.1866784
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "RSL045131-2",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "POA",
-        "dest_city": "PORTO ALEGRE/RS",
-        "placa": "UMG2D54",
-        "motorista": "DANIEL DE LIMA EUFRAZIO",
-        "peso_real_kg": 168.0,
-        "frete_rs": 254.77,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.05 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
-          "data_hora_posicao": "22/12/2026 08:28:06",
-          "lat": -29.9833504,
-          "lon": -51.1866784
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      }
-    ],
-    "por_origem": {
-      "Rio do Sul": {
-        "peso_kg": 12319.79,
-        "frete_rs": 19829.29,
-        "qtde": 2
       }
     }
   },
@@ -499,9 +448,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "22/12/2026 08:28:05",
-          "lat": -27.8238208,
-          "lon": -50.3628
+          "data_hora_posicao": "22/12/2026 08:44:05",
+          "lat": -27.8238464,
+          "lon": -50.3627776
         },
         "distancia_km": null,
         "proximo": false
@@ -519,9 +468,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "22/12/2026 08:28:05",
-          "lat": -27.8238208,
-          "lon": -50.3628
+          "data_hora_posicao": "22/12/2026 08:44:05",
+          "lat": -27.8238464,
+          "lon": -50.3627776
         },
         "distancia_km": null,
         "proximo": false
@@ -539,9 +488,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "22/12/2026 08:28:05",
-          "lat": -27.8238208,
-          "lon": -50.3628
+          "data_hora_posicao": "22/12/2026 08:44:05",
+          "lat": -27.8238464,
+          "lon": -50.3627776
         },
         "distancia_km": null,
         "proximo": false
@@ -570,9 +519,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "22/12/2026 08:28:05",
-          "lat": -27.8238208,
-          "lon": -50.3628
+          "data_hora_posicao": "22/12/2026 08:44:05",
+          "lat": -27.8238464,
+          "lon": -50.3627776
         },
         "distancia_km": null,
         "proximo": false
@@ -586,5 +535,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-22T08:32:36"
+  "_gerado_em": "2026-12-22T08:47:33"
 }
