@@ -14,7 +14,7 @@
         "grupo_origem": "ARR",
         "posicao_raster": {
           "referencia": "0.02 km de EXPRESSO LEOMAR - TUBARÃO/SC (TUB) - TUBARAO/SC",
-          "data_hora_posicao": "22/12/2026 13:12:49",
+          "data_hora_posicao": "22/12/2026 13:29:11",
           "lat": -28.4686241,
           "lon": -49.0188833
         },
@@ -33,12 +33,32 @@
         "frete_rs": 741.96,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.05 km de R B RECAPAGENS - BLUMENAU/SC",
-          "data_hora_posicao": "22/12/2026 13:14:10",
-          "lat": -26.857024,
-          "lon": -49.086032
+          "referencia": "0.94 km de POSTO RUSSI INDAIAL - INDAIAL/SC",
+          "data_hora_posicao": "22/12/2026 13:28:10",
+          "lat": -26.871888,
+          "lon": -49.1949728
         },
-        "distancia_km": 36.4,
+        "distancia_km": 47.0,
+        "proximo": false
+      },
+      {
+        "manif": "TUB000440-5",
+        "origin_unit": "TUB",
+        "origin_city": "TUBARAO/SC",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "RDW1H87",
+        "motorista": "FELIPE DA SILVA",
+        "peso_real_kg": 3351.56,
+        "frete_rs": 5212.98,
+        "grupo_origem": "TUB",
+        "posicao_raster": {
+          "referencia": "0.02 km de EXPRESSO LEOMAR - TUBARÃO/SC (TUB) - TUBARAO/SC",
+          "data_hora_posicao": "22/12/2026 13:29:11",
+          "lat": -28.4686241,
+          "lon": -49.0188833
+        },
+        "distancia_km": 178.2,
         "proximo": false
       }
     ],
@@ -51,6 +71,11 @@
       "Curitiba": {
         "peso_kg": 676.84,
         "frete_rs": 741.96,
+        "qtde": 1
+      },
+      "TUB": {
+        "peso_kg": 3351.56,
+        "frete_rs": 5212.98,
         "qtde": 1
       }
     }
@@ -70,7 +95,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "22/12/2026 13:12:44",
+          "data_hora_posicao": "22/12/2026 13:28:44",
           "lat": -26.8876448,
           "lon": -48.7206848
         },
@@ -120,12 +145,12 @@
         "frete_rs": 13090.09,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.05 km de R B RECAPAGENS - BLUMENAU/SC",
-          "data_hora_posicao": "22/12/2026 13:14:10",
-          "lat": -26.857024,
-          "lon": -49.086032
+          "referencia": "0.94 km de POSTO RUSSI INDAIAL - INDAIAL/SC",
+          "data_hora_posicao": "22/12/2026 13:28:10",
+          "lat": -26.871888,
+          "lon": -49.1949728
         },
-        "distancia_km": 68.0,
+        "distancia_km": 58.4,
         "proximo": false
       }
     ],
@@ -151,10 +176,10 @@
         "frete_rs": 3257.16,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.59 km de POSTO SAFRA - MAXSUL - CHAPECO/SC",
-          "data_hora_posicao": "22/12/2026 12:30:16",
-          "lat": -27.1196266666667,
-          "lon": -52.6194666666667
+          "referencia": "0.95 km de COOPERATIVA CENTRAL AURORA ALIMENTOS - FRIGORIFICO AURORA CHAPECO 02 - CHAPECO/SC",
+          "data_hora_posicao": "22/12/2026 13:27:15",
+          "lat": -27.1138666666667,
+          "lon": -52.6295466666667
         },
         "distancia_km": null,
         "proximo": false
@@ -182,12 +207,12 @@
         "frete_rs": 11633.5,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.39 km de LATICÍNIOS TIROLEZ LTDA - SAO PAULO/SP",
-          "data_hora_posicao": "22/12/2026 13:14:12",
-          "lat": -23.5226848,
-          "lon": -46.7472448
+          "referencia": "0.19 km de PONTE FREGUESIA DO Ó - SAO PAULO/SP",
+          "data_hora_posicao": "22/12/2026 13:28:12",
+          "lat": -23.5099008,
+          "lon": -46.6880576
         },
-        "distancia_km": 29.6,
+        "distancia_km": 23.4,
         "proximo": true
       },
       {
@@ -202,12 +227,12 @@
         "frete_rs": 406.46,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.39 km de LATICÍNIOS TIROLEZ LTDA - SAO PAULO/SP",
-          "data_hora_posicao": "22/12/2026 13:14:12",
-          "lat": -23.5226848,
-          "lon": -46.7472448
+          "referencia": "0.19 km de PONTE FREGUESIA DO Ó - SAO PAULO/SP",
+          "data_hora_posicao": "22/12/2026 13:28:12",
+          "lat": -23.5099008,
+          "lon": -46.6880576
         },
-        "distancia_km": 29.6,
+        "distancia_km": 23.4,
         "proximo": true
       },
       {
@@ -222,12 +247,12 @@
         "frete_rs": 16208.34,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.27 km de POSTO RUSSI - LONTRAS/SC",
-          "data_hora_posicao": "22/12/2026 13:13:15",
-          "lat": -27.1379904,
-          "lon": -49.5445504
+          "referencia": "3.03 km de POSTO PILÃO - IBIRAMA - IBIRAMA/SC",
+          "data_hora_posicao": "22/12/2026 13:27:55",
+          "lat": -27.0997152,
+          "lon": -49.460992
         },
-        "distancia_km": 512.1,
+        "distancia_km": 503.7,
         "proximo": false
       },
       {
@@ -242,12 +267,12 @@
         "frete_rs": 9459.77,
         "grupo_origem": "Timbó",
         "posicao_raster": {
-          "referencia": "0.39 km de LATICÍNIOS TIROLEZ LTDA - SAO PAULO/SP",
-          "data_hora_posicao": "22/12/2026 13:14:12",
-          "lat": -23.5226848,
-          "lon": -46.7472448
+          "referencia": "0.19 km de PONTE FREGUESIA DO Ó - SAO PAULO/SP",
+          "data_hora_posicao": "22/12/2026 13:28:12",
+          "lat": -23.5099008,
+          "lon": -46.6880576
         },
-        "distancia_km": 29.6,
+        "distancia_km": 23.4,
         "proximo": true
       }
     ],
@@ -278,10 +303,10 @@
         "frete_rs": 1430.72,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.04 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "22/12/2026 13:14:09",
-          "lat": -29.146688,
-          "lon": -51.1648064
+          "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "22/12/2026 13:28:05",
+          "lat": -29.1463904,
+          "lon": -51.1649056
         },
         "distancia_km": null,
         "proximo": false
@@ -298,10 +323,10 @@
         "frete_rs": 3544.43,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.04 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "22/12/2026 13:14:09",
-          "lat": -29.146688,
-          "lon": -51.1648064
+          "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "22/12/2026 13:28:05",
+          "lat": -29.1463904,
+          "lon": -51.1649056
         },
         "distancia_km": null,
         "proximo": false
@@ -318,10 +343,10 @@
         "frete_rs": 1288.84,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.04 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "22/12/2026 13:14:09",
-          "lat": -29.146688,
-          "lon": -51.1648064
+          "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "22/12/2026 13:28:05",
+          "lat": -29.1463904,
+          "lon": -51.1649056
         },
         "distancia_km": null,
         "proximo": false
@@ -335,5 +360,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-22T13:17:33"
+  "_gerado_em": "2026-12-22T13:32:27"
 }
