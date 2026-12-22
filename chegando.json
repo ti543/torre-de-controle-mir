@@ -13,12 +13,12 @@
         "frete_rs": 330.92,
         "grupo_origem": "ARR",
         "posicao_raster": {
-          "referencia": "3.49 km de MULTI EXPRESS - ICARA/SC",
-          "data_hora_posicao": "22/12/2026 10:59:05",
-          "lat": -28.7512686,
-          "lon": -49.3326838
+          "referencia": "0.2 km de CHROMO IND. E COM. DE EMBALAGENS PLASTICAS LTDA - ICARA/SC",
+          "data_hora_posicao": "22/12/2026 11:14:55",
+          "lat": -28.6900736,
+          "lon": -49.3155951
         },
-        "distancia_km": 215.8,
+        "distancia_km": 208.8,
         "proximo": false
       },
       {
@@ -33,12 +33,12 @@
         "frete_rs": 741.96,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.23 km de POLÍCIA RODOVIÁRIA FEDERAL - GUARATUBA - GUARATUBA/PR",
-          "data_hora_posicao": "22/12/2026 10:58:57",
-          "lat": -25.8527584,
-          "lon": -48.9749984
+          "referencia": "0.72 km de RESTAURANTE DO GAÚCHO - GUARATUBA/PR",
+          "data_hora_posicao": "22/12/2026 11:14:10",
+          "lat": -25.945256,
+          "lon": -48.9075648
         },
-        "distancia_km": 117.8,
+        "distancia_km": 106.4,
         "proximo": false
       }
     ],
@@ -52,57 +52,6 @@
         "peso_kg": 676.84,
         "frete_rs": 741.96,
         "qtde": 1
-      }
-    }
-  },
-  "RSL": {
-    "veiculos": [
-      {
-        "manif": "GRU076226-1",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "RXT0A19",
-        "motorista": "VINICIO EWALD",
-        "peso_real_kg": 11968.14,
-        "frete_rs": 10323.38,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "22/12/2026 10:58:51",
-          "lat": -27.2060366666667,
-          "lon": -49.649355
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "GRU076232-6",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "SXM8A25",
-        "motorista": "CLAUDIOMIRO CORREA",
-        "peso_real_kg": 7789.0,
-        "frete_rs": 13090.09,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.23 km de POLÍCIA RODOVIÁRIA FEDERAL - GUARATUBA - GUARATUBA/PR",
-          "data_hora_posicao": "22/12/2026 10:58:57",
-          "lat": -25.8527584,
-          "lon": -48.9749984
-        },
-        "distancia_km": 164.8,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Guarulhos": {
-        "peso_kg": 19757.14,
-        "frete_rs": 23413.47,
-        "qtde": 2
       }
     }
   },
@@ -121,7 +70,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "22/12/2026 10:58:44",
+          "data_hora_posicao": "22/12/2026 11:14:44",
           "lat": -26.8876448,
           "lon": -48.7206848
         },
@@ -157,6 +106,37 @@
       }
     }
   },
+  "RSL": {
+    "veiculos": [
+      {
+        "manif": "GRU076232-6",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "SXM8A25",
+        "motorista": "CLAUDIOMIRO CORREA",
+        "peso_real_kg": 7789.0,
+        "frete_rs": 13090.09,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "0.72 km de RESTAURANTE DO GAÚCHO - GUARATUBA/PR",
+          "data_hora_posicao": "22/12/2026 11:14:10",
+          "lat": -25.945256,
+          "lon": -48.9075648
+        },
+        "distancia_km": 158.4,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Guarulhos": {
+        "peso_kg": 7789.0,
+        "frete_rs": 13090.09,
+        "qtde": 1
+      }
+    }
+  },
   "GRU": {
     "veiculos": [
       {
@@ -172,7 +152,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.01 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "22/12/2026 10:58:44",
+          "data_hora_posicao": "22/12/2026 11:14:44",
           "lat": -23.470688,
           "lon": -46.4622368
         },
@@ -192,7 +172,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.01 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "22/12/2026 10:58:44",
+          "data_hora_posicao": "22/12/2026 11:14:44",
           "lat": -23.470688,
           "lon": -46.4622368
         },
@@ -211,12 +191,12 @@
         "frete_rs": 11633.5,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.91 km de M. MOHRING COMERCIO E SERVICOS LTDA - ME - MIRACATU/SP",
-          "data_hora_posicao": "22/12/2026 10:58:12",
-          "lat": -24.3206304,
-          "lon": -47.5339808
+          "referencia": "3.06 km de MECÂNICA DO LUCIANO - MIRACATU/SP",
+          "data_hora_posicao": "22/12/2026 11:14:41",
+          "lat": -24.2305568,
+          "lon": -47.360624
         },
-        "distancia_km": 144.2,
+        "distancia_km": 124.5,
         "proximo": false
       },
       {
@@ -231,12 +211,12 @@
         "frete_rs": 406.46,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.91 km de M. MOHRING COMERCIO E SERVICOS LTDA - ME - MIRACATU/SP",
-          "data_hora_posicao": "22/12/2026 10:58:12",
-          "lat": -24.3206304,
-          "lon": -47.5339808
+          "referencia": "3.06 km de MECÂNICA DO LUCIANO - MIRACATU/SP",
+          "data_hora_posicao": "22/12/2026 11:14:41",
+          "lat": -24.2305568,
+          "lon": -47.360624
         },
-        "distancia_km": 144.2,
+        "distancia_km": 124.5,
         "proximo": false
       },
       {
@@ -251,12 +231,12 @@
         "frete_rs": 9459.77,
         "grupo_origem": "Timbó",
         "posicao_raster": {
-          "referencia": "0.91 km de M. MOHRING COMERCIO E SERVICOS LTDA - ME - MIRACATU/SP",
-          "data_hora_posicao": "22/12/2026 10:58:12",
-          "lat": -24.3206304,
-          "lon": -47.5339808
+          "referencia": "3.06 km de MECÂNICA DO LUCIANO - MIRACATU/SP",
+          "data_hora_posicao": "22/12/2026 11:14:41",
+          "lat": -24.2305568,
+          "lon": -47.360624
         },
-        "distancia_km": 144.2,
+        "distancia_km": 124.5,
         "proximo": false
       }
     ],
@@ -292,10 +272,10 @@
         "frete_rs": 3269.82,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "3.49 km de MULTI EXPRESS - ICARA/SC",
-          "data_hora_posicao": "22/12/2026 10:59:05",
-          "lat": -28.7512686,
-          "lon": -49.3326838
+          "referencia": "0.2 km de CHROMO IND. E COM. DE EMBALAGENS PLASTICAS LTDA - ICARA/SC",
+          "data_hora_posicao": "22/12/2026 11:14:55",
+          "lat": -28.6900736,
+          "lon": -49.3155951
         },
         "distancia_km": null,
         "proximo": false
@@ -323,12 +303,12 @@
         "frete_rs": 2627.81,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "2 km de PRF - TIJUCAS DO SUL/PR",
-          "data_hora_posicao": "22/12/2026 10:58:38",
-          "lat": -25.8482533333333,
-          "lon": -48.996755
+          "referencia": "2.64 km de POSTO BOGO 02 - TIJUCAS DO SUL/PR",
+          "data_hora_posicao": "22/12/2026 11:14:02",
+          "lat": -25.80232,
+          "lon": -49.1343766666667
         },
-        "distancia_km": 46.5,
+        "distancia_km": 34.5,
         "proximo": false
       },
       {
@@ -343,12 +323,12 @@
         "frete_rs": 4727.1,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "2 km de PRF - TIJUCAS DO SUL/PR",
-          "data_hora_posicao": "22/12/2026 10:58:38",
-          "lat": -25.8482533333333,
-          "lon": -48.996755
+          "referencia": "2.64 km de POSTO BOGO 02 - TIJUCAS DO SUL/PR",
+          "data_hora_posicao": "22/12/2026 11:14:02",
+          "lat": -25.80232,
+          "lon": -49.1343766666667
         },
-        "distancia_km": 46.5,
+        "distancia_km": 34.5,
         "proximo": false
       },
       {
@@ -363,12 +343,12 @@
         "frete_rs": 283.29,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "2 km de PRF - TIJUCAS DO SUL/PR",
-          "data_hora_posicao": "22/12/2026 10:58:38",
-          "lat": -25.8482533333333,
-          "lon": -48.996755
+          "referencia": "2.64 km de POSTO BOGO 02 - TIJUCAS DO SUL/PR",
+          "data_hora_posicao": "22/12/2026 11:14:02",
+          "lat": -25.80232,
+          "lon": -49.1343766666667
         },
-        "distancia_km": 46.5,
+        "distancia_km": 34.5,
         "proximo": false
       }
     ],
@@ -399,10 +379,10 @@
         "frete_rs": 3257.16,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.43 km de CHAPECÓ LOGÍSTICA E CARGAS LTDA - MATRIZ - CHAPECO/SC",
-          "data_hora_posicao": "22/12/2026 10:58:01",
-          "lat": -27.0413333333333,
-          "lon": -52.63568
+          "referencia": "0.16 km de LF CAMINHÕES/ MAN - CHAPECO/SC",
+          "data_hora_posicao": "22/12/2026 11:03:24",
+          "lat": -27.0373333333333,
+          "lon": -52.63488
         },
         "distancia_km": null,
         "proximo": false
@@ -430,10 +410,10 @@
         "frete_rs": 1430.72,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.06 km de EXPRESSO LEOMAR - VACARIA/RS - VACARIA/RS",
-          "data_hora_posicao": "22/12/2026 10:58:05",
-          "lat": -28.525616,
-          "lon": -50.9488576
+          "referencia": "0.38 km de RESTAURANTE KAPELLI - VACARIA/RS",
+          "data_hora_posicao": "22/12/2026 11:14:05",
+          "lat": -28.5387872,
+          "lon": -50.96944
         },
         "distancia_km": null,
         "proximo": false
@@ -450,10 +430,10 @@
         "frete_rs": 3544.43,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.06 km de EXPRESSO LEOMAR - VACARIA/RS - VACARIA/RS",
-          "data_hora_posicao": "22/12/2026 10:58:05",
-          "lat": -28.525616,
-          "lon": -50.9488576
+          "referencia": "0.38 km de RESTAURANTE KAPELLI - VACARIA/RS",
+          "data_hora_posicao": "22/12/2026 11:14:05",
+          "lat": -28.5387872,
+          "lon": -50.96944
         },
         "distancia_km": null,
         "proximo": false
@@ -470,10 +450,10 @@
         "frete_rs": 1288.84,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.06 km de EXPRESSO LEOMAR - VACARIA/RS - VACARIA/RS",
-          "data_hora_posicao": "22/12/2026 10:58:05",
-          "lat": -28.525616,
-          "lon": -50.9488576
+          "referencia": "0.38 km de RESTAURANTE KAPELLI - VACARIA/RS",
+          "data_hora_posicao": "22/12/2026 11:14:05",
+          "lat": -28.5387872,
+          "lon": -50.96944
         },
         "distancia_km": null,
         "proximo": false
@@ -487,5 +467,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-22T11:02:31"
+  "_gerado_em": "2026-12-22T11:18:39"
 }
