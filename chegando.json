@@ -13,12 +13,12 @@
         "frete_rs": 330.92,
         "grupo_origem": "ARR",
         "posicao_raster": {
-          "referencia": "0.19 km de CONTRANS - ITAJAI/SC",
-          "data_hora_posicao": "22/12/2026 17:43:26",
-          "lat": -26.8925251,
-          "lon": -48.7200915
+          "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "22/12/2026 17:56:44",
+          "lat": -26.887601,
+          "lon": -48.7211355
         },
-        "distancia_km": 0.6,
+        "distancia_km": 0.0,
         "proximo": true
       },
       {
@@ -34,7 +34,7 @@
         "grupo_origem": "Curitiba",
         "posicao_raster": {
           "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "22/12/2026 17:42:10",
+          "data_hora_posicao": "22/12/2026 17:58:10",
           "lat": -27.2061152,
           "lon": -49.64952
         },
@@ -53,12 +53,12 @@
         "frete_rs": 5212.98,
         "grupo_origem": "TUB",
         "posicao_raster": {
-          "referencia": "0.19 km de CONTRANS - ITAJAI/SC",
-          "data_hora_posicao": "22/12/2026 17:43:26",
-          "lat": -26.8925251,
-          "lon": -48.7200915
+          "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "22/12/2026 17:56:44",
+          "lat": -26.887601,
+          "lon": -48.7211355
         },
-        "distancia_km": 0.6,
+        "distancia_km": 0.0,
         "proximo": true
       }
     ],
@@ -95,9 +95,9 @@
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
           "referencia": "0.08 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
-          "data_hora_posicao": "22/12/2026 17:44:05",
-          "lat": -29.1469792,
-          "lon": -51.1647136
+          "data_hora_posicao": "22/12/2026 17:58:05",
+          "lat": -29.1469856,
+          "lon": -51.16472
         },
         "distancia_km": 262.0,
         "proximo": false
@@ -114,12 +114,12 @@
         "frete_rs": 4532.12,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.25 km de FILIAL MIRIN - PORTO ALEGRE/RS",
-          "data_hora_posicao": "22/12/2026 17:44:06",
-          "lat": -29.9772896,
-          "lon": -51.1843296
+          "referencia": "0.87 km de AMAZON CD POA1 - NOVA SANTA RITA/RS",
+          "data_hora_posicao": "22/12/2026 17:58:54",
+          "lat": -29.877376,
+          "lon": -51.233424
         },
-        "distancia_km": 342.6,
+        "distancia_km": 334.9,
         "proximo": false
       },
       {
@@ -134,12 +134,12 @@
         "frete_rs": 1867.7,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "0.25 km de FILIAL MIRIN - PORTO ALEGRE/RS",
-          "data_hora_posicao": "22/12/2026 17:44:06",
-          "lat": -29.9772896,
-          "lon": -51.1843296
+          "referencia": "0.87 km de AMAZON CD POA1 - NOVA SANTA RITA/RS",
+          "data_hora_posicao": "22/12/2026 17:58:54",
+          "lat": -29.877376,
+          "lon": -51.233424
         },
-        "distancia_km": 342.6,
+        "distancia_km": 334.9,
         "proximo": false
       },
       {
@@ -190,10 +190,10 @@
         "frete_rs": 4660.14,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.44 km de AGRO VETERINARIA TIMBÓ - TIMBO/SC",
-          "data_hora_posicao": "22/12/2026 17:43:33",
-          "lat": -26.8646624,
-          "lon": -49.2573056
+          "referencia": "0.11 km de FILIAL MIRIN - TIMBO/SC",
+          "data_hora_posicao": "22/12/2026 17:58:44",
+          "lat": -26.8422464,
+          "lon": -49.2721184
         },
         "distancia_km": null,
         "proximo": false
@@ -204,6 +204,77 @@
         "peso_kg": 3221.74,
         "frete_rs": 4660.14,
         "qtde": 1
+      }
+    }
+  },
+  "GRU": {
+    "veiculos": [
+      {
+        "manif": "ITJ024516-0",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "TPV8F30",
+        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
+        "peso_real_kg": 8204.52,
+        "frete_rs": 9818.7,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "0.15 km de COMAVIX ARMAZÉNS GERAIS - ITAJAI/SC",
+          "data_hora_posicao": "22/12/2026 17:57:50",
+          "lat": -26.8664192,
+          "lon": -48.7299616
+        },
+        "distancia_km": 441.2,
+        "proximo": false
+      },
+      {
+        "manif": "ITJ024517-8",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "TPV8F30",
+        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
+        "peso_real_kg": 6510.32,
+        "frete_rs": 8286.17,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "0.15 km de COMAVIX ARMAZÉNS GERAIS - ITAJAI/SC",
+          "data_hora_posicao": "22/12/2026 17:57:50",
+          "lat": -26.8664192,
+          "lon": -48.7299616
+        },
+        "distancia_km": 441.2,
+        "proximo": false
+      },
+      {
+        "manif": "ITJ024518-6",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "TPV8F30",
+        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
+        "peso_real_kg": 1247.64,
+        "frete_rs": 2629.93,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "0.15 km de COMAVIX ARMAZÉNS GERAIS - ITAJAI/SC",
+          "data_hora_posicao": "22/12/2026 17:57:50",
+          "lat": -26.8664192,
+          "lon": -48.7299616
+        },
+        "distancia_km": 441.2,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Itajaí": {
+        "peso_kg": 15962.48,
+        "frete_rs": 20734.800000000003,
+        "qtde": 3
       }
     }
   },
@@ -221,10 +292,10 @@
         "frete_rs": 3257.16,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.5 km de PRE - POSTO 12 - IPORA DO OESTE/SC",
-          "data_hora_posicao": "22/12/2026 17:40:55",
-          "lat": -26.9756266666667,
-          "lon": -53.5311466666667
+          "referencia": "5.18 km de 1ªCIA/1ºPEL/1GP – 1° GRUPO - DESCANSO/SC",
+          "data_hora_posicao": "22/12/2026 17:55:24",
+          "lat": -26.8711466666667,
+          "lon": -53.4980266666667
         },
         "distancia_km": null,
         "proximo": false
@@ -238,5 +309,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-22T17:47:26"
+  "_gerado_em": "2026-12-22T18:02:26"
 }
