@@ -14,19 +14,39 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "21/12/2026 21:43:00",
+          "data_hora_posicao": "21/12/2026 21:57:00",
           "lat": -26.8874048,
           "lon": -48.7208864
         },
         "distancia_km": 0.0,
         "proximo": true
+      },
+      {
+        "manif": "GRU076229-6",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "SXQ8C23",
+        "motorista": "CLAUDIOMIRO TAVARES DA SILVA",
+        "peso_real_kg": 5654.86,
+        "frete_rs": 10919.57,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "0.01 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "21/12/2026 21:58:44",
+          "lat": -23.4705312,
+          "lon": -46.4621152
+        },
+        "distancia_km": 442.7,
+        "proximo": false
       }
     ],
     "por_origem": {
       "Guarulhos": {
-        "peso_kg": 5243.14,
-        "frete_rs": 4202.95,
-        "qtde": 1
+        "peso_kg": 10898.0,
+        "frete_rs": 15122.52,
+        "qtde": 2
       }
     }
   },
@@ -44,20 +64,40 @@
         "frete_rs": 10323.38,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.19 km de POSTO 41 - ITAPECERICA DA SERRA/SP",
-          "data_hora_posicao": "21/12/2026 21:42:27",
-          "lat": -23.7653133333333,
-          "lon": -46.907605
+          "referencia": "0.73 km de POSTO E RESTAURANTE DIONISIO 88 JUQUITIBA - JUQUITIBA/SP",
+          "data_hora_posicao": "21/12/2026 21:58:27",
+          "lat": -23.9161116666667,
+          "lon": -46.989425
         },
-        "distancia_km": 471.3,
+        "distancia_km": 452.8,
+        "proximo": false
+      },
+      {
+        "manif": "GRU076232-6",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "SXM8A25",
+        "motorista": "CLAUDIOMIRO CORREA",
+        "peso_real_kg": 7789.0,
+        "frete_rs": 13090.09,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "0 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "21/12/2026 21:58:10",
+          "lat": -23.47064,
+          "lon": -46.462112
+        },
+        "distancia_km": 524.5,
         "proximo": false
       }
     ],
     "por_origem": {
       "Guarulhos": {
-        "peso_kg": 11968.14,
-        "frete_rs": 10323.38,
-        "qtde": 1
+        "peso_kg": 19757.14,
+        "frete_rs": 23413.47,
+        "qtde": 2
       }
     }
   },
@@ -75,10 +115,10 @@
         "frete_rs": 2198.63,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.55 km de HNK BR LOGISTICA E DIST LTDA - GUARULHOS/SP",
-          "data_hora_posicao": "21/12/2026 21:42:54",
-          "lat": -23.485655,
-          "lon": -46.5294383333333
+          "referencia": "0.69 km de GVINAH INDÚSTRIA E COMERCIO DE ALIMENTOS E PANIFICAÇÃO LTDA (CD) - SAO PAULO/SP",
+          "data_hora_posicao": "21/12/2026 21:58:03",
+          "lat": -23.5181866666667,
+          "lon": -46.6371166666667
         },
         "distancia_km": null,
         "proximo": false
@@ -95,10 +135,10 @@
         "frete_rs": 595.78,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.55 km de HNK BR LOGISTICA E DIST LTDA - GUARULHOS/SP",
-          "data_hora_posicao": "21/12/2026 21:42:54",
-          "lat": -23.485655,
-          "lon": -46.5294383333333
+          "referencia": "0.69 km de GVINAH INDÚSTRIA E COMERCIO DE ALIMENTOS E PANIFICAÇÃO LTDA (CD) - SAO PAULO/SP",
+          "data_hora_posicao": "21/12/2026 21:58:03",
+          "lat": -23.5181866666667,
+          "lon": -46.6371166666667
         },
         "distancia_km": null,
         "proximo": false
@@ -109,6 +149,88 @@
         "peso_kg": 1974.2,
         "frete_rs": 2794.41,
         "qtde": 2
+      }
+    }
+  },
+  "TBO": {
+    "veiculos": [
+      {
+        "manif": "GRU076230-0",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "TBO",
+        "dest_city": "TIMBO/SC",
+        "placa": "SXQ8C23",
+        "motorista": "CLAUDIOMIRO TAVARES DA SILVA",
+        "peso_real_kg": 3221.74,
+        "frete_rs": 4660.14,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "0.01 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "21/12/2026 21:58:44",
+          "lat": -23.4705312,
+          "lon": -46.4621152
+        },
+        "distancia_km": null,
+        "proximo": false
+      },
+      {
+        "manif": "RSL045104-5",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "TBO",
+        "dest_city": "TIMBO/SC",
+        "placa": "RKW8B50",
+        "motorista": "RAFAEL LUIS LOPES",
+        "peso_real_kg": 10.74,
+        "frete_rs": 115.14,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Guarulhos": {
+        "peso_kg": 3221.74,
+        "frete_rs": 4660.14,
+        "qtde": 1
+      },
+      "Rio do Sul": {
+        "peso_kg": 10.74,
+        "frete_rs": 115.14,
+        "qtde": 1
+      }
+    }
+  },
+  "CTB": {
+    "veiculos": [
+      {
+        "manif": "GRU076231-8",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "CTB",
+        "dest_city": "CURITIBA/PR",
+        "placa": "SXM8A25",
+        "motorista": "CLAUDIOMIRO CORREA",
+        "peso_real_kg": 424.98,
+        "frete_rs": 951.59,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "0 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "21/12/2026 21:58:10",
+          "lat": -23.47064,
+          "lon": -46.462112
+        },
+        "distancia_km": 366.7,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Guarulhos": {
+        "peso_kg": 424.98,
+        "frete_rs": 951.59,
+        "qtde": 1
       }
     }
   },
@@ -126,12 +248,12 @@
         "frete_rs": 6905.27,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "1.58 km de RESTAURANTE COSTELÃO DO GAUCHO - GUARATUBA/PR",
-          "data_hora_posicao": "21/12/2026 21:40:44",
-          "lat": -25.8783264,
-          "lon": -48.9348224
+          "referencia": "0.87 km de POLÍCIA RODOVIÁRIA FEDERAL - GUARATUBA - GUARATUBA/PR",
+          "data_hora_posicao": "21/12/2026 21:50:44",
+          "lat": -25.8518784,
+          "lon": -48.9686304
         },
-        "distancia_km": 366.2,
+        "distancia_km": 366.4,
         "proximo": false
       },
       {
@@ -146,12 +268,12 @@
         "frete_rs": 14451.93,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "1.58 km de RESTAURANTE COSTELÃO DO GAUCHO - GUARATUBA/PR",
-          "data_hora_posicao": "21/12/2026 21:40:44",
-          "lat": -25.8783264,
-          "lon": -48.9348224
+          "referencia": "0.87 km de POLÍCIA RODOVIÁRIA FEDERAL - GUARATUBA - GUARATUBA/PR",
+          "data_hora_posicao": "21/12/2026 21:50:44",
+          "lat": -25.8518784,
+          "lon": -48.9686304
         },
-        "distancia_km": 366.2,
+        "distancia_km": 366.4,
         "proximo": false
       },
       {
@@ -167,7 +289,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.05 km de FILIAL MIRIN - TIMBO/SC",
-          "data_hora_posicao": "21/12/2026 21:42:11",
+          "data_hora_posicao": "21/12/2026 21:58:11",
           "lat": -26.8426832,
           "lon": -49.2732224
         },
@@ -187,7 +309,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.05 km de FILIAL MIRIN - TIMBO/SC",
-          "data_hora_posicao": "21/12/2026 21:42:11",
+          "data_hora_posicao": "21/12/2026 21:58:11",
           "lat": -26.8426832,
           "lon": -49.2732224
         },
@@ -207,7 +329,7 @@
         "grupo_origem": "Timbó",
         "posicao_raster": {
           "referencia": "0.05 km de FILIAL MIRIN - TIMBO/SC",
-          "data_hora_posicao": "21/12/2026 21:42:11",
+          "data_hora_posicao": "21/12/2026 21:58:11",
           "lat": -26.8426832,
           "lon": -49.2732224
         },
@@ -248,7 +370,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "21/12/2026 21:43:58",
+          "data_hora_posicao": "21/12/2026 21:55:58",
           "lat": -26.8874391,
           "lon": -48.7211055
         },
@@ -279,7 +401,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "21/12/2026 21:43:58",
+          "data_hora_posicao": "21/12/2026 21:55:58",
           "lat": -26.8874391,
           "lon": -48.7211055
         },
@@ -310,7 +432,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.01 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "21/12/2026 21:43:58",
+          "data_hora_posicao": "21/12/2026 21:55:58",
           "lat": -26.8874391,
           "lon": -48.7211055
         },
@@ -322,32 +444,6 @@
       "Itajaí": {
         "peso_kg": 175.17,
         "frete_rs": 669.31,
-        "qtde": 1
-      }
-    }
-  },
-  "TBO": {
-    "veiculos": [
-      {
-        "manif": "RSL045104-5",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "TBO",
-        "dest_city": "TIMBO/SC",
-        "placa": "RKW8B50",
-        "motorista": "RAFAEL LUIS LOPES",
-        "peso_real_kg": 10.74,
-        "frete_rs": 115.14,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Rio do Sul": {
-        "peso_kg": 10.74,
-        "frete_rs": 115.14,
         "qtde": 1
       }
     }
@@ -397,13 +493,13 @@
         "frete_rs": 19574.52,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.21 km de POSTO SIM PORTÃO - PORTAO/RS",
-          "data_hora_posicao": "21/12/2026 21:42:05",
-          "lat": -29.6922624,
-          "lon": -51.2316576
+          "referencia": "0.15 km de ROTOTECH - ROTOMOLDAGEM TÉCNICA LTDA - SAO LEOPOLDO/RS",
+          "data_hora_posicao": "21/12/2026 21:58:05",
+          "lat": -29.7821056,
+          "lon": -51.1600928
         },
-        "distancia_km": 32.7,
-        "proximo": false
+        "distancia_km": 22.5,
+        "proximo": true
       },
       {
         "manif": "RSL045131-2",
@@ -417,13 +513,13 @@
         "frete_rs": 254.77,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.21 km de POSTO SIM PORTÃO - PORTAO/RS",
-          "data_hora_posicao": "21/12/2026 21:42:05",
-          "lat": -29.6922624,
-          "lon": -51.2316576
+          "referencia": "0.15 km de ROTOTECH - ROTOMOLDAGEM TÉCNICA LTDA - SAO LEOPOLDO/RS",
+          "data_hora_posicao": "21/12/2026 21:58:05",
+          "lat": -29.7821056,
+          "lon": -51.1600928
         },
-        "distancia_km": 32.7,
-        "proximo": false
+        "distancia_km": 22.5,
+        "proximo": true
       }
     ],
     "por_origem": {
@@ -449,9 +545,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "21/12/2026 21:42:05",
-          "lat": -27.2060512,
-          "lon": -49.6492544
+          "data_hora_posicao": "21/12/2026 21:58:05",
+          "lat": -27.206064,
+          "lon": -49.6492384
         },
         "distancia_km": null,
         "proximo": false
@@ -469,9 +565,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "21/12/2026 21:42:05",
-          "lat": -27.2060512,
-          "lon": -49.6492544
+          "data_hora_posicao": "21/12/2026 21:58:05",
+          "lat": -27.206064,
+          "lon": -49.6492384
         },
         "distancia_km": null,
         "proximo": false
@@ -489,9 +585,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "21/12/2026 21:42:05",
-          "lat": -27.2060512,
-          "lon": -49.6492544
+          "data_hora_posicao": "21/12/2026 21:58:05",
+          "lat": -27.206064,
+          "lon": -49.6492384
         },
         "distancia_km": null,
         "proximo": false
@@ -520,9 +616,9 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "21/12/2026 21:42:05",
-          "lat": -27.2060512,
-          "lon": -49.6492544
+          "data_hora_posicao": "21/12/2026 21:58:05",
+          "lat": -27.206064,
+          "lon": -49.6492384
         },
         "distancia_km": null,
         "proximo": false
@@ -536,5 +632,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-21T21:47:31"
+  "_gerado_em": "2026-12-21T22:02:25"
 }
