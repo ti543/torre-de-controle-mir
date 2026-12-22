@@ -13,12 +13,12 @@
         "frete_rs": 330.92,
         "grupo_origem": "ARR",
         "posicao_raster": {
-          "referencia": "1.1 km de BIG HIPERMERCADO WALMART (LOJA 200) - BALNEARIO CAMBORIU/SC",
-          "data_hora_posicao": "22/12/2026 17:12:52",
-          "lat": -27.0030583,
-          "lon": -48.6329605
+          "referencia": "0.14 km de HUB ITAJAÍ - ITJ - ITAJAI/SC",
+          "data_hora_posicao": "22/12/2026 17:28:57",
+          "lat": -26.9243558,
+          "lon": -48.7069936
         },
-        "distancia_km": 15.5,
+        "distancia_km": 4.3,
         "proximo": true
       },
       {
@@ -34,7 +34,7 @@
         "grupo_origem": "Curitiba",
         "posicao_raster": {
           "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "22/12/2026 17:14:10",
+          "data_hora_posicao": "22/12/2026 17:28:10",
           "lat": -27.2061152,
           "lon": -49.64952
         },
@@ -53,12 +53,12 @@
         "frete_rs": 5212.98,
         "grupo_origem": "TUB",
         "posicao_raster": {
-          "referencia": "1.1 km de BIG HIPERMERCADO WALMART (LOJA 200) - BALNEARIO CAMBORIU/SC",
-          "data_hora_posicao": "22/12/2026 17:12:52",
-          "lat": -27.0030583,
-          "lon": -48.6329605
+          "referencia": "0.14 km de HUB ITAJAÍ - ITJ - ITAJAI/SC",
+          "data_hora_posicao": "22/12/2026 17:28:57",
+          "lat": -26.9243558,
+          "lon": -48.7069936
         },
-        "distancia_km": 15.5,
+        "distancia_km": 4.3,
         "proximo": true
       }
     ],
@@ -80,6 +80,102 @@
       }
     }
   },
+  "RSL": {
+    "veiculos": [
+      {
+        "manif": "CXS002281-1",
+        "origin_unit": "CXS",
+        "origin_city": "CAXIAS DO SUL/RS",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "RYD5B26",
+        "motorista": "CELIO PEREIRA",
+        "peso_real_kg": 87.65,
+        "frete_rs": 550.08,
+        "grupo_origem": "Caxias do Sul / Lages",
+        "posicao_raster": {
+          "referencia": "0.01 km de FILIAL MIRIN - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "22/12/2026 17:28:05",
+          "lat": -29.146352,
+          "lon": -51.164864
+        },
+        "distancia_km": 261.9,
+        "proximo": false
+      },
+      {
+        "manif": "POA016441-1",
+        "origin_unit": "POA",
+        "origin_city": "PORTO ALEGRE/RS",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "UMG2D54",
+        "motorista": "DANIEL DE LIMA EUFRAZIO",
+        "peso_real_kg": 3108.7,
+        "frete_rs": 4532.12,
+        "grupo_origem": "Porto Alegre",
+        "posicao_raster": {
+          "referencia": "0.02 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
+          "data_hora_posicao": "22/12/2026 17:29:05",
+          "lat": -29.9839168,
+          "lon": -51.186992
+        },
+        "distancia_km": 343.4,
+        "proximo": false
+      },
+      {
+        "manif": "POA016442-9",
+        "origin_unit": "POA",
+        "origin_city": "PORTO ALEGRE/RS",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "UMG2D54",
+        "motorista": "DANIEL DE LIMA EUFRAZIO",
+        "peso_real_kg": 1776.4,
+        "frete_rs": 1867.7,
+        "grupo_origem": "Porto Alegre",
+        "posicao_raster": {
+          "referencia": "0.02 km de MIRIN PORTO ALEGRE - PORTO ALEGRE/RS",
+          "data_hora_posicao": "22/12/2026 17:29:05",
+          "lat": -29.9839168,
+          "lon": -51.186992
+        },
+        "distancia_km": 343.4,
+        "proximo": false
+      },
+      {
+        "manif": "TBO016766-5",
+        "origin_unit": "TBO",
+        "origin_city": "TIMBO/SC",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "MBR6B68",
+        "motorista": "VALDINEI PINHEIRO",
+        "peso_real_kg": 497.08,
+        "frete_rs": 550.02,
+        "grupo_origem": "Timbó",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Caxias do Sul / Lages": {
+        "peso_kg": 87.65,
+        "frete_rs": 550.08,
+        "qtde": 1
+      },
+      "Porto Alegre": {
+        "peso_kg": 4885.1,
+        "frete_rs": 6399.82,
+        "qtde": 2
+      },
+      "Timbó": {
+        "peso_kg": 497.08,
+        "frete_rs": 550.02,
+        "qtde": 1
+      }
+    }
+  },
   "TBO": {
     "veiculos": [
       {
@@ -94,10 +190,10 @@
         "frete_rs": 4660.14,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.12 km de RACAPADORA RECAP - BLUMENAU/SC",
-          "data_hora_posicao": "22/12/2026 17:12:44",
-          "lat": -26.862624,
-          "lon": -49.0965184
+          "referencia": "0.89 km de BAULER & KRONAU IMPLEMENTOS RODOVIÁRIOS (QUINTA RODA) - BLUMENAU/SC",
+          "data_hora_posicao": "22/12/2026 17:28:44",
+          "lat": -26.8822912,
+          "lon": -49.1582912
         },
         "distancia_km": null,
         "proximo": false
@@ -142,31 +238,5 @@
       }
     }
   },
-  "RSL": {
-    "veiculos": [
-      {
-        "manif": "TBO016766-5",
-        "origin_unit": "TBO",
-        "origin_city": "TIMBO/SC",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "MBR6B68",
-        "motorista": "VALDINEI PINHEIRO",
-        "peso_real_kg": 497.08,
-        "frete_rs": 550.02,
-        "grupo_origem": "Timbó",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Timbó": {
-        "peso_kg": 497.08,
-        "frete_rs": 550.02,
-        "qtde": 1
-      }
-    }
-  },
-  "_gerado_em": "2026-12-22T17:17:25"
+  "_gerado_em": "2026-12-22T17:32:20"
 }
