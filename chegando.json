@@ -13,12 +13,12 @@
         "frete_rs": 330.92,
         "grupo_origem": "ARR",
         "posicao_raster": {
-          "referencia": "2.56 km de POSTO DOM SIMON - LAGUNA/SC",
-          "data_hora_posicao": "22/12/2026 14:30:55",
-          "lat": -28.3704005,
-          "lon": -48.7579845
+          "referencia": "1.91 km de POSTO MIRIM - IMBITUBA/SC",
+          "data_hora_posicao": "22/12/2026 14:44:20",
+          "lat": -28.2456595,
+          "lon": -48.6998983
         },
-        "distancia_km": 164.9,
+        "distancia_km": 151.0,
         "proximo": false
       },
       {
@@ -33,12 +33,12 @@
         "frete_rs": 741.96,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.04 km de POSTO AGRICOPEL (MIME 10) - APIUNA/SC",
-          "data_hora_posicao": "22/12/2026 14:30:10",
-          "lat": -27.0372,
-          "lon": -49.39248
+          "referencia": "0.44 km de RESTAURANTE PARADA BEIJA FLOR - APIUNA/SC",
+          "data_hora_posicao": "22/12/2026 14:44:10",
+          "lat": -27.0589696,
+          "lon": -49.3909024
         },
-        "distancia_km": 68.6,
+        "distancia_km": 69.1,
         "proximo": false
       },
       {
@@ -53,12 +53,12 @@
         "frete_rs": 5212.98,
         "grupo_origem": "TUB",
         "posicao_raster": {
-          "referencia": "2.56 km de POSTO DOM SIMON - LAGUNA/SC",
-          "data_hora_posicao": "22/12/2026 14:30:55",
-          "lat": -28.3704005,
-          "lon": -48.7579845
+          "referencia": "1.91 km de POSTO MIRIM - IMBITUBA/SC",
+          "data_hora_posicao": "22/12/2026 14:44:20",
+          "lat": -28.2456595,
+          "lon": -48.6998983
         },
-        "distancia_km": 164.9,
+        "distancia_km": 151.0,
         "proximo": false
       }
     ],
@@ -95,7 +95,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "22/12/2026 14:30:44",
+          "data_hora_posicao": "22/12/2026 14:44:44",
           "lat": -26.8876448,
           "lon": -48.7206848
         },
@@ -145,12 +145,12 @@
         "frete_rs": 13090.09,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.04 km de POSTO AGRICOPEL (MIME 10) - APIUNA/SC",
-          "data_hora_posicao": "22/12/2026 14:30:10",
-          "lat": -27.0372,
-          "lon": -49.39248
+          "referencia": "0.44 km de RESTAURANTE PARADA BEIJA FLOR - APIUNA/SC",
+          "data_hora_posicao": "22/12/2026 14:44:10",
+          "lat": -27.0589696,
+          "lon": -49.3909024
         },
-        "distancia_km": 31.6,
+        "distancia_km": 30.4,
         "proximo": false
       }
     ],
@@ -176,10 +176,10 @@
         "frete_rs": 3257.16,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.81 km de AUTO POSTO E RESTAURANTE FAZENDA - GUATAMBU/SC",
-          "data_hora_posicao": "22/12/2026 14:27:19",
-          "lat": -27.07744,
-          "lon": -52.7663466666667
+          "referencia": "0.74 km de POSTO DIAMANTE 10 - MAXSUL - PLANALTO ALEGRE/SC",
+          "data_hora_posicao": "22/12/2026 14:42:22",
+          "lat": -27.07304,
+          "lon": -52.85888
         },
         "distancia_km": null,
         "proximo": false
@@ -196,46 +196,6 @@
   "GRU": {
     "veiculos": [
       {
-        "manif": "RSL045135-5",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "RXW1A77",
-        "motorista": "FERNANDO DE OLIVEIRA",
-        "peso_real_kg": 4656.3,
-        "frete_rs": 11633.5,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.04 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "22/12/2026 14:30:12",
-          "lat": -23.4705088,
-          "lon": -46.4624832
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "RSL045137-1",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "RXW1A77",
-        "motorista": "FERNANDO DE OLIVEIRA",
-        "peso_real_kg": 39.02,
-        "frete_rs": 406.46,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.04 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "22/12/2026 14:30:12",
-          "lat": -23.4705088,
-          "lon": -46.4624832
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
         "manif": "RSL045160-6",
         "origin_unit": "RSL",
         "origin_city": "RIO DO SUL/SC",
@@ -248,46 +208,21 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.08 km de FILIAL MIRIN - TIMBO/SC",
-          "data_hora_posicao": "22/12/2026 14:29:15",
+          "data_hora_posicao": "22/12/2026 14:43:15",
           "lat": -26.8423808,
           "lon": -49.2724832
         },
         "distancia_km": 469.6,
         "proximo": false
-      },
-      {
-        "manif": "TBO016759-2",
-        "origin_unit": "TBO",
-        "origin_city": "TIMBO/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "RXW1A77",
-        "motorista": "FERNANDO DE OLIVEIRA",
-        "peso_real_kg": 9572.64,
-        "frete_rs": 9459.77,
-        "grupo_origem": "Timbó",
-        "posicao_raster": {
-          "referencia": "0.04 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "22/12/2026 14:30:12",
-          "lat": -23.4705088,
-          "lon": -46.4624832
-        },
-        "distancia_km": 0.0,
-        "proximo": true
       }
     ],
     "por_origem": {
       "Rio do Sul": {
-        "peso_kg": 10967.8,
-        "frete_rs": 28248.3,
-        "qtde": 3
-      },
-      "Timbó": {
-        "peso_kg": 9572.64,
-        "frete_rs": 9459.77,
+        "peso_kg": 6272.48,
+        "frete_rs": 16208.34,
         "qtde": 1
       }
     }
   },
-  "_gerado_em": "2026-12-22T14:34:30"
+  "_gerado_em": "2026-12-22T14:48:02"
 }
