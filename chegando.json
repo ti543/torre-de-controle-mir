@@ -1,4 +1,60 @@
 {
+  "ITJ": {
+    "veiculos": [
+      {
+        "manif": "CTB013848-7",
+        "origin_unit": "CTB",
+        "origin_city": "CURITIBA/PR",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "SXM8A25",
+        "motorista": "CLAUDIOMIRO CORREA",
+        "peso_real_kg": 676.84,
+        "frete_rs": 741.96,
+        "grupo_origem": "Curitiba",
+        "posicao_raster": {
+          "referencia": "0.18 km de A.J. FUCHS TRANSPORTES LTDA (MATRIZ) - JF TRANSPORTES - CURITIBA/PR",
+          "data_hora_posicao": "22/12/2026 09:00:18",
+          "lat": -25.5266272,
+          "lon": -49.2973952
+        },
+        "distancia_km": 161.9,
+        "proximo": false
+      },
+      {
+        "manif": "GRU076229-6",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "SXQ8C23",
+        "motorista": "CLAUDIOMIRO TAVARES DA SILVA",
+        "peso_real_kg": 5654.86,
+        "frete_rs": 10919.57,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "0.37 km de POSTO PARADA FERRETTI - BARRA VELHA/SC",
+          "data_hora_posicao": "22/12/2026 09:00:44",
+          "lat": -26.6853536,
+          "lon": -48.6949728
+        },
+        "distancia_km": 22.6,
+        "proximo": true
+      }
+    ],
+    "por_origem": {
+      "Curitiba": {
+        "peso_kg": 676.84,
+        "frete_rs": 741.96,
+        "qtde": 1
+      },
+      "Guarulhos": {
+        "peso_kg": 5654.86,
+        "frete_rs": 10919.57,
+        "qtde": 1
+      }
+    }
+  },
   "RSL": {
     "veiculos": [
       {
@@ -13,12 +69,12 @@
         "frete_rs": 10323.38,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "8.99 km de 2ªCIA/1ºPEL/1ºGP - 1º GRUPO - MASSARANDUBA/SC",
-          "data_hora_posicao": "22/12/2026 08:43:14",
-          "lat": -26.6850316666667,
-          "lon": -49.0413316666667
+          "referencia": "0.64 km de LOJAS MARISA S/A - BLUMENAU/SC",
+          "data_hora_posicao": "22/12/2026 08:59:14",
+          "lat": -26.8024433333333,
+          "lon": -49.0892183333333
         },
-        "distancia_km": 83.6,
+        "distancia_km": 71.4,
         "proximo": false
       },
       {
@@ -33,12 +89,12 @@
         "frete_rs": 13090.09,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.03 km de FILIAL MIRIN - CURITIBA/PR",
-          "data_hora_posicao": "22/12/2026 08:44:10",
-          "lat": -25.5277024,
-          "lon": -49.2955104
+          "referencia": "0.18 km de A.J. FUCHS TRANSPORTES LTDA (MATRIZ) - JF TRANSPORTES - CURITIBA/PR",
+          "data_hora_posicao": "22/12/2026 09:00:18",
+          "lat": -25.5266272,
+          "lon": -49.2973952
         },
-        "distancia_km": 189.9,
+        "distancia_km": 190.0,
         "proximo": false
       }
     ],
@@ -47,37 +103,6 @@
         "peso_kg": 19757.14,
         "frete_rs": 23413.47,
         "qtde": 2
-      }
-    }
-  },
-  "ITJ": {
-    "veiculos": [
-      {
-        "manif": "GRU076229-6",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "SXQ8C23",
-        "motorista": "CLAUDIOMIRO TAVARES DA SILVA",
-        "peso_real_kg": 5654.86,
-        "frete_rs": 10919.57,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.65 km de HYOSUNG INDÚSTRIA E COMÉRCIO DE FIBRAS LTDA - ARAQUARI/SC",
-          "data_hora_posicao": "22/12/2026 08:42:44",
-          "lat": -26.5062944,
-          "lon": -48.7261344
-        },
-        "distancia_km": 42.4,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Guarulhos": {
-        "peso_kg": 5654.86,
-        "frete_rs": 10919.57,
-        "qtde": 1
       }
     }
   },
@@ -95,10 +120,10 @@
         "frete_rs": 4660.14,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.65 km de HYOSUNG INDÚSTRIA E COMÉRCIO DE FIBRAS LTDA - ARAQUARI/SC",
-          "data_hora_posicao": "22/12/2026 08:42:44",
-          "lat": -26.5062944,
-          "lon": -48.7261344
+          "referencia": "0.37 km de POSTO PARADA FERRETTI - BARRA VELHA/SC",
+          "data_hora_posicao": "22/12/2026 09:00:44",
+          "lat": -26.6853536,
+          "lon": -48.6949728
         },
         "distancia_km": null,
         "proximo": false
@@ -126,12 +151,12 @@
         "frete_rs": 6905.27,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.66 km de BASE DA POLICIA MILITAR - OSASCO/SP",
-          "data_hora_posicao": "22/12/2026 08:44:03",
-          "lat": -23.5813088,
-          "lon": -46.8083008
+          "referencia": "0.47 km de INDUSTRIAS ANHEMBI (FABRICA) - OSASCO/SP",
+          "data_hora_posicao": "22/12/2026 09:00:44",
+          "lat": -23.5196928,
+          "lon": -46.7832384
         },
-        "distancia_km": 37.4,
+        "distancia_km": 33.2,
         "proximo": false
       },
       {
@@ -146,12 +171,12 @@
         "frete_rs": 14451.93,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.66 km de BASE DA POLICIA MILITAR - OSASCO/SP",
-          "data_hora_posicao": "22/12/2026 08:44:03",
-          "lat": -23.5813088,
-          "lon": -46.8083008
+          "referencia": "0.47 km de INDUSTRIAS ANHEMBI (FABRICA) - OSASCO/SP",
+          "data_hora_posicao": "22/12/2026 09:00:44",
+          "lat": -23.5196928,
+          "lon": -46.7832384
         },
-        "distancia_km": 37.4,
+        "distancia_km": 33.2,
         "proximo": false
       },
       {
@@ -166,12 +191,12 @@
         "frete_rs": 11633.5,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.71 km de PRF - UOP BARRA DO TURVO - BARRA DO TURVO/SP",
-          "data_hora_posicao": "22/12/2026 08:44:12",
-          "lat": -24.9261856,
-          "lon": -48.2668256
+          "referencia": "0.89 km de LANCHONETE KM 513 - CAJATI/SP",
+          "data_hora_posicao": "22/12/2026 08:54:49",
+          "lat": -24.8489472,
+          "lon": -48.21184
         },
-        "distancia_km": 244.3,
+        "distancia_km": 234.5,
         "proximo": false
       },
       {
@@ -186,12 +211,12 @@
         "frete_rs": 406.46,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.71 km de PRF - UOP BARRA DO TURVO - BARRA DO TURVO/SP",
-          "data_hora_posicao": "22/12/2026 08:44:12",
-          "lat": -24.9261856,
-          "lon": -48.2668256
+          "referencia": "0.89 km de LANCHONETE KM 513 - CAJATI/SP",
+          "data_hora_posicao": "22/12/2026 08:54:49",
+          "lat": -24.8489472,
+          "lon": -48.21184
         },
-        "distancia_km": 244.3,
+        "distancia_km": 234.5,
         "proximo": false
       },
       {
@@ -206,12 +231,12 @@
         "frete_rs": 9459.77,
         "grupo_origem": "Timbó",
         "posicao_raster": {
-          "referencia": "0.71 km de PRF - UOP BARRA DO TURVO - BARRA DO TURVO/SP",
-          "data_hora_posicao": "22/12/2026 08:44:12",
-          "lat": -24.9261856,
-          "lon": -48.2668256
+          "referencia": "0.89 km de LANCHONETE KM 513 - CAJATI/SP",
+          "data_hora_posicao": "22/12/2026 08:54:49",
+          "lat": -24.8489472,
+          "lon": -48.21184
         },
-        "distancia_km": 244.3,
+        "distancia_km": 234.5,
         "proximo": false
       }
     ],
@@ -247,10 +272,10 @@
         "frete_rs": 269.68,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.63 km de POSTO A. NUNES 03 - TUBARAO/SC",
-          "data_hora_posicao": "22/12/2026 08:43:46",
-          "lat": -28.4835508,
-          "lon": -49.0356106
+          "referencia": "1.35 km de POSTO SANGÃO (LANCHONETE ROCHA) - SANGAO/SC",
+          "data_hora_posicao": "22/12/2026 08:59:46",
+          "lat": -28.6469798,
+          "lon": -49.1032091
         },
         "distancia_km": null,
         "proximo": false
@@ -278,10 +303,10 @@
         "frete_rs": 3269.82,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.63 km de POSTO A. NUNES 03 - TUBARAO/SC",
-          "data_hora_posicao": "22/12/2026 08:43:46",
-          "lat": -28.4835508,
-          "lon": -49.0356106
+          "referencia": "1.35 km de POSTO SANGÃO (LANCHONETE ROCHA) - SANGAO/SC",
+          "data_hora_posicao": "22/12/2026 08:59:46",
+          "lat": -28.6469798,
+          "lon": -49.1032091
         },
         "distancia_km": null,
         "proximo": false
@@ -309,10 +334,10 @@
         "frete_rs": 669.31,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.63 km de POSTO A. NUNES 03 - TUBARAO/SC",
-          "data_hora_posicao": "22/12/2026 08:43:46",
-          "lat": -28.4835508,
-          "lon": -49.0356106
+          "referencia": "1.35 km de POSTO SANGÃO (LANCHONETE ROCHA) - SANGAO/SC",
+          "data_hora_posicao": "22/12/2026 08:59:46",
+          "lat": -28.6469798,
+          "lon": -49.1032091
         },
         "distancia_km": null,
         "proximo": false
@@ -340,12 +365,12 @@
         "frete_rs": 2627.81,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "22/12/2026 08:43:55",
-          "lat": -26.8876283333333,
-          "lon": -48.72067
+          "referencia": "1.17 km de CRISTIANO FERRO VELHO E AUTO PEÇAS - PENHA/SC",
+          "data_hora_posicao": "22/12/2026 08:59:47",
+          "lat": -26.83012,
+          "lon": -48.6927983333333
         },
-        "distancia_km": 161.7,
+        "distancia_km": 156.8,
         "proximo": false
       },
       {
@@ -360,12 +385,12 @@
         "frete_rs": 4727.1,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "22/12/2026 08:43:55",
-          "lat": -26.8876283333333,
-          "lon": -48.72067
+          "referencia": "1.17 km de CRISTIANO FERRO VELHO E AUTO PEÇAS - PENHA/SC",
+          "data_hora_posicao": "22/12/2026 08:59:47",
+          "lat": -26.83012,
+          "lon": -48.6927983333333
         },
-        "distancia_km": 161.7,
+        "distancia_km": 156.8,
         "proximo": false
       },
       {
@@ -380,12 +405,12 @@
         "frete_rs": 283.29,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "22/12/2026 08:43:55",
-          "lat": -26.8876283333333,
-          "lon": -48.72067
+          "referencia": "1.17 km de CRISTIANO FERRO VELHO E AUTO PEÇAS - PENHA/SC",
+          "data_hora_posicao": "22/12/2026 08:59:47",
+          "lat": -26.83012,
+          "lon": -48.6927983333333
         },
-        "distancia_km": 161.7,
+        "distancia_km": 156.8,
         "proximo": false
       }
     ],
@@ -416,10 +441,10 @@
         "frete_rs": 3257.16,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.16 km de LF CAMINHÕES/ MAN - CHAPECO/SC",
-          "data_hora_posicao": "22/12/2026 08:42:55",
-          "lat": -27.0374133333333,
-          "lon": -52.6349866666667
+          "referencia": "0.17 km de TRANSPORTES FRAMENTO LTDA - CHAPECO/SC",
+          "data_hora_posicao": "22/12/2026 08:57:55",
+          "lat": -27.0900533333333,
+          "lon": -52.64816
         },
         "distancia_km": null,
         "proximo": false
@@ -447,10 +472,10 @@
         "frete_rs": 1430.72,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "22/12/2026 08:44:05",
-          "lat": -27.8238464,
-          "lon": -50.3627776
+          "referencia": "1.59 km de MULTI EXPRESS - LAGES/SC",
+          "data_hora_posicao": "22/12/2026 09:00:05",
+          "lat": -27.8353184,
+          "lon": -50.380704
         },
         "distancia_km": null,
         "proximo": false
@@ -467,10 +492,10 @@
         "frete_rs": 3544.43,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "22/12/2026 08:44:05",
-          "lat": -27.8238464,
-          "lon": -50.3627776
+          "referencia": "1.59 km de MULTI EXPRESS - LAGES/SC",
+          "data_hora_posicao": "22/12/2026 09:00:05",
+          "lat": -27.8353184,
+          "lon": -50.380704
         },
         "distancia_km": null,
         "proximo": false
@@ -487,10 +512,10 @@
         "frete_rs": 1288.84,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "22/12/2026 08:44:05",
-          "lat": -27.8238464,
-          "lon": -50.3627776
+          "referencia": "1.59 km de MULTI EXPRESS - LAGES/SC",
+          "data_hora_posicao": "22/12/2026 09:00:05",
+          "lat": -27.8353184,
+          "lon": -50.380704
         },
         "distancia_km": null,
         "proximo": false
@@ -518,10 +543,10 @@
         "frete_rs": 11910.22,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "22/12/2026 08:44:05",
-          "lat": -27.8238464,
-          "lon": -50.3627776
+          "referencia": "1.59 km de MULTI EXPRESS - LAGES/SC",
+          "data_hora_posicao": "22/12/2026 09:00:05",
+          "lat": -27.8353184,
+          "lon": -50.380704
         },
         "distancia_km": null,
         "proximo": false
@@ -535,5 +560,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-22T08:47:33"
+  "_gerado_em": "2026-12-22T09:03:56"
 }
