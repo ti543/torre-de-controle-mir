@@ -13,12 +13,12 @@
         "frete_rs": 330.92,
         "grupo_origem": "ARR",
         "posicao_raster": {
-          "referencia": "0.33 km de ZANOTTO DIESEL TRUCK - TUBARAO/SC",
-          "data_hora_posicao": "22/12/2026 12:51:09",
-          "lat": -28.4919326,
-          "lon": -49.039986
+          "referencia": "0.03 km de EXPRESSO LEOMAR - TUBARÃO/SC (TUB) - TUBARAO/SC",
+          "data_hora_posicao": "22/12/2026 12:59:02",
+          "lat": -28.4685531,
+          "lon": -49.0189781
         },
-        "distancia_km": 181.1,
+        "distancia_km": 178.2,
         "proximo": false
       },
       {
@@ -33,12 +33,12 @@
         "frete_rs": 741.96,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "5.16 km de 3ª COMPANHIA DE POLÍCIA MILITAR RODOVIÁRIA - BLUMENAU/SC",
-          "data_hora_posicao": "22/12/2026 12:48:10",
-          "lat": -26.7194992,
-          "lon": -49.0598176
+          "referencia": "0.59 km de LOJAS MARISA S/A - BLUMENAU/SC",
+          "data_hora_posicao": "22/12/2026 12:58:10",
+          "lat": -26.8019488,
+          "lon": -49.0889472
         },
-        "distancia_km": 38.5,
+        "distancia_km": 37.7,
         "proximo": false
       }
     ],
@@ -70,7 +70,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "22/12/2026 12:50:44",
+          "data_hora_posicao": "22/12/2026 12:58:44",
           "lat": -26.8876448,
           "lon": -48.7206848
         },
@@ -120,12 +120,12 @@
         "frete_rs": 13090.09,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "5.16 km de 3ª COMPANHIA DE POLÍCIA MILITAR RODOVIÁRIA - BLUMENAU/SC",
-          "data_hora_posicao": "22/12/2026 12:48:10",
-          "lat": -26.7194992,
-          "lon": -49.0598176
+          "referencia": "0.59 km de LOJAS MARISA S/A - BLUMENAU/SC",
+          "data_hora_posicao": "22/12/2026 12:58:10",
+          "lat": -26.8019488,
+          "lon": -49.0889472
         },
-        "distancia_km": 79.7,
+        "distancia_km": 71.5,
         "proximo": false
       }
     ],
@@ -133,147 +133,6 @@
       "Guarulhos": {
         "peso_kg": 7789.0,
         "frete_rs": 13090.09,
-        "qtde": 1
-      }
-    }
-  },
-  "GRU": {
-    "veiculos": [
-      {
-        "manif": "ITJ024506-2",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "SXQ3J83",
-        "motorista": "VOLMIR ANTONIO SANDER",
-        "peso_real_kg": 5315.74,
-        "frete_rs": 6905.27,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.01 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "22/12/2026 12:50:44",
-          "lat": -23.470688,
-          "lon": -46.4622368
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "ITJ024507-1",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "SXQ3J83",
-        "motorista": "VOLMIR ANTONIO SANDER",
-        "peso_real_kg": 11513.49,
-        "frete_rs": 14451.93,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.01 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "22/12/2026 12:50:44",
-          "lat": -23.470688,
-          "lon": -46.4622368
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "RSL045135-5",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "RXW1A77",
-        "motorista": "FERNANDO DE OLIVEIRA",
-        "peso_real_kg": 4656.3,
-        "frete_rs": 11633.5,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.39 km de IBEMA COMPANHIA BRASILEIRA DE PAPEL LTDA - EMBU DAS ARTES/SP",
-          "data_hora_posicao": "22/12/2026 12:50:12",
-          "lat": -23.6539824,
-          "lon": -46.8485824
-        },
-        "distancia_km": 44.3,
-        "proximo": false
-      },
-      {
-        "manif": "RSL045137-1",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "RXW1A77",
-        "motorista": "FERNANDO DE OLIVEIRA",
-        "peso_real_kg": 39.02,
-        "frete_rs": 406.46,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.39 km de IBEMA COMPANHIA BRASILEIRA DE PAPEL LTDA - EMBU DAS ARTES/SP",
-          "data_hora_posicao": "22/12/2026 12:50:12",
-          "lat": -23.6539824,
-          "lon": -46.8485824
-        },
-        "distancia_km": 44.3,
-        "proximo": false
-      },
-      {
-        "manif": "RSL045160-6",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "TPJ0A49",
-        "motorista": "EDMILSON MAGERANT DA SILVA",
-        "peso_real_kg": 6272.48,
-        "frete_rs": 16208.34,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "22/12/2026 12:49:15",
-          "lat": -27.2060448,
-          "lon": -49.649264
-        },
-        "distancia_km": 524.5,
-        "proximo": false
-      },
-      {
-        "manif": "TBO016759-2",
-        "origin_unit": "TBO",
-        "origin_city": "TIMBO/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "RXW1A77",
-        "motorista": "FERNANDO DE OLIVEIRA",
-        "peso_real_kg": 9572.64,
-        "frete_rs": 9459.77,
-        "grupo_origem": "Timbó",
-        "posicao_raster": {
-          "referencia": "0.39 km de IBEMA COMPANHIA BRASILEIRA DE PAPEL LTDA - EMBU DAS ARTES/SP",
-          "data_hora_posicao": "22/12/2026 12:50:12",
-          "lat": -23.6539824,
-          "lon": -46.8485824
-        },
-        "distancia_km": 44.3,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Itajaí": {
-        "peso_kg": 16829.23,
-        "frete_rs": 21357.2,
-        "qtde": 2
-      },
-      "Rio do Sul": {
-        "peso_kg": 10967.8,
-        "frete_rs": 28248.3,
-        "qtde": 3
-      },
-      "Timbó": {
-        "peso_kg": 9572.64,
-        "frete_rs": 9459.77,
         "qtde": 1
       }
     }
@@ -309,6 +168,102 @@
       }
     }
   },
+  "GRU": {
+    "veiculos": [
+      {
+        "manif": "RSL045135-5",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "RXW1A77",
+        "motorista": "FERNANDO DE OLIVEIRA",
+        "peso_real_kg": 4656.3,
+        "frete_rs": 11633.5,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "1.16 km de POSTO 22 - EMBU DAS ARTES/SP",
+          "data_hora_posicao": "22/12/2026 12:58:12",
+          "lat": -23.6146848,
+          "lon": -46.8224
+        },
+        "distancia_km": 40.1,
+        "proximo": false
+      },
+      {
+        "manif": "RSL045137-1",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "RXW1A77",
+        "motorista": "FERNANDO DE OLIVEIRA",
+        "peso_real_kg": 39.02,
+        "frete_rs": 406.46,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "1.16 km de POSTO 22 - EMBU DAS ARTES/SP",
+          "data_hora_posicao": "22/12/2026 12:58:12",
+          "lat": -23.6146848,
+          "lon": -46.8224
+        },
+        "distancia_km": 40.1,
+        "proximo": false
+      },
+      {
+        "manif": "RSL045160-6",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "TPJ0A49",
+        "motorista": "EDMILSON MAGERANT DA SILVA",
+        "peso_real_kg": 6272.48,
+        "frete_rs": 16208.34,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
+          "data_hora_posicao": "22/12/2026 12:57:15",
+          "lat": -27.2060448,
+          "lon": -49.649264
+        },
+        "distancia_km": 524.5,
+        "proximo": false
+      },
+      {
+        "manif": "TBO016759-2",
+        "origin_unit": "TBO",
+        "origin_city": "TIMBO/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "RXW1A77",
+        "motorista": "FERNANDO DE OLIVEIRA",
+        "peso_real_kg": 9572.64,
+        "frete_rs": 9459.77,
+        "grupo_origem": "Timbó",
+        "posicao_raster": {
+          "referencia": "1.16 km de POSTO 22 - EMBU DAS ARTES/SP",
+          "data_hora_posicao": "22/12/2026 12:58:12",
+          "lat": -23.6146848,
+          "lon": -46.8224
+        },
+        "distancia_km": 40.1,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Rio do Sul": {
+        "peso_kg": 10967.8,
+        "frete_rs": 28248.3,
+        "qtde": 3
+      },
+      "Timbó": {
+        "peso_kg": 9572.64,
+        "frete_rs": 9459.77,
+        "qtde": 1
+      }
+    }
+  },
   "CXS": {
     "veiculos": [
       {
@@ -323,10 +278,10 @@
         "frete_rs": 1430.72,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.4 km de PANIZZON INDÚSTRIA E COMÉRCIO DE PLÁSTICOS LTDA - FLORES DA CUNHA/RS",
-          "data_hora_posicao": "22/12/2026 12:50:05",
-          "lat": -29.0698976,
-          "lon": -51.1878784
+          "referencia": "0.32 km de INDUSTRIAL METALURGICA ROTAMIL EIRELI - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "22/12/2026 12:58:05",
+          "lat": -29.1197504,
+          "lon": -51.1942624
         },
         "distancia_km": null,
         "proximo": false
@@ -343,10 +298,10 @@
         "frete_rs": 3544.43,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.4 km de PANIZZON INDÚSTRIA E COMÉRCIO DE PLÁSTICOS LTDA - FLORES DA CUNHA/RS",
-          "data_hora_posicao": "22/12/2026 12:50:05",
-          "lat": -29.0698976,
-          "lon": -51.1878784
+          "referencia": "0.32 km de INDUSTRIAL METALURGICA ROTAMIL EIRELI - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "22/12/2026 12:58:05",
+          "lat": -29.1197504,
+          "lon": -51.1942624
         },
         "distancia_km": null,
         "proximo": false
@@ -363,10 +318,10 @@
         "frete_rs": 1288.84,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.4 km de PANIZZON INDÚSTRIA E COMÉRCIO DE PLÁSTICOS LTDA - FLORES DA CUNHA/RS",
-          "data_hora_posicao": "22/12/2026 12:50:05",
-          "lat": -29.0698976,
-          "lon": -51.1878784
+          "referencia": "0.32 km de INDUSTRIAL METALURGICA ROTAMIL EIRELI - CAXIAS DO SUL/RS",
+          "data_hora_posicao": "22/12/2026 12:58:05",
+          "lat": -29.1197504,
+          "lon": -51.1942624
         },
         "distancia_km": null,
         "proximo": false
@@ -380,5 +335,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-22T12:54:52"
+  "_gerado_em": "2026-12-22T13:02:30"
 }
