@@ -14,7 +14,7 @@
         "grupo_origem": "Curitiba",
         "posicao_raster": {
           "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "23/12/2026 14:44:10",
+          "data_hora_posicao": "23/12/2026 14:58:10",
           "lat": -27.206,
           "lon": -49.6488928
         },
@@ -33,12 +33,12 @@
         "frete_rs": 517.96,
         "grupo_origem": "FLN",
         "posicao_raster": {
-          "referencia": "0.61 km de CALOTAS E ACESSÓRIOS - ITAPEMA/SC",
-          "data_hora_posicao": "23/12/2026 14:44:07",
-          "lat": -27.0858618,
-          "lon": -48.6078843
+          "referencia": "0.4 km de BIG HIPERMERCADO WALMART (LOJA 200) - BALNEARIO CAMBORIU/SC",
+          "data_hora_posicao": "23/12/2026 14:58:54",
+          "lat": -27.0071025,
+          "lon": -48.6191675
         },
-        "distancia_km": 24.7,
+        "distancia_km": 16.7,
         "proximo": true
       }
     ],
@@ -70,7 +70,7 @@
         "grupo_origem": "Curitiba",
         "posicao_raster": {
           "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "23/12/2026 14:43:21",
+          "data_hora_posicao": "23/12/2026 14:59:21",
           "lat": -26.8876466666667,
           "lon": -48.7207083333333
         },
@@ -89,12 +89,12 @@
         "frete_rs": 4960.79,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "23/12/2026 14:42:52",
-          "lat": -26.8875936,
-          "lon": -48.7207104
+          "referencia": "0.62 km de TAGLOG - ITAJAI/SC. - ITAJAI/SC",
+          "data_hora_posicao": "23/12/2026 14:59:22",
+          "lat": -26.8531936,
+          "lon": -48.7265536
         },
-        "distancia_km": 98.6,
+        "distancia_km": 99.5,
         "proximo": false
       },
       {
@@ -109,33 +109,13 @@
         "frete_rs": 4667.68,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "23/12/2026 14:42:52",
-          "lat": -26.8875936,
-          "lon": -48.7207104
+          "referencia": "0.62 km de TAGLOG - ITAJAI/SC. - ITAJAI/SC",
+          "data_hora_posicao": "23/12/2026 14:59:22",
+          "lat": -26.8531936,
+          "lon": -48.7265536
         },
-        "distancia_km": 98.6,
+        "distancia_km": 99.5,
         "proximo": false
-      },
-      {
-        "manif": "TBO016770-3",
-        "origin_unit": "TBO",
-        "origin_city": "TIMBO/SC",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "SXQ3J83",
-        "motorista": "VOLMIR ANTONIO SANDER",
-        "peso_real_kg": 353.4,
-        "frete_rs": 561.88,
-        "grupo_origem": "Timbó",
-        "posicao_raster": {
-          "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "23/12/2026 14:42:44",
-          "lat": -27.2061216,
-          "lon": -49.649456
-        },
-        "distancia_km": 0.0,
-        "proximo": true
       }
     ],
     "por_origem": {
@@ -152,11 +132,6 @@
       "Itajaí": {
         "peso_kg": 3629.51,
         "frete_rs": 4667.68,
-        "qtde": 1
-      },
-      "Timbó": {
-        "peso_kg": 353.4,
-        "frete_rs": 561.88,
         "qtde": 1
       }
     }
@@ -175,10 +150,10 @@
         "frete_rs": 3257.16,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "2.86 km de POSTO CARRETÃO 01 - VARGEM BONITA/SC",
-          "data_hora_posicao": "23/12/2026 13:42:26",
-          "lat": -26.9812533333333,
-          "lon": -51.7954133333333
+          "referencia": "2.14 km de POSTO CARRETÃO MATRIZ - VARGEM BONITA/SC",
+          "data_hora_posicao": "23/12/2026 13:47:27",
+          "lat": -26.9862933333333,
+          "lon": -51.7536533333333
         },
         "distancia_km": null,
         "proximo": false
@@ -192,5 +167,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-23T14:47:47"
+  "_gerado_em": "2026-12-23T15:02:45"
 }
