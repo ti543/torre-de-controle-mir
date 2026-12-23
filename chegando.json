@@ -28,12 +28,32 @@
         "frete_rs": 741.96,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.12 km de POSTO RUSSI 4 PAMPLONA RIO DO SUL - RIO DO SUL/SC",
-          "data_hora_posicao": "23/12/2026 11:44:10",
-          "lat": -27.2419104,
-          "lon": -49.6875008
+          "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
+          "data_hora_posicao": "23/12/2026 11:58:10",
+          "lat": -27.206,
+          "lon": -49.6488928
         },
-        "distancia_km": 103.5,
+        "distancia_km": 98.5,
+        "proximo": false
+      },
+      {
+        "manif": "FLN000148-1",
+        "origin_unit": "FLN",
+        "origin_city": "PALHOCA/SC",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "RDW1H87",
+        "motorista": "FELIPE DA SILVA",
+        "peso_real_kg": 93.0,
+        "frete_rs": 517.96,
+        "grupo_origem": "FLN",
+        "posicao_raster": {
+          "referencia": "0.98 km de MUNDIAL MIX COMERCIO - PALHOCA/SC - PALHOCA/SC",
+          "data_hora_posicao": "23/12/2026 11:57:18",
+          "lat": -27.6743113,
+          "lon": -48.6979096
+        },
+        "distancia_km": 87.5,
         "proximo": false
       },
       {
@@ -49,7 +69,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "23/12/2026 11:42:52",
+          "data_hora_posicao": "23/12/2026 11:58:52",
           "lat": -26.8875488,
           "lon": -48.720688
         },
@@ -66,6 +86,11 @@
       "Curitiba": {
         "peso_kg": 676.84,
         "frete_rs": 741.96,
+        "qtde": 1
+      },
+      "FLN": {
+        "peso_kg": 93.0,
+        "frete_rs": 517.96,
         "qtde": 1
       },
       "Guarulhos": {
@@ -90,7 +115,7 @@
         "grupo_origem": "Curitiba",
         "posicao_raster": {
           "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "23/12/2026 11:43:32",
+          "data_hora_posicao": "23/12/2026 11:57:32",
           "lat": -26.8876533333333,
           "lon": -48.7206916666667
         },
@@ -110,7 +135,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "23/12/2026 11:42:52",
+          "data_hora_posicao": "23/12/2026 11:58:52",
           "lat": -26.8875488,
           "lon": -48.720688
         },
@@ -129,12 +154,12 @@
         "frete_rs": 9761.53,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "1.8 km de BORRACHARIA SOCORRO 24 H - RODEIO/SC",
-          "data_hora_posicao": "23/12/2026 11:39:59",
-          "lat": -26.950848,
-          "lon": -49.3018976
+          "referencia": "1.01 km de POSTO DELTA - APIUNA - APIUNA/SC",
+          "data_hora_posicao": "23/12/2026 11:57:59",
+          "lat": -27.0261664,
+          "lon": -49.3771872
         },
-        "distancia_km": 44.6,
+        "distancia_km": 33.6,
         "proximo": false
       }
     ],
@@ -166,7 +191,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.08 km de FILIAL MIRIN - TIMBO/SC",
-          "data_hora_posicao": "23/12/2026 11:44:25",
+          "data_hora_posicao": "23/12/2026 11:58:44",
           "lat": -26.8423616,
           "lon": -49.272448
         },
@@ -179,57 +204,6 @@
         "peso_kg": 914.63,
         "frete_rs": 1342.97,
         "qtde": 1
-      }
-    }
-  },
-  "FLN": {
-    "veiculos": [
-      {
-        "manif": "ITJ024520-8",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "FLN",
-        "dest_city": "PALHOCA/SC",
-        "placa": "RDW1H87",
-        "motorista": "FELIPE DA SILVA",
-        "peso_real_kg": 4261.73,
-        "frete_rs": 6740.04,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.98 km de MUNDIAL MIX COMERCIO - PALHOCA/SC - PALHOCA/SC",
-          "data_hora_posicao": "23/12/2026 11:41:18",
-          "lat": -27.6743113,
-          "lon": -48.6979096
-        },
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
-        "manif": "ITJ024521-6",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "FLN",
-        "dest_city": "PALHOCA/SC",
-        "placa": "RDW1H87",
-        "motorista": "FELIPE DA SILVA",
-        "peso_real_kg": 598.12,
-        "frete_rs": 1249.39,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.98 km de MUNDIAL MIX COMERCIO - PALHOCA/SC - PALHOCA/SC",
-          "data_hora_posicao": "23/12/2026 11:41:18",
-          "lat": -27.6743113,
-          "lon": -48.6979096
-        },
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Itajaí": {
-        "peso_kg": 4859.849999999999,
-        "frete_rs": 7989.43,
-        "qtde": 2
       }
     }
   },
@@ -247,10 +221,10 @@
         "frete_rs": 3257.16,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.32 km de CONCESSIONARIA VOLKSWAGEN - CONCORDIA/SC",
-          "data_hora_posicao": "23/12/2026 11:42:05",
-          "lat": -27.2290133333333,
-          "lon": -51.9894933333333
+          "referencia": "0.83 km de SUPERMERCADO NAÇÕES - CONCORDIA/SC",
+          "data_hora_posicao": "23/12/2026 11:57:05",
+          "lat": -27.2423733333333,
+          "lon": -52.0222933333333
         },
         "distancia_km": null,
         "proximo": false
@@ -264,5 +238,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-23T11:47:37"
+  "_gerado_em": "2026-12-23T12:02:36"
 }
