@@ -2,26 +2,6 @@
   "ITJ": {
     "veiculos": [
       {
-        "manif": "ARR000259-3",
-        "origin_unit": "ARR",
-        "origin_city": "ARARANGUA/SC",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "RDW1H87",
-        "motorista": "FELIPE DA SILVA",
-        "peso_real_kg": 302.0,
-        "frete_rs": 330.92,
-        "grupo_origem": "ARR",
-        "posicao_raster": {
-          "referencia": "0.06 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "23/12/2026 08:43:41",
-          "lat": -26.8877585,
-          "lon": -48.7206185
-        },
-        "distancia_km": 0.1,
-        "proximo": true
-      },
-      {
         "manif": "BRQ000794-3",
         "origin_unit": "BRQ",
         "origin_city": "BRUSQUE/SC",
@@ -49,8 +29,8 @@
         "grupo_origem": "Curitiba",
         "posicao_raster": {
           "referencia": "0.18 km de POSTO RUSSI 4 PAMPLONA RIO DO SUL - RIO DO SUL/SC",
-          "data_hora_posicao": "23/12/2026 08:44:10",
-          "lat": -27.2443136,
+          "data_hora_posicao": "23/12/2026 08:58:10",
+          "lat": -27.2443648,
           "lon": -49.688672
         },
         "distancia_km": 103.7,
@@ -68,12 +48,12 @@
         "frete_rs": 3404.97,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.13 km de GRAAL GP SUL - BALNEARIO PICARRAS/SC",
-          "data_hora_posicao": "23/12/2026 08:42:52",
-          "lat": -26.7812512,
-          "lon": -48.6838944
+          "referencia": "1.46 km de BENDINI - OPERADOR LOGÍSTICO - PENHA/SC",
+          "data_hora_posicao": "23/12/2026 08:59:20",
+          "lat": -26.802944,
+          "lon": -48.67896
         },
-        "distancia_km": 12.4,
+        "distancia_km": 10.3,
         "proximo": true
       },
       {
@@ -88,41 +68,16 @@
         "frete_rs": 2561.25,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.13 km de CRISTIANO FERRO VELHO E AUTO PEÇAS - PENHA/SC",
-          "data_hora_posicao": "23/12/2026 08:44:30",
-          "lat": -26.820872,
-          "lon": -48.6848416
+          "referencia": "0.05 km de POSTO PONTE AÇU - NAVEGANTES/SC",
+          "data_hora_posicao": "23/12/2026 08:58:44",
+          "lat": -26.8394496,
+          "lon": -48.7141504
         },
-        "distancia_km": 8.2,
-        "proximo": true
-      },
-      {
-        "manif": "TUB000440-5",
-        "origin_unit": "TUB",
-        "origin_city": "TUBARAO/SC",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "RDW1H87",
-        "motorista": "FELIPE DA SILVA",
-        "peso_real_kg": 3351.56,
-        "frete_rs": 5212.98,
-        "grupo_origem": "TUB",
-        "posicao_raster": {
-          "referencia": "0.06 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "23/12/2026 08:43:41",
-          "lat": -26.8877585,
-          "lon": -48.7206185
-        },
-        "distancia_km": 0.1,
+        "distancia_km": 5.4,
         "proximo": true
       }
     ],
     "por_origem": {
-      "ARR": {
-        "peso_kg": 302.0,
-        "frete_rs": 330.92,
-        "qtde": 1
-      },
       "Brusque": {
         "peso_kg": 3465.62,
         "frete_rs": 4287.95,
@@ -137,11 +92,6 @@
         "peso_kg": 5298.11,
         "frete_rs": 5966.219999999999,
         "qtde": 2
-      },
-      "TUB": {
-        "peso_kg": 3351.56,
-        "frete_rs": 5212.98,
-        "qtde": 1
       }
     }
   },
@@ -160,7 +110,7 @@
         "grupo_origem": "Curitiba",
         "posicao_raster": {
           "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "23/12/2026 08:43:26",
+          "data_hora_posicao": "23/12/2026 08:59:26",
           "lat": -26.8876533333333,
           "lon": -48.7206916666667
         },
@@ -179,13 +129,13 @@
         "frete_rs": 550.08,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "6.55 km de POSTO AGRICOPEL (MIME 14) - POUSO REDONDO/SC",
-          "data_hora_posicao": "23/12/2026 08:36:05",
-          "lat": -27.2612064,
-          "lon": -50.0539296
+          "referencia": "1.52 km de RESTAUTANTE BELO PONTO - POUSO REDONDO/SC",
+          "data_hora_posicao": "23/12/2026 08:56:05",
+          "lat": -27.2653376,
+          "lon": -49.8830848
         },
-        "distancia_km": 40.4,
-        "proximo": false
+        "distancia_km": 24.0,
+        "proximo": true
       },
       {
         "manif": "GRU076282-2",
@@ -199,12 +149,12 @@
         "frete_rs": 4960.79,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.13 km de GRAAL GP SUL - BALNEARIO PICARRAS/SC",
-          "data_hora_posicao": "23/12/2026 08:42:52",
-          "lat": -26.7812512,
-          "lon": -48.6838944
+          "referencia": "1.46 km de BENDINI - OPERADOR LOGÍSTICO - PENHA/SC",
+          "data_hora_posicao": "23/12/2026 08:59:20",
+          "lat": -26.802944,
+          "lon": -48.67896
         },
-        "distancia_km": 106.7,
+        "distancia_km": 106.1,
         "proximo": false
       },
       {
@@ -220,7 +170,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.02 km de POSTO MAIOCHI TREVO SUL (BRASKEM PARADA PROIBIDA PARA PERNOITE) - ARAQUARI/SC",
-          "data_hora_posicao": "23/12/2026 08:43:59",
+          "data_hora_posicao": "23/12/2026 08:57:59",
           "lat": -26.4365856,
           "lon": -48.8140192
         },
@@ -260,10 +210,10 @@
         "frete_rs": 1342.97,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.13 km de CRISTIANO FERRO VELHO E AUTO PEÇAS - PENHA/SC",
-          "data_hora_posicao": "23/12/2026 08:44:30",
-          "lat": -26.820872,
-          "lon": -48.6848416
+          "referencia": "0.05 km de POSTO PONTE AÇU - NAVEGANTES/SC",
+          "data_hora_posicao": "23/12/2026 08:58:44",
+          "lat": -26.8394496,
+          "lon": -48.7141504
         },
         "distancia_km": null,
         "proximo": false
@@ -291,12 +241,12 @@
         "frete_rs": 9818.7,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.44 km de POLICIA MILITAR - MAUA/SP",
-          "data_hora_posicao": "23/12/2026 08:44:19",
-          "lat": -23.6650672,
-          "lon": -46.470576
+          "referencia": "0.1 km de 2 CIA 28BPM - SAO PAULO/SP",
+          "data_hora_posicao": "23/12/2026 08:59:00",
+          "lat": -23.579208,
+          "lon": -46.4428224
         },
-        "distancia_km": 21.7,
+        "distancia_km": 12.3,
         "proximo": true
       },
       {
@@ -311,12 +261,12 @@
         "frete_rs": 8286.17,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.44 km de POLICIA MILITAR - MAUA/SP",
-          "data_hora_posicao": "23/12/2026 08:44:19",
-          "lat": -23.6650672,
-          "lon": -46.470576
+          "referencia": "0.1 km de 2 CIA 28BPM - SAO PAULO/SP",
+          "data_hora_posicao": "23/12/2026 08:59:00",
+          "lat": -23.579208,
+          "lon": -46.4428224
         },
-        "distancia_km": 21.7,
+        "distancia_km": 12.3,
         "proximo": true
       },
       {
@@ -331,12 +281,12 @@
         "frete_rs": 2629.93,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.44 km de POLICIA MILITAR - MAUA/SP",
-          "data_hora_posicao": "23/12/2026 08:44:19",
-          "lat": -23.6650672,
-          "lon": -46.470576
+          "referencia": "0.1 km de 2 CIA 28BPM - SAO PAULO/SP",
+          "data_hora_posicao": "23/12/2026 08:59:00",
+          "lat": -23.579208,
+          "lon": -46.4428224
         },
-        "distancia_km": 21.7,
+        "distancia_km": 12.3,
         "proximo": true
       },
       {
@@ -352,9 +302,9 @@
         "grupo_origem": "Timbó",
         "posicao_raster": {
           "referencia": "0.02 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "23/12/2026 08:43:15",
-          "lat": -23.470672,
-          "lon": -46.462272
+          "data_hora_posicao": "23/12/2026 08:59:15",
+          "lat": -23.4707552,
+          "lon": -46.4622304
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -373,6 +323,57 @@
       }
     }
   },
+  "FLN": {
+    "veiculos": [
+      {
+        "manif": "ITJ024520-8",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "FLN",
+        "dest_city": "PALHOCA/SC",
+        "placa": "RDW1H87",
+        "motorista": "FELIPE DA SILVA",
+        "peso_real_kg": 4261.73,
+        "frete_rs": 6740.04,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "0.06 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "23/12/2026 08:55:41",
+          "lat": -26.8877585,
+          "lon": -48.7206185
+        },
+        "distancia_km": null,
+        "proximo": false
+      },
+      {
+        "manif": "ITJ024521-6",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "FLN",
+        "dest_city": "PALHOCA/SC",
+        "placa": "RDW1H87",
+        "motorista": "FELIPE DA SILVA",
+        "peso_real_kg": 598.12,
+        "frete_rs": 1249.39,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "0.06 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "23/12/2026 08:55:41",
+          "lat": -26.8877585,
+          "lon": -48.7206185
+        },
+        "distancia_km": null,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Itajaí": {
+        "peso_kg": 4859.849999999999,
+        "frete_rs": 7989.43,
+        "qtde": 2
+      }
+    }
+  },
   "JCB": {
     "veiculos": [
       {
@@ -387,10 +388,10 @@
         "frete_rs": 3257.16,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.91 km de RAFITEC S/A INDUSTRIA E COMÉRCIO DE SACARIAS LTDA - XANXERE/SC",
-          "data_hora_posicao": "23/12/2026 08:37:10",
-          "lat": -26.8814933333333,
-          "lon": -52.4270933333333
+          "referencia": "0.87 km de RAFITEC S/A INDUSTRIA E COMÉRCIO DE SACARIAS LTDA - XANXERE/SC",
+          "data_hora_posicao": "23/12/2026 08:51:53",
+          "lat": -26.8812533333333,
+          "lon": -52.42576
         },
         "distancia_km": null,
         "proximo": false
@@ -404,5 +405,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-23T08:47:27"
+  "_gerado_em": "2026-12-23T09:02:43"
 }
