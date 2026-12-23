@@ -29,7 +29,7 @@
         "grupo_origem": "Curitiba",
         "posicao_raster": {
           "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "23/12/2026 13:12:10",
+          "data_hora_posicao": "23/12/2026 13:28:10",
           "lat": -27.206,
           "lon": -49.6488928
         },
@@ -49,7 +49,7 @@
         "grupo_origem": "FLN",
         "posicao_raster": {
           "referencia": "0.48 km de FÁBRICA THF MÓVEIS - TIJUCAS/SC",
-          "data_hora_posicao": "23/12/2026 13:12:54",
+          "data_hora_posicao": "23/12/2026 13:27:27",
           "lat": -27.2172628,
           "lon": -48.6212336
         },
@@ -69,7 +69,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "23/12/2026 13:12:52",
+          "data_hora_posicao": "23/12/2026 13:28:52",
           "lat": -26.8875488,
           "lon": -48.720688
         },
@@ -115,9 +115,9 @@
         "grupo_origem": "Curitiba",
         "posicao_raster": {
           "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "23/12/2026 13:13:22",
-          "lat": -26.887645,
-          "lon": -48.7207116666667
+          "data_hora_posicao": "23/12/2026 13:27:28",
+          "lat": -26.8876466666667,
+          "lon": -48.7207083333333
         },
         "distancia_km": 98.6,
         "proximo": false
@@ -135,26 +135,11 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "23/12/2026 13:12:52",
+          "data_hora_posicao": "23/12/2026 13:28:52",
           "lat": -26.8875488,
           "lon": -48.720688
         },
         "distancia_km": 98.6,
-        "proximo": false
-      },
-      {
-        "manif": "GRU076283-1",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "TQB5B04",
-        "motorista": "FABIANO FISCHER",
-        "peso_real_kg": 7906.85,
-        "frete_rs": 9761.53,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": null,
-        "distancia_km": null,
         "proximo": false
       },
       {
@@ -169,12 +154,12 @@
         "frete_rs": 561.88,
         "grupo_origem": "Timbó",
         "posicao_raster": {
-          "referencia": "1.84 km de BORRACHARIA SOCORRO 24 H - RODEIO/SC",
-          "data_hora_posicao": "23/12/2026 13:04:44",
-          "lat": -26.9506848,
-          "lon": -49.3014528
+          "referencia": "0.18 km de POSTO FERRARI - ASCURRA/SC",
+          "data_hora_posicao": "23/12/2026 13:26:44",
+          "lat": -26.9666624,
+          "lon": -49.3686528
         },
-        "distancia_km": 44.7,
+        "distancia_km": 38.5,
         "proximo": false
       }
     ],
@@ -185,9 +170,9 @@
         "qtde": 1
       },
       "Guarulhos": {
-        "peso_kg": 12158.17,
-        "frete_rs": 14722.32,
-        "qtde": 2
+        "peso_kg": 4251.32,
+        "frete_rs": 4960.79,
+        "qtde": 1
       },
       "Timbó": {
         "peso_kg": 353.4,
@@ -210,10 +195,10 @@
         "frete_rs": 3257.16,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.4 km de PATIO KATRINE - IRANI/SC",
-          "data_hora_posicao": "23/12/2026 12:57:19",
-          "lat": -27.03656,
-          "lon": -51.8799466666667
+          "referencia": "0.08 km de POSTO SAO CRISTOVAO - IRANI/SC",
+          "data_hora_posicao": "23/12/2026 13:27:28",
+          "lat": -27.0211733333333,
+          "lon": -51.8848
         },
         "distancia_km": null,
         "proximo": false
@@ -227,5 +212,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-23T13:17:36"
+  "_gerado_em": "2026-12-23T13:32:33"
 }
