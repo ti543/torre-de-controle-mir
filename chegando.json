@@ -2,21 +2,6 @@
   "ITJ": {
     "veiculos": [
       {
-        "manif": "BRQ000794-3",
-        "origin_unit": "BRQ",
-        "origin_city": "BRUSQUE/SC",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "OKD7820",
-        "motorista": "DANIEL BANHOLINE",
-        "peso_real_kg": 3465.62,
-        "frete_rs": 4287.95,
-        "grupo_origem": "Brusque",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      },
-      {
         "manif": "CTB013848-7",
         "origin_unit": "CTB",
         "origin_city": "CURITIBA/PR",
@@ -29,7 +14,7 @@
         "grupo_origem": "Curitiba",
         "posicao_raster": {
           "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "23/12/2026 14:28:10",
+          "data_hora_posicao": "23/12/2026 14:44:10",
           "lat": -27.206,
           "lon": -49.6488928
         },
@@ -48,41 +33,16 @@
         "frete_rs": 517.96,
         "grupo_origem": "FLN",
         "posicao_raster": {
-          "referencia": "0.21 km de POSTO MENEGATTI AVIAO - PORTO BELO/SC",
-          "data_hora_posicao": "23/12/2026 14:27:39",
-          "lat": -27.1917731,
-          "lon": -48.6123873
+          "referencia": "0.61 km de CALOTAS E ACESSÓRIOS - ITAPEMA/SC",
+          "data_hora_posicao": "23/12/2026 14:44:07",
+          "lat": -27.0858618,
+          "lon": -48.6078843
         },
-        "distancia_km": 35.5,
-        "proximo": false
-      },
-      {
-        "manif": "GRU076281-4",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "SXS3A23",
-        "motorista": "NILSON PORTO",
-        "peso_real_kg": 4341.23,
-        "frete_rs": 3404.97,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "23/12/2026 14:28:52",
-          "lat": -26.8875488,
-          "lon": -48.720688
-        },
-        "distancia_km": 0.0,
+        "distancia_km": 24.7,
         "proximo": true
       }
     ],
     "por_origem": {
-      "Brusque": {
-        "peso_kg": 3465.62,
-        "frete_rs": 4287.95,
-        "qtde": 1
-      },
       "Curitiba": {
         "peso_kg": 676.84,
         "frete_rs": 741.96,
@@ -91,11 +51,6 @@
       "FLN": {
         "peso_kg": 93.0,
         "frete_rs": 517.96,
-        "qtde": 1
-      },
-      "Guarulhos": {
-        "peso_kg": 4341.23,
-        "frete_rs": 3404.97,
         "qtde": 1
       }
     }
@@ -115,7 +70,7 @@
         "grupo_origem": "Curitiba",
         "posicao_raster": {
           "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "23/12/2026 14:27:21",
+          "data_hora_posicao": "23/12/2026 14:43:21",
           "lat": -26.8876466666667,
           "lon": -48.7207083333333
         },
@@ -135,9 +90,29 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "23/12/2026 14:28:52",
-          "lat": -26.8875488,
-          "lon": -48.720688
+          "data_hora_posicao": "23/12/2026 14:42:52",
+          "lat": -26.8875936,
+          "lon": -48.7207104
+        },
+        "distancia_km": 98.6,
+        "proximo": false
+      },
+      {
+        "manif": "ITJ024523-2",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "SXS3A23",
+        "motorista": "NILSON PORTO",
+        "peso_real_kg": 3629.51,
+        "frete_rs": 4667.68,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "23/12/2026 14:42:52",
+          "lat": -26.8875936,
+          "lon": -48.7207104
         },
         "distancia_km": 98.6,
         "proximo": false
@@ -155,7 +130,7 @@
         "grupo_origem": "Timbó",
         "posicao_raster": {
           "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "23/12/2026 14:28:44",
+          "data_hora_posicao": "23/12/2026 14:42:44",
           "lat": -27.2061216,
           "lon": -49.649456
         },
@@ -172,6 +147,11 @@
       "Guarulhos": {
         "peso_kg": 4251.32,
         "frete_rs": 4960.79,
+        "qtde": 1
+      },
+      "Itajaí": {
+        "peso_kg": 3629.51,
+        "frete_rs": 4667.68,
         "qtde": 1
       },
       "Timbó": {
@@ -212,5 +192,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-23T14:32:40"
+  "_gerado_em": "2026-12-23T14:47:47"
 }
