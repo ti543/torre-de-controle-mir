@@ -29,7 +29,7 @@
         "grupo_origem": "Curitiba",
         "posicao_raster": {
           "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "23/12/2026 12:12:10",
+          "data_hora_posicao": "23/12/2026 12:28:10",
           "lat": -27.206,
           "lon": -49.6488928
         },
@@ -48,12 +48,12 @@
         "frete_rs": 517.96,
         "grupo_origem": "FLN",
         "posicao_raster": {
-          "referencia": "0.94 km de POSTOS GALO ARIRIÚ - PALHOCA/SC",
-          "data_hora_posicao": "23/12/2026 12:12:46",
-          "lat": -27.6746356,
-          "lon": -48.6979751
+          "referencia": "1.6 km de FRIGORIFICO JBS S/A - SAO JOSE/SC",
+          "data_hora_posicao": "23/12/2026 12:28:10",
+          "lat": -27.5693955,
+          "lon": -48.6939813
         },
-        "distancia_km": 87.6,
+        "distancia_km": 75.9,
         "proximo": false
       },
       {
@@ -69,7 +69,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "23/12/2026 12:12:52",
+          "data_hora_posicao": "23/12/2026 12:28:52",
           "lat": -26.8875488,
           "lon": -48.720688
         },
@@ -115,7 +115,7 @@
         "grupo_origem": "Curitiba",
         "posicao_raster": {
           "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "23/12/2026 12:13:23",
+          "data_hora_posicao": "23/12/2026 12:29:22",
           "lat": -26.8876533333333,
           "lon": -48.7206916666667
         },
@@ -135,7 +135,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "23/12/2026 12:12:52",
+          "data_hora_posicao": "23/12/2026 12:28:52",
           "lat": -26.8875488,
           "lon": -48.720688
         },
@@ -154,13 +154,33 @@
         "frete_rs": 9761.53,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "2.81 km de POSTO PILÃO - IBIRAMA - IBIRAMA/SC",
-          "data_hora_posicao": "23/12/2026 12:13:59",
-          "lat": -27.0840544,
-          "lon": -49.4553184
+          "referencia": "2.25 km de POSTO PILÃO - LONTRAS/SC",
+          "data_hora_posicao": "23/12/2026 12:28:33",
+          "lat": -27.106912,
+          "lon": -49.5223008
         },
-        "distancia_km": 23.5,
+        "distancia_km": 16.7,
         "proximo": true
+      },
+      {
+        "manif": "TBO016770-3",
+        "origin_unit": "TBO",
+        "origin_city": "TIMBO/SC",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "SXQ3J83",
+        "motorista": "VOLMIR ANTONIO SANDER",
+        "peso_real_kg": 353.4,
+        "frete_rs": 561.88,
+        "grupo_origem": "Timbó",
+        "posicao_raster": {
+          "referencia": "1.21 km de FILIAL MIRIN - TIMBO/SC",
+          "data_hora_posicao": "23/12/2026 12:28:44",
+          "lat": -26.85336,
+          "lon": -49.2691296
+        },
+        "distancia_km": 54.4,
+        "proximo": false
       }
     ],
     "por_origem": {
@@ -173,36 +193,10 @@
         "peso_kg": 12158.17,
         "frete_rs": 14722.32,
         "qtde": 2
-      }
-    }
-  },
-  "TBO": {
-    "veiculos": [
-      {
-        "manif": "GRU076287-3",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "TBO",
-        "dest_city": "TIMBO/SC",
-        "placa": "SXQ3J83",
-        "motorista": "VOLMIR ANTONIO SANDER",
-        "peso_real_kg": 914.63,
-        "frete_rs": 1342.97,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.08 km de FILIAL MIRIN - TIMBO/SC",
-          "data_hora_posicao": "23/12/2026 12:12:44",
-          "lat": -26.8423616,
-          "lon": -49.272448
-        },
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Guarulhos": {
-        "peso_kg": 914.63,
-        "frete_rs": 1342.97,
+      },
+      "Timbó": {
+        "peso_kg": 353.4,
+        "frete_rs": 561.88,
         "qtde": 1
       }
     }
@@ -221,10 +215,10 @@
         "frete_rs": 3257.16,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.98 km de SUPERMERCADO RESMINI - CONCORDIA/SC",
-          "data_hora_posicao": "23/12/2026 12:12:10",
-          "lat": -27.21984,
-          "lon": -52.0270933333333
+          "referencia": "1.18 km de TRANSPORTE CRUZETA - CONCORDIA/SC",
+          "data_hora_posicao": "23/12/2026 12:27:14",
+          "lat": -27.2161333333333,
+          "lon": -51.9888
         },
         "distancia_km": null,
         "proximo": false
@@ -238,5 +232,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-23T12:17:37"
+  "_gerado_em": "2026-12-23T12:32:39"
 }
