@@ -29,7 +29,7 @@
         "grupo_origem": "Curitiba",
         "posicao_raster": {
           "referencia": "0.18 km de POSTO RUSSI 4 PAMPLONA RIO DO SUL - RIO DO SUL/SC",
-          "data_hora_posicao": "23/12/2026 09:28:10",
+          "data_hora_posicao": "23/12/2026 09:44:10",
           "lat": -27.2443648,
           "lon": -49.688672
         },
@@ -48,32 +48,12 @@
         "frete_rs": 3404.97,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.49 km de CONEXÃO MARÍTIMA SERVIÇOS LOGÍSTICO S/A - ITAJAI/SC",
-          "data_hora_posicao": "23/12/2026 09:28:52",
-          "lat": -26.8517216,
-          "lon": -48.726432
-        },
-        "distancia_km": 4.0,
-        "proximo": true
-      },
-      {
-        "manif": "GRU076286-5",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "SXQ3J83",
-        "motorista": "VOLMIR ANTONIO SANDER",
-        "peso_real_kg": 956.88,
-        "frete_rs": 2561.25,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
           "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "23/12/2026 09:28:44",
-          "lat": -26.8876032,
-          "lon": -48.720608
+          "data_hora_posicao": "23/12/2026 09:43:41",
+          "lat": -26.887696,
+          "lon": -48.7206272
         },
-        "distancia_km": 0.0,
+        "distancia_km": 0.1,
         "proximo": true
       }
     ],
@@ -89,9 +69,9 @@
         "qtde": 1
       },
       "Guarulhos": {
-        "peso_kg": 5298.11,
-        "frete_rs": 5966.219999999999,
-        "qtde": 2
+        "peso_kg": 4341.23,
+        "frete_rs": 3404.97,
+        "qtde": 1
       }
     }
   },
@@ -110,32 +90,12 @@
         "grupo_origem": "Curitiba",
         "posicao_raster": {
           "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "23/12/2026 09:29:25",
+          "data_hora_posicao": "23/12/2026 09:43:25",
           "lat": -26.8876533333333,
           "lon": -48.7206916666667
         },
         "distancia_km": 98.6,
         "proximo": false
-      },
-      {
-        "manif": "CXS002281-1",
-        "origin_unit": "CXS",
-        "origin_city": "CAXIAS DO SUL/RS",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "RYD5B26",
-        "motorista": "CELIO PEREIRA",
-        "peso_real_kg": 87.65,
-        "frete_rs": 550.08,
-        "grupo_origem": "Caxias do Sul / Lages",
-        "posicao_raster": {
-          "referencia": "0.06 km de CONCESSIONARIA MERCEDES BENZ - RIO DO SUL/SC",
-          "data_hora_posicao": "23/12/2026 09:29:20",
-          "lat": -27.2068704,
-          "lon": -49.6486208
-        },
-        "distancia_km": 0.1,
-        "proximo": true
       },
       {
         "manif": "GRU076282-2",
@@ -149,12 +109,12 @@
         "frete_rs": 4960.79,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.49 km de CONEXÃO MARÍTIMA SERVIÇOS LOGÍSTICO S/A - ITAJAI/SC",
-          "data_hora_posicao": "23/12/2026 09:28:52",
-          "lat": -26.8517216,
-          "lon": -48.726432
+          "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "23/12/2026 09:43:41",
+          "lat": -26.887696,
+          "lon": -48.7206272
         },
-        "distancia_km": 99.6,
+        "distancia_km": 98.6,
         "proximo": false
       },
       {
@@ -169,12 +129,12 @@
         "frete_rs": 9761.53,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "2.24 km de POSTO MIME - GUARAMIRIM - GUARAMIRIM/SC",
-          "data_hora_posicao": "23/12/2026 09:28:56",
-          "lat": -26.4977328,
-          "lon": -48.996848
+          "referencia": "1 km de POSTO ZANDONA 4 - MASSARANDUBA/SC",
+          "data_hora_posicao": "23/12/2026 09:43:59",
+          "lat": -26.5925328,
+          "lon": -48.9908896
         },
-        "distancia_km": 102.0,
+        "distancia_km": 94.5,
         "proximo": false
       }
     ],
@@ -182,11 +142,6 @@
       "Curitiba": {
         "peso_kg": 3566.47,
         "frete_rs": 2531.89,
-        "qtde": 1
-      },
-      "Caxias do Sul / Lages": {
-        "peso_kg": 87.65,
-        "frete_rs": 550.08,
         "qtde": 1
       },
       "Guarulhos": {
@@ -210,10 +165,10 @@
         "frete_rs": 1342.97,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.05 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "23/12/2026 09:28:44",
-          "lat": -26.8876032,
-          "lon": -48.720608
+          "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "23/12/2026 09:42:44",
+          "lat": -26.8876064,
+          "lon": -48.7206816
         },
         "distancia_km": null,
         "proximo": false
@@ -224,77 +179,6 @@
         "peso_kg": 914.63,
         "frete_rs": 1342.97,
         "qtde": 1
-      }
-    }
-  },
-  "GRU": {
-    "veiculos": [
-      {
-        "manif": "ITJ024516-0",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "TPV8F30",
-        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
-        "peso_real_kg": 8204.52,
-        "frete_rs": 9818.7,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.53 km de ATACADÃO DISTRIBUIÇÃO COMÉRCIO E INDÚSTRIA LTDA (VILA JACUÍ) - SAO PAULO/SP",
-          "data_hora_posicao": "23/12/2026 09:29:00",
-          "lat": -23.4921744,
-          "lon": -46.4526816
-        },
-        "distancia_km": 2.6,
-        "proximo": true
-      },
-      {
-        "manif": "ITJ024517-8",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "TPV8F30",
-        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
-        "peso_real_kg": 6510.32,
-        "frete_rs": 8286.17,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.53 km de ATACADÃO DISTRIBUIÇÃO COMÉRCIO E INDÚSTRIA LTDA (VILA JACUÍ) - SAO PAULO/SP",
-          "data_hora_posicao": "23/12/2026 09:29:00",
-          "lat": -23.4921744,
-          "lon": -46.4526816
-        },
-        "distancia_km": 2.6,
-        "proximo": true
-      },
-      {
-        "manif": "ITJ024518-6",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "TPV8F30",
-        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
-        "peso_real_kg": 1247.64,
-        "frete_rs": 2629.93,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.53 km de ATACADÃO DISTRIBUIÇÃO COMÉRCIO E INDÚSTRIA LTDA (VILA JACUÍ) - SAO PAULO/SP",
-          "data_hora_posicao": "23/12/2026 09:29:00",
-          "lat": -23.4921744,
-          "lon": -46.4526816
-        },
-        "distancia_km": 2.6,
-        "proximo": true
-      }
-    ],
-    "por_origem": {
-      "Itajaí": {
-        "peso_kg": 15962.48,
-        "frete_rs": 20734.800000000003,
-        "qtde": 3
       }
     }
   },
@@ -312,10 +196,10 @@
         "frete_rs": 6740.04,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.6 km de LR LOGISTICS SOLUTIONS - CAMBORIU/SC",
-          "data_hora_posicao": "23/12/2026 09:28:07",
-          "lat": -26.9959551,
-          "lon": -48.6569408
+          "referencia": "0.2 km de REUNIDAS TRANSP. ROD. DE CARGAS S/A - BALNEARIO CAMBORIU/SC",
+          "data_hora_posicao": "23/12/2026 09:43:49",
+          "lat": -26.9975593,
+          "lon": -48.652133
         },
         "distancia_km": null,
         "proximo": false
@@ -332,10 +216,10 @@
         "frete_rs": 1249.39,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.6 km de LR LOGISTICS SOLUTIONS - CAMBORIU/SC",
-          "data_hora_posicao": "23/12/2026 09:28:07",
-          "lat": -26.9959551,
-          "lon": -48.6569408
+          "referencia": "0.2 km de REUNIDAS TRANSP. ROD. DE CARGAS S/A - BALNEARIO CAMBORIU/SC",
+          "data_hora_posicao": "23/12/2026 09:43:49",
+          "lat": -26.9975593,
+          "lon": -48.652133
         },
         "distancia_km": null,
         "proximo": false
@@ -363,10 +247,10 @@
         "frete_rs": 3257.16,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.11 km de POSTO FAXINAL - FAXINAL DOS GUEDES/SC",
-          "data_hora_posicao": "23/12/2026 09:27:58",
-          "lat": -26.85656,
-          "lon": -52.2591466666667
+          "referencia": "4.4 km de RESTAURANTE PARADA DO METEÓRO - VARGEAO/SC",
+          "data_hora_posicao": "23/12/2026 09:41:59",
+          "lat": -26.8572,
+          "lon": -52.1128533333333
         },
         "distancia_km": null,
         "proximo": false
@@ -380,5 +264,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-23T09:32:37"
+  "_gerado_em": "2026-12-23T09:48:00"
 }
