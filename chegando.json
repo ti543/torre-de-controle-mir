@@ -14,12 +14,27 @@
         "grupo_origem": "ARR",
         "posicao_raster": {
           "referencia": "0.06 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "23/12/2026 08:11:41",
+          "data_hora_posicao": "23/12/2026 08:27:41",
           "lat": -26.8877585,
           "lon": -48.7206185
         },
         "distancia_km": 0.1,
         "proximo": true
+      },
+      {
+        "manif": "BRQ000794-3",
+        "origin_unit": "BRQ",
+        "origin_city": "BRUSQUE/SC",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "OKD7820",
+        "motorista": "DANIEL BANHOLINE",
+        "peso_real_kg": 3465.62,
+        "frete_rs": 4287.95,
+        "grupo_origem": "Brusque",
+        "posicao_raster": null,
+        "distancia_km": null,
+        "proximo": false
       },
       {
         "manif": "CTB013848-7",
@@ -33,10 +48,10 @@
         "frete_rs": 741.96,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.21 km de POSTO RUSSI 4 PAMPLONA RIO DO SUL - RIO DO SUL/SC",
-          "data_hora_posicao": "23/12/2026 08:12:10",
-          "lat": -27.244464,
-          "lon": -49.6891488
+          "referencia": "0.17 km de POSTO RUSSI 4 PAMPLONA RIO DO SUL - RIO DO SUL/SC",
+          "data_hora_posicao": "23/12/2026 08:28:59",
+          "lat": -27.2440352,
+          "lon": -49.689056
         },
         "distancia_km": 103.7,
         "proximo": false
@@ -53,12 +68,12 @@
         "frete_rs": 3404.97,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.21 km de POSTO PARADA FERRETTI - BARRA VELHA/SC",
-          "data_hora_posicao": "23/12/2026 08:14:00",
-          "lat": -26.6867936,
-          "lon": -48.6954752
+          "referencia": "0.44 km de MEVEPI SCANIA - BALNEARIO PICARRAS/SC",
+          "data_hora_posicao": "23/12/2026 08:28:52",
+          "lat": -26.7704608,
+          "lon": -48.6861024
         },
-        "distancia_km": 22.5,
+        "distancia_km": 13.5,
         "proximo": true
       },
       {
@@ -73,12 +88,12 @@
         "frete_rs": 2561.25,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.2 km de GRAAL GP SUL - BALNEARIO PICARRAS/SC",
-          "data_hora_posicao": "23/12/2026 08:12:44",
-          "lat": -26.7818624,
-          "lon": -48.6836896
+          "referencia": "1.81 km de BENDINI - OPERADOR LOGÍSTICO - PENHA/SC",
+          "data_hora_posicao": "23/12/2026 08:28:44",
+          "lat": -26.7997568,
+          "lon": -48.6791648
         },
-        "distancia_km": 12.3,
+        "distancia_km": 10.6,
         "proximo": true
       },
       {
@@ -94,7 +109,7 @@
         "grupo_origem": "TUB",
         "posicao_raster": {
           "referencia": "0.06 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "23/12/2026 08:11:41",
+          "data_hora_posicao": "23/12/2026 08:27:41",
           "lat": -26.8877585,
           "lon": -48.7206185
         },
@@ -106,6 +121,11 @@
       "ARR": {
         "peso_kg": 302.0,
         "frete_rs": 330.92,
+        "qtde": 1
+      },
+      "Brusque": {
+        "peso_kg": 3465.62,
+        "frete_rs": 4287.95,
         "qtde": 1
       },
       "Curitiba": {
@@ -140,7 +160,7 @@
         "grupo_origem": "Curitiba",
         "posicao_raster": {
           "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "23/12/2026 08:13:26",
+          "data_hora_posicao": "23/12/2026 08:27:26",
           "lat": -26.8876533333333,
           "lon": -48.7206916666667
         },
@@ -159,12 +179,12 @@
         "frete_rs": 550.08,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "0.78 km de SABOR DA SERRA - SAO CRISTOVAO DO SUL/SC",
-          "data_hora_posicao": "23/12/2026 08:14:05",
-          "lat": -27.3085824,
-          "lon": -50.2411648
+          "referencia": "12 km de POSTO AGRICOPEL (MIME 14) - POUSO REDONDO/SC",
+          "data_hora_posicao": "23/12/2026 08:28:05",
+          "lat": -27.304304,
+          "lon": -50.0935488
         },
-        "distancia_km": 59.6,
+        "distancia_km": 45.2,
         "proximo": false
       },
       {
@@ -179,12 +199,12 @@
         "frete_rs": 4960.79,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.21 km de POSTO PARADA FERRETTI - BARRA VELHA/SC",
-          "data_hora_posicao": "23/12/2026 08:14:00",
-          "lat": -26.6867936,
-          "lon": -48.6954752
+          "referencia": "0.44 km de MEVEPI SCANIA - BALNEARIO PICARRAS/SC",
+          "data_hora_posicao": "23/12/2026 08:28:52",
+          "lat": -26.7704608,
+          "lon": -48.6861024
         },
-        "distancia_km": 110.8,
+        "distancia_km": 107.1,
         "proximo": false
       },
       {
@@ -199,53 +219,13 @@
         "frete_rs": 9761.53,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.14 km de FORD CONCESSIONÁRIA - JOINVILLE/SC",
-          "data_hora_posicao": "23/12/2026 08:13:59",
-          "lat": -26.286728,
-          "lon": -48.887088
+          "referencia": "0.27 km de POSTO ZANDONÁ 10 - JOINVILLE/SC",
+          "data_hora_posicao": "23/12/2026 08:27:59",
+          "lat": -26.3278032,
+          "lon": -48.8642688
         },
-        "distancia_km": 127.2,
+        "distancia_km": 125.0,
         "proximo": false
-      },
-      {
-        "manif": "POA016441-1",
-        "origin_unit": "POA",
-        "origin_city": "PORTO ALEGRE/RS",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "UMG2D54",
-        "motorista": "DANIEL DE LIMA EUFRAZIO",
-        "peso_real_kg": 3108.7,
-        "frete_rs": 4532.12,
-        "grupo_origem": "Porto Alegre",
-        "posicao_raster": {
-          "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "23/12/2026 08:12:06",
-          "lat": -27.206016,
-          "lon": -49.64936
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "POA016442-9",
-        "origin_unit": "POA",
-        "origin_city": "PORTO ALEGRE/RS",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "UMG2D54",
-        "motorista": "DANIEL DE LIMA EUFRAZIO",
-        "peso_real_kg": 1776.4,
-        "frete_rs": 1867.7,
-        "grupo_origem": "Porto Alegre",
-        "posicao_raster": {
-          "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "23/12/2026 08:12:06",
-          "lat": -27.206016,
-          "lon": -49.64936
-        },
-        "distancia_km": 0.0,
-        "proximo": true
       }
     ],
     "por_origem": {
@@ -262,11 +242,6 @@
       "Guarulhos": {
         "peso_kg": 12158.17,
         "frete_rs": 14722.32,
-        "qtde": 2
-      },
-      "Porto Alegre": {
-        "peso_kg": 4885.1,
-        "frete_rs": 6399.82,
         "qtde": 2
       }
     }
@@ -285,10 +260,10 @@
         "frete_rs": 1342.97,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.2 km de GRAAL GP SUL - BALNEARIO PICARRAS/SC",
-          "data_hora_posicao": "23/12/2026 08:12:44",
-          "lat": -26.7818624,
-          "lon": -48.6836896
+          "referencia": "1.81 km de BENDINI - OPERADOR LOGÍSTICO - PENHA/SC",
+          "data_hora_posicao": "23/12/2026 08:28:44",
+          "lat": -26.7997568,
+          "lon": -48.6791648
         },
         "distancia_km": null,
         "proximo": false
@@ -298,32 +273,6 @@
       "Guarulhos": {
         "peso_kg": 914.63,
         "frete_rs": 1342.97,
-        "qtde": 1
-      }
-    }
-  },
-  "BRQ": {
-    "veiculos": [
-      {
-        "manif": "ITJ024515-1",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "BRQ",
-        "dest_city": "BRUSQUE/SC",
-        "placa": "OKD7820",
-        "motorista": "DANIEL BANHOLINE",
-        "peso_real_kg": 2261.0,
-        "frete_rs": 2008.5,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": null,
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Itajaí": {
-        "peso_kg": 2261.0,
-        "frete_rs": 2008.5,
         "qtde": 1
       }
     }
@@ -342,13 +291,13 @@
         "frete_rs": 9818.7,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.31 km de FEICON SAO PAULO EXPO - SAO PAULO/SP",
-          "data_hora_posicao": "23/12/2026 08:13:00",
-          "lat": -23.644872,
-          "lon": -46.6313216
+          "referencia": "0.94 km de PARADA DE CARGAS EXCEDENTES - SAO BERNARDO DO CAMPO/SP",
+          "data_hora_posicao": "23/12/2026 08:29:00",
+          "lat": -23.763056,
+          "lon": -46.5526016
         },
-        "distancia_km": 25.9,
-        "proximo": true
+        "distancia_km": 33.8,
+        "proximo": false
       },
       {
         "manif": "ITJ024517-8",
@@ -362,13 +311,13 @@
         "frete_rs": 8286.17,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.31 km de FEICON SAO PAULO EXPO - SAO PAULO/SP",
-          "data_hora_posicao": "23/12/2026 08:13:00",
-          "lat": -23.644872,
-          "lon": -46.6313216
+          "referencia": "0.94 km de PARADA DE CARGAS EXCEDENTES - SAO BERNARDO DO CAMPO/SP",
+          "data_hora_posicao": "23/12/2026 08:29:00",
+          "lat": -23.763056,
+          "lon": -46.5526016
         },
-        "distancia_km": 25.9,
-        "proximo": true
+        "distancia_km": 33.8,
+        "proximo": false
       },
       {
         "manif": "ITJ024518-6",
@@ -382,13 +331,13 @@
         "frete_rs": 2629.93,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.31 km de FEICON SAO PAULO EXPO - SAO PAULO/SP",
-          "data_hora_posicao": "23/12/2026 08:13:00",
-          "lat": -23.644872,
-          "lon": -46.6313216
+          "referencia": "0.94 km de PARADA DE CARGAS EXCEDENTES - SAO BERNARDO DO CAMPO/SP",
+          "data_hora_posicao": "23/12/2026 08:29:00",
+          "lat": -23.763056,
+          "lon": -46.5526016
         },
-        "distancia_km": 25.9,
-        "proximo": true
+        "distancia_km": 33.8,
+        "proximo": false
       },
       {
         "manif": "TBO016767-3",
@@ -402,10 +351,10 @@
         "frete_rs": 10023.56,
         "grupo_origem": "Timbó",
         "posicao_raster": {
-          "referencia": "0.06 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "23/12/2026 08:13:15",
-          "lat": -23.4704096,
-          "lon": -46.4626016
+          "referencia": "0.02 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "23/12/2026 08:27:15",
+          "lat": -23.470656,
+          "lon": -46.4622752
         },
         "distancia_km": 0.0,
         "proximo": true
@@ -438,10 +387,10 @@
         "frete_rs": 3257.16,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.25 km de MASTER ATS SUPERMERCADOS LTDA - XANXERE/SC - XANXERE/SC",
-          "data_hora_posicao": "23/12/2026 08:07:32",
-          "lat": -26.8666933333333,
-          "lon": -52.4093333333333
+          "referencia": "0.68 km de REUNIDAS TURISMO S/A - XX1 - XANXERE/SC",
+          "data_hora_posicao": "23/12/2026 08:21:55",
+          "lat": -26.87712,
+          "lon": -52.3963733333333
         },
         "distancia_km": null,
         "proximo": false
@@ -455,5 +404,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-23T08:17:30"
+  "_gerado_em": "2026-12-23T08:32:27"
 }
