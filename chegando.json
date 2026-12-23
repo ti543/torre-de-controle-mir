@@ -14,7 +14,7 @@
         "grupo_origem": "ARR",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "22/12/2026 20:56:35",
+          "data_hora_posicao": "22/12/2026 21:12:35",
           "lat": -26.8876428,
           "lon": -48.7208658
         },
@@ -34,7 +34,7 @@
         "grupo_origem": "Curitiba",
         "posicao_raster": {
           "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "22/12/2026 20:58:10",
+          "data_hora_posicao": "22/12/2026 21:14:10",
           "lat": -27.2059552,
           "lon": -49.648944
         },
@@ -53,12 +53,32 @@
         "frete_rs": 1336.35,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "1.4 km de KRONA TUBOS E ACESSÓRIOS - JOINVILLE/SC",
-          "data_hora_posicao": "22/12/2026 20:58:23",
-          "lat": -26.1361966666667,
-          "lon": -48.8991283333333
+          "referencia": "0.43 km de CHURRASCARIA E LANCHONETE FLORES E PAMPAS - JOINVILLE/SC",
+          "data_hora_posicao": "22/12/2026 21:13:35",
+          "lat": -26.276715,
+          "lon": -48.8928666666667
         },
-        "distancia_km": 85.4,
+        "distancia_km": 70.0,
+        "proximo": false
+      },
+      {
+        "manif": "GRU076281-4",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "SXS3A23",
+        "motorista": "NILSON PORTO",
+        "peso_real_kg": 4341.23,
+        "frete_rs": 3404.97,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "0.02 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "22/12/2026 21:12:52",
+          "lat": -23.4704864,
+          "lon": -46.462064
+        },
+        "distancia_km": 442.7,
         "proximo": false
       },
       {
@@ -74,7 +94,7 @@
         "grupo_origem": "TUB",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "22/12/2026 20:56:35",
+          "data_hora_posicao": "22/12/2026 21:12:35",
           "lat": -26.8876428,
           "lon": -48.7208658
         },
@@ -92,6 +112,11 @@
         "peso_kg": 1055.04,
         "frete_rs": 2078.31,
         "qtde": 2
+      },
+      "Guarulhos": {
+        "peso_kg": 4341.23,
+        "frete_rs": 3404.97,
+        "qtde": 1
       },
       "TUB": {
         "peso_kg": 3351.56,
@@ -114,12 +139,12 @@
         "frete_rs": 2531.89,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "1.4 km de KRONA TUBOS E ACESSÓRIOS - JOINVILLE/SC",
-          "data_hora_posicao": "22/12/2026 20:58:23",
-          "lat": -26.1361966666667,
-          "lon": -48.8991283333333
+          "referencia": "0.43 km de CHURRASCARIA E LANCHONETE FLORES E PAMPAS - JOINVILLE/SC",
+          "data_hora_posicao": "22/12/2026 21:13:35",
+          "lat": -26.276715,
+          "lon": -48.8928666666667
         },
-        "distancia_km": 140.4,
+        "distancia_km": 127.8,
         "proximo": false
       },
       {
@@ -134,12 +159,32 @@
         "frete_rs": 550.08,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "1.84 km de RESTAURANTE NOSTRA CANTINA - ANTONIO PRADO/RS",
-          "data_hora_posicao": "22/12/2026 20:58:05",
-          "lat": -28.8626112,
-          "lon": -51.2411424
+          "referencia": "7.8 km de 36º BATALHÃO DE POLÍCIA MILITAR - IPE/RS",
+          "data_hora_posicao": "22/12/2026 21:13:30",
+          "lat": -28.7517568,
+          "lon": -51.260448
         },
-        "distancia_km": 241.5,
+        "distancia_km": 233.6,
+        "proximo": false
+      },
+      {
+        "manif": "GRU076282-2",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "SXS3A23",
+        "motorista": "NILSON PORTO",
+        "peso_real_kg": 4251.32,
+        "frete_rs": 4960.79,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "0.02 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "22/12/2026 21:12:52",
+          "lat": -23.4704864,
+          "lon": -46.462064
+        },
+        "distancia_km": 524.5,
         "proximo": false
       },
       {
@@ -154,12 +199,12 @@
         "frete_rs": 4532.12,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "1.18 km de RESTAURANTE NOSTRA CANTINA - ANTONIO PRADO/RS",
-          "data_hora_posicao": "22/12/2026 20:58:06",
-          "lat": -28.8658528,
-          "lon": -51.2354464
+          "referencia": "0.23 km de POSTO ANDREZZA - IPE/RS",
+          "data_hora_posicao": "22/12/2026 21:07:30",
+          "lat": -28.8225408,
+          "lon": -51.2709088
         },
-        "distancia_km": 241.4,
+        "distancia_km": 240.1,
         "proximo": false
       },
       {
@@ -174,12 +219,12 @@
         "frete_rs": 1867.7,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "1.18 km de RESTAURANTE NOSTRA CANTINA - ANTONIO PRADO/RS",
-          "data_hora_posicao": "22/12/2026 20:58:06",
-          "lat": -28.8658528,
-          "lon": -51.2354464
+          "referencia": "0.23 km de POSTO ANDREZZA - IPE/RS",
+          "data_hora_posicao": "22/12/2026 21:07:30",
+          "lat": -28.8225408,
+          "lon": -51.2709088
         },
-        "distancia_km": 241.4,
+        "distancia_km": 240.1,
         "proximo": false
       }
     ],
@@ -192,6 +237,11 @@
       "Caxias do Sul / Lages": {
         "peso_kg": 87.65,
         "frete_rs": 550.08,
+        "qtde": 1
+      },
+      "Guarulhos": {
+        "peso_kg": 4251.32,
+        "frete_rs": 4960.79,
         "qtde": 1
       },
       "Porto Alegre": {
@@ -216,9 +266,9 @@
         "grupo_origem": "Curitiba",
         "posicao_raster": {
           "referencia": "0.08 km de POSTO 500 REAL DE CAJATI - CAJATI/SP",
-          "data_hora_posicao": "22/12/2026 20:52:13",
-          "lat": -24.7855616,
-          "lon": -48.1748992
+          "data_hora_posicao": "22/12/2026 21:12:13",
+          "lat": -24.7854848,
+          "lon": -48.1749504
         },
         "distancia_km": 227.1,
         "proximo": false
@@ -235,12 +285,12 @@
         "frete_rs": 9818.7,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "1.24 km de POSTO MONTE CARLO 01 - TIJUCAS DO SUL/PR",
-          "data_hora_posicao": "22/12/2026 20:59:00",
-          "lat": -25.8451424,
-          "lon": -49.0781312
+          "referencia": "1.07 km de PEDAGIO - SAO JOSE DOS PINHAIS (BR 376) - SAO JOSE DOS PINHAIS/PR",
+          "data_hora_posicao": "22/12/2026 21:13:00",
+          "lat": -25.7380976,
+          "lon": -49.1305664
         },
-        "distancia_km": 373.6,
+        "distancia_km": 369.2,
         "proximo": false
       },
       {
@@ -255,12 +305,12 @@
         "frete_rs": 8286.17,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "1.24 km de POSTO MONTE CARLO 01 - TIJUCAS DO SUL/PR",
-          "data_hora_posicao": "22/12/2026 20:59:00",
-          "lat": -25.8451424,
-          "lon": -49.0781312
+          "referencia": "1.07 km de PEDAGIO - SAO JOSE DOS PINHAIS (BR 376) - SAO JOSE DOS PINHAIS/PR",
+          "data_hora_posicao": "22/12/2026 21:13:00",
+          "lat": -25.7380976,
+          "lon": -49.1305664
         },
-        "distancia_km": 373.6,
+        "distancia_km": 369.2,
         "proximo": false
       },
       {
@@ -275,12 +325,12 @@
         "frete_rs": 2629.93,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "1.24 km de POSTO MONTE CARLO 01 - TIJUCAS DO SUL/PR",
-          "data_hora_posicao": "22/12/2026 20:59:00",
-          "lat": -25.8451424,
-          "lon": -49.0781312
+          "referencia": "1.07 km de PEDAGIO - SAO JOSE DOS PINHAIS (BR 376) - SAO JOSE DOS PINHAIS/PR",
+          "data_hora_posicao": "22/12/2026 21:13:00",
+          "lat": -25.7380976,
+          "lon": -49.1305664
         },
-        "distancia_km": 373.6,
+        "distancia_km": 369.2,
         "proximo": false
       },
       {
@@ -295,12 +345,12 @@
         "frete_rs": 10023.56,
         "grupo_origem": "Timbó",
         "posicao_raster": {
-          "referencia": "0.99 km de AREA DE ESCAPE BR 376 - GUARATUBA/PR",
-          "data_hora_posicao": "22/12/2026 20:59:15",
-          "lat": -25.8722496,
-          "lon": -48.9367232
+          "referencia": "0.43 km de RESTAURANTE RECANTO DOS FARIAS - TIJUCAS DO SUL/PR",
+          "data_hora_posicao": "22/12/2026 21:13:15",
+          "lat": -25.8422112,
+          "lon": -49.0319584
         },
-        "distancia_km": 365.8,
+        "distancia_km": 370.1,
         "proximo": false
       }
     ],
@@ -336,10 +386,10 @@
         "frete_rs": 3257.16,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.18 km de POSTO FAXINAL - FAXINAL DOS GUEDES/SC",
-          "data_hora_posicao": "22/12/2026 20:55:49",
-          "lat": -26.8566933333333,
-          "lon": -52.26
+          "referencia": "0.09 km de POSTO FAXINAL - FAXINAL DOS GUEDES/SC",
+          "data_hora_posicao": "22/12/2026 21:00:45",
+          "lat": -26.8562933333333,
+          "lon": -52.2592533333333
         },
         "distancia_km": null,
         "proximo": false
@@ -353,5 +403,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-22T21:02:28"
+  "_gerado_em": "2026-12-22T21:17:32"
 }
