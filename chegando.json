@@ -14,7 +14,7 @@
         "grupo_origem": "Campinas",
         "posicao_raster": {
           "referencia": "1.07 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
-          "data_hora_posicao": "23/12/2026 17:08:03",
+          "data_hora_posicao": "23/12/2026 17:48:03",
           "lat": -22.8469333333333,
           "lon": -47.1248533333333
         },
@@ -45,7 +45,7 @@
         "grupo_origem": "Curitiba",
         "posicao_raster": {
           "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "23/12/2026 17:14:10",
+          "data_hora_posicao": "23/12/2026 17:58:10",
           "lat": -27.206,
           "lon": -49.6488928
         },
@@ -75,52 +75,12 @@
         "frete_rs": 2531.89,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.27 km de TRANSCHUHMACHER TRANSPORTADORA LTDA - INDAIAL/SC",
-          "data_hora_posicao": "23/12/2026 17:13:37",
-          "lat": -26.8942,
-          "lon": -49.2609733333333
+          "referencia": "2.4 km de POSTO MARCHETTI - IBIRAMA/SC",
+          "data_hora_posicao": "23/12/2026 17:59:19",
+          "lat": -27.0809383333333,
+          "lon": -49.52018
         },
-        "distancia_km": 51.8,
-        "proximo": false
-      },
-      {
-        "manif": "GRU076282-2",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "SXS3A23",
-        "motorista": "NILSON PORTO",
-        "peso_real_kg": 4251.32,
-        "frete_rs": 4960.79,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "1.61 km de PRF - RIO DO SUL/SC",
-          "data_hora_posicao": "23/12/2026 17:12:52",
-          "lat": -27.1693376,
-          "lon": -49.5651328
-        },
-        "distancia_km": 9.3,
-        "proximo": true
-      },
-      {
-        "manif": "ITJ024523-2",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "SXS3A23",
-        "motorista": "NILSON PORTO",
-        "peso_real_kg": 3629.51,
-        "frete_rs": 4667.68,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "1.61 km de PRF - RIO DO SUL/SC",
-          "data_hora_posicao": "23/12/2026 17:12:52",
-          "lat": -27.1693376,
-          "lon": -49.5651328
-        },
-        "distancia_km": 9.3,
+        "distancia_km": 18.9,
         "proximo": true
       },
       {
@@ -135,13 +95,13 @@
         "frete_rs": 4569.15,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.27 km de TRANSCHUHMACHER TRANSPORTADORA LTDA - INDAIAL/SC",
-          "data_hora_posicao": "23/12/2026 17:13:37",
-          "lat": -26.8942,
-          "lon": -49.2609733333333
+          "referencia": "2.4 km de POSTO MARCHETTI - IBIRAMA/SC",
+          "data_hora_posicao": "23/12/2026 17:59:19",
+          "lat": -27.0809383333333,
+          "lon": -49.52018
         },
-        "distancia_km": 51.8,
-        "proximo": false
+        "distancia_km": 18.9,
+        "proximo": true
       },
       {
         "manif": "ITJ024525-9",
@@ -155,13 +115,13 @@
         "frete_rs": 336.34,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.27 km de TRANSCHUHMACHER TRANSPORTADORA LTDA - INDAIAL/SC",
-          "data_hora_posicao": "23/12/2026 17:13:37",
-          "lat": -26.8942,
-          "lon": -49.2609733333333
+          "referencia": "2.4 km de POSTO MARCHETTI - IBIRAMA/SC",
+          "data_hora_posicao": "23/12/2026 17:59:19",
+          "lat": -27.0809383333333,
+          "lon": -49.52018
         },
-        "distancia_km": 51.8,
-        "proximo": false
+        "distancia_km": 18.9,
+        "proximo": true
       }
     ],
     "por_origem": {
@@ -170,15 +130,10 @@
         "frete_rs": 2531.89,
         "qtde": 1
       },
-      "Guarulhos": {
-        "peso_kg": 4251.32,
-        "frete_rs": 4960.79,
-        "qtde": 1
-      },
       "Itajaí": {
-        "peso_kg": 6273.41,
-        "frete_rs": 9573.17,
-        "qtde": 3
+        "peso_kg": 2643.9,
+        "frete_rs": 4905.49,
+        "qtde": 2
       }
     }
   },
@@ -196,10 +151,10 @@
         "frete_rs": 3257.16,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "2.8 km de POSTO SERRANO - SAO CRISTOVAO DO SUL/SC",
-          "data_hora_posicao": "23/12/2026 17:13:11",
-          "lat": -27.30312,
-          "lon": -50.4523733333333
+          "referencia": "0.32 km de SABOR DA SERRA - SAO CRISTOVAO DO SUL/SC",
+          "data_hora_posicao": "23/12/2026 17:53:20",
+          "lat": -27.3073066666667,
+          "lon": -50.2303466666667
         },
         "distancia_km": null,
         "proximo": false
@@ -213,5 +168,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-23T17:17:32"
+  "_gerado_em": "2026-12-23T18:02:52"
 }
