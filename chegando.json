@@ -14,7 +14,7 @@
         "grupo_origem": "ARR",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "22/12/2026 20:44:35",
+          "data_hora_posicao": "22/12/2026 20:56:35",
           "lat": -26.8876428,
           "lon": -48.7208658
         },
@@ -34,7 +34,7 @@
         "grupo_origem": "Curitiba",
         "posicao_raster": {
           "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "22/12/2026 20:44:10",
+          "data_hora_posicao": "22/12/2026 20:58:10",
           "lat": -27.2059552,
           "lon": -49.648944
         },
@@ -53,12 +53,12 @@
         "frete_rs": 1336.35,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.05 km de BASE OPERACIONAL DA AUTOPISTA LITORAL SUL (BASE 03) - GARUVA/SC",
-          "data_hora_posicao": "22/12/2026 20:43:43",
-          "lat": -25.99125,
-          "lon": -48.8823983333333
+          "referencia": "1.4 km de KRONA TUBOS E ACESSÓRIOS - JOINVILLE/SC",
+          "data_hora_posicao": "22/12/2026 20:58:23",
+          "lat": -26.1361966666667,
+          "lon": -48.8991283333333
         },
-        "distancia_km": 100.9,
+        "distancia_km": 85.4,
         "proximo": false
       },
       {
@@ -74,7 +74,7 @@
         "grupo_origem": "TUB",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "22/12/2026 20:44:35",
+          "data_hora_posicao": "22/12/2026 20:56:35",
           "lat": -26.8876428,
           "lon": -48.7208658
         },
@@ -100,152 +100,6 @@
       }
     }
   },
-  "GRU": {
-    "veiculos": [
-      {
-        "manif": "CMP010609-7",
-        "origin_unit": "CMP",
-        "origin_city": "CAMPINAS/SP",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "RKW3J80",
-        "motorista": "MATEUS CARDOSO CHAVES",
-        "peso_real_kg": 1.4,
-        "frete_rs": 122.2,
-        "grupo_origem": "Campinas",
-        "posicao_raster": {
-          "referencia": "0.01 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "22/12/2026 20:44:23",
-          "lat": -23.47071,
-          "lon": -46.4620983333333
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "CTB013860-6",
-        "origin_unit": "CTB",
-        "origin_city": "CURITIBA/PR",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "TQM0A22",
-        "motorista": "DANIEL QUINA",
-        "peso_real_kg": 4192.15,
-        "frete_rs": 4929.09,
-        "grupo_origem": "Curitiba",
-        "posicao_raster": {
-          "referencia": "2.57 km de LAVADOR 507 - CAJATI/SP",
-          "data_hora_posicao": "22/12/2026 20:42:13",
-          "lat": -24.8314368,
-          "lon": -48.2118144
-        },
-        "distancia_km": 233.3,
-        "proximo": false
-      },
-      {
-        "manif": "ITJ024516-0",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "TPV8F30",
-        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
-        "peso_real_kg": 8204.52,
-        "frete_rs": 9818.7,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.73 km de MECANICA - TIJUCAS DO SUL/PR",
-          "data_hora_posicao": "22/12/2026 20:43:17",
-          "lat": -25.8530384,
-          "lon": -48.965968
-        },
-        "distancia_km": 366.3,
-        "proximo": false
-      },
-      {
-        "manif": "ITJ024517-8",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "TPV8F30",
-        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
-        "peso_real_kg": 6510.32,
-        "frete_rs": 8286.17,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.73 km de MECANICA - TIJUCAS DO SUL/PR",
-          "data_hora_posicao": "22/12/2026 20:43:17",
-          "lat": -25.8530384,
-          "lon": -48.965968
-        },
-        "distancia_km": 366.3,
-        "proximo": false
-      },
-      {
-        "manif": "ITJ024518-6",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "TPV8F30",
-        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
-        "peso_real_kg": 1247.64,
-        "frete_rs": 2629.93,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.73 km de MECANICA - TIJUCAS DO SUL/PR",
-          "data_hora_posicao": "22/12/2026 20:43:17",
-          "lat": -25.8530384,
-          "lon": -48.965968
-        },
-        "distancia_km": 366.3,
-        "proximo": false
-      },
-      {
-        "manif": "TBO016767-3",
-        "origin_unit": "TBO",
-        "origin_city": "TIMBO/SC",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "TPJ0A49",
-        "motorista": "EDMILSON MAGERANT DA SILVA",
-        "peso_real_kg": 5336.9,
-        "frete_rs": 10023.56,
-        "grupo_origem": "Timbó",
-        "posicao_raster": {
-          "referencia": "0.11 km de BANCA DA PEDRA - GARUVA/SC",
-          "data_hora_posicao": "22/12/2026 20:43:15",
-          "lat": -26.010136,
-          "lon": -48.8637184
-        },
-        "distancia_km": 372.2,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Campinas": {
-        "peso_kg": 1.4,
-        "frete_rs": 122.2,
-        "qtde": 1
-      },
-      "Curitiba": {
-        "peso_kg": 4192.15,
-        "frete_rs": 4929.09,
-        "qtde": 1
-      },
-      "Itajaí": {
-        "peso_kg": 15962.48,
-        "frete_rs": 20734.800000000003,
-        "qtde": 3
-      },
-      "Timbó": {
-        "peso_kg": 5336.9,
-        "frete_rs": 10023.56,
-        "qtde": 1
-      }
-    }
-  },
   "RSL": {
     "veiculos": [
       {
@@ -260,12 +114,12 @@
         "frete_rs": 2531.89,
         "grupo_origem": "Curitiba",
         "posicao_raster": {
-          "referencia": "0.05 km de BASE OPERACIONAL DA AUTOPISTA LITORAL SUL (BASE 03) - GARUVA/SC",
-          "data_hora_posicao": "22/12/2026 20:43:43",
-          "lat": -25.99125,
-          "lon": -48.8823983333333
+          "referencia": "1.4 km de KRONA TUBOS E ACESSÓRIOS - JOINVILLE/SC",
+          "data_hora_posicao": "22/12/2026 20:58:23",
+          "lat": -26.1361966666667,
+          "lon": -48.8991283333333
         },
-        "distancia_km": 155.1,
+        "distancia_km": 140.4,
         "proximo": false
       },
       {
@@ -280,12 +134,12 @@
         "frete_rs": 550.08,
         "grupo_origem": "Caxias do Sul / Lages",
         "posicao_raster": {
-          "referencia": "3.67 km de RESTAURANTE E LANCHERIA DO ZÉCA - ANTONIO PRADO/RS",
-          "data_hora_posicao": "22/12/2026 20:44:08",
-          "lat": -28.9411072,
-          "lon": -51.1889376
+          "referencia": "1.84 km de RESTAURANTE NOSTRA CANTINA - ANTONIO PRADO/RS",
+          "data_hora_posicao": "22/12/2026 20:58:05",
+          "lat": -28.8626112,
+          "lon": -51.2411424
         },
-        "distancia_km": 245.0,
+        "distancia_km": 241.5,
         "proximo": false
       },
       {
@@ -300,12 +154,12 @@
         "frete_rs": 4532.12,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "3.4 km de RESTAURANTE E LANCHERIA DO ZÉCA - ANTONIO PRADO/RS",
-          "data_hora_posicao": "22/12/2026 20:44:45",
-          "lat": -28.9385024,
-          "lon": -51.187984
+          "referencia": "1.18 km de RESTAURANTE NOSTRA CANTINA - ANTONIO PRADO/RS",
+          "data_hora_posicao": "22/12/2026 20:58:06",
+          "lat": -28.8658528,
+          "lon": -51.2354464
         },
-        "distancia_km": 244.7,
+        "distancia_km": 241.4,
         "proximo": false
       },
       {
@@ -320,12 +174,12 @@
         "frete_rs": 1867.7,
         "grupo_origem": "Porto Alegre",
         "posicao_raster": {
-          "referencia": "3.4 km de RESTAURANTE E LANCHERIA DO ZÉCA - ANTONIO PRADO/RS",
-          "data_hora_posicao": "22/12/2026 20:44:45",
-          "lat": -28.9385024,
-          "lon": -51.187984
+          "referencia": "1.18 km de RESTAURANTE NOSTRA CANTINA - ANTONIO PRADO/RS",
+          "data_hora_posicao": "22/12/2026 20:58:06",
+          "lat": -28.8658528,
+          "lon": -51.2354464
         },
-        "distancia_km": 244.7,
+        "distancia_km": 241.4,
         "proximo": false
       }
     ],
@@ -347,6 +201,127 @@
       }
     }
   },
+  "GRU": {
+    "veiculos": [
+      {
+        "manif": "CTB013860-6",
+        "origin_unit": "CTB",
+        "origin_city": "CURITIBA/PR",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "TQM0A22",
+        "motorista": "DANIEL QUINA",
+        "peso_real_kg": 4192.15,
+        "frete_rs": 4929.09,
+        "grupo_origem": "Curitiba",
+        "posicao_raster": {
+          "referencia": "0.08 km de POSTO 500 REAL DE CAJATI - CAJATI/SP",
+          "data_hora_posicao": "22/12/2026 20:52:13",
+          "lat": -24.7855616,
+          "lon": -48.1748992
+        },
+        "distancia_km": 227.1,
+        "proximo": false
+      },
+      {
+        "manif": "ITJ024516-0",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "TPV8F30",
+        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
+        "peso_real_kg": 8204.52,
+        "frete_rs": 9818.7,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "1.24 km de POSTO MONTE CARLO 01 - TIJUCAS DO SUL/PR",
+          "data_hora_posicao": "22/12/2026 20:59:00",
+          "lat": -25.8451424,
+          "lon": -49.0781312
+        },
+        "distancia_km": 373.6,
+        "proximo": false
+      },
+      {
+        "manif": "ITJ024517-8",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "TPV8F30",
+        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
+        "peso_real_kg": 6510.32,
+        "frete_rs": 8286.17,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "1.24 km de POSTO MONTE CARLO 01 - TIJUCAS DO SUL/PR",
+          "data_hora_posicao": "22/12/2026 20:59:00",
+          "lat": -25.8451424,
+          "lon": -49.0781312
+        },
+        "distancia_km": 373.6,
+        "proximo": false
+      },
+      {
+        "manif": "ITJ024518-6",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "TPV8F30",
+        "motorista": "IGOR THAINAN CAVALCANTE DOS ANJOS",
+        "peso_real_kg": 1247.64,
+        "frete_rs": 2629.93,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "1.24 km de POSTO MONTE CARLO 01 - TIJUCAS DO SUL/PR",
+          "data_hora_posicao": "22/12/2026 20:59:00",
+          "lat": -25.8451424,
+          "lon": -49.0781312
+        },
+        "distancia_km": 373.6,
+        "proximo": false
+      },
+      {
+        "manif": "TBO016767-3",
+        "origin_unit": "TBO",
+        "origin_city": "TIMBO/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "TPJ0A49",
+        "motorista": "EDMILSON MAGERANT DA SILVA",
+        "peso_real_kg": 5336.9,
+        "frete_rs": 10023.56,
+        "grupo_origem": "Timbó",
+        "posicao_raster": {
+          "referencia": "0.99 km de AREA DE ESCAPE BR 376 - GUARATUBA/PR",
+          "data_hora_posicao": "22/12/2026 20:59:15",
+          "lat": -25.8722496,
+          "lon": -48.9367232
+        },
+        "distancia_km": 365.8,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Curitiba": {
+        "peso_kg": 4192.15,
+        "frete_rs": 4929.09,
+        "qtde": 1
+      },
+      "Itajaí": {
+        "peso_kg": 15962.48,
+        "frete_rs": 20734.800000000003,
+        "qtde": 3
+      },
+      "Timbó": {
+        "peso_kg": 5336.9,
+        "frete_rs": 10023.56,
+        "qtde": 1
+      }
+    }
+  },
   "JCB": {
     "veiculos": [
       {
@@ -361,10 +336,10 @@
         "frete_rs": 3257.16,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.54 km de CD TUPER S/A - DIVISAO ESCAPAMENTOS XANXERE (EST131) - XANXERE/SC",
-          "data_hora_posicao": "22/12/2026 20:40:46",
-          "lat": -26.8856533333333,
-          "lon": -52.3957866666667
+          "referencia": "0.18 km de POSTO FAXINAL - FAXINAL DOS GUEDES/SC",
+          "data_hora_posicao": "22/12/2026 20:55:49",
+          "lat": -26.8566933333333,
+          "lon": -52.26
         },
         "distancia_km": null,
         "proximo": false
@@ -378,5 +353,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-22T20:47:47"
+  "_gerado_em": "2026-12-22T21:02:28"
 }
