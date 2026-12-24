@@ -1,35 +1,4 @@
 {
-  "GRU": {
-    "veiculos": [
-      {
-        "manif": "CMP010616-0",
-        "origin_unit": "CMP",
-        "origin_city": "CAMPINAS/SP",
-        "dest_unit": "GRU",
-        "dest_city": "GUARULHOS/SP",
-        "placa": "RKW3J80",
-        "motorista": "MATEUS CARDOSO CHAVES",
-        "peso_real_kg": 2.0,
-        "frete_rs": 105.0,
-        "grupo_origem": "Campinas",
-        "posicao_raster": {
-          "referencia": "0.07 km de CVS COM. DE ALIMENTOS E SERVS. DE CARTOES LTDA - GUARULHOS/SP",
-          "data_hora_posicao": "23/12/2026 20:43:53",
-          "lat": -23.4723733333333,
-          "lon": -46.46233
-        },
-        "distancia_km": 0.2,
-        "proximo": true
-      }
-    ],
-    "por_origem": {
-      "Campinas": {
-        "peso_kg": 2.0,
-        "frete_rs": 105.0,
-        "qtde": 1
-      }
-    }
-  },
   "ITJ": {
     "veiculos": [
       {
@@ -45,7 +14,7 @@
         "grupo_origem": "Curitiba",
         "posicao_raster": {
           "referencia": "0.05 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "23/12/2026 20:42:10",
+          "data_hora_posicao": "23/12/2026 20:58:10",
           "lat": -27.2061184,
           "lon": -49.649536
         },
@@ -76,7 +45,7 @@
         "grupo_origem": "Curitiba",
         "posicao_raster": {
           "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "23/12/2026 20:43:15",
+          "data_hora_posicao": "23/12/2026 20:57:15",
           "lat": -27.206055,
           "lon": -49.6494
         },
@@ -96,7 +65,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "23/12/2026 20:43:15",
+          "data_hora_posicao": "23/12/2026 20:57:15",
           "lat": -27.206055,
           "lon": -49.6494
         },
@@ -116,7 +85,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "23/12/2026 20:43:15",
+          "data_hora_posicao": "23/12/2026 20:57:15",
           "lat": -27.206055,
           "lon": -49.6494
         },
@@ -168,5 +137,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-23T20:47:28"
+  "_gerado_em": "2026-12-23T21:02:29"
 }
