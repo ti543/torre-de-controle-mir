@@ -14,7 +14,7 @@
         "grupo_origem": "Curitiba",
         "posicao_raster": {
           "referencia": "0.05 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "23/12/2026 21:28:10",
+          "data_hora_posicao": "23/12/2026 21:42:10",
           "lat": -27.2061184,
           "lon": -49.649536
         },
@@ -45,7 +45,7 @@
         "grupo_origem": "Curitiba",
         "posicao_raster": {
           "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "23/12/2026 21:27:15",
+          "data_hora_posicao": "23/12/2026 21:43:15",
           "lat": -27.206055,
           "lon": -49.6494
         },
@@ -64,10 +64,10 @@
         "frete_rs": 17925.41,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.01 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
-          "data_hora_posicao": "23/12/2026 21:28:49",
-          "lat": -23.4705504,
-          "lon": -46.4620352
+          "referencia": "0.11 km de CRUZEIRO DO SUL POSTO SERVIÇO - GUARULHOS/SP",
+          "data_hora_posicao": "23/12/2026 21:42:49",
+          "lat": -23.467552,
+          "lon": -46.4659488
         },
         "distancia_km": 524.5,
         "proximo": false
@@ -85,7 +85,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "23/12/2026 21:27:15",
+          "data_hora_posicao": "23/12/2026 21:43:15",
           "lat": -27.206055,
           "lon": -49.6494
         },
@@ -105,7 +105,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "23/12/2026 21:27:15",
+          "data_hora_posicao": "23/12/2026 21:43:15",
           "lat": -27.206055,
           "lon": -49.6494
         },
@@ -127,6 +127,57 @@
       "Itajaí": {
         "peso_kg": 2643.9,
         "frete_rs": 4905.49,
+        "qtde": 2
+      }
+    }
+  },
+  "CMP": {
+    "veiculos": [
+      {
+        "manif": "GRU076336-5",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "CMP",
+        "dest_city": "CAMPINAS/SP",
+        "placa": "RKW3J80",
+        "motorista": "MATEUS CARDOSO CHAVES",
+        "peso_real_kg": 3008.88,
+        "frete_rs": 7438.12,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "0.01 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "23/12/2026 21:42:05",
+          "lat": -23.4705816666667,
+          "lon": -46.4621166666667
+        },
+        "distancia_km": null,
+        "proximo": false
+      },
+      {
+        "manif": "GRU076337-3",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "CMP",
+        "dest_city": "CAMPINAS/SP",
+        "placa": "RKW3J80",
+        "motorista": "MATEUS CARDOSO CHAVES",
+        "peso_real_kg": 2250.07,
+        "frete_rs": 5971.27,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "0.01 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "23/12/2026 21:42:05",
+          "lat": -23.4705816666667,
+          "lon": -46.4621166666667
+        },
+        "distancia_km": null,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Guarulhos": {
+        "peso_kg": 5258.950000000001,
+        "frete_rs": 13409.39,
         "qtde": 2
       }
     }
@@ -162,5 +213,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-23T21:32:29"
+  "_gerado_em": "2026-12-23T21:47:28"
 }
