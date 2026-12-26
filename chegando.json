@@ -1,57 +1,6 @@
 {
-  "ITJ": {
-    "veiculos": [
-      {
-        "manif": "CTB013848-7",
-        "origin_unit": "CTB",
-        "origin_city": "CURITIBA/PR",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "SXM8A25",
-        "motorista": "CLAUDIOMIRO CORREA",
-        "peso_real_kg": 676.84,
-        "frete_rs": 741.96,
-        "grupo_origem": "Curitiba",
-        "posicao_raster": {
-          "referencia": "0.05 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "25/12/2026 23:44:10",
-          "lat": -27.2061184,
-          "lon": -49.649536
-        },
-        "distancia_km": 98.5,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Curitiba": {
-        "peso_kg": 676.84,
-        "frete_rs": 741.96,
-        "qtde": 1
-      }
-    }
-  },
   "RSL": {
     "veiculos": [
-      {
-        "manif": "CTB013859-2",
-        "origin_unit": "CTB",
-        "origin_city": "CURITIBA/PR",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "RXT2B48",
-        "motorista": "ALEX DO PRADO",
-        "peso_real_kg": 3566.47,
-        "frete_rs": 2531.89,
-        "grupo_origem": "Curitiba",
-        "posicao_raster": {
-          "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "25/12/2026 23:42:31",
-          "lat": -27.206055,
-          "lon": -49.6494
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
       {
         "manif": "GRU076335-7",
         "origin_unit": "GRU",
@@ -65,7 +14,7 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "25/12/2026 23:41:31",
+          "data_hora_posicao": "26/12/2026 00:13:31",
           "lat": -27.2059328,
           "lon": -49.64968
         },
@@ -85,7 +34,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "25/12/2026 23:42:31",
+          "data_hora_posicao": "26/12/2026 00:12:30",
           "lat": -27.206055,
           "lon": -49.6494
         },
@@ -105,7 +54,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.03 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "25/12/2026 23:42:31",
+          "data_hora_posicao": "26/12/2026 00:12:30",
           "lat": -27.206055,
           "lon": -49.6494
         },
@@ -114,11 +63,6 @@
       }
     ],
     "por_origem": {
-      "Curitiba": {
-        "peso_kg": 3566.47,
-        "frete_rs": 2531.89,
-        "qtde": 1
-      },
       "Guarulhos": {
         "peso_kg": 14433.11,
         "frete_rs": 17925.41,
@@ -146,8 +90,8 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "1.08 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
-          "data_hora_posicao": "25/12/2026 23:43:38",
-          "lat": -22.8467466666667,
+          "data_hora_posicao": "26/12/2026 00:13:20",
+          "lat": -22.8467416666667,
           "lon": -47.1248
         },
         "distancia_km": null,
@@ -166,8 +110,8 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "1.08 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
-          "data_hora_posicao": "25/12/2026 23:43:38",
-          "lat": -22.8467466666667,
+          "data_hora_posicao": "26/12/2026 00:13:20",
+          "lat": -22.8467416666667,
           "lon": -47.1248
         },
         "distancia_km": null,
@@ -182,5 +126,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-25T23:47:32"
+  "_gerado_em": "2026-12-26T00:17:26"
 }
