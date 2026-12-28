@@ -1,3 +1,34 @@
 {
-  "_gerado_em": "2026-12-28T10:32:26"
+  "ITJ": {
+    "veiculos": [
+      {
+        "manif": "TUB000442-1",
+        "origin_unit": "TUB",
+        "origin_city": "TUBARAO/SC",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "RDY9A53",
+        "motorista": "FELIPE DA SILVA",
+        "peso_real_kg": 56.0,
+        "frete_rs": 158.46,
+        "grupo_origem": "TUB",
+        "posicao_raster": {
+          "referencia": "2.45 km de POSTO RONSANI - ICARA/SC",
+          "data_hora_posicao": "28/12/2026 10:43:05",
+          "lat": -28.7100375,
+          "lon": -49.211282
+        },
+        "distancia_km": 208.3,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "TUB": {
+        "peso_kg": 56.0,
+        "frete_rs": 158.46,
+        "qtde": 1
+      }
+    }
+  },
+  "_gerado_em": "2026-12-28T10:47:24"
 }
