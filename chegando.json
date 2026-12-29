@@ -1,4 +1,55 @@
 {
+  "GRU": {
+    "veiculos": [
+      {
+        "manif": "ITJ024533-0",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "TQB5B04",
+        "motorista": "FABIANO FISCHER",
+        "peso_real_kg": 12543.2,
+        "frete_rs": 13674.1,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "29/12/2026 17:42:00",
+          "lat": -26.8873792,
+          "lon": -48.7211584
+        },
+        "distancia_km": 442.7,
+        "proximo": false
+      },
+      {
+        "manif": "ITJ024534-8",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "TQB5B04",
+        "motorista": "FABIANO FISCHER",
+        "peso_real_kg": 1280.81,
+        "frete_rs": 1535.94,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "0.02 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "29/12/2026 17:42:00",
+          "lat": -26.8873792,
+          "lon": -48.7211584
+        },
+        "distancia_km": 442.7,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Itajaí": {
+        "peso_kg": 13824.01,
+        "frete_rs": 15210.04,
+        "qtde": 2
+      }
+    }
+  },
   "LGS": {
     "veiculos": [
       {
@@ -13,10 +64,10 @@
         "frete_rs": 3428.62,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.41 km de POSTO RUSSI 4 PAMPLONA RIO DO SUL - RIO DO SUL/SC",
-          "data_hora_posicao": "29/12/2026 17:26:12",
-          "lat": -27.25024,
-          "lon": -49.69968
+          "referencia": "0.06 km de MATRIZ  MIRIN - RIO DO SUL/SC",
+          "data_hora_posicao": "29/12/2026 17:41:15",
+          "lat": -27.2058133333333,
+          "lon": -49.6498666666667
         },
         "distancia_km": null,
         "proximo": false
@@ -30,5 +81,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-29T17:32:32"
+  "_gerado_em": "2026-12-29T17:47:30"
 }
