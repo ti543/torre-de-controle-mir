@@ -13,12 +13,12 @@
         "frete_rs": 6868.07,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "1.88 km de POSTO RUSSI ARAQUARI - ARAQUARI/SC",
-          "data_hora_posicao": "29/12/2026 08:14:10",
-          "lat": -26.570656,
-          "lon": -48.721504
+          "referencia": "0.54 km de PRF - BARRA VELHA/SC",
+          "data_hora_posicao": "29/12/2026 08:28:10",
+          "lat": -26.614744,
+          "lon": -48.720176
         },
-        "distancia_km": 35.2,
+        "distancia_km": 30.3,
         "proximo": false
       }
     ],
@@ -44,12 +44,12 @@
         "frete_rs": 3426.38,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "1.88 km de POSTO RUSSI ARAQUARI - ARAQUARI/SC",
-          "data_hora_posicao": "29/12/2026 08:14:10",
-          "lat": -26.570656,
-          "lon": -48.721504
+          "referencia": "0.54 km de PRF - BARRA VELHA/SC",
+          "data_hora_posicao": "29/12/2026 08:28:10",
+          "lat": -26.614744,
+          "lon": -48.720176
         },
-        "distancia_km": 116.0,
+        "distancia_km": 113.2,
         "proximo": false
       }
     ],
@@ -75,10 +75,10 @@
         "frete_rs": 5096.17,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "1.88 km de POSTO RUSSI ARAQUARI - ARAQUARI/SC",
-          "data_hora_posicao": "29/12/2026 08:14:10",
-          "lat": -26.570656,
-          "lon": -48.721504
+          "referencia": "0.54 km de PRF - BARRA VELHA/SC",
+          "data_hora_posicao": "29/12/2026 08:28:10",
+          "lat": -26.614744,
+          "lon": -48.720176
         },
         "distancia_km": null,
         "proximo": false
@@ -107,7 +107,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.73 km de HIPERMERCADO KOCH - BRUSQUE/SC",
-          "data_hora_posicao": "29/12/2026 08:14:22",
+          "data_hora_posicao": "29/12/2026 08:26:54",
           "lat": -27.0965413,
           "lon": -48.9306966
         },
@@ -123,5 +123,36 @@
       }
     }
   },
-  "_gerado_em": "2026-12-29T08:17:24"
+  "LGS": {
+    "veiculos": [
+      {
+        "manif": "RSL045194-1",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "LGS",
+        "dest_city": "LAGES/SC",
+        "placa": "QJR4I97",
+        "motorista": "JEAN CARLOS VINICIOS FRANZOI",
+        "peso_real_kg": 2393.63,
+        "frete_rs": 3428.62,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
+          "data_hora_posicao": "29/12/2026 08:26:42",
+          "lat": -27.2058666666667,
+          "lon": -49.6497066666667
+        },
+        "distancia_km": null,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Rio do Sul": {
+        "peso_kg": 2393.63,
+        "frete_rs": 3428.62,
+        "qtde": 1
+      }
+    }
+  },
+  "_gerado_em": "2026-12-29T08:32:24"
 }
