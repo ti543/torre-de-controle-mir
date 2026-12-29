@@ -1,60 +1,4 @@
 {
-  "RSL": {
-    "veiculos": [
-      {
-        "manif": "GRU076351-9",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "SXM8A25",
-        "motorista": "CLAUDIOMIRO CORREA",
-        "peso_real_kg": 1495.87,
-        "frete_rs": 3426.38,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "0.05 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "29/12/2026 15:44:10",
-          "lat": -27.2061504,
-          "lon": -49.6494816
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      },
-      {
-        "manif": "ITJ024531-3",
-        "origin_unit": "ITJ",
-        "origin_city": "ITAJAI/SC",
-        "dest_unit": "RSL",
-        "dest_city": "RIO DO SUL/SC",
-        "placa": "SXM8A25",
-        "motorista": "CLAUDIOMIRO CORREA",
-        "peso_real_kg": 152.64,
-        "frete_rs": 545.16,
-        "grupo_origem": "Itajaí",
-        "posicao_raster": {
-          "referencia": "0.05 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "29/12/2026 15:44:10",
-          "lat": -27.2061504,
-          "lon": -49.6494816
-        },
-        "distancia_km": 0.0,
-        "proximo": true
-      }
-    ],
-    "por_origem": {
-      "Guarulhos": {
-        "peso_kg": 1495.87,
-        "frete_rs": 3426.38,
-        "qtde": 1
-      },
-      "Itajaí": {
-        "peso_kg": 152.64,
-        "frete_rs": 545.16,
-        "qtde": 1
-      }
-    }
-  },
   "LGS": {
     "veiculos": [
       {
@@ -69,10 +13,10 @@
         "frete_rs": 3428.62,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "5.28 km de 3ªCIA - 3ª COMPANHIA - TAIO/SC",
-          "data_hora_posicao": "29/12/2026 15:41:04",
-          "lat": -27.08032,
-          "lon": -50.0288533333333
+          "referencia": "14.62 km de 3ªCIA - 3ª COMPANHIA - TAIO/SC",
+          "data_hora_posicao": "29/12/2026 15:56:14",
+          "lat": -26.9857333333333,
+          "lon": -50.0067733333333
         },
         "distancia_km": null,
         "proximo": false
@@ -86,5 +30,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-29T15:47:30"
+  "_gerado_em": "2026-12-29T16:02:29"
 }
