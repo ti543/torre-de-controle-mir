@@ -2,6 +2,26 @@
   "ITJ": {
     "veiculos": [
       {
+        "manif": "BRQ000795-1",
+        "origin_unit": "BRQ",
+        "origin_city": "BRUSQUE/SC",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "RDW1H87",
+        "motorista": "FELIPE DA SILVA",
+        "peso_real_kg": 2851.11,
+        "frete_rs": 4264.52,
+        "grupo_origem": "Brusque",
+        "posicao_raster": {
+          "referencia": "0.73 km de HIPERMERCADO KOCH - BRUSQUE/SC",
+          "data_hora_posicao": "29/12/2026 09:10:54",
+          "lat": -27.0965413,
+          "lon": -48.9306966
+        },
+        "distancia_km": 31.2,
+        "proximo": false
+      },
+      {
         "manif": "GRU076350-1",
         "origin_unit": "GRU",
         "origin_city": "GUARULHOS/SP",
@@ -13,16 +33,21 @@
         "frete_rs": 6868.07,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.17 km de MEVEPI SCANIA - BALNEARIO PICARRAS/SC",
-          "data_hora_posicao": "29/12/2026 08:58:10",
-          "lat": -26.7728576,
-          "lon": -48.686
+          "referencia": "1.5 km de BENDINI - OPERADOR LOGÍSTICO - PENHA/SC",
+          "data_hora_posicao": "29/12/2026 09:12:10",
+          "lat": -26.8026192,
+          "lon": -48.6789664
         },
-        "distancia_km": 13.2,
+        "distancia_km": 10.3,
         "proximo": true
       }
     ],
     "por_origem": {
+      "Brusque": {
+        "peso_kg": 2851.11,
+        "frete_rs": 4264.52,
+        "qtde": 1
+      },
       "Guarulhos": {
         "peso_kg": 4073.87,
         "frete_rs": 6868.07,
@@ -44,12 +69,12 @@
         "frete_rs": 3426.38,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.17 km de MEVEPI SCANIA - BALNEARIO PICARRAS/SC",
-          "data_hora_posicao": "29/12/2026 08:58:10",
-          "lat": -26.7728576,
-          "lon": -48.686
+          "referencia": "1.5 km de BENDINI - OPERADOR LOGÍSTICO - PENHA/SC",
+          "data_hora_posicao": "29/12/2026 09:12:10",
+          "lat": -26.8026192,
+          "lon": -48.6789664
         },
-        "distancia_km": 106.9,
+        "distancia_km": 106.1,
         "proximo": false
       }
     ],
@@ -75,10 +100,10 @@
         "frete_rs": 5096.17,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.17 km de MEVEPI SCANIA - BALNEARIO PICARRAS/SC",
-          "data_hora_posicao": "29/12/2026 08:58:10",
-          "lat": -26.7728576,
-          "lon": -48.686
+          "referencia": "1.5 km de BENDINI - OPERADOR LOGÍSTICO - PENHA/SC",
+          "data_hora_posicao": "29/12/2026 09:12:10",
+          "lat": -26.8026192,
+          "lon": -48.6789664
         },
         "distancia_km": null,
         "proximo": false
@@ -106,10 +131,10 @@
         "frete_rs": 3428.62,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.31 km de RESTAUTANTE BELO PONTO - POUSO REDONDO/SC",
-          "data_hora_posicao": "29/12/2026 08:57:55",
-          "lat": -27.2656266666667,
-          "lon": -49.8809066666667
+          "referencia": "3.57 km de POSTO AGRICOPEL (MIME 14) - POUSO REDONDO/SC",
+          "data_hora_posicao": "29/12/2026 09:13:03",
+          "lat": -27.2526666666667,
+          "lon": -50.0250133333333
         },
         "distancia_km": null,
         "proximo": false
@@ -123,5 +148,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-29T09:02:31"
+  "_gerado_em": "2026-12-29T09:17:30"
 }
