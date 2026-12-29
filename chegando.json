@@ -1,55 +1,4 @@
 {
-  "ITJ": {
-    "veiculos": [
-      {
-        "manif": "BRQ000795-1",
-        "origin_unit": "BRQ",
-        "origin_city": "BRUSQUE/SC",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "RDW1H87",
-        "motorista": "FELIPE DA SILVA",
-        "peso_real_kg": 2851.11,
-        "frete_rs": 4264.52,
-        "grupo_origem": "Brusque",
-        "posicao_raster": {
-          "referencia": "0.1 km de POSTO SÃO VICENTE (MIME) - ITAJAI/SC",
-          "data_hora_posicao": "29/12/2026 14:12:30",
-          "lat": -26.9221986,
-          "lon": -48.7079151
-        },
-        "distancia_km": 4.1,
-        "proximo": true
-      },
-      {
-        "manif": "BRQ000796-0",
-        "origin_unit": "BRQ",
-        "origin_city": "BRUSQUE/SC",
-        "dest_unit": "ITJ",
-        "dest_city": "ITAJAI/SC",
-        "placa": "RDW1H87",
-        "motorista": "FELIPE DA SILVA",
-        "peso_real_kg": 1080.94,
-        "frete_rs": 1350.96,
-        "grupo_origem": "Brusque",
-        "posicao_raster": {
-          "referencia": "0.1 km de POSTO SÃO VICENTE (MIME) - ITAJAI/SC",
-          "data_hora_posicao": "29/12/2026 14:12:30",
-          "lat": -26.9221986,
-          "lon": -48.7079151
-        },
-        "distancia_km": 4.1,
-        "proximo": true
-      }
-    ],
-    "por_origem": {
-      "Brusque": {
-        "peso_kg": 3932.05,
-        "frete_rs": 5615.4800000000005,
-        "qtde": 2
-      }
-    }
-  },
   "RSL": {
     "veiculos": [
       {
@@ -64,12 +13,12 @@
         "frete_rs": 3426.38,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "1 km de FILIAL MIRIN - TIMBO/SC",
-          "data_hora_posicao": "29/12/2026 14:14:10",
-          "lat": -26.8518592,
-          "lon": -49.2713152
+          "referencia": "0.41 km de MEIN HAUS RESTAURANTE COMIDA CASEIRA - RODEIO/SC",
+          "data_hora_posicao": "29/12/2026 14:28:10",
+          "lat": -26.9497408,
+          "lon": -49.324
         },
-        "distancia_km": 54.4,
+        "distancia_km": 43.0,
         "proximo": false
       },
       {
@@ -84,12 +33,12 @@
         "frete_rs": 545.16,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "1 km de FILIAL MIRIN - TIMBO/SC",
-          "data_hora_posicao": "29/12/2026 14:14:10",
-          "lat": -26.8518592,
-          "lon": -49.2713152
+          "referencia": "0.41 km de MEIN HAUS RESTAURANTE COMIDA CASEIRA - RODEIO/SC",
+          "data_hora_posicao": "29/12/2026 14:28:10",
+          "lat": -26.9497408,
+          "lon": -49.324
         },
-        "distancia_km": 54.4,
+        "distancia_km": 43.0,
         "proximo": false
       }
     ],
@@ -102,37 +51,6 @@
       "Itajaí": {
         "peso_kg": 152.64,
         "frete_rs": 545.16,
-        "qtde": 1
-      }
-    }
-  },
-  "TBO": {
-    "veiculos": [
-      {
-        "manif": "GRU076352-7",
-        "origin_unit": "GRU",
-        "origin_city": "GUARULHOS/SP",
-        "dest_unit": "TBO",
-        "dest_city": "TIMBO/SC",
-        "placa": "SXM8A25",
-        "motorista": "CLAUDIOMIRO CORREA",
-        "peso_real_kg": 4331.77,
-        "frete_rs": 5096.17,
-        "grupo_origem": "Guarulhos",
-        "posicao_raster": {
-          "referencia": "1 km de FILIAL MIRIN - TIMBO/SC",
-          "data_hora_posicao": "29/12/2026 14:14:10",
-          "lat": -26.8518592,
-          "lon": -49.2713152
-        },
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Guarulhos": {
-        "peso_kg": 4331.77,
-        "frete_rs": 5096.17,
         "qtde": 1
       }
     }
@@ -151,10 +69,10 @@
         "frete_rs": 3428.62,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.25 km de SETTI PAPELARIA PERSONALIZADA - SAO CRISTOVAO DO SUL/SC",
-          "data_hora_posicao": "29/12/2026 14:10:45",
-          "lat": -27.3169333333333,
-          "lon": -50.33008
+          "referencia": "6.28 km de SABOR DA SERRA - SAO CRISTOVAO DO SUL/SC",
+          "data_hora_posicao": "29/12/2026 14:25:46",
+          "lat": -27.2906666666667,
+          "lon": -50.1730133333333
         },
         "distancia_km": null,
         "proximo": false
@@ -168,5 +86,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-29T14:17:37"
+  "_gerado_em": "2026-12-29T14:32:38"
 }
