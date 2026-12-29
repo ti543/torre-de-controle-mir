@@ -14,9 +14,29 @@
         "grupo_origem": "Brusque",
         "posicao_raster": {
           "referencia": "0.73 km de HIPERMERCADO KOCH - BRUSQUE/SC",
-          "data_hora_posicao": "29/12/2026 12:09:32",
-          "lat": -27.0965413,
-          "lon": -48.9306966
+          "data_hora_posicao": "29/12/2026 12:26:43",
+          "lat": -27.0966173,
+          "lon": -48.9307031
+        },
+        "distancia_km": 31.2,
+        "proximo": false
+      },
+      {
+        "manif": "BRQ000796-0",
+        "origin_unit": "BRQ",
+        "origin_city": "BRUSQUE/SC",
+        "dest_unit": "ITJ",
+        "dest_city": "ITAJAI/SC",
+        "placa": "RDW1H87",
+        "motorista": "FELIPE DA SILVA",
+        "peso_real_kg": 1080.94,
+        "frete_rs": 1350.96,
+        "grupo_origem": "Brusque",
+        "posicao_raster": {
+          "referencia": "0.73 km de HIPERMERCADO KOCH - BRUSQUE/SC",
+          "data_hora_posicao": "29/12/2026 12:26:43",
+          "lat": -27.0966173,
+          "lon": -48.9307031
         },
         "distancia_km": 31.2,
         "proximo": false
@@ -24,9 +44,9 @@
     ],
     "por_origem": {
       "Brusque": {
-        "peso_kg": 2851.11,
-        "frete_rs": 4264.52,
-        "qtde": 1
+        "peso_kg": 3932.05,
+        "frete_rs": 5615.4800000000005,
+        "qtde": 2
       }
     }
   },
@@ -44,12 +64,12 @@
         "frete_rs": 3426.38,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.44 km de TWS TRANSPORTES - GASPAR/SC",
-          "data_hora_posicao": "29/12/2026 12:14:10",
-          "lat": -26.9036576,
-          "lon": -48.9360608
+          "referencia": "0.23 km de SDB COMERCIO DE ALIMENTOS/BLUMENAU-SC - BLUMENAU/SC",
+          "data_hora_posicao": "29/12/2026 12:28:10",
+          "lat": -26.8625312,
+          "lon": -49.0854336
         },
-        "distancia_km": 78.3,
+        "distancia_km": 67.7,
         "proximo": false
       },
       {
@@ -64,12 +84,12 @@
         "frete_rs": 545.16,
         "grupo_origem": "Itajaí",
         "posicao_raster": {
-          "referencia": "0.44 km de TWS TRANSPORTES - GASPAR/SC",
-          "data_hora_posicao": "29/12/2026 12:14:10",
-          "lat": -26.9036576,
-          "lon": -48.9360608
+          "referencia": "0.23 km de SDB COMERCIO DE ALIMENTOS/BLUMENAU-SC - BLUMENAU/SC",
+          "data_hora_posicao": "29/12/2026 12:28:10",
+          "lat": -26.8625312,
+          "lon": -49.0854336
         },
-        "distancia_km": 78.3,
+        "distancia_km": 67.7,
         "proximo": false
       }
     ],
@@ -100,10 +120,10 @@
         "frete_rs": 5096.17,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.44 km de TWS TRANSPORTES - GASPAR/SC",
-          "data_hora_posicao": "29/12/2026 12:14:10",
-          "lat": -26.9036576,
-          "lon": -48.9360608
+          "referencia": "0.23 km de SDB COMERCIO DE ALIMENTOS/BLUMENAU-SC - BLUMENAU/SC",
+          "data_hora_posicao": "29/12/2026 12:28:10",
+          "lat": -26.8625312,
+          "lon": -49.0854336
         },
         "distancia_km": null,
         "proximo": false
@@ -148,5 +168,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-29T12:17:33"
+  "_gerado_em": "2026-12-29T12:32:26"
 }
