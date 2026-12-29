@@ -14,7 +14,7 @@
         "grupo_origem": "Brusque",
         "posicao_raster": {
           "referencia": "0.73 km de HIPERMERCADO KOCH - BRUSQUE/SC",
-          "data_hora_posicao": "29/12/2026 11:25:32",
+          "data_hora_posicao": "29/12/2026 11:41:32",
           "lat": -27.0965413,
           "lon": -48.9306966
         },
@@ -45,9 +45,29 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "29/12/2026 11:28:10",
-          "lat": -26.8876448,
-          "lon": -48.7207104
+          "data_hora_posicao": "29/12/2026 11:44:10",
+          "lat": -26.8876384,
+          "lon": -48.7207264
+        },
+        "distancia_km": 98.6,
+        "proximo": false
+      },
+      {
+        "manif": "ITJ024531-3",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "SXM8A25",
+        "motorista": "CLAUDIOMIRO CORREA",
+        "peso_real_kg": 152.64,
+        "frete_rs": 545.16,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "29/12/2026 11:44:10",
+          "lat": -26.8876384,
+          "lon": -48.7207264
         },
         "distancia_km": 98.6,
         "proximo": false
@@ -57,6 +77,11 @@
       "Guarulhos": {
         "peso_kg": 1495.87,
         "frete_rs": 3426.38,
+        "qtde": 1
+      },
+      "Itajaí": {
+        "peso_kg": 152.64,
+        "frete_rs": 545.16,
         "qtde": 1
       }
     }
@@ -76,9 +101,9 @@
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
           "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "29/12/2026 11:28:10",
-          "lat": -26.8876448,
-          "lon": -48.7207104
+          "data_hora_posicao": "29/12/2026 11:44:10",
+          "lat": -26.8876384,
+          "lon": -48.7207264
         },
         "distancia_km": null,
         "proximo": false
@@ -106,10 +131,10 @@
         "frete_rs": 3428.62,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "0.54 km de COMERCIAL GERDAU LTDA - LAGES/SC",
-          "data_hora_posicao": "29/12/2026 11:03:14",
-          "lat": -27.82384,
-          "lon": -50.3626666666667
+          "referencia": "0.55 km de COMERCIAL GERDAU LTDA - LAGES/SC",
+          "data_hora_posicao": "29/12/2026 11:36:47",
+          "lat": -27.8238933333333,
+          "lon": -50.36288
         },
         "distancia_km": null,
         "proximo": false
@@ -123,5 +148,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-29T11:32:29"
+  "_gerado_em": "2026-12-29T11:47:29"
 }
