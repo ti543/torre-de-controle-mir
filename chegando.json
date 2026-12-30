@@ -30,5 +30,36 @@
       }
     }
   },
-  "_gerado_em": "2026-12-30T11:17:31"
+  "GRU": {
+    "veiculos": [
+      {
+        "manif": "RSL045203-3",
+        "origin_unit": "RSL",
+        "origin_city": "RIO DO SUL/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "RXW1A77",
+        "motorista": "FERNANDO DE OLIVEIRA",
+        "peso_real_kg": 2266.04,
+        "frete_rs": 7145.43,
+        "grupo_origem": "Rio do Sul",
+        "posicao_raster": {
+          "referencia": "0.04 km de MATRIZ  MIRIN - RIO DO SUL/SC",
+          "data_hora_posicao": "30/12/2026 11:27:59",
+          "lat": -27.2060896,
+          "lon": -49.6495392
+        },
+        "distancia_km": 524.5,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Rio do Sul": {
+        "peso_kg": 2266.04,
+        "frete_rs": 7145.43,
+        "qtde": 1
+      }
+    }
+  },
+  "_gerado_em": "2026-12-30T11:32:24"
 }
