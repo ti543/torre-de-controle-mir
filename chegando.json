@@ -13,10 +13,10 @@
         "frete_rs": 10925.93,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.43 km de BCV CARREFOUR CASA VERDE - SAO PAULO/SP",
-          "data_hora_posicao": "30/12/2026 18:27:55",
-          "lat": -23.5156716666667,
-          "lon": -46.658725
+          "referencia": "1.08 km de PEDAGIO - PRACA 03 (BANDEIRANTES EXTERNA) - SAO PAULO/SP",
+          "data_hora_posicao": "30/12/2026 18:43:40",
+          "lat": -23.417855,
+          "lon": -46.763635
         },
         "distancia_km": null,
         "proximo": false
@@ -33,10 +33,10 @@
         "frete_rs": 623.67,
         "grupo_origem": "Guarulhos",
         "posicao_raster": {
-          "referencia": "0.43 km de BCV CARREFOUR CASA VERDE - SAO PAULO/SP",
-          "data_hora_posicao": "30/12/2026 18:27:55",
-          "lat": -23.5156716666667,
-          "lon": -46.658725
+          "referencia": "1.08 km de PEDAGIO - PRACA 03 (BANDEIRANTES EXTERNA) - SAO PAULO/SP",
+          "data_hora_posicao": "30/12/2026 18:43:40",
+          "lat": -23.417855,
+          "lon": -46.763635
         },
         "distancia_km": null,
         "proximo": false
@@ -46,6 +46,57 @@
       "Guarulhos": {
         "peso_kg": 8944.429999999998,
         "frete_rs": 11549.6,
+        "qtde": 2
+      }
+    }
+  },
+  "RSL": {
+    "veiculos": [
+      {
+        "manif": "GRU076378-1",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "TQB5B04",
+        "motorista": "FABIANO FISCHER",
+        "peso_real_kg": 3819.2,
+        "frete_rs": 3624.95,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "0.02 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "30/12/2026 18:44:00",
+          "lat": -23.4706096,
+          "lon": -46.4623104
+        },
+        "distancia_km": 524.5,
+        "proximo": false
+      },
+      {
+        "manif": "GRU076379-9",
+        "origin_unit": "GRU",
+        "origin_city": "GUARULHOS/SP",
+        "dest_unit": "RSL",
+        "dest_city": "RIO DO SUL/SC",
+        "placa": "SXQ8C23",
+        "motorista": "CLAUDIOMIRO TAVARES DA SILVA",
+        "peso_real_kg": 5449.85,
+        "frete_rs": 9563.82,
+        "grupo_origem": "Guarulhos",
+        "posicao_raster": {
+          "referencia": "0.02 km de MIR TRANSPORTES - FILIAL GUARULHOS - GUARULHOS/SP",
+          "data_hora_posicao": "30/12/2026 18:42:57",
+          "lat": -23.47048,
+          "lon": -46.4620928
+        },
+        "distancia_km": 524.5,
+        "proximo": false
+      }
+    ],
+    "por_origem": {
+      "Guarulhos": {
+        "peso_kg": 9269.05,
+        "frete_rs": 13188.77,
         "qtde": 2
       }
     }
@@ -65,7 +116,7 @@
         "grupo_origem": "Itajaí",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "30/12/2026 18:27:17",
+          "data_hora_posicao": "30/12/2026 18:43:17",
           "lat": -26.8875456,
           "lon": -48.721184
         },
@@ -85,7 +136,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.03 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "30/12/2026 18:27:17",
+          "data_hora_posicao": "30/12/2026 18:43:17",
           "lat": -26.8875456,
           "lon": -48.721184
         },
@@ -106,5 +157,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-30T18:32:43"
+  "_gerado_em": "2026-12-30T18:47:46"
 }
