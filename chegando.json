@@ -1,35 +1,4 @@
 {
-  "LGS": {
-    "veiculos": [
-      {
-        "manif": "RSL045194-1",
-        "origin_unit": "RSL",
-        "origin_city": "RIO DO SUL/SC",
-        "dest_unit": "LGS",
-        "dest_city": "LAGES/SC",
-        "placa": "QJR4I97",
-        "motorista": "JEAN CARLOS VINICIOS FRANZOI",
-        "peso_real_kg": 2393.63,
-        "frete_rs": 3428.62,
-        "grupo_origem": "Rio do Sul",
-        "posicao_raster": {
-          "referencia": "0.06 km de MATRIZ  MIRIN - RIO DO SUL/SC",
-          "data_hora_posicao": "30/12/2026 09:50:36",
-          "lat": -27.20616,
-          "lon": -49.6496533333333
-        },
-        "distancia_km": null,
-        "proximo": false
-      }
-    ],
-    "por_origem": {
-      "Rio do Sul": {
-        "peso_kg": 2393.63,
-        "frete_rs": 3428.62,
-        "qtde": 1
-      }
-    }
-  },
   "GRU": {
     "veiculos": [
       {
@@ -44,12 +13,12 @@
         "frete_rs": 7145.43,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "2.59 km de POSTO PILÃO - IBIRAMA - IBIRAMA/SC",
-          "data_hora_posicao": "30/12/2026 12:27:22",
-          "lat": -27.0878592,
-          "lon": -49.4584192
+          "referencia": "1.85 km de 7ªRPM/GEIN/1ªCIA/3ºPEL/2ºGP – 2º GRUPO - ASCURRA/SC",
+          "data_hora_posicao": "30/12/2026 12:57:17",
+          "lat": -26.9565216,
+          "lon": -49.35008
         },
-        "distancia_km": 502.5,
+        "distancia_km": 484.4,
         "proximo": false
       }
     ],
@@ -61,5 +30,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-30T12:32:24"
+  "_gerado_em": "2026-12-30T13:02:25"
 }
