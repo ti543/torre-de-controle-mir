@@ -2,6 +2,26 @@
   "GRU": {
     "veiculos": [
       {
+        "manif": "ITJ024538-1",
+        "origin_unit": "ITJ",
+        "origin_city": "ITAJAI/SC",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "RXW1A77",
+        "motorista": "FERNANDO DE OLIVEIRA",
+        "peso_real_kg": 4159.91,
+        "frete_rs": 3288.45,
+        "grupo_origem": "Itajaí",
+        "posicao_raster": {
+          "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
+          "data_hora_posicao": "30/12/2026 16:27:17",
+          "lat": -26.8876352,
+          "lon": -48.7206944
+        },
+        "distancia_km": 442.7,
+        "proximo": false
+      },
+      {
         "manif": "RSL045203-3",
         "origin_unit": "RSL",
         "origin_city": "RIO DO SUL/SC",
@@ -14,7 +34,7 @@
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
           "referencia": "0.04 km de FILIAL MIRIM - ITAJAI/SC",
-          "data_hora_posicao": "30/12/2026 16:13:17",
+          "data_hora_posicao": "30/12/2026 16:27:17",
           "lat": -26.8876352,
           "lon": -48.7206944
         },
@@ -23,6 +43,11 @@
       }
     ],
     "por_origem": {
+      "Itajaí": {
+        "peso_kg": 4159.91,
+        "frete_rs": 3288.45,
+        "qtde": 1
+      },
       "Rio do Sul": {
         "peso_kg": 2266.04,
         "frete_rs": 7145.43,
@@ -30,5 +55,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-30T16:17:28"
+  "_gerado_em": "2026-12-30T16:32:31"
 }
