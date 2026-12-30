@@ -2,6 +2,26 @@
   "GRU": {
     "veiculos": [
       {
+        "manif": "CMP010628-3",
+        "origin_unit": "CMP",
+        "origin_city": "CAMPINAS/SP",
+        "dest_unit": "GRU",
+        "dest_city": "GUARULHOS/SP",
+        "placa": "RKW3J80",
+        "motorista": "MATEUS CARDOSO CHAVES",
+        "peso_real_kg": 97.85,
+        "frete_rs": 874.16,
+        "grupo_origem": "Campinas",
+        "posicao_raster": {
+          "referencia": "1.07 km de TRAZZHI & MESSIAS INDÚSTRIA COMÉRCIO MÓVEIS - CAMPINAS/SP",
+          "data_hora_posicao": "30/12/2026 13:12:52",
+          "lat": -22.8469066666667,
+          "lon": -47.1248533333333
+        },
+        "distancia_km": 96.9,
+        "proximo": false
+      },
+      {
         "manif": "RSL045203-3",
         "origin_unit": "RSL",
         "origin_city": "RIO DO SUL/SC",
@@ -13,16 +33,21 @@
         "frete_rs": 7145.43,
         "grupo_origem": "Rio do Sul",
         "posicao_raster": {
-          "referencia": "1.85 km de 7ªRPM/GEIN/1ªCIA/3ºPEL/2ºGP – 2º GRUPO - ASCURRA/SC",
-          "data_hora_posicao": "30/12/2026 12:57:17",
-          "lat": -26.9565216,
-          "lon": -49.35008
+          "referencia": "0.29 km de ALBANY INTERNATIONAL - INDAIAL/SC",
+          "data_hora_posicao": "30/12/2026 13:13:17",
+          "lat": -26.8707584,
+          "lon": -49.2201952
         },
-        "distancia_km": 484.4,
+        "distancia_km": 469.0,
         "proximo": false
       }
     ],
     "por_origem": {
+      "Campinas": {
+        "peso_kg": 97.85,
+        "frete_rs": 874.16,
+        "qtde": 1
+      },
       "Rio do Sul": {
         "peso_kg": 2266.04,
         "frete_rs": 7145.43,
@@ -30,5 +55,5 @@
       }
     }
   },
-  "_gerado_em": "2026-12-30T13:02:25"
+  "_gerado_em": "2026-12-30T13:17:24"
 }
